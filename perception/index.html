@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title data-nl="Zichtbaarheidstest · Brixxs ImageGuard">Visibility test · Brixxs ImageGuard</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="perception.css">
+  <script defer src="perception.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" id="home" href="../index.html">
+      <svg viewBox="0 0 40 44" width="31" height="35" aria-hidden="true">
+        <path fill="#133f34" d="M20 1 38 7v12c0 11-7 18-18 24C9 37 2 30 2 19V7z"/>
+        <path fill="#b9dda0" d="M8 13 20 9l12 4v6l-12-4-12 4z"/>
+        <path fill="#f3f5e9" d="m8 22 12-4 12 4-2 5-10-3-10 3z"/>
+        <path fill="#b9dda0" d="m13 30 7-2 7 2-7 6z"/>
+      </svg>Brixxs ImageGuard
+    </a>
+    <div class="languages" role="group" aria-label="English / Nederlands">
+      <button type="button" lang="en" aria-label="English" aria-pressed="true" data-lang="en">EN</button>
+      <button type="button" lang="nl" aria-label="Nederlands" aria-pressed="false" data-lang="nl">NL</button>
+    </div>
+  </header>
+  <noscript>This comparison needs JavaScript. Voor deze test is JavaScript nodig.</noscript>
+  <main>
+    <div id="loading" role="status" data-nl="De vier beeldparen laden…">Loading the four pairs…</div>
+    <div id="failure" hidden role="alert">
+      <p data-nl="Het laden van de test is mislukt. Controleer of alle acht PNG-bestanden in de map research/prevention/captures staan.">Could not load the test. Check that the eight PNG files are in the research/prevention/captures folder.</p>
+      <button type="button" id="retry" data-nl="Opnieuw proberen">Retry</button>
+      <a id="otherSet" href="index.html" data-nl="Andere test openen">Open the other test</a>
+    </div>
+    <section id="trial" hidden>
+      <div class="top">
+        <div>
+          <div class="eyebrow">
+            <span data-nl="Zichtbaarheidstest">Visibility test</span>
+            <span class="dot">·</span>
+            <span data-nl="± 1 minuut">About 1 minute</span>
+            <a id="taskLink" href="index.html?set=pinpoint&amp;task=match">Try ABX · Match X ↗</a>
+          </div>
+          <h1 id="question" data-nl="Welke foto is bewerkt?">Which image was edited?</h1>
+          <p id="prompt" class="lead" data-nl="Eén foto is het origineel. Kies de bewerkte versie, ook als je moet gokken.">One image is the original. Pick the edited version, even if you have to guess.</p>
+        </div>
+        <div class="progress">
+          <div id="step" role="status" tabindex="-1"></div>
+          <div id="segments" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+      <div class="toolbar">
+        <nav id="sets" aria-label="Test">
+          <a data-set="guard" data-nl="Fijne textuur" href="index.html">Fine texture</a>
+          <a data-set="pinpoint" data-nl="Lokale aanpassing" href="index.html?set=pinpoint">Local edit</a>
+        </nav>
+        <span id="activeSet" hidden></span>
+        <div class="view" role="group" aria-label="Zoom">
+          <button type="button" id="fit" aria-pressed="true" data-nl="Passend">Fit</button>
+          <button type="button" id="native" aria-pressed="false">1:1</button>
+        </div>
+      </div>
+      <p id="sizeHint" aria-live="polite" hidden></p>
+      <div id="abx" hidden>
+        <button type="button" id="toggleX" aria-controls="pair" aria-pressed="false"></button>
+        <span id="xHint" role="status"></span>
+      </div>
+      <div id="pair" class="pair">
+        <div class="card">
+          <div class="window">
+            <canvas width="640" height="640" aria-label="A" draggable="false"></canvas>
+          </div>
+          <button type="button" data-choice="A" aria-pressed="false"><span data-nl="Kies A">Choose A</span><i aria-hidden="true"></i></button>
+        </div>
+        <div class="card">
+          <div class="window">
+            <canvas width="640" height="640" aria-label="B" draggable="false"></canvas>
+          </div>
+          <button type="button" data-choice="B" aria-pressed="false"><span data-nl="Kies B">Choose B</span><i aria-hidden="true"></i></button>
+        </div>
+      </div>
+      <div class="answer">
+        <div class="certainty">
+          <h2 id="confidence" data-nl="Hoe zeker ben je?">How sure are you?</h2>
+          <div class="levels" role="group" aria-labelledby="confidence">
+            <button type="button" data-level="guess" aria-pressed="false" data-nl="Gegokt">Guess</button>
+            <button type="button" data-level="unsure" aria-pressed="false" data-nl="Twijfel">Unsure</button>
+            <button type="button" data-level="sure" aria-pressed="false" data-nl="Zeker">Sure</button>
+          </div>
+        </div>
+        <button id="next" type="button" class="primary" disabled></button>
+      </div>
+      <p class="helper" data-nl="Zie je geen verschil? Kies toch een foto en selecteer ‘Gegokt’. Je krijgt de uitslag na alle vier de objecten.">If you see no difference, pick an image and select “Guess”. You’ll see the answers after all four objects.</p>
+    </section>
+    <section id="result" hidden>
+      <div class="eyebrow"><span data-nl="Zichtbaarheidstest · Uitslag">Visibility test · Results</span> · <span id="resultSet"></span></div>
+      <h1 id="summary" tabindex="-1"></h1>
+      <p class="lead" id="interpretation"></p>
+      <div class="breakdown">
+        <table>
+          <thead><tr>
+            <th data-nl="Object">Object</th>
+            <th data-nl="Keuze">Choice</th>
+            <th id="answerLabel" data-nl="Bewerkt">Edited</th>
+            <th data-nl="Zekerheid">Confidence</th>
+          </tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <aside>
+          <h2 data-nl="Wat zegt deze score?">What does this score tell you?</h2>
+          <p id="chance"></p>
+          <p data-nl="Zelfs vier goed komt bij gokken één op de zestien keer voor. Deze korte test met één kijker en vier objecten kan niet aantonen dat de aanpassing onzichtbaar is.">Even four correct answers occur once in sixteen runs by guessing. One viewer and four objects cannot establish that the change is invisible.</p>
+        </aside>
+      </div>
+      <div class="export">
+        <button type="button" id="save" class="primary" data-nl="Bewaar resultaten (JSON)">Save results (JSON)</button>
+        <p data-nl="Het bestand bevat je keuzes, zekerheid, volgorde en weergavestand. Een herhaling met dezelfde beelden is een oefening.">The file includes choices, confidence, order and viewing modes. A repeat with the same images counts as practice.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <span data-nl="Je antwoorden blijven op dit apparaat. Niets wordt verstuurd.">Your answers stay on this device. Nothing is submitted.</span>
+    <a href="../index.html" id="studio" data-nl="Terug naar de studio ↗">Back to the studio ↗</a>
+  </footer>
+</body>
+</html>

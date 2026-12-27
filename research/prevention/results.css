@@ -1,0 +1,33 @@
+h1{font-size:clamp(34px,4.6vw,67px);margin-top:24px}
+.filters,#objects,figcaption{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.filters{justify-content:space-between;margin:22px 0 15px}
+select,#objects button{border:1px solid var(--stroke);border-radius:8px;color:var(--ink);font:inherit;padding:7px 14px;min-height:40px}
+select{background:var(--paper);max-width:100%}
+#objects [aria-pressed=true]{background:var(--green);color:white}
+.layout{display:grid;grid-template-columns:repeat(2,minmax(0,1.12fr)) minmax(295px,1fr);gap:16px}
+figure,article{overflow:hidden;margin:0;border:1px solid var(--stroke);border-radius:15px;background:var(--paper)}
+figcaption{justify-content:space-between;font-size:16px;font-weight:600;letter-spacing:-.02em;padding:12px 14px}
+figcaption small{font-size:13px;font-weight:500;letter-spacing:0;color:#465c50}
+figure a,figure img,figure canvas{display:block;width:100%;height:auto;position:static}
+figure img{aspect-ratio:1;object-fit:contain}
+figure canvas{border-top:3px solid var(--paper);aspect-ratio:720/234}
+article{padding:clamp(14px,1.65vw,24px);display:flex;flex-direction:column}
+.tabs button{font-size:15px}
+#meta{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.09em;color:#43594d;margin-top:27px}
+h2{font-size:clamp(23px,2.1vw,30px);line-height:1.13;letter-spacing:-.045em;margin-top:8px}
+#outcome{font-size:18px;font-weight:650;letter-spacing:-.02em;padding:14px;background:#e6eddc;color:var(--green);border-radius:9px;margin:22px 0 15px}
+#outcome.missed{background:#f2e7da;color:#76401e}
+#caveat,.caption{font-size:14px;color:#46554f}
+.caption{margin:13px 0 18px}
+#report{display:block;font-size:14px;text-decoration:underline;text-underline-offset:3px;color:var(--green);padding-top:18px;margin-top:auto}
+details{margin:22px 0}summary{cursor:pointer;font-weight:600}details p{max-width:80ch;margin:12px 0}
+@media(max-width:1050px){
+  .layout{grid-template-columns:1fr 1fr}.layout>*{min-width:0}article{grid-column:1/-1}
+  #meta{margin-top:18px}#outcome{margin:12px 0}.tabs{max-width:420px}
+}
+@media(max-width:800px){
+  #objects,select{width:100%}#objects{gap:4px}#objects button{padding:5px;font-size:14px;flex:1}
+  figcaption{font-size:13px;padding:8px;gap:1px;flex-direction:column;align-items:flex-start}
+  figcaption small{font-size:12px}.layout{gap:8px}article,figure{border-radius:10px}
+  .lead{font-size:16px}.filters{margin-top:16px}select{font-size:15px}
+}

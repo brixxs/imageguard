@@ -195,3 +195,9 @@ footer { border-top:1px solid var(--line); padding-block:14px 23px; font-size:12
 .pin { display:grid; place-items:center; transform:translate(-50%,-50%); border-radius:50%; padding:0; width:27px; height:27px; border:2px solid white; box-shadow:0 1px 5px #0f1c1790; z-index:1 }
 #pin2 { background:#885122 }
 #pickHint { max-width:90%; top:13px; left:50%; transform:translateX(-50%); white-space:nowrap; box-shadow:0 1px 4px #0f1c1720 }
+
+.links .prevent { background:#143f34; color:white; padding:6px 12px; border-radius:9px; font-weight:600 }
+.links .prevent:hover { background:#255746;color:white }
+@media (max-width:1070px){.links .local{display:none}.links,.mast{gap:13px}}
+@media (min-width:621px) and (max-width:790px){.links a svg{display:none}.links{gap:10px}.links a{font-size:13px}.links a.trace,.links a.prevent{padding-inline:7px}.badge{display:none}}
+@media (max-width:480px){.links{gap:5px}.links a svg{display:none}.links a{font-size:13px;flex:1;padding-inline:5px!important}.links a.prevent{background:#143f34;flex:1.35}}
