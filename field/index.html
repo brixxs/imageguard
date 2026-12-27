@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title data-nl="Detailveld · Brixxs ImageGuard">Detail field · Brixxs ImageGuard</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="editor.css">
+  <script defer src="../src/sample.js"></script>
+  <script defer src="../src/field.js"></script>
+  <script defer src="editor.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" data-local href="../index.html">
+      <svg viewBox="0 0 40 44" width="32" height="36" aria-hidden="true">
+        <path fill="#133f34" d="M20 1 38 7v12c0 11-7 18-18 24C9 37 2 30 2 19V7z"/>
+        <path fill="#b9dda0" d="M8 13 20 9l12 4v6l-12-4-12 4z"/>
+        <path fill="#f3f5e9" d="m8 22 12-4 12 4-2 5-10-3-10 3z"/>
+        <path fill="#b9dda0" d="m13 30 7-2 7 2-7 6z"/>
+      </svg>Brixxs ImageGuard
+    </a>
+    <nav>
+      <a data-local href="../prevent/index.html" data-nl="Handmatig bewerken">Manual editor</a>
+      <a data-local href="../research/field/index.html" data-nl="Onderzoek">Study</a>
+      <a href="https://github.com/brixxs/imageguard" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+    <div class="languages" role="group" aria-label="English / Nederlands">
+      <button lang="en" data-lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button lang="nl" data-lang="nl" aria-label="Nederlands" aria-pressed="false">NL</button>
+    </div>
+  </header>
+  <main>
+    <div class="eyebrow">
+      <span class="dots" aria-hidden="true"></span>
+      <span data-nl="Detailveld · Experiment">Detail field · Experiment</span>
+    </div>
+    <h1 data-nl="Wijzig de kleinste details">Change the smallest details</h1>
+    <p class="lead" data-nl="Laat de editor kleine plekjes in je foto vervangen. Bekijk op pixelniveau wat er verandert.">Let the editor replace tiny patches across your photo. Inspect what changes, pixel by pixel.</p>
+    <div class="tools">
+      <button id="open" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="8" cy="9" r="1.5"/><path d="m4 18 5-5 3 3 4-5 5 6"/></svg>
+        <span data-nl="Open foto">Open photo</span>
+      </button>
+      <input type="file" id="file" accept="image/png,image/jpeg,image/webp" hidden>
+      <span id="filename" dir="auto"></span><span id="size"></span>
+      <button id="reset" disabled data-nl="Voorbeeld herstellen">Reset demo</button>
+    </div>
+    <p id="error" role="alert" hidden></p>
+    <div class="workspace" id="workspace" aria-busy="true">
+      <section class="view">
+        <div class="switch" id="views" role="group" aria-label="Preview">
+          <button data-view="source" disabled aria-pressed="false" data-nl="Origineel">Original</button>
+          <button data-view="result" disabled aria-pressed="true" data-nl="Export">Export</button>
+          <button data-view="changes" disabled aria-pressed="false"><i></i><span data-nl="Verschillen">Changes</span></button>
+        </div>
+        <div id="surface">
+          <div id="board" tabindex="0" role="button" aria-describedby="hint">
+            <div id="photo"></div>
+            <span id="marker" aria-hidden="true" hidden></span>
+          </div>
+          <p id="pending" role="status" data-nl="Foto laden…">Loading photo…</p>
+        </div>
+        <p id="hint"></p>
+      </section>
+      <section class="inspector">
+        <div class="loupehead">
+          <h2 data-nl="Loep · 8×">Loupe · 8×</h2>
+          <button id="jump" disabled data-nl="Volgend verschil →">Next change →</button>
+        </div>
+        <div class="loupes">
+          <figure><canvas id="before"></canvas><figcaption data-nl="Origineel">Original</figcaption></figure>
+          <figure><canvas id="after"></canvas><figcaption data-nl="Export">Export</figcaption></figure>
+        </div>
+      </section>
+      <section class="settings">
+        <h2 id="method" data-nl="Bewerking">Treatment</h2>
+        <div id="modes" class="switch" role="group" aria-labelledby="method">
+          <button data-mode="quiet" disabled aria-pressed="true" data-nl="Subtiel">Quiet</button>
+          <button data-mode="full" disabled aria-pressed="false" data-nl="Volledig">Full</button>
+          <button data-mode="placebo" disabled aria-pressed="false" data-nl="Willekeurig">Random</button>
+        </div>
+        <p id="description"></p>
+        <h2 id="limit" data-nl="Gewenst aantal plekjes">Target patches</h2>
+        <div id="counts" class="switch" role="group" aria-labelledby="limit">
+          <button data-count="128" disabled aria-pressed="false">128</button>
+          <button data-count="256" disabled aria-pressed="false">256</button>
+          <button data-count="512" disabled aria-pressed="true">512</button>
+          <button data-count="1024" disabled aria-pressed="false">1024</button>
+        </div>
+        <dl>
+          <div><dt data-nl="Gekozen plekjes">Selected patches</dt><dd id="count">—</dd></div>
+          <div><dt data-nl="Uitgesloten pixels">Excluded pixels</dt><dd id="excluded">—</dd></div>
+          <div><dt data-nl="Gewijzigde pixels">Changed pixels</dt><dd id="changed">—</dd></div>
+          <div><dt data-nl="Grootste kleurverschil per kanaal">Max change per colour channel</dt><dd id="maxDelta">—</dd></div>
+        </dl>
+        <p id="check" role="status"></p>
+        <button id="save" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+          <span data-nl="Download PNG">Download PNG</span>
+        </button>
+        <p class="caption" data-nl="Alleen de bewerkte foto, zonder markeringen.">Edited photo only, without highlights.</p>
+        <p class="caution" data-nl="De foto bepaalt welke plekjes worden gekozen. De bewerking kan zichtbaar zijn en de foto blijft kopieerbaar.">The photo affects which patches are selected. Edits may be visible and the photo can still be copied.</p>
+      </section>
+    </div>
+    <div class="more"><a id="abx" data-local href="../perception/index.html?set=field&amp;task=match" data-nl="Zie jij het verschil? Doe de blinde test ↗">Can you spot the difference? Try the blind test ↗</a>
+      <a data-local href="proof.html" data-nl="Twee bronnen, één export ↗">Two sources, one export ↗</a>
+      <a href="https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip" data-nl="Offline versie ↓">Offline version ↓</a></div>
+  </main>
+  <footer>
+    <strong data-nl="Lokaal in je browser · Geen uploads">In your browser · No uploads</strong>
+    <span data-nl="PNG, JPEG of WebP zonder transparantie · max. 32 MiB, 4.194.304 pixels en 4096 px per zijde">Opaque PNG, JPEG or WebP · Up to 32 MiB, 4,194,304 pixels and 4096 px per side</span>
+  </footer>
+</body>
+</html>

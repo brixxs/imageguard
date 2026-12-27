@@ -1,0 +1,47 @@
+#status{padding:24px 0;color:var(--muted)}
+#experiment{margin:24px 0;display:grid;grid-template-columns:1.28fr minmax(365px,1fr);gap:16px}
+.display,.inspection{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden;padding:18px}
+.display{display:flex;flex-direction:column;align-items:center;gap:12px}
+.switch{width:min(100%,390px)}
+.switch button[aria-pressed=true]{background:var(--green);color:white}
+#layers button{flex:1}
+#layers button:last-child{flex:2}
+#image{position:relative;width:min(100%,53vh);margin:auto}
+#sample{width:100%;display:block;padding:0;aspect-ratio:1;border:0;overflow:hidden;cursor:crosshair;outline-offset:3px}
+#sample canvas{display:block;width:100%;height:auto}
+#target{position:absolute;border:1.5px solid white;box-shadow:0 0 0 2px var(--green);width:15px;height:15px;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%)}
+#image.map #target{border-color:#f8ad49;box-shadow:0 0 0 1px #282116}
+#instruction,#pixel,.method p{font-size:14px;color:var(--muted)}
+#instruction{text-align:center;max-width:58ch;min-height:2.88em}
+.inspection{display:flex;flex-direction:column;padding:clamp(16px,1.8vw,25px)}
+.loupehead{margin:0 0 10px}
+.loupes figure{height:auto;aspect-ratio:1}
+.values{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.values span{font:550 13px ui-monospace,Menlo,monospace;text-align:center;padding:8px 0;color:var(--green);font-variant-numeric:tabular-nums}
+.position{display:flex;gap:10px;align-items:center;margin:10px 0;font-weight:550;font-size:15px}
+#ordinal{font-variant-numeric:tabular-nums;min-width:9ch;text-align:right}
+#patch{accent-color:var(--green);min-width:0;flex:1;cursor:pointer}
+#check{margin:auto 0 0}
+.method{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding-bottom:6px}
+.method p{margin-top:7px;line-height:1.5}
+@media(max-width:900px){
+  #experiment{gap:10px;grid-template-columns:1fr 1fr}
+  .display,.inspection{padding:14px}
+  .switch button{font-size:14px;padding:5px}
+  .loupehead h2{font-size:17px}
+  .values span{font-size:12px}
+}
+@media(max-width:736px){
+  #experiment{display:block;margin:18px 0}
+  .display{padding:10px;gap:8px}
+  #image{width:min(100%,390px)}
+  .inspection{margin-top:10px;padding:12px}
+  #instruction,#pixel{font-size:13px}
+  .method{grid-template-columns:1fr;gap:14px}
+  .position{margin:6px 0}
+  .values span{font-size:11px}
+  .loupes figure{height:auto}
+  #jump{font-size:12px}
+  .loupehead{gap:4px;margin-bottom:6px}
+  dd{font-size:14px}
+}

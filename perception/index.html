@@ -29,7 +29,7 @@
   <main>
     <div id="loading" role="status" data-nl="De vier beeldparen laden…">Loading the four pairs…</div>
     <div id="failure" hidden role="alert">
-      <p data-nl="Het laden van de test is mislukt. Controleer of alle acht PNG-bestanden in de map research/prevention/captures staan.">Could not load the test. Check that the eight PNG files are in the research/prevention/captures folder.</p>
+      <p id="missing" data-nl="Het laden van de test is mislukt. Controleer of alle acht PNG-bestanden in de map research/prevention/captures staan.">Could not load the test. Check that the eight PNG files are in the research/prevention/captures folder.</p>
       <button type="button" id="retry" data-nl="Opnieuw proberen">Retry</button>
       <a id="otherSet" href="index.html" data-nl="Andere test openen">Open the other test</a>
     </div>
@@ -54,6 +54,7 @@
         <nav id="sets" aria-label="Test">
           <a data-set="guard" data-nl="Fijne textuur" href="index.html">Fine texture</a>
           <a data-set="pinpoint" data-nl="Lokale aanpassing" href="index.html?set=pinpoint">Local edit</a>
+          <a data-set="field" data-nl="Detailveld" href="index.html?set=field" hidden>Detail field</a>
         </nav>
         <span id="activeSet" hidden></span>
         <div class="view" role="group" aria-label="Zoom">

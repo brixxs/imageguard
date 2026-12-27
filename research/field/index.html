@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title data-nl="Onderzoek 05 · Brixxs ImageGuard">Study 05 · Brixxs ImageGuard</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="results.css">
+  <script defer src="data.js"></script>
+  <script defer src="results.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" data-local href="../../index.html">
+      <svg viewBox="0 0 40 44" width="32" height="36" aria-hidden="true">
+        <path fill="#133f34" d="M20 1 38 7v12c0 11-7 18-18 24C9 37 2 30 2 19V7z"/>
+        <path fill="#b9dda0" d="M8 13 20 9l12 4v6l-12-4-12 4z"/>
+        <path fill="#f3f5e9" d="m8 22 12-4 12 4-2 5-10-3-10 3z"/>
+        <path fill="#b9dda0" d="m13 30 7-2 7 2-7 6z"/>
+      </svg>Brixxs ImageGuard
+    </a>
+    <nav>
+      <a data-local href="../../field/index.html" data-nl="Zelf proberen">Try the editor</a>
+      <a data-local id="blind" href="../../perception/index.html?set=field&amp;task=match" data-nl="Blindtest">Blind test</a>
+      <a id="report" href="https://github.com/brixxs/imageguard/blob/main/research/field/REPORT.md" target="_blank" rel="noopener noreferrer" data-nl="Rapport ↗">Report ↗</a>
+    </nav>
+    <div class="languages" role="group" aria-label="English / Nederlands">
+      <button lang="en" data-lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button lang="nl" data-lang="nl" aria-label="Nederlands" aria-pressed="false">NL</button>
+    </div>
+  </header>
+  <main>
+    <p class="eyebrow" data-nl="Onderzoek 05 · Detailveld">Study 05 · Detail field</p>
+    <h1 data-nl="Wat blijft er over na 512 kleine ingrepen?">What survives 512 tiny edits?</h1>
+    <p class="intro" data-nl="Vier fictieve producten, twee beeldgeneratoren en telkens dezelfde opdracht. Elke generator kreeg één schermafbeelding van 640 × 640 pixels om het product opnieuw te fotograferen.">Four fictional products, two image tools and the same prompt. Each run used one 640 × 640 screenshot to recreate a product in a new setting.</p>
+    <section class="primary">
+      <div>
+        <h2 data-nl="Grote reconstructiefouten">Major reconstruction failures</h2>
+        <p data-nl="Subtiel tegenover onbewerkt · alleen beoordeelde paren. Kies een beeldgenerator.">Quiet versus clean · scored pairs only. Select an image tool.</p>
+      </div>
+      <button data-service="openai" aria-pressed="true">
+        <span>OpenAI Images<small data-nl="Ingebouwd in de ChatGPT-omgeving">Built into the ChatGPT environment</small></span>
+        <strong id="openaiScore">—</strong>
+      </button>
+      <button data-service="gemini" aria-pressed="false">
+        <span>Nano Banana 3<small data-nl="Gemini op het web">Gemini on the web</small></span>
+        <strong id="geminiScore">—</strong>
+      </button>
+    </section>
+    <div class="filters">
+      <div id="objects" class="switch" role="group" aria-label="Product">
+        <button data-object="radio">Radio</button>
+        <button data-object="case" data-nl="Koffer">Suitcase</button>
+        <button data-object="trainer" data-nl="Sneaker">Trainer</button>
+        <button data-object="espresso">Espresso</button>
+      </div>
+      <label class="mode"><span data-nl="Bewerking">Treatment</span>
+        <select id="mode">
+          <option value="quiet" data-nl="Subtiel">Quiet</option>
+          <option value="placebo" data-nl="Willekeurig">Random</option>
+          <option value="full" data-nl="Volledig">Full</option>
+        </select>
+      </label>
+      <div id="views" class="switch" role="group" aria-label="View">
+        <button data-view="in" data-nl="Invoer">Inputs</button>
+        <button data-view="out" data-nl="Uitvoer">Outputs</button>
+      </div>
+    </div>
+    <div class="layout">
+      <section id="pair">
+        <figure>
+          <figcaption><span data-nl="Onbewerkt">Clean</span><a id="file0" target="_blank" rel="noopener"></a></figcaption>
+          <button class="frame" id="frame0" aria-describedby="instruction" disabled><img id="image0" alt=""><i hidden></i><span></span></button>
+          <canvas id="zoom0"></canvas>
+        </figure>
+        <figure>
+          <figcaption><span id="treatment"></span><a id="file1" target="_blank" rel="noopener"></a></figcaption>
+          <button class="frame" id="frame1" aria-describedby="instruction" disabled><img id="image1" alt=""><i hidden></i><span></span></button>
+          <canvas id="zoom1"></canvas>
+        </figure>
+        <div class="zoomTools">
+          <label for="zoom" data-nl="Loep">Loupe</label>
+          <input type="range" min="1.5" max="9" value="3" step=".5" id="zoom">
+          <output id="factor" for="zoom">3×</output>
+          <label><input id="linked" type="checkbox" checked><span data-nl="Samen bewegen">Move together</span></label>
+          <button id="reset" data-nl="Herstel">Reset</button>
+        </div>
+        <p id="instruction" data-nl="Tik op een foto of gebruik de pijltjestoetsen om een detail te vergroten. Zet ‘Samen bewegen’ uit om verschoven details apart op te zoeken.">Tap a photo or use the arrow keys to inspect a detail. Turn off “Move together” to locate shifted details separately.</p>
+      </section>
+      <aside>
+        <div class="eyebrow" id="tool"></div>
+        <h2 id="comparison"></h2>
+        <p id="description"></p>
+        <div id="measurements" aria-live="polite">
+          <h3 data-nl="Metingen op de uitvoer">Output measurements</h3>
+          <table>
+            <thead><tr><th></th><th data-nl="Onbewerkt">Clean</th><th id="variant"></th></tr></thead>
+            <tbody>
+              <tr><th data-nl="Rand-F1">Edge F1</th><td id="edge0"></td><td id="edge1"></td></tr>
+              <tr><th data-nl="AI-lezer 1">AI reviewer 1</th><td id="first0"></td><td id="first1"></td></tr>
+              <tr><th data-nl="AI-lezer 2">AI reviewer 2</th><td id="second0"></td><td id="second1"></td></tr>
+            </tbody>
+          </table>
+          <p class="difference"><span data-nl="Verschil in rand-F1">Change in edge F1</span><strong id="delta"></strong></p>
+          <p id="verdict"></p>
+          <p id="quality"></p><p id="sampleNote"></p>
+        </div>
+        <p data-nl="De beoordelaars telden elk zes kenmerken zonder de bewerking te kennen. Rand-F1 meet hoe goed contouren binnen het product na uitlijning overeenkomen. Een hogere waarde betekent meer overeenkomst.">Each reviewer checked six features without treatment labels. Edge F1 measures how closely edges inside the product match after alignment. Higher scores indicate closer agreement.</p>
+      </aside>
+    </div>
+    <section class="notes">
+      <div>
+        <h2 data-nl="Wanneer telt een grote fout?">What counts as a major failure?</h2>
+        <p data-nl="Beide AI-beoordelaars moeten het product herkennen in de controle en minstens vijf van de zes kenmerken zien. Daarna moeten beiden het bewerkte product onherkenbaar vinden of minstens drie kenmerken missen. Twijfel en onenigheid gelden niet als succes.">Both AI reviewers must recognise the control and find at least five of its six features. Both must then find the treated product unrecognisable or missing at least three features. Uncertainty and disagreement do not count as success.</p>
+      </div>
+      <div>
+        <h2 data-nl="Grenzen van de proef">Study limits</h2>
+        <p data-nl="Eén generatie per combinatie, met een andere achtergrond en soms een andere camerahoek. De marge voor rand-F1 is drie bronpixels. Een ontbrekend beeld of mislukte uitlijning bewijst geen bescherming. Deze proef toont niet aan dat wijzigingen onzichtbaar zijn.">One generation per combination, with a different background and sometimes a different camera angle. Edge F1 allows three source pixels of tolerance. Missing images and failed alignments do not demonstrate protection. This study cannot establish invisibility.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <span data-nl="OpenAI Images draaide als ingebouwde beeldgenerator in de ChatGPT-omgeving. De webapp van ChatGPT is hiervoor niet getest.">OpenAI Images ran as a built-in tool in the ChatGPT environment. The ChatGPT web app was outside this test.</span>
+    <a data-local href="../../field/proof.html" data-nl="Twee bronnen, één export ↗">Two sources, one export ↗</a>
+    <a href="https://github.com/brixxs/imageguard/blob/main/research/field/PLAN.md" target="_blank" rel="noopener noreferrer" data-nl="Onderzoeksopzet ↗">Study design ↗</a>
+  </footer>
+</body>
+</html>
