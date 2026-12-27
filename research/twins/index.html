@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title data-nl="Links of rechts? · ImageGuard 07">Left or right? · ImageGuard 07</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../field/editor.css">
+  <link rel="stylesheet" href="twins.css">
+  <script defer src="study-data.js"></script>
+  <script defer src="twins.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" data-local href="../../index.html">Brixxs ImageGuard</a>
+    <nav>
+      <a data-local href="../../shared/index.html" data-nl="Gedeeld voorbeeld">Shared preview</a>
+      <a href="https://github.com/brixxs/imageguard/blob/main/research/twins/REPORT.md" data-nl="Rapport ↗">Report ↗</a>
+      <a href="https://github.com/brixxs/imageguard/tree/main/research/twins" data-nl="Broncode ↗">Source ↗</a>
+    </nav>
+    <div class="languages"><button data-lang="en">EN</button><button data-lang="nl">NL</button></div>
+  </header>
+  <main>
+    <noscript>JavaScript is required for the comparison. <a href="https://github.com/brixxs/imageguard/tree/main/research/twins/inputs">Inspect the screenshots ↗</a></noscript>
+    <div id="lab" hidden>
+      <div class="intro">
+        <div>
+          <div class="eyebrow"><span class="dots"></span><span data-nl="Studie 07 · Acht draaischijven">Study 07 · Eight dials</span></div>
+          <h1 data-nl="Links of rechts?">Left or right?</h1>
+          <p class="lead" data-nl="Alle acht wijzers wisselen van richting. Volgt de kopie de bron?">All eight pointers change direction. Does the copy follow?</p>
+        </div>
+        <a id="take" class="primary" data-nl="Doe de leestest →" href="?task=read">Try the reading test →</a>
+      </div>
+      <div class="bar">
+        <label><span data-nl="Beelden">Images</span>
+          <select id="service">
+            <option value="inputs" data-nl="Screenshots">Screenshots</option>
+            <option value="gemini">Nano Banana</option>
+            <option value="openai">OpenAI</option>
+          </select>
+        </label>
+        <label><span data-nl="Vergelijking">Compare</span>
+          <select id="view">
+            <option value="pair" data-nl="A en B">A and B</option>
+            <option value="copy" data-nl="Bron en kopie">Input and copy</option>
+            <option value="edit" data-nl="Voor en na bewerking">Clean and edited</option>
+          </select>
+        </label>
+        <div class="group"><span data-nl="Markering">Mark size</span>
+          <div class="switch"><button data-scale="large" data-nl="Groot">Large</button><button data-scale="fine" data-nl="Fijn">Fine</button></div>
+        </div>
+        <div class="group" id="variants"><span data-nl="Versie">Variant</span>
+          <div class="switch"><button data-variant="A">A</button><button data-variant="B">B</button></div>
+        </div>
+        <div class="group" id="modes"><span data-nl="Bewerking">Treatment</span>
+          <div class="switch"><button data-mode="clean" data-nl="Geen">None</button><button data-mode="medium">Medium</button></div>
+        </div>
+        <label id="tries"><span data-nl="Poging">Run</span><select id="repeat"></select></label>
+      </div>
+      <p id="context" role="status"></p>
+      <div id="pick">
+        <strong data-nl="Draaischijf">Dial</strong>
+        <div id="indices"></div>
+        <div id="magnify" class="switch"><button data-zoom="dial" data-nl="Hele knop">Full dial</button><button data-zoom="mark" data-nl="Inzoomen">Zoom in</button></div>
+      </div>
+      <div id="panels"></div>
+      <div id="legend">
+        <p data-nl="Kies een knop voor een uitvergroting uit beide bestanden. De eerste vier tekens horen bij de bovenste rij, de laatste vier bij de onderste. L betekent links en R rechts.">Select a dial to magnify it in both files. The first four letters follow the top row and the last four follow the lower row. L means left and R means right.</p>
+        <p id="notes" data-nl="De meting gebruikt een algoritme. De AI-regel toont waar twee AI-beoordelaars het eens zijn. Een vraagteken betekent dat de richting onzeker is. Oranje geeft een afwijking van de bron aan.">The measurement uses an algorithm. The AI row shows agreement between two AI readers. A question mark means uncertain direction. Orange indicates a mismatch with the source.</p>
+        <p data-nl="Deze vergelijking toont één instrument. Ze bewijst niet dat de bewerking onzichtbaar is of kopiëren verhindert.">This comparison covers one instrument. It cannot establish that the edit is invisible or prevents copying.</p>
+        <a href="https://github.com/brixxs/imageguard/blob/main/research/twins/DESIGN.md" data-nl="Controleer de bronpixels ↗">Check the source pixels ↗</a>
+      </div>
+    </div>
+    <section id="test" hidden>
+      <div class="eyebrow"><span class="dots"></span><span data-nl="Studie 07 · Leestest">Study 07 · Reading test</span></div>
+      <h1 id="question" tabindex="-1" data-nl="Welke kant op?">Which way?</h1>
+      <p class="lead" data-nl="Kijk naar het horizontale stukje onderaan de wijzer. Wijst het naar links of naar rechts?">Look at the horizontal foot at the bottom of the mark. Does it point left or right?</p>
+      <div id="round">
+        <div id="progress" role="status"></div>
+        <canvas id="crop" width="100" height="100" aria-label="100 × 100"></canvas>
+        <div id="choices">
+          <button data-answer="L" data-nl="← Links">← Left</button>
+          <button data-answer="R" data-nl="Rechts →">Right →</button>
+          <button data-answer="?" data-nl="Onduidelijk">Unclear</button>
+        </div>
+      </div>
+      <div id="summary" hidden>
+        <h2 tabindex="-1" id="result"></h2>
+        <p id="details"></p>
+        <p data-nl="Deze korte proef meet of je de richting kunt lezen. Hij zegt niets over de zichtbaarheid van de bewerking of de nauwkeurigheid van een AI-kopie.">This short check tests your ability to read the direction. It cannot establish whether the edit is invisible or whether a model can copy it.</p>
+      </div>
+      <p class="privacy" data-nl="Acht uitsneden uit echte screenshots. De pagina verwerkt je antwoorden alleen lokaal en verstuurt ze niet.">Eight crops from real screenshots. The page checks your answers on this device and never sends them anywhere.</p>
+      <a id="return" href="index.html" data-nl="Naar de vergelijking →">Open the comparison →</a>
+    </section>
+  </main>
+  <footer>
+    <a data-local href="../contour/index.html" data-nl="← Vorige proef met 16 details">← Earlier study of 16 details</a>
+    <a href="https://github.com/brixxs/imageguard" data-nl="Project op GitHub ↗">Project on GitHub ↗</a>
+  </footer>
+</body>
+</html>
