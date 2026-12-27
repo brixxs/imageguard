@@ -1,0 +1,9 @@
+# Follow-up · Does the shoe effect repeat?
+
+Fixed locally after seeing the initial scores and before requesting additional OpenAI outputs. This is a new exploratory replication on one known product. It cannot replace the original primary outcome.
+
+**Selection.** The trainer's sole had the largest decrease in local edge F1 in the main pairs (−0.0773). The repeat also decreased (−0.0620), but two controls differed by 0.0775. We selected this region after examining all 16. Use only fresh requests for the test below, with no pooling of discovery images.
+
+**Design.** Six adjacent pairs labelled S01–S12. An independent fair coin decides which file of each pair gets the existing clean 640 × 640 Chrome PNG, the other gets the existing medium screenshot. The treatment covers all four shoe regions. Preserve pair identities even if returned out of order. Use the same one-image prompt from [the main plan](PLAN.md) and tool, with up to two pairs in flight. No selecting, re-pairing or replacements. Report missing or failed registrations separately. Each draw is a request, never assume independent backend samples. No new Gemini request in this follow-up.
+
+**Endpoint.** Local edge F1 at the pre-existing sole box and ±4 px local registration from [local.py](local.py). Report all six paired differences (medium minus clean), their mean, and the one-sided exact pair randomization p-value under no treatment effect. Enumerate all 64 swaps, including ties. No inferential result for incomplete pairs or exact duplicate files. A signal worth testing on new products requires p ≤ 0.05 and a mean decline of at least 0.05, a practical screen fixed here, not a validated perception threshold. The unshifted score, other three boxes and interior score are descriptive only. Success on this geometric measure alone cannot establish copy prevention or invisibility.

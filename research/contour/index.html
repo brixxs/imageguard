@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Which details survive? · ImageGuard 06</title>
+<link rel="stylesheet" href="../../field/editor.css">
+<link rel="stylesheet" href="study.css">
+<script defer src="targets.js"></script><script defer src="study-data.js"></script><script defer src="study.js"></script>
+</head><body>
+<header><a class="brand" href="../../index.html" data-local>Brixxs ImageGuard</a>
+<nav><a href="../../contour/index.html" data-local data-nl="Bewerken">Editor</a>
+<a href="../../perception/index.html?set=contour&amp;task=match" data-local data-nl="Blindtest">Blind test</a>
+<a href="https://github.com/brixxs/imageguard/blob/main/research/contour/REPORT.md" data-nl="Rapport ↗">Report ↗</a></nav>
+<div class="languages"><button data-lang="en">EN</button><button data-lang="nl">NL</button></div></header>
+<main>
+<div class="eyebrow"><span class="dots"></span><span data-nl="Studie 06 · 16 ontwerpdetails">Study 06 · 16 design details</span></div>
+<h1 data-nl="Welke details blijven over?">Which details survive?</h1>
+<p class="lead" data-nl="Kies een product en een detail. Vergelijk de vorm in het screenshot met de twee nagemaakte versies.">Pick a product and a detail. Compare the shape in the screenshot with the two recreations.</p>
+<div class="row"><div id="objects" class="switch"></div>
+<select id="series" aria-label="Comparison">
+<option value="new" data-nl="OpenAI · Nieuwe proef">OpenAI · New trial</option>
+<option value="repeat" data-nl="OpenAI · Herhaling + eerdere controle">OpenAI · Repeat + prior control</option>
+<option value="shots" data-nl="Invoer · Screenshots">Inputs · Screenshots</option>
+<option value="base" data-nl="OpenAI · Twee controles">OpenAI · Two controls</option>
+<option value="g1" data-nl="Nano Banana · Eerdere controles 1 en 2">Nano Banana · Past controls 1 and 2</option>
+<option value="g2" data-nl="Nano Banana · Eerdere controles 2 en 3">Nano Banana · Past controls 2 and 3</option>
+<option value="g3" data-nl="Nano Banana · Eerdere proef met 512 plekken">Nano Banana · Previous 512-patch study</option>
+</select></div>
+<p class="context" id="context"></p>
+<div id="targets"></div>
+<div id="views"></div>
+<p id="error" hidden></p>
+<p class="note" data-nl="De uitsneden volgen de positie van het product. Klik op een foto voor het volledige bestand. De kaders staan alleen in deze weergave.">The crops follow the position of the product. Open a photo for the full file. Outlines appear in this viewer only.</p>
+<div class="more"><a data-local href="edge.html" data-nl="Eén pixel verschil, dezelfde export →">One pixel apart, same export →</a><a href="https://github.com/brixxs/imageguard/blob/main/research/contour/SOLE.md" data-nl="Zes extra schoenproeven ↗">Six extra shoe trials ↗</a></div>
+<section><h2 data-nl="Wat de getallen zeggen">Reading the numbers</h2>
+<p data-nl="De randscores vergelijken elke kopie met het oorspronkelijke screenshot op een schaal van 0 tot 1. De eerste score volgt de uitlijning van het hele product. De tweede staat het detail nog vier pixels speling per as toe. Een hoge score kan een verkeerd schroefje missen. De twee symbolen geven de afzonderlijke oordelen van twee AI-beoordelaars aan. ✓ klopt, × wijkt af, ? onzeker.">Edge scores compare each copy with the original screenshot on a scale of 0 to 1. The first uses the whole product alignment. The second allows the detail up to four additional pixels of movement per axis. A high score can miss a wrong screw. Two symbols give the individual AI assessments. ✓ present, × wrong, ? uncertain.</p>
+<p data-nl="Gemini vroeg bij het openen om menselijke verificatie. Alle Nano Banana-beelden op deze pagina komen uit eerdere proeven. De nieuwe beelden komen uit de ingebouwde beeldgenerator van OpenAI. Op de ChatGPT-website was aanmelden nodig.">Gemini requested human verification on access. All Nano Banana images on this page are from earlier experiments. New images used the built-in OpenAI tool. The separate ChatGPT website required sign-in.</p></section>
+</main><footer><a href="https://github.com/brixxs/imageguard/tree/main/research/contour" data-nl="Gegevens en methode ↗">Data and methods ↗</a><a href="../../contour/index.html" data-local data-nl="Probeer je eigen foto →">Try your own photo →</a></footer>
+</body></html>

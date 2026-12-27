@@ -1,0 +1,514 @@
+{
+  "R02": [
+    {
+      "object": "case",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X01"
+    },
+    {
+      "object": "case",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X16"
+    }
+  ],
+  "R10": [
+    {
+      "object": "trainer",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X02"
+    },
+    {
+      "object": "trainer",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X20"
+    }
+  ],
+  "R07": [
+    {
+      "object": "radio",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X03"
+    },
+    {
+      "object": "radio",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X30"
+    }
+  ],
+  "O06": [
+    {
+      "object": "trainer",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X04"
+    },
+    {
+      "object": "trainer",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X23"
+    }
+  ],
+  "O07": [
+    {
+      "object": "espresso",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X05"
+    },
+    {
+      "object": "espresso",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X22"
+    }
+  ],
+  "R03": [
+    {
+      "object": "espresso",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X06"
+    },
+    {
+      "object": "espresso",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X29"
+    }
+  ],
+  "G08": [
+    {
+      "object": "espresso",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X07"
+    },
+    {
+      "object": "espresso",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X19"
+    }
+  ],
+  "O03": [
+    {
+      "object": "case",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X08"
+    },
+    {
+      "object": "case",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X26"
+    }
+  ],
+  "R06": [
+    {
+      "object": "trainer",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X09"
+    },
+    {
+      "object": "trainer",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X28"
+    }
+  ],
+  "P15": [
+    {
+      "object": "case",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X10"
+    },
+    {
+      "object": "case",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X02"
+    }
+  ],
+  "P18": [
+    {
+      "object": "trainer",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X11"
+    },
+    {
+      "object": "trainer",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X07"
+    }
+  ],
+  "P14": [
+    {
+      "object": "radio",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X12"
+    },
+    {
+      "object": "radio",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X03"
+    }
+  ],
+  "R08": [
+    {
+      "object": "radio",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X13"
+    },
+    {
+      "object": "radio",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X01"
+    }
+  ],
+  "R09": [
+    {
+      "object": "radio",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X14"
+    },
+    {
+      "object": "radio",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X11"
+    }
+  ],
+  "O02": [
+    {
+      "object": "radio",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X15"
+    },
+    {
+      "object": "radio",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X18"
+    }
+  ],
+  "R04": [
+    {
+      "object": "espresso",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X16"
+    },
+    {
+      "object": "espresso",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X09"
+    }
+  ],
+  "P20": [
+    {
+      "object": "espresso",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X17"
+    },
+    {
+      "object": "espresso",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X17"
+    }
+  ],
+  "G05": [
+    {
+      "object": "trainer",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X18"
+    },
+    {
+      "object": "trainer",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X32"
+    }
+  ],
+  "G04": [
+    {
+      "object": "case",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X19"
+    },
+    {
+      "object": "case",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X14"
+    }
+  ],
+  "R11": [
+    {
+      "object": "case",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X20"
+    },
+    {
+      "object": "case",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X15"
+    }
+  ],
+  "G02": [
+    {
+      "object": "radio",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X21"
+    },
+    {
+      "object": "radio",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X25"
+    }
+  ],
+  "R05": [
+    {
+      "object": "trainer",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X22"
+    },
+    {
+      "object": "trainer",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X12"
+    }
+  ],
+  "G03": [
+    {
+      "object": "case",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X23"
+    },
+    {
+      "object": "case",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X27"
+    }
+  ],
+  "R12": [
+    {
+      "object": "espresso",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X24"
+    },
+    {
+      "object": "espresso",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X08"
+    }
+  ],
+  "P02": [
+    {
+      "object": "radio",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X25"
+    },
+    {
+      "object": "radio",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X21"
+    }
+  ],
+  "G01": [
+    {
+      "object": "radio",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X26"
+    },
+    {
+      "object": "radio",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X10"
+    }
+  ],
+  "R01": [
+    {
+      "object": "case",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X27"
+    },
+    {
+      "object": "case",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X05"
+    }
+  ],
+  "P09": [
+    {
+      "object": "espresso",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X28"
+    },
+    {
+      "object": "espresso",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X24"
+    }
+  ],
+  "G06": [
+    {
+      "object": "trainer",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X29"
+    },
+    {
+      "object": "trainer",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X31"
+    }
+  ],
+  "G07": [
+    {
+      "object": "espresso",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X30"
+    },
+    {
+      "object": "espresso",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X13"
+    }
+  ],
+  "P04": [
+    {
+      "object": "case",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X31"
+    },
+    {
+      "object": "case",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X04"
+    }
+  ],
+  "P08": [
+    {
+      "object": "trainer",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X32"
+    },
+    {
+      "object": "trainer",
+      "recognized": true,
+      "features": "1111",
+      "note": "",
+      "label": "X06"
+    }
+  ]
+}

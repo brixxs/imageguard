@@ -1,0 +1,98 @@
+[
+  {
+    "id": "S01",
+    "object": "trainer",
+    "pair": 1,
+    "mode": "medium",
+    "capture": "captures/trainer-medium.png",
+    "output": "outputs/S01.png"
+  },
+  {
+    "id": "S02",
+    "object": "trainer",
+    "pair": 1,
+    "mode": "clean",
+    "capture": "captures/trainer-clean.png",
+    "output": "outputs/S02.png"
+  },
+  {
+    "id": "S03",
+    "object": "trainer",
+    "pair": 2,
+    "mode": "clean",
+    "capture": "captures/trainer-clean.png",
+    "output": "outputs/S03.png"
+  },
+  {
+    "id": "S04",
+    "object": "trainer",
+    "pair": 2,
+    "mode": "medium",
+    "capture": "captures/trainer-medium.png",
+    "output": "outputs/S04.png"
+  },
+  {
+    "id": "S05",
+    "object": "trainer",
+    "pair": 3,
+    "mode": "clean",
+    "capture": "captures/trainer-clean.png",
+    "output": "outputs/S05.png"
+  },
+  {
+    "id": "S06",
+    "object": "trainer",
+    "pair": 3,
+    "mode": "medium",
+    "capture": "captures/trainer-medium.png",
+    "output": "outputs/S06.png"
+  },
+  {
+    "id": "S07",
+    "object": "trainer",
+    "pair": 4,
+    "mode": "clean",
+    "capture": "captures/trainer-clean.png",
+    "output": "outputs/S07.png"
+  },
+  {
+    "id": "S08",
+    "object": "trainer",
+    "pair": 4,
+    "mode": "medium",
+    "capture": "captures/trainer-medium.png",
+    "output": "outputs/S08.png"
+  },
+  {
+    "id": "S09",
+    "object": "trainer",
+    "pair": 5,
+    "mode": "medium",
+    "capture": "captures/trainer-medium.png",
+    "output": "outputs/S09.png"
+  },
+  {
+    "id": "S10",
+    "object": "trainer",
+    "pair": 5,
+    "mode": "clean",
+    "capture": "captures/trainer-clean.png",
+    "output": "outputs/S10.png"
+  },
+  {
+    "id": "S11",
+    "object": "trainer",
+    "pair": 6,
+    "mode": "medium",
+    "capture": "captures/trainer-medium.png",
+    "output": "outputs/S11.png"
+  },
+  {
+    "id": "S12",
+    "object": "trainer",
+    "pair": 6,
+    "mode": "clean",
+    "capture": "captures/trainer-clean.png",
+    "output": "outputs/S12.png"
+  }
+]

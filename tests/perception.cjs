@@ -16,8 +16,8 @@ const destination = process.argv[2];
 const errors = [];
 
 async function check(browser,total,locale,width,height,dpr,set='guard',match=false) {
-  const variant=set==='field'?'quiet':set;
-  const folder=set==='field'?'research/field/captures/':'research/prevention/captures/';
+  const variant=set==='contour'?'medium':set==='field'?'quiet':set;
+  const folder=set==='contour'?'research/contour/captures/':set==='field'?'research/field/captures/':'research/prevention/captures/';
   const page = await browser.newPage({viewport:{width,height},deviceScaleFactor:dpr,hasTouch:width<600});
   page.setDefaultTimeout(7500);
   const downloads = [], requests = [];
@@ -53,10 +53,10 @@ async function check(browser,total,locale,width,height,dpr,set='guard',match=fal
     assert.equal(await page.locator('canvas').count(),match?4:2);
     assert.equal(await page.locator('#abx').isVisible(),match);
     assert(await page.locator('#taskLink').isVisible());
-    assert(!/-(clean|guard|pinpoint|quiet)\.png/.test(await page.content()));
-    if(set==='field'){
+    assert(!/-(clean|guard|pinpoint|quiet|medium)\.png/.test(await page.content()));
+    if(set==='field'||set==='contour'){
       const other=new URL(await page.locator('#taskLink').getAttribute('href'));
-      assert.equal(other.searchParams.get('set'),'field');
+      assert.equal(other.searchParams.get('set'),set);
       assert.equal(other.searchParams.get('task'),match?null:'match');
     }
     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
@@ -199,6 +199,9 @@ async function check(browser,total,locale,width,height,dpr,set='guard',match=fal
     await check(browser,2,'nl',390,844,2,'pinpoint');
     await check(browser,2,'en',1366,850,1,'pinpoint',true);
     await check(browser,3,'nl',320,760,2,'pinpoint',true);
+    await check(browser,2,'en',1366,850,1,'contour',true);
+    await check(browser,3,'nl',320,760,2,'contour',true);
+    await check(browser,2,'nl',390,844,2,'contour');
     await check(browser,2,'en',1366,850,1,'field',true);
     await check(browser,3,'nl',320,760,2,'field',true);
     await check(browser,2,'nl',390,844,2,'field');
@@ -226,6 +229,6 @@ async function check(browser,total,locale,width,height,dpr,set='guard',match=fal
     assert.equal(new URL(p.url()).searchParams.get('task'),'match');
     await p.close();
     assert.deepEqual(errors,[]);
-    console.log('Visibility UI passed. Three sets, eight PNGs each, shuffled labels, 0–4 score branches, ABX reference pixels and scoring, language and set switching, touch and desktop, 1:1 at DPR 1/1.25/2/3, JSON export. No HTTP requests. Automated checks only.');
+    console.log('Visibility UI passed. Four sets, eight PNGs each, shuffled labels, 0–4 score branches, ABX reference pixels and scoring, language and set switching, touch and desktop, 1:1 at DPR 1/1.25/2/3, JSON export. No HTTP requests. Automated checks only.');
   } finally {await browser.close();}
 })().catch(err=>{console.error(err);process.exitCode=1;});

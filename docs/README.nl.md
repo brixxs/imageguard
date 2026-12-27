@@ -1,5 +1,23 @@
 # Brixxs ImageGuard
 
+**Kan een beeldgenerator aan één screenshot zien hoe je ontwerp precies in elkaar zit?** Begin met de [blindtest met vier foto’s](https://brixxs.github.io/imageguard/perception/?lang=nl&set=contour&task=match). Bekijk daarna de uitvergrotingen.
+
+[**Open de contoureditor**](https://brixxs.github.io/imageguard/contour/?lang=nl) · [**Vergelijk 16 details**](https://brixxs.github.io/imageguard/research/contour/?lang=nl) · [**Download de offlineversie**](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip)
+
+## 0.5 · Herken je de zool nog?
+
+De groene zool van de [gele sneaker](https://brixxs.github.io/imageguard/research/contour/?lang=nl&object=trainer&detail=sole) heeft een opvallend trapje. Na bewerking kwam de rand in twee AI-kopieën minder goed overeen met de bron. Twee kopieën van precies hetzelfde onbewerkte screenshot verschilden onderling ongeveer evenveel in hun score. Daarom volgden [zes nieuwe vergelijkingen met willekeurige volgorde](../research/contour/SOLE.md). De gemiddelde daling was 0,0189 op een schaal van 0 tot 1. De vooraf gekozen grens was 0,05. Ook de statistische toets gaf onvoldoende aanwijzingen voor een effect (eenzijdig p = 0,281).
+
+In de hoofdproef herkenden twee AI-beoordelaars alle zestien vooraf gekozen details. De nieuwe versie gebruikte de ingebouwde beeldgenerator van OpenAI. Op de ChatGPT-website moest worden ingelogd. Gemini vroeg om menselijke verificatie. De galerij vermeldt apart welke Nano Banana-beelden uit eerdere onderzoeken komen.
+
+**Probeer het met je eigen werk.** Open de editor, selecteer een foto en trek een rechthoek rond bijvoorbeeld een stiksel, gesp of draaischijf. Begin met de fijnste stand. Bekijk de verschillen met de loep. De editor werkt op je eigen apparaat. Bewaar het origineel apart en publiceer alleen een versie waarvan anderen de zichtbare vorm mogen overnemen. Het is nog onbekend of mensen de verschillen zien.
+
+**Waar blijft de informatie?** In de [proef met één pixel](https://brixxs.github.io/imageguard/research/contour/edge.html?lang=nl) verschuift een helderheidsgrens in de radiofoto. Je browser berekent voor beide versies exact dezelfde uitvoer. In de vier voorbeelden vonden we dit op 1.718 afzonderlijke plekken. Dat bewijst dat specifieke pixelinformatie verdwijnt. Het productontwerp blijft herkenbaar.
+
+[Rapport](../research/contour/REPORT.md) · [Onderliggende literatuur](../research/contour/LITERATURE.md) · [Broncode](../src/contour.js)
+
+## Eerdere proef met 512 gebieden
+
 **Zie jij welke foto precies overeenkomt met het voorbeeld?** [Doe de blindtest](https://brixxs.github.io/imageguard/perception/?lang=nl&set=field&task=match) voordat je de uitvergrotingen bekijkt.
 
 [Open de editor](https://brixxs.github.io/imageguard/field/?lang=nl) · [Twee bronnen, één export](https://brixxs.github.io/imageguard/field/proof.html?lang=nl) · [Bekijk alle 28 AI-foto’s](https://brixxs.github.io/imageguard/research/field/?lang=nl) · [Download de offline versie](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip)

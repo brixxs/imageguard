@@ -1,0 +1,1946 @@
+{
+  "protocol": "detail-v1",
+  "side": 640,
+  "tolerance_px": 1,
+  "radius_per_axis_px": 4,
+  "script_sha256": "5566bb2290884ba8a168145790db154b86fcee9ff72b7b24d327acb62c23c4bd",
+  "registration_sha256": "1cb61c980db3c6dfce186c6d6f29701c9792a3ee2eb84d41e362239341fdc2d8",
+  "manifest_sha256": "092cf48b648d1dc94853134222f3562a2d2bc88df058e20c11a0ff97c5cc1a55",
+  "targets_sha256": "a67a870ac709b4f9ac97343e3aae19509e3acbf54df2831f0503fc54e7a0490d",
+  "references": {
+    "trainer": "8798ed805f3446f8ed8449c58332ce097caf9ab219eb43cb09f0f372fd4067a5"
+  },
+  "opencv": "5.1.0",
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "counts": {
+    "total": 12,
+    "ok": 12,
+    "registration_failed": 0,
+    "input_error": 0,
+    "scored_targets": 48,
+    "invalid_targets": 0
+  },
+  "rows": [
+    {
+      "id": "S01",
+      "object": "trainer",
+      "output": "outputs/S01.png",
+      "sha256": "5b94b102cd75003de4474a69ced32893813b130318eeb0c7bdb16867f8c074cc",
+      "status": "ok",
+      "registration": {
+        "matches": 239,
+        "reasons": [],
+        "inliers": 216,
+        "inlier_fraction": 0.9037656903765691,
+        "hull_fraction": 0.8448825216721095,
+        "scale": 1.0005919333818227,
+        "coverage": 1.0,
+        "affine": [
+          [
+            1.0005917596120084,
+            0.0005896993463471146,
+            -0.8324744934340144
+          ],
+          [
+            -0.0005896993463471146,
+            1.0005917596120084,
+            -0.42993538401709036
+          ]
+        ],
+        "median_error_px": 0.7593575841853997
+      },
+      "whole": {
+        "reference_edges": 11159,
+        "output_edges": 10760,
+        "edge_precision": 0.937546468401487,
+        "edge_recall": 0.907877049914867,
+        "edge_f1": 0.9224732571599642,
+        "pixels": 98343,
+        "ncc": 0.9532823745767591
+      },
+      "targets": [
+        {
+          "id": "waves",
+          "box": [
+            259,
+            289,
+            245,
+            80
+          ],
+          "global_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1588,
+            "edge_precision": 0.9193954659949622,
+            "edge_recall": 0.8500861573808156,
+            "edge_f1": 0.8833834140757547,
+            "ncc": 0.891047972163555
+          },
+          "local_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1597,
+            "edge_precision": 0.9267376330619912,
+            "edge_recall": 0.8604250430786904,
+            "edge_f1": 0.8923510752495579,
+            "ncc": 0.8588049352524662
+          },
+          "dx": -1,
+          "dy": 0,
+          "gain": 0.00896766117380321,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "slots",
+          "box": [
+            521,
+            314,
+            93,
+            70
+          ],
+          "global_fit": {
+            "reference_edges": 824,
+            "output_edges": 772,
+            "edge_precision": 0.9546632124352331,
+            "edge_recall": 0.9223300970873787,
+            "edge_f1": 0.9382181693924999,
+            "ncc": 0.9287168249058106
+          },
+          "local_fit": {
+            "reference_edges": 824,
+            "output_edges": 772,
+            "edge_precision": 0.9546632124352331,
+            "edge_recall": 0.9223300970873787,
+            "edge_f1": 0.9382181693924999,
+            "ncc": 0.9287168249058106
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "vents",
+          "box": [
+            199,
+            363,
+            78,
+            56
+          ],
+          "global_fit": {
+            "reference_edges": 532,
+            "output_edges": 549,
+            "edge_precision": 0.9344262295081968,
+            "edge_recall": 0.9680451127819549,
+            "edge_f1": 0.9509386287435819,
+            "ncc": 0.9199245026799603
+          },
+          "local_fit": {
+            "reference_edges": 532,
+            "output_edges": 549,
+            "edge_precision": 0.9344262295081968,
+            "edge_recall": 0.9680451127819549,
+            "edge_f1": 0.9509386287435819,
+            "ncc": 0.9199245026799603
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "sole",
+          "box": [
+            407,
+            407,
+            147,
+            58
+          ],
+          "global_fit": {
+            "reference_edges": 597,
+            "output_edges": 614,
+            "edge_precision": 0.8664495114006515,
+            "edge_recall": 0.8760469011725294,
+            "edge_f1": 0.8712217758475466,
+            "ncc": 0.9892575898738785
+          },
+          "local_fit": {
+            "reference_edges": 597,
+            "output_edges": 614,
+            "edge_precision": 0.8664495114006515,
+            "edge_recall": 0.8760469011725294,
+            "edge_f1": 0.8712217758475466,
+            "ncc": 0.9892575898738785
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "object": "trainer",
+      "output": "outputs/S02.png",
+      "sha256": "de1a584d46ed7f39ba3afaa44a84435aa3813d5c2d66898692ac8494ba1144eb",
+      "status": "ok",
+      "registration": {
+        "matches": 238,
+        "reasons": [],
+        "inliers": 222,
+        "inlier_fraction": 0.9327731092436975,
+        "hull_fraction": 0.8621089683996408,
+        "scale": 0.9990639985968177,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.9990639799508299,
+            -0.00019302090596919904,
+            0.32404320893719496
+          ],
+          [
+            0.00019302090596919904,
+            0.9990639799508299,
+            0.05275729830017738
+          ]
+        ],
+        "median_error_px": 0.7008070697637055
+      },
+      "whole": {
+        "reference_edges": 11159,
+        "output_edges": 10341,
+        "edge_precision": 0.9384972439802727,
+        "edge_recall": 0.8765122322788781,
+        "edge_f1": 0.9064463024227987,
+        "pixels": 98343,
+        "ncc": 0.9536500104616706
+      },
+      "targets": [
+        {
+          "id": "waves",
+          "box": [
+            259,
+            289,
+            245,
+            80
+          ],
+          "global_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1582,
+            "edge_precision": 0.9146649810366625,
+            "edge_recall": 0.8368753589890867,
+            "edge_f1": 0.8740427689476454,
+            "ncc": 0.8987555551203673
+          },
+          "local_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1589,
+            "edge_precision": 0.9194461925739459,
+            "edge_recall": 0.8380241240666284,
+            "edge_f1": 0.8768490515743471,
+            "ncc": 0.8619952997289262
+          },
+          "dx": -1,
+          "dy": 0,
+          "gain": 0.002806282626701684,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "slots",
+          "box": [
+            521,
+            314,
+            93,
+            70
+          ],
+          "global_fit": {
+            "reference_edges": 824,
+            "output_edges": 749,
+            "edge_precision": 0.9439252336448598,
+            "edge_recall": 0.8762135922330098,
+            "edge_f1": 0.9088099303331297,
+            "ncc": 0.9096376506446383
+          },
+          "local_fit": {
+            "reference_edges": 824,
+            "output_edges": 749,
+            "edge_precision": 0.9439252336448598,
+            "edge_recall": 0.8762135922330098,
+            "edge_f1": 0.9088099303331297,
+            "ncc": 0.9096376506446383
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "vents",
+          "box": [
+            199,
+            363,
+            78,
+            56
+          ],
+          "global_fit": {
+            "reference_edges": 532,
+            "output_edges": 521,
+            "edge_precision": 0.9788867562380038,
+            "edge_recall": 0.9398496240601504,
+            "edge_f1": 0.9589710804407506,
+            "ncc": 0.9150777890123799
+          },
+          "local_fit": {
+            "reference_edges": 532,
+            "output_edges": 521,
+            "edge_precision": 0.9788867562380038,
+            "edge_recall": 0.9398496240601504,
+            "edge_f1": 0.9589710804407506,
+            "ncc": 0.9150777890123799
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "sole",
+          "box": [
+            407,
+            407,
+            147,
+            58
+          ],
+          "global_fit": {
+            "reference_edges": 597,
+            "output_edges": 468,
+            "edge_precision": 0.9914529914529915,
+            "edge_recall": 0.7654941373534339,
+            "edge_f1": 0.863943416367207,
+            "ncc": 0.990070286450169
+          },
+          "local_fit": {
+            "reference_edges": 597,
+            "output_edges": 454,
+            "edge_precision": 0.9889867841409692,
+            "edge_recall": 0.8006700167504187,
+            "edge_f1": 0.8849205776545412,
+            "ncc": 0.977290880119293
+          },
+          "dx": 0,
+          "dy": 1,
+          "gain": 0.02097716128733429,
+          "at_limit": false,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "object": "trainer",
+      "output": "outputs/S03.png",
+      "sha256": "50c88f21a427ab51d95b1a16bfb132b264b0dd3c46c9b774b4b9f795d7b54939",
+      "status": "ok",
+      "registration": {
+        "matches": 300,
+        "reasons": [],
+        "inliers": 278,
+        "inlier_fraction": 0.9266666666666666,
+        "hull_fraction": 0.8900860527758575,
+        "scale": 1.0006131622625019,
+        "coverage": 1.0,
+        "affine": [
+          [
+            1.000613156143977,
+            0.00011065510838258523,
+            -0.33281278754818877
+          ],
+          [
+            -0.00011065510838258523,
+            1.000613156143977,
+            -0.398200320660007
+          ]
+        ],
+        "median_error_px": 0.6606794167052563
+      },
+      "whole": {
+        "reference_edges": 11159,
+        "output_edges": 11063,
+        "edge_precision": 0.9293139293139293,
+        "edge_recall": 0.9275920781432028,
+        "edge_f1": 0.9284522054190548,
+        "pixels": 98343,
+        "ncc": 0.9629351710049993
+      },
+      "targets": [
+        {
+          "id": "waves",
+          "box": [
+            259,
+            289,
+            245,
+            80
+          ],
+          "global_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1645,
+            "edge_precision": 0.9136778115501519,
+            "edge_recall": 0.867892016082711,
+            "edge_f1": 0.8901965734005604,
+            "ncc": 0.8984425479040172
+          },
+          "local_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1654,
+            "edge_precision": 0.9189842805320435,
+            "edge_recall": 0.874784606547961,
+            "edge_f1": 0.8963398886660799,
+            "ncc": 0.8517343980372674
+          },
+          "dx": -1,
+          "dy": 0,
+          "gain": 0.006143315265519589,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "slots",
+          "box": [
+            521,
+            314,
+            93,
+            70
+          ],
+          "global_fit": {
+            "reference_edges": 824,
+            "output_edges": 856,
+            "edge_precision": 0.9077102803738317,
+            "edge_recall": 0.962378640776699,
+            "edge_f1": 0.9342453997404203,
+            "ncc": 0.9252217235368845
+          },
+          "local_fit": {
+            "reference_edges": 824,
+            "output_edges": 856,
+            "edge_precision": 0.9077102803738317,
+            "edge_recall": 0.962378640776699,
+            "edge_f1": 0.9342453997404203,
+            "ncc": 0.9252217235368845
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "vents",
+          "box": [
+            199,
+            363,
+            78,
+            56
+          ],
+          "global_fit": {
+            "reference_edges": 532,
+            "output_edges": 558,
+            "edge_precision": 0.9336917562724014,
+            "edge_recall": 0.9699248120300752,
+            "edge_f1": 0.9514634577950805,
+            "ncc": 0.9228659449749828
+          },
+          "local_fit": {
+            "reference_edges": 532,
+            "output_edges": 558,
+            "edge_precision": 0.9336917562724014,
+            "edge_recall": 0.9699248120300752,
+            "edge_f1": 0.9514634577950805,
+            "ncc": 0.9228659449749828
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "sole",
+          "box": [
+            407,
+            407,
+            147,
+            58
+          ],
+          "global_fit": {
+            "reference_edges": 597,
+            "output_edges": 630,
+            "edge_precision": 0.8507936507936508,
+            "edge_recall": 0.8860971524288107,
+            "edge_f1": 0.8680866176204952,
+            "ncc": 0.9909200471751914
+          },
+          "local_fit": {
+            "reference_edges": 597,
+            "output_edges": 630,
+            "edge_precision": 0.8507936507936508,
+            "edge_recall": 0.8860971524288107,
+            "edge_f1": 0.8680866176204952,
+            "ncc": 0.9909200471751914
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "object": "trainer",
+      "output": "outputs/S04.png",
+      "sha256": "029ec90b65146803ce153d06cc2f9c32413949b9fb968efb21efe92e3b94688e",
+      "status": "ok",
+      "registration": {
+        "matches": 221,
+        "reasons": [],
+        "inliers": 199,
+        "inlier_fraction": 0.9004524886877828,
+        "hull_fraction": 0.8531262663583705,
+        "scale": 0.9989766897724979,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.998976248468271,
+            0.0009389915211254916,
+            -0.8093393909395741
+          ],
+          [
+            -0.0009389915211254916,
+            0.998976248468271,
+            0.9552676207580411
+          ]
+        ],
+        "median_error_px": 0.880299180586413
+      },
+      "whole": {
+        "reference_edges": 11159,
+        "output_edges": 11267,
+        "edge_precision": 0.9156829679595279,
+        "edge_recall": 0.9283986020252711,
+        "edge_f1": 0.9219969454593968,
+        "pixels": 98343,
+        "ncc": 0.9537227054831243
+      },
+      "targets": [
+        {
+          "id": "waves",
+          "box": [
+            259,
+            289,
+            245,
+            80
+          ],
+          "global_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1877,
+            "edge_precision": 0.8721363878529569,
+            "edge_recall": 0.945433658816772,
+            "edge_f1": 0.9073070913177225,
+            "ncc": 0.8930579645597532
+          },
+          "local_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1877,
+            "edge_precision": 0.8721363878529569,
+            "edge_recall": 0.945433658816772,
+            "edge_f1": 0.9073070913177225,
+            "ncc": 0.8930579645597532
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "slots",
+          "box": [
+            521,
+            314,
+            93,
+            70
+          ],
+          "global_fit": {
+            "reference_edges": 824,
+            "output_edges": 879,
+            "edge_precision": 0.8907849829351536,
+            "edge_recall": 0.9575242718446602,
+            "edge_f1": 0.9229497065487036,
+            "ncc": 0.9199205580336004
+          },
+          "local_fit": {
+            "reference_edges": 824,
+            "output_edges": 879,
+            "edge_precision": 0.8907849829351536,
+            "edge_recall": 0.9575242718446602,
+            "edge_f1": 0.9229497065487036,
+            "ncc": 0.9199205580336004
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "vents",
+          "box": [
+            199,
+            363,
+            78,
+            56
+          ],
+          "global_fit": {
+            "reference_edges": 532,
+            "output_edges": 567,
+            "edge_precision": 0.9206349206349206,
+            "edge_recall": 0.9718045112781954,
+            "edge_f1": 0.9455279297460072,
+            "ncc": 0.9126462168608483
+          },
+          "local_fit": {
+            "reference_edges": 532,
+            "output_edges": 567,
+            "edge_precision": 0.9206349206349206,
+            "edge_recall": 0.9718045112781954,
+            "edge_f1": 0.9455279297460072,
+            "ncc": 0.9126462168608483
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "sole",
+          "box": [
+            407,
+            407,
+            147,
+            58
+          ],
+          "global_fit": {
+            "reference_edges": 597,
+            "output_edges": 543,
+            "edge_precision": 0.9779005524861878,
+            "edge_recall": 0.8777219430485762,
+            "edge_f1": 0.9251071002877619,
+            "ncc": 0.9885691623966794
+          },
+          "local_fit": {
+            "reference_edges": 597,
+            "output_edges": 526,
+            "edge_precision": 0.9885931558935361,
+            "edge_recall": 0.8710217755443886,
+            "edge_f1": 0.9260908281389137,
+            "ncc": 0.9802700536902809
+          },
+          "dx": 0,
+          "dy": 1,
+          "gain": 0.000983727851151861,
+          "at_limit": false,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "object": "trainer",
+      "output": "outputs/S05.png",
+      "sha256": "cc7e9f24d88494d56080218290c9953c4a5ed2359af5492b25280e6b58a9a26f",
+      "status": "ok",
+      "registration": {
+        "matches": 241,
+        "reasons": [],
+        "inliers": 221,
+        "inlier_fraction": 0.91701244813278,
+        "hull_fraction": 0.87689606127784,
+        "scale": 0.9987591055579527,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.9987590480420657,
+            0.00033895284095440106,
+            0.328202826492457
+          ],
+          [
+            -0.00033895284095440106,
+            0.9987590480420657,
+            0.22698363153245804
+          ]
+        ],
+        "median_error_px": 0.911554824962069
+      },
+      "whole": {
+        "reference_edges": 11159,
+        "output_edges": 10417,
+        "edge_precision": 0.9249304022271287,
+        "edge_recall": 0.8628013262837172,
+        "edge_f1": 0.8927862777559438,
+        "pixels": 98343,
+        "ncc": 0.9408900928286903
+      },
+      "targets": [
+        {
+          "id": "waves",
+          "box": [
+            259,
+            289,
+            245,
+            80
+          ],
+          "global_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1529,
+            "edge_precision": 0.9202092871157619,
+            "edge_recall": 0.8161975875933372,
+            "edge_f1": 0.865088259168171,
+            "ncc": 0.8884493094634881
+          },
+          "local_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1537,
+            "edge_precision": 0.9232270657124269,
+            "edge_recall": 0.8213670304422745,
+            "edge_f1": 0.8693234432691879,
+            "ncc": 0.8495428658160237
+          },
+          "dx": -1,
+          "dy": 0,
+          "gain": 0.0042351841010168645,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "slots",
+          "box": [
+            521,
+            314,
+            93,
+            70
+          ],
+          "global_fit": {
+            "reference_edges": 824,
+            "output_edges": 711,
+            "edge_precision": 0.960618846694796,
+            "edge_recall": 0.8507281553398058,
+            "edge_f1": 0.9023400800789293,
+            "ncc": 0.9144817412981929
+          },
+          "local_fit": {
+            "reference_edges": 824,
+            "output_edges": 711,
+            "edge_precision": 0.960618846694796,
+            "edge_recall": 0.8507281553398058,
+            "edge_f1": 0.9023400800789293,
+            "ncc": 0.9144817412981929
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "vents",
+          "box": [
+            199,
+            363,
+            78,
+            56
+          ],
+          "global_fit": {
+            "reference_edges": 532,
+            "output_edges": 570,
+            "edge_precision": 0.9333333333333333,
+            "edge_recall": 0.9830827067669173,
+            "edge_f1": 0.957562283397633,
+            "ncc": 0.8961375830890905
+          },
+          "local_fit": {
+            "reference_edges": 532,
+            "output_edges": 570,
+            "edge_precision": 0.9333333333333333,
+            "edge_recall": 0.9830827067669173,
+            "edge_f1": 0.957562283397633,
+            "ncc": 0.8961375830890905
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "sole",
+          "box": [
+            407,
+            407,
+            147,
+            58
+          ],
+          "global_fit": {
+            "reference_edges": 597,
+            "output_edges": 575,
+            "edge_precision": 0.9791304347826087,
+            "edge_recall": 0.9246231155778895,
+            "edge_f1": 0.9510964620335389,
+            "ncc": 0.9872657906979775
+          },
+          "local_fit": {
+            "reference_edges": 597,
+            "output_edges": 559,
+            "edge_precision": 0.9874776386404294,
+            "edge_recall": 0.9279731993299832,
+            "edge_f1": 0.9568011513852605,
+            "ncc": 0.9838880978181646
+          },
+          "dx": 0,
+          "dy": 1,
+          "gain": 0.005704689351721526,
+          "at_limit": false,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "object": "trainer",
+      "output": "outputs/S06.png",
+      "sha256": "7b694518564eedb3e50f155e1a9e990c67d9ad508ed54798f4d26ceb478a4a81",
+      "status": "ok",
+      "registration": {
+        "matches": 274,
+        "reasons": [],
+        "inliers": 241,
+        "inlier_fraction": 0.8795620437956204,
+        "hull_fraction": 0.8367460449889951,
+        "scale": 0.9995465346586514,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.9995465280833146,
+            -0.00011465038251781273,
+            0.5794446245825359
+          ],
+          [
+            0.00011465038251781273,
+            0.9995465280833146,
+            -0.03790767092724068
+          ]
+        ],
+        "median_error_px": 0.7609683447716907
+      },
+      "whole": {
+        "reference_edges": 11159,
+        "output_edges": 10988,
+        "edge_precision": 0.9264652348016017,
+        "edge_recall": 0.9119992830898827,
+        "edge_f1": 0.9191753463001922,
+        "pixels": 98343,
+        "ncc": 0.9579204690338553
+      },
+      "targets": [
+        {
+          "id": "waves",
+          "box": [
+            259,
+            289,
+            245,
+            80
+          ],
+          "global_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1632,
+            "edge_precision": 0.914828431372549,
+            "edge_recall": 0.8604250430786904,
+            "edge_f1": 0.8867931298843449,
+            "ncc": 0.8949021642810129
+          },
+          "local_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1639,
+            "edge_precision": 0.9206833435021354,
+            "edge_recall": 0.8655944859276278,
+            "edge_f1": 0.8922894437706463,
+            "ncc": 0.8604425455334931
+          },
+          "dx": -1,
+          "dy": 0,
+          "gain": 0.005496313886301452,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "slots",
+          "box": [
+            521,
+            314,
+            93,
+            70
+          ],
+          "global_fit": {
+            "reference_edges": 824,
+            "output_edges": 843,
+            "edge_precision": 0.896797153024911,
+            "edge_recall": 0.9283980582524272,
+            "edge_f1": 0.9123240411440254,
+            "ncc": 0.9169821856168852
+          },
+          "local_fit": {
+            "reference_edges": 824,
+            "output_edges": 843,
+            "edge_precision": 0.896797153024911,
+            "edge_recall": 0.9283980582524272,
+            "edge_f1": 0.9123240411440254,
+            "ncc": 0.9169821856168852
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "vents",
+          "box": [
+            199,
+            363,
+            78,
+            56
+          ],
+          "global_fit": {
+            "reference_edges": 532,
+            "output_edges": 561,
+            "edge_precision": 0.9518716577540107,
+            "edge_recall": 0.9849624060150376,
+            "edge_f1": 0.9681343546947333,
+            "ncc": 0.9206889613282802
+          },
+          "local_fit": {
+            "reference_edges": 532,
+            "output_edges": 561,
+            "edge_precision": 0.9518716577540107,
+            "edge_recall": 0.9849624060150376,
+            "edge_f1": 0.9681343546947333,
+            "ncc": 0.9206889613282802
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "sole",
+          "box": [
+            407,
+            407,
+            147,
+            58
+          ],
+          "global_fit": {
+            "reference_edges": 597,
+            "output_edges": 541,
+            "edge_precision": 0.8706099815157117,
+            "edge_recall": 0.7755443886097152,
+            "edge_f1": 0.8203321609268907,
+            "ncc": 0.9899373491532175
+          },
+          "local_fit": {
+            "reference_edges": 597,
+            "output_edges": 541,
+            "edge_precision": 0.8706099815157117,
+            "edge_recall": 0.7755443886097152,
+            "edge_f1": 0.8203321609268907,
+            "ncc": 0.9899373491532175
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "object": "trainer",
+      "output": "outputs/S07.png",
+      "sha256": "ef0fe784530933f2e5e879b8c9b0b242dc425cbf8e5d21dc93ac00155dcb9afa",
+      "status": "ok",
+      "registration": {
+        "matches": 184,
+        "reasons": [],
+        "inliers": 161,
+        "inlier_fraction": 0.875,
+        "hull_fraction": 0.8444256394364854,
+        "scale": 0.9990512908023319,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.9990507188066684,
+            0.0010690676708099325,
+            -0.5762645121403593
+          ],
+          [
+            -0.0010690676708099325,
+            0.9990507188066684,
+            1.1087740392850138
+          ]
+        ],
+        "median_error_px": 0.8631365531082945
+      },
+      "whole": {
+        "reference_edges": 11159,
+        "output_edges": 11377,
+        "edge_precision": 0.9039289795200843,
+        "edge_recall": 0.9230217761448158,
+        "edge_f1": 0.9133756119023004,
+        "pixels": 98343,
+        "ncc": 0.9487578861209558
+      },
+      "targets": [
+        {
+          "id": "waves",
+          "box": [
+            259,
+            289,
+            245,
+            80
+          ],
+          "global_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1938,
+            "edge_precision": 0.8457172342621259,
+            "edge_recall": 0.9345203905801264,
+            "edge_f1": 0.8879039394002456,
+            "ncc": 0.889824084377761
+          },
+          "local_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1938,
+            "edge_precision": 0.8457172342621259,
+            "edge_recall": 0.9345203905801264,
+            "edge_f1": 0.8879039394002456,
+            "ncc": 0.889824084377761
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "slots",
+          "box": [
+            521,
+            314,
+            93,
+            70
+          ],
+          "global_fit": {
+            "reference_edges": 824,
+            "output_edges": 763,
+            "edge_precision": 0.8951507208387942,
+            "edge_recall": 0.8410194174757282,
+            "edge_f1": 0.8672412008234154,
+            "ncc": 0.8948081944511075
+          },
+          "local_fit": {
+            "reference_edges": 824,
+            "output_edges": 758,
+            "edge_precision": 0.9261213720316622,
+            "edge_recall": 0.8713592233009708,
+            "edge_f1": 0.8979061042565547,
+            "ncc": 0.897721394454239
+          },
+          "dx": 1,
+          "dy": 0,
+          "gain": 0.030664903433139323,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "vents",
+          "box": [
+            199,
+            363,
+            78,
+            56
+          ],
+          "global_fit": {
+            "reference_edges": 532,
+            "output_edges": 535,
+            "edge_precision": 0.9364485981308411,
+            "edge_recall": 0.9492481203007519,
+            "edge_f1": 0.9428049196302638,
+            "ncc": 0.8939901467770528
+          },
+          "local_fit": {
+            "reference_edges": 532,
+            "output_edges": 535,
+            "edge_precision": 0.9364485981308411,
+            "edge_recall": 0.9492481203007519,
+            "edge_f1": 0.9428049196302638,
+            "ncc": 0.8939901467770528
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "sole",
+          "box": [
+            407,
+            407,
+            147,
+            58
+          ],
+          "global_fit": {
+            "reference_edges": 597,
+            "output_edges": 545,
+            "edge_precision": 0.9376146788990826,
+            "edge_recall": 0.847571189279732,
+            "edge_f1": 0.8903220697028599,
+            "ncc": 0.9869818054867621
+          },
+          "local_fit": {
+            "reference_edges": 597,
+            "output_edges": 545,
+            "edge_precision": 0.9376146788990826,
+            "edge_recall": 0.847571189279732,
+            "edge_f1": 0.8903220697028599,
+            "ncc": 0.9869818054867621
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "object": "trainer",
+      "output": "outputs/S08.png",
+      "sha256": "fb189cabccb06c9f23274cd1fc36ec9f9922e48356fc0690565f305d9033b3f6",
+      "status": "ok",
+      "registration": {
+        "matches": 259,
+        "reasons": [],
+        "inliers": 238,
+        "inlier_fraction": 0.918918918918919,
+        "hull_fraction": 0.8930855839749549,
+        "scale": 0.9997027717972041,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.9997023825168087,
+            0.000882229691894897,
+            -0.5704655959090964
+          ],
+          [
+            -0.000882229691894897,
+            0.9997023825168087,
+            0.33957681003830237
+          ]
+        ],
+        "median_error_px": 0.7531622042643136
+      },
+      "whole": {
+        "reference_edges": 11159,
+        "output_edges": 10462,
+        "edge_precision": 0.932422099025043,
+        "edge_recall": 0.8815306031006362,
+        "edge_f1": 0.9062624558343728,
+        "pixels": 98343,
+        "ncc": 0.9489472580947022
+      },
+      "targets": [
+        {
+          "id": "waves",
+          "box": [
+            259,
+            289,
+            245,
+            80
+          ],
+          "global_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1535,
+            "edge_precision": 0.901628664495114,
+            "edge_recall": 0.8156232050545663,
+            "edge_f1": 0.8564722206969165,
+            "ncc": 0.8812654782357437
+          },
+          "local_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1535,
+            "edge_precision": 0.901628664495114,
+            "edge_recall": 0.8156232050545663,
+            "edge_f1": 0.8564722206969165,
+            "ncc": 0.8812654782357437
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "slots",
+          "box": [
+            521,
+            314,
+            93,
+            70
+          ],
+          "global_fit": {
+            "reference_edges": 824,
+            "output_edges": 730,
+            "edge_precision": 0.9698630136986301,
+            "edge_recall": 0.883495145631068,
+            "edge_f1": 0.9246666762346255,
+            "ncc": 0.8299225239340905
+          },
+          "local_fit": {
+            "reference_edges": 824,
+            "output_edges": 730,
+            "edge_precision": 0.9698630136986301,
+            "edge_recall": 0.883495145631068,
+            "edge_f1": 0.9246666762346255,
+            "ncc": 0.8299225239340905
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "vents",
+          "box": [
+            199,
+            363,
+            78,
+            56
+          ],
+          "global_fit": {
+            "reference_edges": 532,
+            "output_edges": 554,
+            "edge_precision": 0.9314079422382672,
+            "edge_recall": 0.9624060150375939,
+            "edge_f1": 0.9466532893793894,
+            "ncc": 0.9175063627340202
+          },
+          "local_fit": {
+            "reference_edges": 532,
+            "output_edges": 554,
+            "edge_precision": 0.9314079422382672,
+            "edge_recall": 0.9624060150375939,
+            "edge_f1": 0.9466532893793894,
+            "ncc": 0.9175063627340202
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "sole",
+          "box": [
+            407,
+            407,
+            147,
+            58
+          ],
+          "global_fit": {
+            "reference_edges": 597,
+            "output_edges": 506,
+            "edge_precision": 0.9861660079051383,
+            "edge_recall": 0.8224455611390284,
+            "edge_f1": 0.8968955740744469,
+            "ncc": 0.9883708553703535
+          },
+          "local_fit": {
+            "reference_edges": 597,
+            "output_edges": 506,
+            "edge_precision": 0.9861660079051383,
+            "edge_recall": 0.8224455611390284,
+            "edge_f1": 0.8968955740744469,
+            "ncc": 0.9883708553703535
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "object": "trainer",
+      "output": "outputs/S09.png",
+      "sha256": "c6f37723543aad29ee8ce1a2379d8100769605a53e0ca3c88e92c68e28e69d9d",
+      "status": "ok",
+      "registration": {
+        "matches": 223,
+        "reasons": [],
+        "inliers": 204,
+        "inlier_fraction": 0.9147982062780269,
+        "hull_fraction": 0.8584102087355884,
+        "scale": 1.0003725091236118,
+        "coverage": 1.0,
+        "affine": [
+          [
+            1.0003720483944611,
+            -0.0009601048590574276,
+            0.1567850368734734
+          ],
+          [
+            0.0009601048590574276,
+            1.0003720483944611,
+            -1.271281104474136
+          ]
+        ],
+        "median_error_px": 0.7165569392827587
+      },
+      "whole": {
+        "reference_edges": 11159,
+        "output_edges": 11639,
+        "edge_precision": 0.8909700146060658,
+        "edge_recall": 0.9277713056725513,
+        "edge_f1": 0.9089983325825913,
+        "pixels": 98343,
+        "ncc": 0.9522224200158134
+      },
+      "targets": [
+        {
+          "id": "waves",
+          "box": [
+            259,
+            289,
+            245,
+            80
+          ],
+          "global_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1875,
+            "edge_precision": 0.8309333333333333,
+            "edge_recall": 0.8948879954049397,
+            "edge_f1": 0.8617256637168142,
+            "ncc": 0.8933104449413455
+          },
+          "local_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1882,
+            "edge_precision": 0.8315621679064825,
+            "edge_recall": 0.8994830557151062,
+            "edge_f1": 0.8641901084949479,
+            "ncc": 0.8606791945948917
+          },
+          "dx": -1,
+          "dy": 0,
+          "gain": 0.0024644447781336787,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "slots",
+          "box": [
+            521,
+            314,
+            93,
+            70
+          ],
+          "global_fit": {
+            "reference_edges": 824,
+            "output_edges": 931,
+            "edge_precision": 0.8464017185821697,
+            "edge_recall": 0.9550970873786407,
+            "edge_f1": 0.8974702769663583,
+            "ncc": 0.8960059160737466
+          },
+          "local_fit": {
+            "reference_edges": 824,
+            "output_edges": 931,
+            "edge_precision": 0.8464017185821697,
+            "edge_recall": 0.9550970873786407,
+            "edge_f1": 0.8974702769663583,
+            "ncc": 0.8960059160737466
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "vents",
+          "box": [
+            199,
+            363,
+            78,
+            56
+          ],
+          "global_fit": {
+            "reference_edges": 532,
+            "output_edges": 546,
+            "edge_precision": 0.9413919413919414,
+            "edge_recall": 0.956766917293233,
+            "edge_f1": 0.9490171611391426,
+            "ncc": 0.9030070349773806
+          },
+          "local_fit": {
+            "reference_edges": 532,
+            "output_edges": 546,
+            "edge_precision": 0.9413919413919414,
+            "edge_recall": 0.956766917293233,
+            "edge_f1": 0.9490171611391426,
+            "ncc": 0.9030070349773806
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "sole",
+          "box": [
+            407,
+            407,
+            147,
+            58
+          ],
+          "global_fit": {
+            "reference_edges": 597,
+            "output_edges": 547,
+            "edge_precision": 0.979890310786106,
+            "edge_recall": 0.8894472361809045,
+            "edge_f1": 0.9324808460657646,
+            "ncc": 0.9902803283841005
+          },
+          "local_fit": {
+            "reference_edges": 597,
+            "output_edges": 547,
+            "edge_precision": 0.979890310786106,
+            "edge_recall": 0.8894472361809045,
+            "edge_f1": 0.9324808460657646,
+            "ncc": 0.9902803283841005
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "object": "trainer",
+      "output": "outputs/S10.png",
+      "sha256": "26c949e769b07ac89a41aa0c73e4d3800f6b7cefbf6c936011dabb0bcfdefb5c",
+      "status": "ok",
+      "registration": {
+        "matches": 274,
+        "reasons": [],
+        "inliers": 247,
+        "inlier_fraction": 0.9014598540145985,
+        "hull_fraction": 0.8528084352379364,
+        "scale": 0.999709211439562,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.9997090777565183,
+            0.0005169993448205594,
+            -0.7609175544083614
+          ],
+          [
+            -0.0005169993448205594,
+            0.9997090777565183,
+            0.3822782558842505
+          ]
+        ],
+        "median_error_px": 0.6626090389789655
+      },
+      "whole": {
+        "reference_edges": 11159,
+        "output_edges": 11195,
+        "edge_precision": 0.9194283162125949,
+        "edge_recall": 0.9275920781432028,
+        "edge_f1": 0.9234921554147805,
+        "pixels": 98343,
+        "ncc": 0.9617461194535524
+      },
+      "targets": [
+        {
+          "id": "waves",
+          "box": [
+            259,
+            289,
+            245,
+            80
+          ],
+          "global_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1752,
+            "edge_precision": 0.8841324200913242,
+            "edge_recall": 0.8948879954049397,
+            "edge_f1": 0.889477694799062,
+            "ncc": 0.9021839724897587
+          },
+          "local_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1752,
+            "edge_precision": 0.8841324200913242,
+            "edge_recall": 0.8948879954049397,
+            "edge_f1": 0.889477694799062,
+            "ncc": 0.9021839724897587
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "slots",
+          "box": [
+            521,
+            314,
+            93,
+            70
+          ],
+          "global_fit": {
+            "reference_edges": 824,
+            "output_edges": 860,
+            "edge_precision": 0.8813953488372093,
+            "edge_recall": 0.933252427184466,
+            "edge_f1": 0.9065829297350093,
+            "ncc": 0.9220932262346375
+          },
+          "local_fit": {
+            "reference_edges": 824,
+            "output_edges": 860,
+            "edge_precision": 0.8813953488372093,
+            "edge_recall": 0.933252427184466,
+            "edge_f1": 0.9065829297350093,
+            "ncc": 0.9220932262346375
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "vents",
+          "box": [
+            199,
+            363,
+            78,
+            56
+          ],
+          "global_fit": {
+            "reference_edges": 532,
+            "output_edges": 570,
+            "edge_precision": 0.9087719298245615,
+            "edge_recall": 0.9548872180451128,
+            "edge_f1": 0.9312590243764334,
+            "ncc": 0.9176671326399108
+          },
+          "local_fit": {
+            "reference_edges": 532,
+            "output_edges": 570,
+            "edge_precision": 0.9087719298245615,
+            "edge_recall": 0.9548872180451128,
+            "edge_f1": 0.9312590243764334,
+            "ncc": 0.9176671326399108
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "sole",
+          "box": [
+            407,
+            407,
+            147,
+            58
+          ],
+          "global_fit": {
+            "reference_edges": 597,
+            "output_edges": 543,
+            "edge_precision": 0.992633517495396,
+            "edge_recall": 0.8911222780569514,
+            "edge_f1": 0.9391427949150016,
+            "ncc": 0.9905556943916344
+          },
+          "local_fit": {
+            "reference_edges": 597,
+            "output_edges": 543,
+            "edge_precision": 0.992633517495396,
+            "edge_recall": 0.8911222780569514,
+            "edge_f1": 0.9391427949150016,
+            "ncc": 0.9905556943916344
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "object": "trainer",
+      "output": "outputs/S11.png",
+      "sha256": "830fb294ad36aca6e605c1cc31a462c90a8e9f501311b4a3bfea07ebc1203893",
+      "status": "ok",
+      "registration": {
+        "matches": 283,
+        "reasons": [],
+        "inliers": 261,
+        "inlier_fraction": 0.9222614840989399,
+        "hull_fraction": 0.8883300358354588,
+        "scale": 0.9998896022007393,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.9998894211977902,
+            0.0006016360201040853,
+            -0.5576830623686384
+          ],
+          [
+            -0.0006016360201040853,
+            0.9998894211977902,
+            -0.05779070310231174
+          ]
+        ],
+        "median_error_px": 0.7313228311462904
+      },
+      "whole": {
+        "reference_edges": 11159,
+        "output_edges": 10095,
+        "edge_precision": 0.9561168895492819,
+        "edge_recall": 0.8748991845147415,
+        "edge_f1": 0.9137067651304394,
+        "pixels": 98343,
+        "ncc": 0.9577997059556652
+      },
+      "targets": [
+        {
+          "id": "waves",
+          "box": [
+            259,
+            289,
+            245,
+            80
+          ],
+          "global_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1550,
+            "edge_precision": 0.9451612903225807,
+            "edge_recall": 0.8535324526134406,
+            "edge_f1": 0.8970129989194179,
+            "ncc": 0.8978950295541073
+          },
+          "local_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1560,
+            "edge_precision": 0.9564102564102565,
+            "edge_recall": 0.8598506605399195,
+            "edge_f1": 0.9055637139430581,
+            "ncc": 0.864468263568691
+          },
+          "dx": -1,
+          "dy": 0,
+          "gain": 0.008550715023640243,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "slots",
+          "box": [
+            521,
+            314,
+            93,
+            70
+          ],
+          "global_fit": {
+            "reference_edges": 824,
+            "output_edges": 719,
+            "edge_precision": 0.9582753824756607,
+            "edge_recall": 0.8531553398058253,
+            "edge_f1": 0.9026652242420516,
+            "ncc": 0.9311475893241025
+          },
+          "local_fit": {
+            "reference_edges": 824,
+            "output_edges": 719,
+            "edge_precision": 0.9582753824756607,
+            "edge_recall": 0.8531553398058253,
+            "edge_f1": 0.9026652242420516,
+            "ncc": 0.9311475893241025
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "vents",
+          "box": [
+            199,
+            363,
+            78,
+            56
+          ],
+          "global_fit": {
+            "reference_edges": 532,
+            "output_edges": 534,
+            "edge_precision": 0.9569288389513109,
+            "edge_recall": 0.9530075187969925,
+            "edge_f1": 0.9549641534123371,
+            "ncc": 0.9198215425064323
+          },
+          "local_fit": {
+            "reference_edges": 532,
+            "output_edges": 534,
+            "edge_precision": 0.9569288389513109,
+            "edge_recall": 0.9530075187969925,
+            "edge_f1": 0.9549641534123371,
+            "ncc": 0.9198215425064323
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "sole",
+          "box": [
+            407,
+            407,
+            147,
+            58
+          ],
+          "global_fit": {
+            "reference_edges": 597,
+            "output_edges": 462,
+            "edge_precision": 0.9956709956709957,
+            "edge_recall": 0.7721943048576214,
+            "edge_f1": 0.8698077530444911,
+            "ncc": 0.9893575728592348
+          },
+          "local_fit": {
+            "reference_edges": 597,
+            "output_edges": 449,
+            "edge_precision": 0.9933184855233853,
+            "edge_recall": 0.7872696817420436,
+            "edge_f1": 0.8783721495436756,
+            "ncc": 0.980128051319929
+          },
+          "dx": 0,
+          "dy": 1,
+          "gain": 0.008564396499184501,
+          "at_limit": false,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "object": "trainer",
+      "output": "outputs/S12.png",
+      "sha256": "560f0624bbacbb515fd54ec5f7139756b58ee8a496ed53be8aca8f73f50b9a7f",
+      "status": "ok",
+      "registration": {
+        "matches": 198,
+        "reasons": [],
+        "inliers": 177,
+        "inlier_fraction": 0.8939393939393939,
+        "hull_fraction": 0.85437772639508,
+        "scale": 0.999663731006114,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.9996634516431044,
+            0.0007473540386020148,
+            -1.1152089862112833
+          ],
+          [
+            -0.0007473540386020148,
+            0.9996634516431044,
+            0.5001668931186297
+          ]
+        ],
+        "median_error_px": 0.8759601315745731
+      },
+      "whole": {
+        "reference_edges": 11159,
+        "output_edges": 10997,
+        "edge_precision": 0.9216149859052469,
+        "edge_recall": 0.9183618603817546,
+        "edge_f1": 0.9199855473394675,
+        "pixels": 98343,
+        "ncc": 0.9541611697696075
+      },
+      "targets": [
+        {
+          "id": "waves",
+          "box": [
+            259,
+            289,
+            245,
+            80
+          ],
+          "global_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1843,
+            "edge_precision": 0.8556701030927835,
+            "edge_recall": 0.9201608271108558,
+            "edge_f1": 0.886744448927465,
+            "ncc": 0.8803471565834714
+          },
+          "local_fit": {
+            "reference_edges": 1741,
+            "output_edges": 1843,
+            "edge_precision": 0.8556701030927835,
+            "edge_recall": 0.9201608271108558,
+            "edge_f1": 0.886744448927465,
+            "ncc": 0.8803471565834714
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "slots",
+          "box": [
+            521,
+            314,
+            93,
+            70
+          ],
+          "global_fit": {
+            "reference_edges": 824,
+            "output_edges": 768,
+            "edge_precision": 0.93359375,
+            "edge_recall": 0.8883495145631068,
+            "edge_f1": 0.9104098582460814,
+            "ncc": 0.904336311258263
+          },
+          "local_fit": {
+            "reference_edges": 824,
+            "output_edges": 768,
+            "edge_precision": 0.93359375,
+            "edge_recall": 0.8883495145631068,
+            "edge_f1": 0.9104098582460814,
+            "ncc": 0.904336311258263
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "vents",
+          "box": [
+            199,
+            363,
+            78,
+            56
+          ],
+          "global_fit": {
+            "reference_edges": 532,
+            "output_edges": 534,
+            "edge_precision": 0.9794007490636704,
+            "edge_recall": 0.9736842105263158,
+            "edge_f1": 0.976534113847396,
+            "ncc": 0.9145157279287616
+          },
+          "local_fit": {
+            "reference_edges": 532,
+            "output_edges": 534,
+            "edge_precision": 0.9794007490636704,
+            "edge_recall": 0.9736842105263158,
+            "edge_f1": 0.976534113847396,
+            "ncc": 0.9145157279287616
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "sole",
+          "box": [
+            407,
+            407,
+            147,
+            58
+          ],
+          "global_fit": {
+            "reference_edges": 597,
+            "output_edges": 501,
+            "edge_precision": 0.9900199600798403,
+            "edge_recall": 0.8241206030150754,
+            "edge_f1": 0.8994847070791959,
+            "ncc": 0.9889687513715483
+          },
+          "local_fit": {
+            "reference_edges": 597,
+            "output_edges": 501,
+            "edge_precision": 0.9900199600798403,
+            "edge_recall": 0.8241206030150754,
+            "edge_f1": 0.8994847070791959,
+            "ncc": 0.9889687513715483
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        }
+      ]
+    }
+  ]
+}

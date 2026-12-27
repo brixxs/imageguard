@@ -1,5 +1,21 @@
 # Brixxs ImageGuard
 
+**How much of a design can an image generator recover from one screenshot?** Start with the [blind test](https://brixxs.github.io/imageguard/perception/?set=contour&task=match), then inspect the copies at the exact places we changed.
+
+[**Edit your own photo**](https://brixxs.github.io/imageguard/contour/) · [**Compare 16 details**](https://brixxs.github.io/imageguard/research/contour/) · [**Download the offline app**](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip) · [Nederlands](docs/README.nl.md)
+
+## 0.5 · Does the shoe still fit?
+
+Look at the [step in the green tread](https://brixxs.github.io/imageguard/research/contour/?object=trainer&detail=sole). Choose the new trial, repeat or two unedited controls. The first two comparisons suggested a drop in edge similarity. Two generations of the original differed just as much. We set up [six more randomized pairs](research/contour/SOLE.md) to check that observation. The average decline was 0.0189 on a 0–1 scale (one-sided paired randomization p = 0.281). The result fell short of both planned criteria.
+
+The new editor reduces fine deviations from the local direction of a contour. Pick the details that matter, control the maximum change and export a PNG. It runs locally. In the [primary experiment](research/contour/REPORT.md), two blinded AI reviewers still saw **all 16 features** in the OpenAI copies. No human invisibility claim. Gemini required verification, so the Nano Banana comparisons shown here are historical. The built-in OpenAI tool and the ChatGPT website are separate test surfaces.
+
+[**Try the one-pixel experiment →**](https://brixxs.github.io/imageguard/research/contour/edge.html) A small shift of an actual brightness boundary can vanish completely from the published pixels. We found [1,718 independent examples](research/contour/AMBIGUITY.md) on four real input rasters. The visible designs remained easy to infer.
+
+[Method and data](research/contour/REPORT.md) · [Perception research](research/contour/LITERATURE.md) · [Local edge controls](research/contour/LOCAL.md) · [Editor source](src/contour.js)
+
+## Earlier experiment · 512 locations
+
 **Can you remove information from 512 places in a photo and still recognize the product?** [Try the blind test](https://brixxs.github.io/imageguard/perception/?set=field&task=match) before looking at the results.
 
 [**Open the editor**](https://brixxs.github.io/imageguard/field/) · [**Two sources, one export**](https://brixxs.github.io/imageguard/field/proof.html) · [**Inspect 28 recreations**](https://brixxs.github.io/imageguard/research/field/) · [**Download the offline app**](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip) · [Nederlands](docs/README.nl.md)
@@ -128,7 +144,7 @@ The browser uses alternating blocks to search for alignment and choose an editio
 
 ## Run offline or contribute
 
-For normal use, [download the ZIP](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip), extract the folder and open `field/index.html`. The blind tests, editor, Studio and Trace lab work offline. The research galleries link to the web. Studio and Trace lab resize the longest side to 2048 pixels when necessary.
+For normal use, [download the ZIP](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip), extract the folder and open `contour/index.html`. The blind tests, editor, Studio and Trace lab work offline. The research galleries link to the web. Studio and Trace lab resize the longest side to 2048 pixels when necessary.
 
 For development, install Node.js 22 or later and Google Chrome. The browser code has no build step.
 
@@ -151,4 +167,4 @@ node tools/identify-copy.cjs --key .private/key.json \
 
 Can you repeat this with another image service, hand-drawn illustration or a new camera angle? [Share a replication](https://github.com/brixxs/imageguard/issues/new/choose) with clean controls, misses and false matches. [Contributing guide](CONTRIBUTING.md) · [Watch releases](https://github.com/brixxs/imageguard/releases)
 
-Built by [Brixxs](https://github.com/brixxs). [MIT license](LICENSE). Research prototype v0.4.0. [Image credits and prior work](docs/PRIOR_ART.md)
+Built by [Brixxs](https://github.com/brixxs). [MIT license](LICENSE). Research prototype v0.5.0. [Image credits and prior work](docs/PRIOR_ART.md)

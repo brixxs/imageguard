@@ -1,0 +1,1184 @@
+{
+  "detailSummary": {
+    "new": {
+      "counts": {
+        "preserved": 16,
+        "loss": 0,
+        "reverse": 0,
+        "bothWrong": 0,
+        "unresolved": 0
+      },
+      "products": {
+        "radio": {
+          "pair": [
+            "R07",
+            "R08"
+          ],
+          "unrecognizable": false,
+          "wholeChange": 0.003968397544912183,
+          "details": [
+            {
+              "id": "star",
+              "value": "preserved",
+              "edgeChange": [
+                0.0037105107210451127,
+                0.0037105107210451127
+              ]
+            },
+            {
+              "id": "scale",
+              "value": "preserved",
+              "edgeChange": [
+                0.03208249596814561,
+                0.0006985281594963366
+              ]
+            },
+            {
+              "id": "dial",
+              "value": "preserved",
+              "edgeChange": [
+                0.017805824236774903,
+                0.017805824236774903
+              ]
+            },
+            {
+              "id": "rivet",
+              "value": "preserved",
+              "edgeChange": [
+                0.047923849632679594,
+                -0.026394147089048747
+              ]
+            }
+          ]
+        },
+        "case": {
+          "pair": [
+            "R02",
+            "R01"
+          ],
+          "unrecognizable": false,
+          "wholeChange": -0.007434861653881186,
+          "details": [
+            {
+              "id": "tail",
+              "value": "preserved",
+              "edgeChange": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "eye",
+              "value": "preserved",
+              "edgeChange": [
+                0.006134969325153339,
+                0.006134969325153339
+              ]
+            },
+            {
+              "id": "holes",
+              "value": "preserved",
+              "edgeChange": [
+                -0.014010796401247805,
+                0.04504184020622781
+              ]
+            },
+            {
+              "id": "strap",
+              "value": "preserved",
+              "edgeChange": [
+                0.012226818187773492,
+                0.012226818187773492
+              ]
+            }
+          ]
+        },
+        "trainer": {
+          "pair": [
+            "R06",
+            "R05"
+          ],
+          "unrecognizable": false,
+          "wholeChange": 0.0045074113527940884,
+          "details": [
+            {
+              "id": "waves",
+              "value": "preserved",
+              "edgeChange": [
+                0.03580260772897781,
+                0.042670955997733406
+              ]
+            },
+            {
+              "id": "slots",
+              "value": "preserved",
+              "edgeChange": [
+                -0.032523873436205,
+                -0.032523873436205
+              ]
+            },
+            {
+              "id": "vents",
+              "value": "preserved",
+              "edgeChange": [
+                -0.00707520834345976,
+                -0.00707520834345976
+              ]
+            },
+            {
+              "id": "sole",
+              "value": "preserved",
+              "edgeChange": [
+                -0.0682367085808735,
+                -0.07728757421901078
+              ]
+            }
+          ]
+        },
+        "espresso": {
+          "pair": [
+            "R03",
+            "R04"
+          ],
+          "unrecognizable": false,
+          "wholeChange": 0.0014615335025481846,
+          "details": [
+            {
+              "id": "needle",
+              "value": "preserved",
+              "edgeChange": [
+                0.00654087955008209,
+                0.00654087955008209
+              ]
+            },
+            {
+              "id": "screws",
+              "value": "preserved",
+              "edgeChange": [
+                0.0040389150943396235,
+                0.0040389150943396235
+              ]
+            },
+            {
+              "id": "spout",
+              "value": "preserved",
+              "edgeChange": [
+                0.00799937356843572,
+                0.00799937356843572
+              ]
+            },
+            {
+              "id": "knob",
+              "value": "preserved",
+              "edgeChange": [
+                0.00577420604762946,
+                0.005310953715389921
+              ]
+            }
+          ]
+        }
+      },
+      "stats": [
+        {
+          "mean": 0.0036371164562031683,
+          "median": 0.005954587686391399,
+          "meanAbsolute": 0.018867939801426425,
+          "lower": 4
+        },
+        {
+          "mean": 0.000556172854670467,
+          "median": 0.004674934404864772,
+          "meanAbsolute": 0.018466273240636003,
+          "lower": 4
+        }
+      ]
+    },
+    "repeat": {
+      "counts": {
+        "preserved": 16,
+        "loss": 0,
+        "reverse": 0,
+        "bothWrong": 0,
+        "unresolved": 0
+      },
+      "products": {
+        "radio": {
+          "pair": [
+            "O02",
+            "R09"
+          ],
+          "unrecognizable": false,
+          "wholeChange": -0.003751394994666035,
+          "details": [
+            {
+              "id": "star",
+              "value": "preserved",
+              "edgeChange": [
+                0.0019521334405185886,
+                0.0019521334405185886
+              ]
+            },
+            {
+              "id": "scale",
+              "value": "preserved",
+              "edgeChange": [
+                0.017964954104459863,
+                0.017964954104459863
+              ]
+            },
+            {
+              "id": "dial",
+              "value": "preserved",
+              "edgeChange": [
+                0.012146465107965687,
+                0.012146465107965687
+              ]
+            },
+            {
+              "id": "rivet",
+              "value": "preserved",
+              "edgeChange": [
+                0.07770242862317578,
+                0.0787132877224409
+              ]
+            }
+          ]
+        },
+        "case": {
+          "pair": [
+            "O03",
+            "R11"
+          ],
+          "unrecognizable": false,
+          "wholeChange": -0.027803949993045585,
+          "details": [
+            {
+              "id": "tail",
+              "value": "preserved",
+              "edgeChange": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "eye",
+              "value": "preserved",
+              "edgeChange": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "holes",
+              "value": "preserved",
+              "edgeChange": [
+                0.014840103656317716,
+                -0.023786294180311196
+              ]
+            },
+            {
+              "id": "strap",
+              "value": "preserved",
+              "edgeChange": [
+                -0.02937225541948396,
+                -0.027722549252372164
+              ]
+            }
+          ]
+        },
+        "trainer": {
+          "pair": [
+            "O06",
+            "R10"
+          ],
+          "unrecognizable": false,
+          "wholeChange": -0.006652689935655043,
+          "details": [
+            {
+              "id": "waves",
+              "value": "preserved",
+              "edgeChange": [
+                -0.0034336203476225124,
+                -0.004301623397962251
+              ]
+            },
+            {
+              "id": "slots",
+              "value": "preserved",
+              "edgeChange": [
+                -0.023485218904657934,
+                -0.009080284685028861
+              ]
+            },
+            {
+              "id": "vents",
+              "value": "preserved",
+              "edgeChange": [
+                -0.014879511436962978,
+                -0.014879511436962978
+              ]
+            },
+            {
+              "id": "sole",
+              "value": "preserved",
+              "edgeChange": [
+                -0.06199156083990209,
+                -0.06199156083990209
+              ]
+            }
+          ]
+        },
+        "espresso": {
+          "pair": [
+            "O07",
+            "R12"
+          ],
+          "unrecognizable": false,
+          "wholeChange": -0.006707583874574041,
+          "details": [
+            {
+              "id": "needle",
+              "value": "preserved",
+              "edgeChange": [
+                -0.00133956051071904,
+                -0.00133956051071904
+              ]
+            },
+            {
+              "id": "screws",
+              "value": "preserved",
+              "edgeChange": [
+                0.004451202810152877,
+                0.004418815528230424
+              ]
+            },
+            {
+              "id": "spout",
+              "value": "preserved",
+              "edgeChange": [
+                -0.02716733096334001,
+                -0.02716733096334001
+              ]
+            },
+            {
+              "id": "knob",
+              "value": "preserved",
+              "edgeChange": [
+                0.014388042551689573,
+                0.014388042551689573
+              ]
+            }
+          ]
+        }
+      },
+      "stats": [
+        {
+          "mean": -0.0011389830080255278,
+          "median": 0,
+          "meanAbsolute": 0.019069649294810538,
+          "lower": 7
+        },
+        {
+          "mean": -0.002542813550705847,
+          "median": -0.00066978025535952,
+          "meanAbsolute": 0.018740775857618977,
+          "lower": 8
+        }
+      ]
+    },
+    "base": {
+      "counts": {
+        "preserved": 16,
+        "loss": 0,
+        "reverse": 0,
+        "bothWrong": 0,
+        "unresolved": 0
+      },
+      "products": {
+        "radio": {
+          "pair": [
+            "O02",
+            "R07"
+          ],
+          "unrecognizable": false,
+          "wholeChange": -0.02192882509519667,
+          "details": [
+            {
+              "id": "star",
+              "value": "preserved",
+              "edgeChange": [
+                -0.0029899247246873983,
+                -0.0029899247246873983
+              ]
+            },
+            {
+              "id": "scale",
+              "value": "preserved",
+              "edgeChange": [
+                -0.015250671129202087,
+                0.016133296679447184
+              ]
+            },
+            {
+              "id": "dial",
+              "value": "preserved",
+              "edgeChange": [
+                -0.03022476374730587,
+                -0.03022476374730587
+              ]
+            },
+            {
+              "id": "rivet",
+              "value": "preserved",
+              "edgeChange": [
+                0.01083099532320464,
+                0.03824977030435284
+              ]
+            }
+          ]
+        },
+        "case": {
+          "pair": [
+            "O03",
+            "R02"
+          ],
+          "unrecognizable": false,
+          "wholeChange": -0.0075590733661101694,
+          "details": [
+            {
+              "id": "tail",
+              "value": "preserved",
+              "edgeChange": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "eye",
+              "value": "preserved",
+              "edgeChange": [
+                -0.006134969325153339,
+                -0.006134969325153339
+              ]
+            },
+            {
+              "id": "holes",
+              "value": "preserved",
+              "edgeChange": [
+                0.023652350840833836,
+                -0.014974046995795076
+              ]
+            },
+            {
+              "id": "strap",
+              "value": "preserved",
+              "edgeChange": [
+                -0.012472540737298976,
+                -0.012472540737298976
+              ]
+            }
+          ]
+        },
+        "trainer": {
+          "pair": [
+            "O06",
+            "R06"
+          ],
+          "unrecognizable": false,
+          "wholeChange": -0.008169993236123108,
+          "details": [
+            {
+              "id": "waves",
+              "value": "preserved",
+              "edgeChange": [
+                -0.018493262475049344,
+                -0.019997814334424602
+              ]
+            },
+            {
+              "id": "slots",
+              "value": "preserved",
+              "edgeChange": [
+                0.00771618108716865,
+                0.00771618108716865
+              ]
+            },
+            {
+              "id": "vents",
+              "value": "preserved",
+              "edgeChange": [
+                -0.018590258656459357,
+                -0.018590258656459357
+              ]
+            },
+            {
+              "id": "sole",
+              "value": "preserved",
+              "edgeChange": [
+                -0.08651677065804597,
+                -0.07746590501990869
+              ]
+            }
+          ]
+        },
+        "espresso": {
+          "pair": [
+            "O07",
+            "R03"
+          ],
+          "unrecognizable": false,
+          "wholeChange": -0.01992402388175074,
+          "details": [
+            {
+              "id": "needle",
+              "value": "preserved",
+              "edgeChange": [
+                -0.01355253461386241,
+                -0.01355253461386241
+              ]
+            },
+            {
+              "id": "screws",
+              "value": "preserved",
+              "edgeChange": [
+                0.0038329474144693787,
+                0.0038005601325469263
+              ]
+            },
+            {
+              "id": "spout",
+              "value": "preserved",
+              "edgeChange": [
+                -0.03447604783974789,
+                -0.03447604783974789
+              ]
+            },
+            {
+              "id": "knob",
+              "value": "preserved",
+              "edgeChange": [
+                -0.05474401468066492,
+                -0.05428076234842538
+              ]
+            }
+          ]
+        }
+      },
+      "stats": [
+        {
+          "mean": -0.015463330245112566,
+          "median": -0.013012537675580693,
+          "meanAbsolute": 0.02121738957832213,
+          "lower": 11
+        },
+        {
+          "mean": -0.013703735008722087,
+          "median": -0.013012537675580693,
+          "meanAbsolute": 0.021941211034161537,
+          "lower": 11
+        }
+      ]
+    },
+    "g1": {
+      "counts": {
+        "preserved": 16,
+        "loss": 0,
+        "reverse": 0,
+        "bothWrong": 0,
+        "unresolved": 0
+      },
+      "products": {
+        "radio": {
+          "pair": [
+            "P02",
+            "P14"
+          ],
+          "unrecognizable": false,
+          "wholeChange": 0.000834026536301935,
+          "details": [
+            {
+              "id": "star",
+              "value": "preserved",
+              "edgeChange": [
+                -0.0005720584058973577,
+                -0.0005720584058973577
+              ]
+            },
+            {
+              "id": "scale",
+              "value": "preserved",
+              "edgeChange": [
+                0.0011000708526260894,
+                0.0011000708526260894
+              ]
+            },
+            {
+              "id": "dial",
+              "value": "preserved",
+              "edgeChange": [
+                -0.0010524129336010324,
+                -0.0010524129336010324
+              ]
+            },
+            {
+              "id": "rivet",
+              "value": "preserved",
+              "edgeChange": [
+                -0.049527482650416066,
+                -0.049527482650416066
+              ]
+            }
+          ]
+        },
+        "case": {
+          "pair": [
+            "P04",
+            "P15"
+          ],
+          "unrecognizable": false,
+          "wholeChange": -0.001045554954977601,
+          "details": [
+            {
+              "id": "tail",
+              "value": "preserved",
+              "edgeChange": [
+                0,
+                0.000032468323092116336
+              ]
+            },
+            {
+              "id": "eye",
+              "value": "preserved",
+              "edgeChange": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "holes",
+              "value": "preserved",
+              "edgeChange": [
+                -0.0014929012870248393,
+                -0.0014929012870248393
+              ]
+            },
+            {
+              "id": "strap",
+              "value": "preserved",
+              "edgeChange": [
+                -0.004358728002834877,
+                -0.004358728002834877
+              ]
+            }
+          ]
+        },
+        "trainer": {
+          "pair": [
+            "P08",
+            "P18"
+          ],
+          "unrecognizable": false,
+          "wholeChange": 0.0016818608973837579,
+          "details": [
+            {
+              "id": "waves",
+              "value": "preserved",
+              "edgeChange": [
+                -0.04135627269172015,
+                -0.03779582081548205
+              ]
+            },
+            {
+              "id": "slots",
+              "value": "preserved",
+              "edgeChange": [
+                0.034166903412439886,
+                0.034166903412439886
+              ]
+            },
+            {
+              "id": "vents",
+              "value": "preserved",
+              "edgeChange": [
+                0.022218251878992623,
+                0.022218251878992623
+              ]
+            },
+            {
+              "id": "sole",
+              "value": "preserved",
+              "edgeChange": [
+                0.05433260454208633,
+                0.05433260454208633
+              ]
+            }
+          ]
+        },
+        "espresso": {
+          "pair": [
+            "P09",
+            "P20"
+          ],
+          "unrecognizable": false,
+          "wholeChange": -0.01876906529921074,
+          "details": [
+            {
+              "id": "needle",
+              "value": "preserved",
+              "edgeChange": [
+                -0.04193167202868786,
+                -0.012337987133914208
+              ]
+            },
+            {
+              "id": "screws",
+              "value": "preserved",
+              "edgeChange": [
+                0.0037735849056603765,
+                0.0037735849056603765
+              ]
+            },
+            {
+              "id": "spout",
+              "value": "preserved",
+              "edgeChange": [
+                -0.019838516538275175,
+                -0.016761945386937316
+              ]
+            },
+            {
+              "id": "knob",
+              "value": "preserved",
+              "edgeChange": [
+                -0.020143699035634177,
+                -0.020091448733908446
+              ]
+            }
+          ]
+        }
+      },
+      "stats": [
+        {
+          "mean": -0.00404264549889289,
+          "median": -0.000812235669749195,
+          "meanAbsolute": 0.018491572447868553,
+          "lower": 9
+        },
+        {
+          "mean": -0.0017729313396949234,
+          "median": -0.000812235669749195,
+          "meanAbsolute": 0.0162259168290571,
+          "lower": 9
+        }
+      ]
+    },
+    "g2": {
+      "counts": {
+        "preserved": 16,
+        "loss": 0,
+        "reverse": 0,
+        "bothWrong": 0,
+        "unresolved": 0
+      },
+      "products": {
+        "radio": {
+          "pair": [
+            "P14",
+            "G02"
+          ],
+          "unrecognizable": false,
+          "wholeChange": 0.00045631682145130803,
+          "details": [
+            {
+              "id": "star",
+              "value": "preserved",
+              "edgeChange": [
+                0.0002827355389816155,
+                0.0002827355389816155
+              ]
+            },
+            {
+              "id": "scale",
+              "value": "preserved",
+              "edgeChange": [
+                0.000367475263019279,
+                0.000367475263019279
+              ]
+            },
+            {
+              "id": "dial",
+              "value": "preserved",
+              "edgeChange": [
+                0.0009242219432018528,
+                0.0009242219432018528
+              ]
+            },
+            {
+              "id": "rivet",
+              "value": "preserved",
+              "edgeChange": [
+                0.06436077058014178,
+                0.06436077058014178
+              ]
+            }
+          ]
+        },
+        "case": {
+          "pair": [
+            "P15",
+            "G03"
+          ],
+          "unrecognizable": false,
+          "wholeChange": -0.011539735304813226,
+          "details": [
+            {
+              "id": "tail",
+              "value": "preserved",
+              "edgeChange": [
+                0.0028985507246377384,
+                0.0028328611898017497
+              ]
+            },
+            {
+              "id": "eye",
+              "value": "preserved",
+              "edgeChange": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "holes",
+              "value": "preserved",
+              "edgeChange": [
+                -0.09901832148123157,
+                -0.09278485817684878
+              ]
+            },
+            {
+              "id": "strap",
+              "value": "preserved",
+              "edgeChange": [
+                -0.017192763449991877,
+                -0.017192763449991877
+              ]
+            }
+          ]
+        },
+        "trainer": {
+          "pair": [
+            "P18",
+            "G06"
+          ],
+          "unrecognizable": false,
+          "wholeChange": 0.008465262238130267,
+          "details": [
+            {
+              "id": "waves",
+              "value": "preserved",
+              "edgeChange": [
+                0.03447115088116515,
+                0.033644427953775424
+              ]
+            },
+            {
+              "id": "slots",
+              "value": "preserved",
+              "edgeChange": [
+                -0.02145004882791579,
+                -0.02145004882791579
+              ]
+            },
+            {
+              "id": "vents",
+              "value": "preserved",
+              "edgeChange": [
+                -0.0016464688745593259,
+                -0.0016464688745593259
+              ]
+            },
+            {
+              "id": "sole",
+              "value": "preserved",
+              "edgeChange": [
+                -0.0746820270103814,
+                -0.06415677936797237
+              ]
+            }
+          ]
+        },
+        "espresso": {
+          "pair": [
+            "P20",
+            "G07"
+          ],
+          "unrecognizable": false,
+          "wholeChange": 0.018752346906214523,
+          "details": [
+            {
+              "id": "needle",
+              "value": "preserved",
+              "edgeChange": [
+                0.04579231930623373,
+                0.016198634411460078
+              ]
+            },
+            {
+              "id": "screws",
+              "value": "preserved",
+              "edgeChange": [
+                -0.0037453183520599342,
+                -0.0037453183520599342
+              ]
+            },
+            {
+              "id": "spout",
+              "value": "preserved",
+              "edgeChange": [
+                -0.0037954531677444336,
+                -0.006872024319082293
+              ]
+            },
+            {
+              "id": "knob",
+              "value": "preserved",
+              "edgeChange": [
+                0.016058220543614943,
+                0.01600597024188921
+              ]
+            }
+          ]
+        }
+      },
+      "stats": [
+        {
+          "mean": -0.003523434773930516,
+          "median": 0.00014136776949080776,
+          "meanAbsolute": 0.024167865371555027,
+          "lower": 7
+        },
+        {
+          "mean": -0.004576947765384962,
+          "median": 0.00014136776949080776,
+          "meanAbsolute": 0.021404084905668835,
+          "lower": 7
+        }
+      ]
+    },
+    "g3": {
+      "counts": {
+        "preserved": 16,
+        "loss": 0,
+        "reverse": 0,
+        "bothWrong": 0,
+        "unresolved": 0
+      },
+      "products": {
+        "radio": {
+          "pair": [
+            "G02",
+            "G01"
+          ],
+          "unrecognizable": false,
+          "wholeChange": -0.0016633808768700131,
+          "details": [
+            {
+              "id": "star",
+              "value": "preserved",
+              "edgeChange": [
+                0.000437608692932967,
+                0.000437608692932967
+              ]
+            },
+            {
+              "id": "scale",
+              "value": "preserved",
+              "edgeChange": [
+                0.003259833313836169,
+                0.003259833313836169
+              ]
+            },
+            {
+              "id": "dial",
+              "value": "preserved",
+              "edgeChange": [
+                0.000020397953030881766,
+                0.000020397953030881766
+              ]
+            },
+            {
+              "id": "rivet",
+              "value": "preserved",
+              "edgeChange": [
+                -0.020657355872185423,
+                -0.020657355872185423
+              ]
+            }
+          ]
+        },
+        "case": {
+          "pair": [
+            "G03",
+            "G04"
+          ],
+          "unrecognizable": false,
+          "wholeChange": -0.20224868422126574,
+          "details": [
+            {
+              "id": "tail",
+              "value": "preserved",
+              "edgeChange": [
+                -0.0028985507246377384,
+                0
+              ]
+            },
+            {
+              "id": "eye",
+              "value": "preserved",
+              "edgeChange": [
+                -0.05063291139240511,
+                0
+              ]
+            },
+            {
+              "id": "holes",
+              "value": "preserved",
+              "edgeChange": [
+                -0.2174136230524638,
+                0.05722524040059673
+              ]
+            },
+            {
+              "id": "strap",
+              "value": "preserved",
+              "edgeChange": [
+                -0.5335187471171146,
+                0.0230397702461006
+              ]
+            }
+          ]
+        },
+        "trainer": {
+          "pair": [
+            "G06",
+            "G05"
+          ],
+          "unrecognizable": false,
+          "wholeChange": -0.001630373582223732,
+          "details": [
+            {
+              "id": "waves",
+              "value": "preserved",
+              "edgeChange": [
+                0.003282116936176749,
+                0.0035326623306736193
+              ]
+            },
+            {
+              "id": "slots",
+              "value": "preserved",
+              "edgeChange": [
+                -0.010752269307997886,
+                -0.010752269307997886
+              ]
+            },
+            {
+              "id": "vents",
+              "value": "preserved",
+              "edgeChange": [
+                -0.024539405557586602,
+                -0.024539405557586602
+              ]
+            },
+            {
+              "id": "sole",
+              "value": "preserved",
+              "edgeChange": [
+                0.01656284755478643,
+                0.0060375999123774005
+              ]
+            }
+          ]
+        },
+        "espresso": {
+          "pair": [
+            "G07",
+            "G08"
+          ],
+          "unrecognizable": false,
+          "wholeChange": -0.0030192416850224335,
+          "details": [
+            {
+              "id": "needle",
+              "value": "preserved",
+              "edgeChange": [
+                -0.006329810845635442,
+                -0.006329810845635442
+              ]
+            },
+            {
+              "id": "screws",
+              "value": "preserved",
+              "edgeChange": [
+                -0.00005696301676139104,
+                -0.00005696301676139104
+              ]
+            },
+            {
+              "id": "spout",
+              "value": "preserved",
+              "edgeChange": [
+                -0.0035544863699291662,
+                -0.0035544863699291662
+              ]
+            },
+            {
+              "id": "knob",
+              "value": "preserved",
+              "edgeChange": [
+                0.005835260271053411,
+                0.005835260271053411
+              ]
+            }
+          ]
+        }
+      },
+      "stats": [
+        {
+          "mean": -0.05255975365843128,
+          "median": -0.0032265185472834523,
+          "meanAbsolute": 0.05623451174865836,
+          "lower": 10
+        },
+        {
+          "mean": 0.002093630134406617,
+          "median": 0.000010198976515440883,
+          "meanAbsolute": 0.010329916505668606,
+          "lower": 6
+        }
+      ]
+    }
+  },
+  "replicated": {
+    "radio": {
+      "repeatedLoss": [],
+      "reversals": 0,
+      "passes": false
+    },
+    "case": {
+      "repeatedLoss": [],
+      "reversals": 0,
+      "passes": false
+    },
+    "trainer": {
+      "repeatedLoss": [],
+      "reversals": 0,
+      "passes": false
+    },
+    "espresso": {
+      "repeatedLoss": [],
+      "reversals": 0,
+      "passes": false
+    }
+  }
+}
