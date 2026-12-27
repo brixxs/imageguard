@@ -18,10 +18,11 @@ Try **High contrast** at the default limit of 12. The export disappears. Those t
 
 ## Install in a JavaScript project
 
-The [MIT-licensed library](sdk/README.md) runs in Node, browsers and Web Workers. It has TypeScript declarations and zero runtime dependencies. The release tarball installs directly from GitHub.
+The [MIT-licensed library](sdk/README.md) runs in Node, browsers and Web Workers. It has TypeScript declarations and zero runtime dependencies. Download the [GitHub release tarball](https://github.com/brixxs/imageguard/releases/download/v0.6.0/brixxs-imageguard-0.6.0.tgz) and install it locally.
 
 ```sh
-npm install --ignore-scripts https://github.com/brixxs/imageguard/releases/download/v0.6.0/brixxs-imageguard-0.6.0.tgz
+curl -fsSLO https://github.com/brixxs/imageguard/releases/download/v0.6.0/brixxs-imageguard-0.6.0.tgz
+npm install --offline --ignore-scripts ./brixxs-imageguard-0.6.0.tgz
 ```
 
 ```js

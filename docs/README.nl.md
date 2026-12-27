@@ -23,10 +23,11 @@ Probeer ook **Hoog contrast**. Bij een limiet van 12 weigert de editor de export
 
 ### Voor developers
 
-De [JavaScript-bibliotheek](../sdk/README.md) werkt lokaal in Node, browsers en Web Workers. TypeScript-definities zijn inbegrepen. Installeren kan rechtstreeks vanaf de GitHub-release.
+De [JavaScript-bibliotheek](../sdk/README.md) werkt lokaal in Node, browsers en Web Workers. TypeScript-definities zijn inbegrepen. Download het [pakket van GitHub](https://github.com/brixxs/imageguard/releases/download/v0.6.0/brixxs-imageguard-0.6.0.tgz) en installeer het lokaal.
 
 ```sh
-npm install --ignore-scripts https://github.com/brixxs/imageguard/releases/download/v0.6.0/brixxs-imageguard-0.6.0.tgz
+curl -fsSLO https://github.com/brixxs/imageguard/releases/download/v0.6.0/brixxs-imageguard-0.6.0.tgz
+npm install --offline --ignore-scripts ./brixxs-imageguard-0.6.0.tgz
 ```
 
 [Download het testpakket](https://github.com/brixxs/imageguard/releases/download/v0.6.0/Brixxs-ImageGuard-Screenshot-Kit.zip) met veertien screenshots, de oorspronkelijke opdracht, een leeg meetformulier en de lokale Python-meting voor de contrastrijke wijzers. [Handleiding](KIT.md)
