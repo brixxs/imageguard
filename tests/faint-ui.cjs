@@ -13,7 +13,7 @@ const agreement=row=>[...row.readings.A.calls].map((c,i)=>row.readings.B.calls[i
   try{
     const p=await browser.newPage({viewport:{width:1366,height:940},hasTouch:true});
     const errors=[];
-    p.setDefaultTimeout(10000);
+    p.setDefaultTimeout(pageURL.protocol === 'https:' ? 60000 : 10000);
     p.on('pageerror',e=>errors.push(e.message));
     p.on('response',r=>{if(r.status()>=400)errors.push(r.status()+' '+r.url());});
     p.on('request',r=>{if(r.method()!=='GET'||new URL(r.url()).origin!==pageURL.origin)errors.push(r.url());});
