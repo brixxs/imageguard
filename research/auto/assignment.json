@@ -1,0 +1,14 @@
+{
+  "A01": "case-shape",
+  "A02": "case-clean",
+  "A03": "espresso-clean",
+  "A04": "espresso-shape",
+  "A05": "trainer-shape",
+  "A06": "trainer-clean",
+  "A07": "radio-clean",
+  "A08": "radio-shape",
+  "A09": "espresso-random",
+  "A10": "radio-random",
+  "A11": "case-random",
+  "A12": "trainer-random"
+}
