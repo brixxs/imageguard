@@ -10,6 +10,19 @@ const url=process.env.NANO_URL||pathToFileURL(path.join(dir,'index.html')).href;
   const errors=[],ids=new Set();
   p.on('pageerror',err=>errors.push(err.message));
   p.on('response',r=>{if(!r.ok())errors.push([r.status(),r.url()])});
+  // file: canvas readback can be blocked. Verify crop bounds before every draw.
+  await p.addInitScript(()=>{
+    const draw=CanvasRenderingContext2D.prototype.drawImage;
+    CanvasRenderingContext2D.prototype.drawImage=function(...args){
+      const [im,x,y,w,h]=args;
+      if(args.length===9 && (x<0 || y<0 || x+w>im.naturalWidth+1e-6 || y+h>im.naturalHeight+1e-6)){
+        throw Error('Crop outside source: '+im.src);
+      }
+      const result=draw.apply(this,args);
+      this.canvas.dataset.drawn=im.src;
+      return result;
+    };
+  });
   const snap=async name=>{if(process.argv[2]){
     await p.evaluate(()=>new Promise(resolve=>{scrollTo(0,0);requestAnimationFrame(()=>requestAnimationFrame(()=>resolve()));}));
     await p.screenshot({path:path.join(process.argv[2],name+'.png'),fullPage:true});
@@ -22,7 +35,12 @@ const url=process.env.NANO_URL||pathToFileURL(path.join(dir,'index.html')).href;
       else assert.equal(file,'captures/'+assignment[id]+'.png');
       assert.equal(assignment[id],object+'-'+(i?variant:'clean'));
     });
-    if(process.env.NANO_URL) assert(await p.evaluate(()=>Array.from(document.querySelectorAll('canvas')).every(c=>c.getContext('2d').getImageData(0,0,1,1).data[3]===255)));
+    await p.waitForFunction(()=>[0,1].every(i=>document.querySelector('#zoom'+i).dataset.drawn===document.querySelector('#image'+i).src),null,{timeout:5000});
+    if(process.env.NANO_URL) assert(await p.evaluate(()=>Array.from(document.querySelectorAll('canvas')).every(c=>{
+      const ctx=c.getContext('2d');
+      return [[0,0],[c.width-1,0],[0,c.height-1],[c.width-1,c.height-1],[c.width/2,c.height/2]]
+        .every(([x,y])=>ctx.getImageData(x,y,1,1).data[3]===255);
+    })));
   };
   await p.goto(url+'?lang=nl');
   await check('pinpoint','case');await snap('nano');

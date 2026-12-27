@@ -64,7 +64,10 @@
       img.decode().then(()=>{
         if(epoch!==serial)return;
         const [x,y,w]=coords,s=img.naturalWidth/(outputs?480:640),h=w*c.height/c.width;
-        ctx.drawImage(img,(x-w/2)*s,(y-h/2)*s,w*s,h*s,0,0,c.width,c.height);
+        // Move a close-up inward when its centre lies near the edge.
+        const left=Math.max(0,Math.min((x-w/2)*s,img.naturalWidth-w*s));
+        const top=Math.max(0,Math.min((y-h/2)*s,img.naturalHeight-h*s));
+        ctx.drawImage(img,left,top,w*s,h*s,0,0,c.width,c.height);
       }).catch(()=>{if(epoch===serial)$('meta').textContent=t('Image unavailable','Beeld ontbreekt');});
     }
     $('meta').textContent=mark?t('Test 04 · ','Proef 04 · ')+row.count+t(' pixels withheld',' pixels vervangen'):t('Test 03 · Reference edit','Proef 03 · Referentiefoto');
