@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Trace lab · Brixxs ImageGuard</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="trace.css">
+  <script defer src="../src/sample.js"></script>
+  <script defer src="../src/editions.js"></script>
+  <script defer src="trace.js"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="../index.html" data-page="../index.html">
+    <svg viewBox="0 0 40 44" width="33" height="37" aria-hidden="true">
+      <path fill="#133f34" d="M20 1 38 7v12c0 11-7 18-18 24C9 37 2 30 2 19V7z"/>
+      <path fill="#b9dda0" d="M8 13 20 9l12 4v6l-12-4-12 4z"/>
+      <path fill="#f3f5e9" d="m8 22 12-4 12 4-2 5-10-3-10 3z"/>
+      <path fill="#b9dda0" d="m13 30 7-2 7 2-7 6z"/>
+    </svg>Brixxs ImageGuard
+  </a>
+  <nav>
+    <a href="../index.html" data-page="../index.html">Studio</a>
+    <a href="../experiment/index.html" data-nl="AI-proef">AI study</a>
+    <a href="https://github.com/brixxs/imageguard" target="_blank" rel="noopener">GitHub ↗</a>
+    <a id="language" href="?lang=nl" lang="nl">NL</a>
+  </nav>
+</header>
+<main>
+  <h1 data-nl="Welke versie is dit?">Which copy was used?</h1>
+  <p class="lead" data-nl="Geef één foto uit in zestien versies. Controleer een screenshot met je eigen sleutel, lokaal in je browser.">Make 16 subtly marked copies of one photo. Check a screenshot with your own key, right in your browser.</p>
+  <div class="workspace">
+    <section class="frame" aria-label="Preview">
+      <div class="bar"><strong id="filename">radio.png</strong><button id="open" data-nl="Open foto">Open photo</button></div>
+      <input hidden type="file" id="image" accept="image/png,image/jpeg,image/webp">
+      <div class="picture" id="picture"></div>
+    </section>
+    <section class="actions">
+      <div class="tabs">
+        <button id="make" aria-pressed="true" data-nl="Versie maken">Mark a copy</button>
+        <button id="read" aria-pressed="false" data-nl="Herkennen">Identify a copy</button>
+      </div>
+      <div id="maker">
+        <h2 data-nl="Versie">Edition</h2>
+        <div id="grid" role="group" aria-label="01–16"></div>
+        <p data-nl="Kies per publicatie een ander nummer. Bewaar de sleutel privé en noteer waar je elke versie deelt.">Pick a number for each publication. Save your key privately and keep a record of where each edition goes.</p>
+        <button class="primary" id="png" data-nl="Download gemarkeerde PNG">Download marked PNG</button>
+        <button class="wide" id="save" data-nl="Bewaar sleutel">Save detection key</button>
+        <button class="text" id="try" data-nl="Test deze versie →">Test this edition →</button>
+      </div>
+      <div id="reader" hidden>
+        <h2 data-nl="Screenshot controleren">Check a screenshot</h2>
+        <p data-nl="Laad de bijbehorende sleutel en open een uitsnede van de volledige foto, zonder browserranden.">Load the matching key and open a screenshot of the whole photo, cropped to its edges.</p>
+        <button class="primary" id="candidate" data-nl="Kies screenshot">Choose screenshot</button>
+        <div class="result" aria-live="polite">
+          <strong id="verdict"></strong><p id="details"></p>
+        </div>
+        <p data-nl="Een patroon kan verloren gaan of nagemaakt worden. Een match zegt niets over eigendom of wie de foto heeft gebruikt.">A pattern can be lost or imitated. A match cannot establish ownership or tell you who used the photo.</p>
+        <button class="text" id="example" data-nl="Test mijn gemarkeerde versie →">Test my marked copy →</button>
+      </div>
+      <div class="keys">
+        <span id="seed"></span><button class="text" id="load" data-nl="Sleutel laden">Load key</button><button class="text" id="refresh" data-nl="Nieuwe sleutel">New key</button>
+        <input hidden id="key" type="file" accept=".json,application/json">
+      </div>
+      <div id="message" aria-live="polite"></div>
+    </section>
+  </div>
+</main>
+<footer><span data-nl="Lokale verwerking  ·  Geen uploads">Local processing  ·  No uploads</span>
+  <a href="https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip" data-nl="Offline versie downloaden ↓">Download offline app ↓</a>
+</footer>
+</body>
+</html>

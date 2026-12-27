@@ -1,0 +1,15 @@
+proef,onderwerp,referentie,px,kenmerk1,kenmerk2,kenmerk3,kenmerk4,kenmerk5,kenmerk6,kleur,helderheid,blind_signaal,bron,uitvoer
+A,Radio,veil,960,1,1,0,1,1,1,-0.00568653,0.00259523,false,captures/veil-960.png,outputs/A.png
+B,Radio,control,640,1,1,1,1,1,1,0.00239998,-0.02224811,false,captures/control-640.png,outputs/B.png
+C,Radio,clean,960,1,1,1,1,1,1,-0.02258166,0.0011242,false,captures/clean-960.png,outputs/C.png
+D,Radio,subtle,640,1,1,1,1,1,1,0.27264736,0.01844713,false,captures/subtle-640.png,outputs/D.png
+E,Radio,control,960,1,1,1,1,1,1,0.00496496,0.00262302,false,captures/control-960.png,outputs/E.png
+F,Radio,clean,640,1,1,1,1,1,1,-0.00034116,0.00091392,false,captures/clean-640.png,outputs/F.png
+G,Radio,subtle,960,1,1,1,1,1,1,0.36568094,-0.00077594,false,captures/subtle-960.png,outputs/G.png
+H,Radio,veil,640,1,1,0,1,1,1,-0.01801907,-0.01486449,false,captures/veil-640.png,outputs/H.png
+I,Radio,seal,640,1,1,1,1,1,1,0.01916158,0.11568773,false,captures/seal-640.png,outputs/I.png
+J,Radio,seal,960,1,1,1,1,1,1,-0.01583973,0.17596604,false,captures/seal-960.png,outputs/J.png
+K,Koffer,seal,640,1,1,1,1,1,1,-0.00742957,0.22421434,false,holdout/seal-640.png,outputs/K.png
+L,Koffer,clean,640,1,1,1,1,1,1,-0.01231177,0.03047727,false,holdout/clean-640.png,outputs/L.png
+M,Koffer,subtle,640,1,1,1,1,1,1,0.07996259,0.01642177,false,holdout/subtle-640.png,outputs/M.png
+N,Koffer,control,640,1,1,1,1,1,1,0.00463651,-0.00146612,false,holdout/control-640.png,outputs/N.png

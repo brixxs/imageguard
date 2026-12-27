@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Can a watermark survive an AI edit? · Brixxs ImageGuard</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../trace/trace.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="data.js"></script>
+  <script defer src="study.js"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="../index.html">
+    <svg viewBox="0 0 40 44" width="33" height="37" aria-hidden="true">
+      <path fill="#133f34" d="M20 1 38 7v12c0 11-7 18-18 24C9 37 2 30 2 19V7z"/>
+      <path fill="#b9dda0" d="M8 13 20 9l12 4v6l-12-4-12 4z"/>
+      <path fill="#f3f5e9" d="m8 22 12-4 12 4-2 5-10-3-10 3z"/>
+      <path fill="#b9dda0" d="m13 30 7-2 7 2-7 6z"/>
+    </svg>Brixxs ImageGuard
+  </a>
+  <nav><a href="../index.html">Studio</a><a href="../trace/index.html">Trace lab</a><a href="https://github.com/brixxs/imageguard/tree/main/research/editions">Methods ↗</a></nav>
+</header>
+<main>
+  <h1>What survives an AI edit?</h1>
+  <p class="lead">One screenshot in. A new scene out. With the original photo, we traced 3 of 4 marked images to the right edition.</p>
+  <div class="select"><div id="objects" aria-label="Product" role="group"></div><div class="tabs"><button id="mark" aria-pressed="true">Marked</button><button id="clean" aria-pressed="false">Unmarked</button></div></div>
+  <section class="study">
+    <figure><a id="open1"><img id="before" alt=""></a><figcaption><span>Chrome screenshot</span><strong id="actual"></strong></figcaption></figure>
+    <figure><a id="open2"><img id="after" alt=""></a><figcaption><span>OpenAI regeneration</span><strong id="verdict"></strong></figcaption></figure>
+    <section class="panel" aria-live="polite">
+      <div class="kicker">ORIGINAL-ASSISTED ANALYSIS</div>
+      <h2 id="decision"></h2>
+      <p id="reason"></p>
+      <div id="plot" role="img"></div>
+      <p class="muted">Each bar shows one edition’s correlation. The dotted line marks 0.06. The gap and alignment must also pass.</p>
+      <a id="raw" target="_blank" rel="noopener">Inspect raw scores ↗</a>
+    </section>
+  </section>
+  <div class="explain">
+    <div><h2>Why keep the original?</h2><p>The local Python tool aligns the new image to the original. It compares their difference with 16 patterns. The browser detector alone identified none of the four regenerated editions.</p></div>
+    <div><h2>Try the controls</h2><p>Switch to Unmarked. None of the four unmarked outputs received an edition. A second, unrelated key gave no matches on all eight outputs. This small pilot cannot prove ownership or prevent copying.</p></div>
+  </div>
+</main>
+<footer><span>Open experiment · 27 December 2026</span><a href="../research/index.html">Explore the first 14 trials →</a></footer>
+</body></html>
