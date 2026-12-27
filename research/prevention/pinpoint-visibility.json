@@ -1,0 +1,140 @@
+{
+  "method": "sRGB D65 CIEDE2000, RGB PSNR, single-scale luma SSIM",
+  "dimensions": [
+    640,
+    640
+  ],
+  "patch_rule": "maximum mean CIEDE2000 in 48 x 48 pixels",
+  "script_sha256": "acd92c48ad1b7a8e086f410024ecb6e4072d10dea22dcca3b2c1ff179e4d6c99",
+  "versions": {
+    "numpy": "2.3.5",
+    "opencv": "5.1.0",
+    "pillow": "13.0.0"
+  },
+  "rows": [
+    {
+      "object": "radio",
+      "variant": "pinpoint",
+      "clean": "radio-clean.png",
+      "candidate": "radio-pinpoint.png",
+      "clean_sha256": "164f47589f387275bd4e705292ea0f5e9e6354d50f94ea892301e7c643fdcc20",
+      "candidate_sha256": "8a29a57b9ccf9447d827138b8f6bf511c7a7cb60b259bd4afae3bb7d461df063",
+      "global": {
+        "de00_mean": 0.0009703539081033733,
+        "de00_p95": 0.0,
+        "de00_p99": 0.0,
+        "pct_gt_1": 0.00634765625,
+        "pct_gt_2": 0.004150390625,
+        "rgb_mse": 0.2352587890625,
+        "psnr_db": 54.41534503603713,
+        "ssim": 0.9998739325256596
+      },
+      "patch": {
+        "x": 410,
+        "y": 186,
+        "size": 48,
+        "de00_mean": 0.17250736144059972,
+        "de00_p95": 0.0,
+        "de00_p99": 1.1271531665174241,
+        "pct_gt_1": 1.128472222222222,
+        "pct_gt_2": 0.7378472222222222,
+        "rgb_mse": 41.82378472222222,
+        "psnr_db": 31.916570303871133,
+        "ssim": 0.9949073047211896
+      }
+    },
+    {
+      "object": "case",
+      "variant": "pinpoint",
+      "clean": "case-clean.png",
+      "candidate": "case-pinpoint.png",
+      "clean_sha256": "47a6b186fecfa5bb4f3f7da780cefd9f1c138f19336a6dad6ed8bc4c9301372b",
+      "candidate_sha256": "811fc2f403f21aa18d8bfac59f081fe250a28a0ec80c5274d36ab36438c2b316",
+      "global": {
+        "de00_mean": 0.00108577670621804,
+        "de00_p95": 0.0,
+        "de00_p99": 0.0,
+        "pct_gt_1": 0.01025390625,
+        "pct_gt_2": 0.0087890625,
+        "rgb_mse": 0.24605631510416667,
+        "psnr_db": 54.22045845065391,
+        "ssim": 0.9998849938008234
+      },
+      "patch": {
+        "x": 316,
+        "y": 281,
+        "size": 48,
+        "de00_mean": 0.19302696999431823,
+        "de00_p95": 0.0,
+        "de00_p99": 4.719352735038052,
+        "pct_gt_1": 1.8229166666666667,
+        "pct_gt_2": 1.5625,
+        "rgb_mse": 43.743344907407405,
+        "psnr_db": 31.72168371848791,
+        "ssim": 0.9990999885169787
+      }
+    },
+    {
+      "object": "espresso",
+      "variant": "pinpoint",
+      "clean": "espresso-clean.png",
+      "candidate": "espresso-pinpoint.png",
+      "clean_sha256": "9d13ed6990bbaf88a61ba979f7f30d81e11a99ee32913ace4648ccafd1eab647",
+      "candidate_sha256": "8be55a5258bafaa24a6e6b146d54c0e2289b1b95da14fe5a503fe638dad2cbaf",
+      "global": {
+        "de00_mean": 0.006172636609234361,
+        "de00_p95": 0.0,
+        "de00_p99": 0.0,
+        "pct_gt_1": 0.026611328125000003,
+        "pct_gt_2": 0.021728515625,
+        "rgb_mse": 2.0189274088541667,
+        "psnr_db": 45.07959656833051,
+        "ssim": 0.9995087017082315
+      },
+      "patch": {
+        "x": 266,
+        "y": 162,
+        "size": 48,
+        "de00_mean": 1.0973576194194419,
+        "de00_p95": 0.7043077329719625,
+        "de00_p99": 41.72262630935123,
+        "pct_gt_1": 4.730902777777778,
+        "pct_gt_2": 3.8628472222222223,
+        "rgb_mse": 358.92042824074076,
+        "psnr_db": 22.58082183616451,
+        "ssim": 0.9482567524377322
+      }
+    },
+    {
+      "object": "trainer",
+      "variant": "pinpoint",
+      "clean": "trainer-clean.png",
+      "candidate": "trainer-pinpoint.png",
+      "clean_sha256": "8798ed805f3446f8ed8449c58332ce097caf9ab219eb43cb09f0f372fd4067a5",
+      "candidate_sha256": "fe17fafb1c1fa5b899e4dbc1dbf7e49060057812c01aa98263a41a7c22e1d2b0",
+      "global": {
+        "de00_mean": 0.0014056668339919103,
+        "de00_p95": 0.0,
+        "de00_p99": 0.0,
+        "pct_gt_1": 0.014892578125,
+        "pct_gt_2": 0.01025390625,
+        "rgb_mse": 0.19636149088541666,
+        "psnr_db": 55.20024040022827,
+        "ssim": 0.999803057545589
+      },
+      "patch": {
+        "x": 99,
+        "y": 306,
+        "size": 48,
+        "de00_mean": 0.24989632604300624,
+        "de00_p95": 0.0,
+        "de00_p99": 5.8920938929220235,
+        "pct_gt_1": 2.647569444444444,
+        "pct_gt_2": 1.8229166666666667,
+        "rgb_mse": 34.90870949074074,
+        "psnr_db": 32.70146566806227,
+        "ssim": 0.9868340096661461
+      }
+    }
+  ]
+}

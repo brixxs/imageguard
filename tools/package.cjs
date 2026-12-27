@@ -12,13 +12,25 @@ function copy(f){
   let s=fs.readFileSync(path.join(root,f),'utf8');
   if(kind==='offline') s=s.replaceAll('="../research/index.html','="'+full+'research/index.html')
     .replaceAll('="research/index.html','="'+full+'research/index.html')
+    .replaceAll('="../research/prevention/index.html','="'+full+'research/prevention/index.html')
+    .replaceAll('="research/prevention/index.html','="'+full+'research/prevention/index.html')
     .replaceAll('="../experiment/index.html','="'+full+'experiment/index.html');
   if(f==='research/index.html') s=s.replace(/href="([A-Za-z0-9_./-]+\.md)"/g,(_,p)=>'href="'+source+'research/'+p+'"');
   fs.writeFileSync(out,s);
  }else fs.copyFileSync(path.join(root,f),out);
 }
 for (const f of ['LICENSE','index.html','studio.js','style.css','src/preview.js','src/sample.js','src/signal.js','src/seal.js','src/guard.js','src/editions.js','trace/index.html','trace/trace.js','trace/trace.css']) copy(f);
+for (const f of ['src/prevent.js','prevent/index.html','prevent/prevent.css','prevent/prevent.js',
+  'perception/index.html','perception/perception.css','perception/perception.js']) copy(f);
+for(const object of ['case','radio','trainer','espresso']){
+ for(const v of ['clean','guard','pinpoint'])copy('research/prevention/captures/'+object+'-'+v+'.png');
+}
 if(kind==='site'){
+ for(const f of ['index.html','results.css','results.js']) copy('research/prevention/'+f);
+ for(const dir of ['captures','outputs']){
+  const part='research/prevention/'+dir;
+  for(const name of fs.readdirSync(path.join(root,part))) if(/\.(png|jpg)$/.test(name))copy(part+'/'+name);
+ }
  fs.writeFileSync(path.join(dest,'.nojekyll'),'');
  for(const f of ['research/index.html','research/trials.js','research/metingen.csv','experiment/index.html','experiment/study.js','experiment/study.css','experiment/data.js']) copy(f);
  for(const d of ['research/captures','research/outputs','research/holdout','research/editions/outputs','research/editions/captures']){
@@ -26,13 +38,14 @@ if(kind==='site'){
  }
 }else{
  fs.writeFileSync(path.join(dest,'START.txt'),[
- 'Brixxs ImageGuard 0.2.0 | MIT', '',
- 'Open index.html for the Studio or trace/index.html to make 16 editions.',
+ 'Brixxs ImageGuard 0.3.0 | MIT', '',
+ 'Open prevent/index.html to withhold a detail, or perception/index.html for the comparison tests.',
+ 'Studio is in index.html. Use trace/index.html to make 16 editions.',
  'Keep the folder together. Chrome was used for testing. Switch to NL for Dutch.',
  'Your images stay in the browser. The research galleries and GitHub links open online.',
- 'Save your original and your private JSON key separately. Only share the exported image.',
- 'Screen captures and edits can lose the pattern. Matches may be wrong. No copy prevention.',
- 'The interactive HTML preview contains two views. Use a static mask to withhold a detail.',
+ 'Keep your original private. In Trace lab, also save your JSON key separately. Share only the exported image.',
+ 'Screen captures and edits can lose the pattern. Matches may be wrong. The visible design can still be copied.',
+ 'The Studio interactive HTML preview contains two views. Use the detail editor or a static mask instead.',
  'Code and full study: https://github.com/brixxs/imageguard',''
  ].join('\n'));
 }

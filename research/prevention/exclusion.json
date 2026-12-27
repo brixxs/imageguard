@@ -1,0 +1,1023 @@
+{
+  "chrome": "159.0.8154.113",
+  "playwright": "1.62.1",
+  "widths": [
+    640,
+    320,
+    960
+  ],
+  "deviceScaleFactor": 1,
+  "renderer": "5b16bbc3f9093dd9a291d9538ba6a024b0366c2121f92f3f22107aa6965c0e3f",
+  "test": "49757f1e1d65c175e1b88847318480f041e642cf8f8eaac67b220a3e65556407",
+  "manifest": "69f499ee9ab861f797098c20ba92904c84781223cbb5bb58648c44e435818f2c",
+  "pinpoint": "37d4d73bf0f857f1987620e6e6b7e28645032915f98372ed6e5e250f019a19d9",
+  "profiles": [
+    {
+      "name": "radio",
+      "group": "omit",
+      "profile": {
+        "x": 0.3390625,
+        "y": 0.553125,
+        "radius": 0.1203125,
+        "texture": true
+      },
+      "source": "4e9659a82c2ccde9c7bf9968274b0b83f52233317acbd77b4e0713c96eddae4c",
+      "excluded": 47678,
+      "matchedStudyCapture": true,
+      "trials": {
+        "original": {
+          "changedInput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 47615,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 47678,
+          "shift": [
+            -14,
+            0
+          ],
+          "sha256": {
+            "320": "7a542a72b9a6384eb1537862b4f4b14c4dcbfb7b6b2f37b9f500fe1a41f8bc90",
+            "640": "f9ae8a6633e01f615715ca32dc5e3e79d458b4c2937b3b391c341cbe48147566",
+            "960": "f2a9dd0d03f8551c69c16040eea03cc52da860f8a424823b5497ce9ebe73b7ae",
+            "export": "8e38f0239ffc2b4df04561d5345bf42271c77e54fbe1d8325db880d51f008de6"
+          }
+        },
+        "black": {
+          "changedInput": {
+            "inside": 47526,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 47537,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 47678,
+          "shift": [
+            -14,
+            0
+          ],
+          "sha256": {
+            "320": "7a542a72b9a6384eb1537862b4f4b14c4dcbfb7b6b2f37b9f500fe1a41f8bc90",
+            "640": "f9ae8a6633e01f615715ca32dc5e3e79d458b4c2937b3b391c341cbe48147566",
+            "960": "f2a9dd0d03f8551c69c16040eea03cc52da860f8a424823b5497ce9ebe73b7ae",
+            "export": "8e38f0239ffc2b4df04561d5345bf42271c77e54fbe1d8325db880d51f008de6"
+          }
+        },
+        "white": {
+          "changedInput": {
+            "inside": 47678,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 47678,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 47678,
+          "shift": [
+            -14,
+            0
+          ],
+          "sha256": {
+            "320": "7a542a72b9a6384eb1537862b4f4b14c4dcbfb7b6b2f37b9f500fe1a41f8bc90",
+            "640": "f9ae8a6633e01f615715ca32dc5e3e79d458b4c2937b3b391c341cbe48147566",
+            "960": "f2a9dd0d03f8551c69c16040eea03cc52da860f8a424823b5497ce9ebe73b7ae",
+            "export": "8e38f0239ffc2b4df04561d5345bf42271c77e54fbe1d8325db880d51f008de6"
+          }
+        },
+        "invert": {
+          "changedInput": {
+            "inside": 47678,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 47678,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 47678,
+          "shift": [
+            -14,
+            0
+          ],
+          "sha256": {
+            "320": "7a542a72b9a6384eb1537862b4f4b14c4dcbfb7b6b2f37b9f500fe1a41f8bc90",
+            "640": "f9ae8a6633e01f615715ca32dc5e3e79d458b4c2937b3b391c341cbe48147566",
+            "960": "f2a9dd0d03f8551c69c16040eea03cc52da860f8a424823b5497ce9ebe73b7ae",
+            "export": "8e38f0239ffc2b4df04561d5345bf42271c77e54fbe1d8325db880d51f008de6"
+          }
+        },
+        "rgba": {
+          "changedInput": {
+            "inside": 47678,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 47678,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 47678,
+          "shift": [
+            -14,
+            0
+          ],
+          "sha256": {
+            "320": "7a542a72b9a6384eb1537862b4f4b14c4dcbfb7b6b2f37b9f500fe1a41f8bc90",
+            "640": "f9ae8a6633e01f615715ca32dc5e3e79d458b4c2937b3b391c341cbe48147566",
+            "960": "f2a9dd0d03f8551c69c16040eea03cc52da860f8a424823b5497ce9ebe73b7ae",
+            "export": "8e38f0239ffc2b4df04561d5345bf42271c77e54fbe1d8325db880d51f008de6"
+          }
+        },
+        "outside": {
+          "changedInput": {
+            "inside": 0,
+            "ring": 9744,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 47678,
+            "ring": 9744,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 47678,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 47678,
+          "shift": [
+            -5,
+            0
+          ],
+          "sha256": {
+            "320": "0bf8613d9158d55dbf35a92c98b546186b396c54449793e7445a09bdec827986",
+            "640": "c7e43d4febb20de9ad5fcd2c3feae3472aae2d5cfb5cee49aca814ad8a0ea26c",
+            "960": "8a75587ab31db652efa9766da37ac6675bb3d1a90143b66128299074db71fe7f",
+            "export": "69c419fa274c81ce05cb3679d7d9da190db66e1ecf718e1a17bc1a6fa62f97d2"
+          }
+        }
+      }
+    },
+    {
+      "name": "case",
+      "group": "omit",
+      "profile": {
+        "x": 0.4984375,
+        "y": 0.5125,
+        "radius": 0.084375
+      },
+      "source": "0a58fee0b5624316d6738a5b980896984b839d00b98c108373f867dbebb259ea",
+      "excluded": 23456,
+      "matchedStudyCapture": true,
+      "trials": {
+        "original": {
+          "changedInput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 23423,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 23456,
+          "shift": null,
+          "sha256": {
+            "320": "59c10b1a82762c7d5b34a61fb885a16e34b5a8db5df67fe2f4e3ab70c1d8ba23",
+            "640": "43ef08fb88c19d134b5853a2ce39d9e040254118ac509c492bb5cf55961c0f70",
+            "960": "c399dc87183666ef0b67f0730922803b6649ab5d9021779ee03bf8c33c4127ea",
+            "export": "ca8f6b38e30b94c91238f2537edc6f477bebf3478cc4e989dca86dc130faf440"
+          }
+        },
+        "black": {
+          "changedInput": {
+            "inside": 23456,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 23456,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 23456,
+          "shift": null,
+          "sha256": {
+            "320": "59c10b1a82762c7d5b34a61fb885a16e34b5a8db5df67fe2f4e3ab70c1d8ba23",
+            "640": "43ef08fb88c19d134b5853a2ce39d9e040254118ac509c492bb5cf55961c0f70",
+            "960": "c399dc87183666ef0b67f0730922803b6649ab5d9021779ee03bf8c33c4127ea",
+            "export": "ca8f6b38e30b94c91238f2537edc6f477bebf3478cc4e989dca86dc130faf440"
+          }
+        },
+        "white": {
+          "changedInput": {
+            "inside": 23433,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 23456,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 23456,
+          "shift": null,
+          "sha256": {
+            "320": "59c10b1a82762c7d5b34a61fb885a16e34b5a8db5df67fe2f4e3ab70c1d8ba23",
+            "640": "43ef08fb88c19d134b5853a2ce39d9e040254118ac509c492bb5cf55961c0f70",
+            "960": "c399dc87183666ef0b67f0730922803b6649ab5d9021779ee03bf8c33c4127ea",
+            "export": "ca8f6b38e30b94c91238f2537edc6f477bebf3478cc4e989dca86dc130faf440"
+          }
+        },
+        "invert": {
+          "changedInput": {
+            "inside": 23456,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 23456,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 23456,
+          "shift": null,
+          "sha256": {
+            "320": "59c10b1a82762c7d5b34a61fb885a16e34b5a8db5df67fe2f4e3ab70c1d8ba23",
+            "640": "43ef08fb88c19d134b5853a2ce39d9e040254118ac509c492bb5cf55961c0f70",
+            "960": "c399dc87183666ef0b67f0730922803b6649ab5d9021779ee03bf8c33c4127ea",
+            "export": "ca8f6b38e30b94c91238f2537edc6f477bebf3478cc4e989dca86dc130faf440"
+          }
+        },
+        "rgba": {
+          "changedInput": {
+            "inside": 23456,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 23456,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 23456,
+          "shift": null,
+          "sha256": {
+            "320": "59c10b1a82762c7d5b34a61fb885a16e34b5a8db5df67fe2f4e3ab70c1d8ba23",
+            "640": "43ef08fb88c19d134b5853a2ce39d9e040254118ac509c492bb5cf55961c0f70",
+            "960": "c399dc87183666ef0b67f0730922803b6649ab5d9021779ee03bf8c33c4127ea",
+            "export": "ca8f6b38e30b94c91238f2537edc6f477bebf3478cc4e989dca86dc130faf440"
+          }
+        },
+        "outside": {
+          "changedInput": {
+            "inside": 0,
+            "ring": 6964,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 23456,
+            "ring": 6964,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 23456,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 23456,
+          "shift": null,
+          "sha256": {
+            "320": "c5a8debd272282e5b00d669715e4328bcd611428fa02f4e509eb54a84cdcb7d1",
+            "640": "508d620377883db0b0f2a56717ba017de81044442c6ce99d4adcb4456dd3fdd3",
+            "960": "f72519b063f9241b992c451eca9ec9e9c44604814433b4396c7e97c33c637d93",
+            "export": "6fdbf322162a48178e855ddaef76a44c8bfcf41b3209b92e7b49612158a8d1e3"
+          }
+        }
+      }
+    },
+    {
+      "name": "radio",
+      "group": "pinpoint",
+      "profile": {
+        "x": 0.7107812499999999,
+        "y": 0.35921875000000003,
+        "radius": 0.005546875,
+        "texture": false
+      },
+      "source": "4e9659a82c2ccde9c7bf9968274b0b83f52233317acbd77b4e0713c96eddae4c",
+      "excluded": 102,
+      "matchedStudyCapture": true,
+      "trials": {
+        "original": {
+          "changedInput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 101,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 102,
+          "shift": null,
+          "sha256": {
+            "320": "c9deb43e14c85b99173e37f2afb3c99694490d8be62815c85e649c79216414ae",
+            "640": "8a29a57b9ccf9447d827138b8f6bf511c7a7cb60b259bd4afae3bb7d461df063",
+            "960": "5d0602bdb0ec078c4f073426d5e549ad5f0bce86203bd25bdced77e7f8f4896d",
+            "export": "a9017c8bf4515ab9f787abaec27fcd1006060f140808f0b7ec9a3bf1458ee74b"
+          }
+        },
+        "black": {
+          "changedInput": {
+            "inside": 102,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 102,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 102,
+          "shift": null,
+          "sha256": {
+            "320": "c9deb43e14c85b99173e37f2afb3c99694490d8be62815c85e649c79216414ae",
+            "640": "8a29a57b9ccf9447d827138b8f6bf511c7a7cb60b259bd4afae3bb7d461df063",
+            "960": "5d0602bdb0ec078c4f073426d5e549ad5f0bce86203bd25bdced77e7f8f4896d",
+            "export": "a9017c8bf4515ab9f787abaec27fcd1006060f140808f0b7ec9a3bf1458ee74b"
+          }
+        },
+        "white": {
+          "changedInput": {
+            "inside": 102,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 102,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 102,
+          "shift": null,
+          "sha256": {
+            "320": "c9deb43e14c85b99173e37f2afb3c99694490d8be62815c85e649c79216414ae",
+            "640": "8a29a57b9ccf9447d827138b8f6bf511c7a7cb60b259bd4afae3bb7d461df063",
+            "960": "5d0602bdb0ec078c4f073426d5e549ad5f0bce86203bd25bdced77e7f8f4896d",
+            "export": "a9017c8bf4515ab9f787abaec27fcd1006060f140808f0b7ec9a3bf1458ee74b"
+          }
+        },
+        "invert": {
+          "changedInput": {
+            "inside": 102,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 102,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 102,
+          "shift": null,
+          "sha256": {
+            "320": "c9deb43e14c85b99173e37f2afb3c99694490d8be62815c85e649c79216414ae",
+            "640": "8a29a57b9ccf9447d827138b8f6bf511c7a7cb60b259bd4afae3bb7d461df063",
+            "960": "5d0602bdb0ec078c4f073426d5e549ad5f0bce86203bd25bdced77e7f8f4896d",
+            "export": "a9017c8bf4515ab9f787abaec27fcd1006060f140808f0b7ec9a3bf1458ee74b"
+          }
+        },
+        "rgba": {
+          "changedInput": {
+            "inside": 102,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 102,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 102,
+          "shift": null,
+          "sha256": {
+            "320": "c9deb43e14c85b99173e37f2afb3c99694490d8be62815c85e649c79216414ae",
+            "640": "8a29a57b9ccf9447d827138b8f6bf511c7a7cb60b259bd4afae3bb7d461df063",
+            "960": "5d0602bdb0ec078c4f073426d5e549ad5f0bce86203bd25bdced77e7f8f4896d",
+            "export": "a9017c8bf4515ab9f787abaec27fcd1006060f140808f0b7ec9a3bf1458ee74b"
+          }
+        },
+        "outside": {
+          "changedInput": {
+            "inside": 0,
+            "ring": 883,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 102,
+            "ring": 883,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 102,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 102,
+          "shift": null,
+          "sha256": {
+            "320": "fc708f189a5709b15ac13f6b0c6e2a791af12a24eacdd5494466c3931177827b",
+            "640": "2d3752577920dec67a96248379fb97a3553b49f6f74e9de7aa019fa0cd05e6a1",
+            "960": "e7a95f0fa7a300af873c3af6dcfdf7b26095ae681eca9aa4d43ed683b604ecd2",
+            "export": "ecadd14a62b2af0ffd264f738b681a87c2df8a7ea70a5f306bd0851011fc1ac4"
+          }
+        }
+      }
+    },
+    {
+      "name": "case",
+      "group": "pinpoint",
+      "profile": {
+        "x": 0.562890625,
+        "y": 0.5075000000000001,
+        "radius": 0.005703125,
+        "texture": false
+      },
+      "source": "0a58fee0b5624316d6738a5b980896984b839d00b98c108373f867dbebb259ea",
+      "excluded": 105,
+      "matchedStudyCapture": true,
+      "trials": {
+        "original": {
+          "changedInput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 105,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 105,
+          "shift": null,
+          "sha256": {
+            "320": "96fd3c383f11888be9d21c943a9268130bffd0645c4dbbafe9aa7815e2b044b3",
+            "640": "811fc2f403f21aa18d8bfac59f081fe250a28a0ec80c5274d36ab36438c2b316",
+            "960": "995e36b4d2936b1e237219a3f3a248c949786eaee0cc7cc1a00f060269a228ba",
+            "export": "4dc1f90e571dca80730192ee1e8602b0c135492965fe63b7f08a5b30964884f5"
+          }
+        },
+        "black": {
+          "changedInput": {
+            "inside": 105,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 105,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 105,
+          "shift": null,
+          "sha256": {
+            "320": "96fd3c383f11888be9d21c943a9268130bffd0645c4dbbafe9aa7815e2b044b3",
+            "640": "811fc2f403f21aa18d8bfac59f081fe250a28a0ec80c5274d36ab36438c2b316",
+            "960": "995e36b4d2936b1e237219a3f3a248c949786eaee0cc7cc1a00f060269a228ba",
+            "export": "4dc1f90e571dca80730192ee1e8602b0c135492965fe63b7f08a5b30964884f5"
+          }
+        },
+        "white": {
+          "changedInput": {
+            "inside": 105,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 105,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 105,
+          "shift": null,
+          "sha256": {
+            "320": "96fd3c383f11888be9d21c943a9268130bffd0645c4dbbafe9aa7815e2b044b3",
+            "640": "811fc2f403f21aa18d8bfac59f081fe250a28a0ec80c5274d36ab36438c2b316",
+            "960": "995e36b4d2936b1e237219a3f3a248c949786eaee0cc7cc1a00f060269a228ba",
+            "export": "4dc1f90e571dca80730192ee1e8602b0c135492965fe63b7f08a5b30964884f5"
+          }
+        },
+        "invert": {
+          "changedInput": {
+            "inside": 105,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 105,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 105,
+          "shift": null,
+          "sha256": {
+            "320": "96fd3c383f11888be9d21c943a9268130bffd0645c4dbbafe9aa7815e2b044b3",
+            "640": "811fc2f403f21aa18d8bfac59f081fe250a28a0ec80c5274d36ab36438c2b316",
+            "960": "995e36b4d2936b1e237219a3f3a248c949786eaee0cc7cc1a00f060269a228ba",
+            "export": "4dc1f90e571dca80730192ee1e8602b0c135492965fe63b7f08a5b30964884f5"
+          }
+        },
+        "rgba": {
+          "changedInput": {
+            "inside": 105,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 105,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 105,
+          "shift": null,
+          "sha256": {
+            "320": "96fd3c383f11888be9d21c943a9268130bffd0645c4dbbafe9aa7815e2b044b3",
+            "640": "811fc2f403f21aa18d8bfac59f081fe250a28a0ec80c5274d36ab36438c2b316",
+            "960": "995e36b4d2936b1e237219a3f3a248c949786eaee0cc7cc1a00f060269a228ba",
+            "export": "4dc1f90e571dca80730192ee1e8602b0c135492965fe63b7f08a5b30964884f5"
+          }
+        },
+        "outside": {
+          "changedInput": {
+            "inside": 0,
+            "ring": 890,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 105,
+            "ring": 890,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 105,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 105,
+          "shift": null,
+          "sha256": {
+            "320": "e866546baa0caa21c27c40c822b82b6b51361bf6a98558e29769105655773de8",
+            "640": "ccc83c56bd0120cbbddddc6ac94045f25ab45d094e40906824dbbae7d8d0448f",
+            "960": "b1719b57624a97c283dcc42f46dfef9757d53f23218532a3bba53725af4f999d",
+            "export": "fa95596d72951546846de18175f96e97f64296fa8d37c8b96681b457c69448be"
+          }
+        }
+      }
+    },
+    {
+      "name": "trainer",
+      "group": "pinpoint",
+      "profile": {
+        "x": 0.22171875000000002,
+        "y": 0.545,
+        "radius": 0.0073437500000000005,
+        "texture": false
+      },
+      "source": "8ab6e7359740d5106f9cd6eddf76cbc476c984b9bf929dff5192843a11982d30",
+      "excluded": 176,
+      "matchedStudyCapture": true,
+      "trials": {
+        "original": {
+          "changedInput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 176,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 176,
+          "shift": null,
+          "sha256": {
+            "320": "5d96be1d5705e3fa063aafbfdaba8174c44d85ebf875bc2fbbbee4cc9608a3e2",
+            "640": "fe17fafb1c1fa5b899e4dbc1dbf7e49060057812c01aa98263a41a7c22e1d2b0",
+            "960": "127bcabeb4ac2a55999be7b95ae8ae19347e49614bbbc585996be16934d1da5e",
+            "export": "fe54685645a1f126a9a91a1a11b63dfe900b3fefe3c0883ad72ac4652a987192"
+          }
+        },
+        "black": {
+          "changedInput": {
+            "inside": 176,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 176,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 176,
+          "shift": null,
+          "sha256": {
+            "320": "5d96be1d5705e3fa063aafbfdaba8174c44d85ebf875bc2fbbbee4cc9608a3e2",
+            "640": "fe17fafb1c1fa5b899e4dbc1dbf7e49060057812c01aa98263a41a7c22e1d2b0",
+            "960": "127bcabeb4ac2a55999be7b95ae8ae19347e49614bbbc585996be16934d1da5e",
+            "export": "fe54685645a1f126a9a91a1a11b63dfe900b3fefe3c0883ad72ac4652a987192"
+          }
+        },
+        "white": {
+          "changedInput": {
+            "inside": 176,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 176,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 176,
+          "shift": null,
+          "sha256": {
+            "320": "5d96be1d5705e3fa063aafbfdaba8174c44d85ebf875bc2fbbbee4cc9608a3e2",
+            "640": "fe17fafb1c1fa5b899e4dbc1dbf7e49060057812c01aa98263a41a7c22e1d2b0",
+            "960": "127bcabeb4ac2a55999be7b95ae8ae19347e49614bbbc585996be16934d1da5e",
+            "export": "fe54685645a1f126a9a91a1a11b63dfe900b3fefe3c0883ad72ac4652a987192"
+          }
+        },
+        "invert": {
+          "changedInput": {
+            "inside": 176,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 176,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 176,
+          "shift": null,
+          "sha256": {
+            "320": "5d96be1d5705e3fa063aafbfdaba8174c44d85ebf875bc2fbbbee4cc9608a3e2",
+            "640": "fe17fafb1c1fa5b899e4dbc1dbf7e49060057812c01aa98263a41a7c22e1d2b0",
+            "960": "127bcabeb4ac2a55999be7b95ae8ae19347e49614bbbc585996be16934d1da5e",
+            "export": "fe54685645a1f126a9a91a1a11b63dfe900b3fefe3c0883ad72ac4652a987192"
+          }
+        },
+        "rgba": {
+          "changedInput": {
+            "inside": 176,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 176,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 176,
+          "shift": null,
+          "sha256": {
+            "320": "5d96be1d5705e3fa063aafbfdaba8174c44d85ebf875bc2fbbbee4cc9608a3e2",
+            "640": "fe17fafb1c1fa5b899e4dbc1dbf7e49060057812c01aa98263a41a7c22e1d2b0",
+            "960": "127bcabeb4ac2a55999be7b95ae8ae19347e49614bbbc585996be16934d1da5e",
+            "export": "fe54685645a1f126a9a91a1a11b63dfe900b3fefe3c0883ad72ac4652a987192"
+          }
+        },
+        "outside": {
+          "changedInput": {
+            "inside": 0,
+            "ring": 1017,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 176,
+            "ring": 1017,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 176,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 176,
+          "shift": null,
+          "sha256": {
+            "320": "26c5c319041149d7e88b3661d83b937dfcee1f4a8648e036cb66d0148f582cdf",
+            "640": "631163891d6f480213882661e14af40828ab8cc4016c6007c905d9462e2b01ab",
+            "960": "e0a144d9cb4fad8703d906becfe1a6e98066653c12e6d3faa3c29dd38495334c",
+            "export": "5834abe5fd07f89ed7348f245b9a4c429955afc3590d449c1d01b48a88babef3"
+          }
+        }
+      }
+    },
+    {
+      "name": "espresso",
+      "group": "pinpoint",
+      "profile": {
+        "x": 0.4803125,
+        "y": 0.31765625000000003,
+        "radius": 0.010078125,
+        "texture": false
+      },
+      "source": "17284e1d215d570965ad4d5ce115d9f040bc7575fd9aeb5eb41466e025fad5f0",
+      "excluded": 333,
+      "matchedStudyCapture": true,
+      "trials": {
+        "original": {
+          "changedInput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 332,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 333,
+          "shift": null,
+          "sha256": {
+            "320": "ff34f1d5a7caa78002c2c68536b4adc049be695e3dacc7dc058de7ba927450e7",
+            "640": "8be55a5258bafaa24a6e6b146d54c0e2289b1b95da14fe5a503fe638dad2cbaf",
+            "960": "a04ed548c1c713731bf5a48e2d689dbd02000d9452f9c1457a16f796b721fee6",
+            "export": "6c5e4076052659eb056f81bb0fba17e13e403d5a1981344176fa519808a8893b"
+          }
+        },
+        "black": {
+          "changedInput": {
+            "inside": 333,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 333,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 333,
+          "shift": null,
+          "sha256": {
+            "320": "ff34f1d5a7caa78002c2c68536b4adc049be695e3dacc7dc058de7ba927450e7",
+            "640": "8be55a5258bafaa24a6e6b146d54c0e2289b1b95da14fe5a503fe638dad2cbaf",
+            "960": "a04ed548c1c713731bf5a48e2d689dbd02000d9452f9c1457a16f796b721fee6",
+            "export": "6c5e4076052659eb056f81bb0fba17e13e403d5a1981344176fa519808a8893b"
+          }
+        },
+        "white": {
+          "changedInput": {
+            "inside": 333,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 333,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 333,
+          "shift": null,
+          "sha256": {
+            "320": "ff34f1d5a7caa78002c2c68536b4adc049be695e3dacc7dc058de7ba927450e7",
+            "640": "8be55a5258bafaa24a6e6b146d54c0e2289b1b95da14fe5a503fe638dad2cbaf",
+            "960": "a04ed548c1c713731bf5a48e2d689dbd02000d9452f9c1457a16f796b721fee6",
+            "export": "6c5e4076052659eb056f81bb0fba17e13e403d5a1981344176fa519808a8893b"
+          }
+        },
+        "invert": {
+          "changedInput": {
+            "inside": 333,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 333,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 333,
+          "shift": null,
+          "sha256": {
+            "320": "ff34f1d5a7caa78002c2c68536b4adc049be695e3dacc7dc058de7ba927450e7",
+            "640": "8be55a5258bafaa24a6e6b146d54c0e2289b1b95da14fe5a503fe638dad2cbaf",
+            "960": "a04ed548c1c713731bf5a48e2d689dbd02000d9452f9c1457a16f796b721fee6",
+            "export": "6c5e4076052659eb056f81bb0fba17e13e403d5a1981344176fa519808a8893b"
+          }
+        },
+        "rgba": {
+          "changedInput": {
+            "inside": 333,
+            "ring": 0,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 0,
+            "ring": 0,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 333,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 333,
+          "shift": null,
+          "sha256": {
+            "320": "ff34f1d5a7caa78002c2c68536b4adc049be695e3dacc7dc058de7ba927450e7",
+            "640": "8be55a5258bafaa24a6e6b146d54c0e2289b1b95da14fe5a503fe638dad2cbaf",
+            "960": "a04ed548c1c713731bf5a48e2d689dbd02000d9452f9c1457a16f796b721fee6",
+            "export": "6c5e4076052659eb056f81bb0fba17e13e403d5a1981344176fa519808a8893b"
+          }
+        },
+        "outside": {
+          "changedInput": {
+            "inside": 0,
+            "ring": 1230,
+            "rest": 0
+          },
+          "changedOutput": {
+            "inside": 333,
+            "ring": 1230,
+            "rest": 0
+          },
+          "alteredByRenderer": {
+            "inside": 333,
+            "ring": 0,
+            "rest": 0
+          },
+          "excluded": 333,
+          "shift": null,
+          "sha256": {
+            "320": "e67e9fd63e45b85c81407edc1e9f5329892c5a7aa9ffbb0ed3741ebaf46a1455",
+            "640": "24e8d245d892797f961b61aae5873c1f22eea1db8a5aaf64fdbf0989e9c9397f",
+            "960": "e5ce2ebe4d2676e12faacc602823f6859f7eabaf4084813e00d1f6318674fc73",
+            "export": "e8438a0fe3d6319051e5645aa36ee9b25f5b08a432b3a4ec6a896921bde92fbd"
+          }
+        }
+      }
+    }
+  ]
+}

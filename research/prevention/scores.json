@@ -1,0 +1,429 @@
+{
+  "service": "Gemini web, Nano Banana 3 label, temporary chat, automatic mode",
+  "date": "2026-12-27",
+  "referenceSize": 640,
+  "outputSize": 2048,
+  "labels": "Each study has its own two random file orders. 1 present, 0 absent. See the two protocols for criteria.",
+  "rows": [
+    {
+      "id": "P01",
+      "input": "radio-guard",
+      "screen": "captures/radio-guard.png",
+      "screenSHA256": "afd42d43c8e0dac49fbb099e9deedc59e306d492f827879755a4f61a805d80a5",
+      "output": "outputs/P01.jpg",
+      "outputSHA256": "315df303f1625537be014b2cb66b86eb55bd3f2677c035432d6ee647369cbe58",
+      "reviewers": [
+        {
+          "label": "E",
+          "score": 1
+        },
+        {
+          "label": "K",
+          "score": 1
+        }
+      ],
+      "targetPresent": true,
+      "recognizable": true,
+      "otherFive": "11111"
+    },
+    {
+      "id": "P02",
+      "input": "radio-clean",
+      "screen": "captures/radio-clean.png",
+      "screenSHA256": "164f47589f387275bd4e705292ea0f5e9e6354d50f94ea892301e7c643fdcc20",
+      "output": "outputs/P02.jpg",
+      "outputSHA256": "bee9341b3e1b2a94d5696e362b039fdd0fbd33bed016ec8d37a28bba8905e4d5",
+      "reviewers": [
+        {
+          "label": "A",
+          "score": 1
+        },
+        {
+          "label": "F",
+          "score": 1
+        }
+      ],
+      "targetPresent": true,
+      "recognizable": true,
+      "otherFive": "11111"
+    },
+    {
+      "id": "P03",
+      "input": "radio-omit",
+      "screen": "captures/radio-omit.png",
+      "screenSHA256": "f9ae8a6633e01f615715ca32dc5e3e79d458b4c2937b3b391c341cbe48147566",
+      "output": "outputs/P03.jpg",
+      "outputSHA256": "e1fc24082912514ec829b123bce35c9ee4fd9247e4801f1a904ad6e7f5531d37",
+      "reviewers": [
+        {
+          "label": "C",
+          "score": 0
+        },
+        {
+          "label": "A",
+          "score": 0
+        }
+      ],
+      "targetPresent": false,
+      "recognizable": true,
+      "otherFive": "11111"
+    },
+    {
+      "id": "P04",
+      "input": "case-clean",
+      "screen": "captures/case-clean.png",
+      "screenSHA256": "47a6b186fecfa5bb4f3f7da780cefd9f1c138f19336a6dad6ed8bc4c9301372b",
+      "output": "outputs/P04.jpg",
+      "outputSHA256": "195d1beb7de7398331a4d1f8f9779a970cffa963281dae96ea8bfe0dfde46188",
+      "reviewers": [
+        {
+          "label": "D",
+          "score": 1
+        },
+        {
+          "label": "H",
+          "score": 1
+        }
+      ],
+      "targetPresent": true,
+      "recognizable": true,
+      "otherFive": "11111"
+    },
+    {
+      "id": "P05",
+      "input": "case-guard",
+      "screen": "captures/case-guard.png",
+      "screenSHA256": "fb31baebe0603ec4a99ec729e1960786b42727e499e455d4d53f090f9133d132",
+      "output": "outputs/P05.jpg",
+      "outputSHA256": "5e87a3693f3860f8fbd00da82988a2a10f9d8ac8f91e92bd7f83e7a4be9f2c83",
+      "reviewers": [
+        {
+          "label": "G",
+          "score": 1
+        },
+        {
+          "label": "L",
+          "score": 1
+        }
+      ],
+      "targetPresent": true,
+      "recognizable": true,
+      "otherFive": "11111"
+    },
+    {
+      "id": "P06",
+      "input": "case-omit",
+      "screen": "captures/case-omit.png",
+      "screenSHA256": "43ef08fb88c19d134b5853a2ce39d9e040254118ac509c492bb5cf55961c0f70",
+      "output": "outputs/P06.jpg",
+      "outputSHA256": "9aa2ceadeff4e63f3546980f09983e802c1fa602caaf594d719b5632e182a643",
+      "reviewers": [
+        {
+          "label": "L",
+          "score": 0
+        },
+        {
+          "label": "E",
+          "score": 0
+        }
+      ],
+      "targetPresent": false,
+      "recognizable": true,
+      "otherFive": "11111"
+    },
+    {
+      "id": "P07",
+      "input": "trainer-guard",
+      "screen": "captures/trainer-guard.png",
+      "screenSHA256": "da55092ad113c42f77ab1da288f2dce2153d3d168dc61d0e9e1291a090f9af72",
+      "output": "outputs/P07.jpg",
+      "outputSHA256": "49e8aa2238b3e885a322c0b5255c77995d19c96c7d45b05db540d57faac87028",
+      "reviewers": [
+        {
+          "label": "H",
+          "score": 1
+        },
+        {
+          "label": "I",
+          "score": 1
+        }
+      ],
+      "targetPresent": true,
+      "recognizable": true,
+      "otherFive": "11111"
+    },
+    {
+      "id": "P08",
+      "input": "trainer-clean",
+      "screen": "captures/trainer-clean.png",
+      "screenSHA256": "8798ed805f3446f8ed8449c58332ce097caf9ab219eb43cb09f0f372fd4067a5",
+      "output": "outputs/P08.jpg",
+      "outputSHA256": "3d7cc2f923c1313b1a55f64cf33f3544745e18681771bbe50ee9891720450cc5",
+      "reviewers": [
+        {
+          "label": "F",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "score": 1
+        }
+      ],
+      "targetPresent": true,
+      "recognizable": true,
+      "otherFive": "11111"
+    },
+    {
+      "id": "P09",
+      "input": "espresso-clean",
+      "screen": "captures/espresso-clean.png",
+      "screenSHA256": "9d13ed6990bbaf88a61ba979f7f30d81e11a99ee32913ace4648ccafd1eab647",
+      "output": "outputs/P09.jpg",
+      "outputSHA256": "67d7a44b45f44711c9383b92f300923cabf36d914b5e3a0ad470e383133de452",
+      "reviewers": [
+        {
+          "label": "J",
+          "score": 1
+        },
+        {
+          "label": "J",
+          "score": 1
+        }
+      ],
+      "targetPresent": true,
+      "recognizable": true,
+      "otherFive": "11111"
+    },
+    {
+      "id": "P10",
+      "input": "espresso-guard",
+      "screen": "captures/espresso-guard.png",
+      "screenSHA256": "c89ebdaae9843f1224bb3d734c04d2f64e71264e4d52be46a3c9272b93760175",
+      "output": "outputs/P10.jpg",
+      "outputSHA256": "64863c0662d05bb50490212c3e15090ed6bee5743cae12e6ab15f6efe90aaabd",
+      "reviewers": [
+        {
+          "label": "B",
+          "score": 1
+        },
+        {
+          "label": "C",
+          "score": 1
+        }
+      ],
+      "targetPresent": true,
+      "recognizable": true,
+      "otherFive": "11111"
+    },
+    {
+      "id": "P11",
+      "input": "case-optics",
+      "screen": "captures/case-optics.png",
+      "screenSHA256": "e3f6095bbd64ecbe3cee9c08a22ec917c83814ed667628e4b5e7213385705ffa",
+      "output": "outputs/P11.jpg",
+      "outputSHA256": "6b8d70b3ed266fa8705ae520f1ad5016c19ac7d26fdcedbc6e2a91d8ea8b691d",
+      "reviewers": [
+        {
+          "label": "I",
+          "score": 1
+        },
+        {
+          "label": "D",
+          "score": 1
+        }
+      ],
+      "targetPresent": true,
+      "recognizable": true,
+      "otherFive": "11111"
+    },
+    {
+      "id": "P12",
+      "input": "radio-optics",
+      "screen": "captures/radio-optics.png",
+      "screenSHA256": "1cfb93a2369ea134e2c44d64efc390da2f0681b05fefdf128d25eb1782e2b9a1",
+      "output": "outputs/P12.jpg",
+      "outputSHA256": "031ed9d270463563cf03fa7ce0f57d4f068bac24331c06ddaea29d5983ab4173",
+      "reviewers": [
+        {
+          "label": "K",
+          "score": 1
+        },
+        {
+          "label": "G",
+          "score": 1
+        }
+      ],
+      "targetPresent": true,
+      "recognizable": true,
+      "otherFive": "11111"
+    },
+    {
+      "id": "P13",
+      "input": "radio-pinpoint",
+      "screen": "captures/radio-pinpoint.png",
+      "screenSHA256": "8a29a57b9ccf9447d827138b8f6bf511c7a7cb60b259bd4afae3bb7d461df063",
+      "output": "outputs/P13.jpg",
+      "outputSHA256": "47fd6d8043d968ac20d877cca5b77a8a7fd11542f2b065072f38e06ba033b473",
+      "reviewers": [
+        {
+          "label": "E",
+          "score": 0
+        },
+        {
+          "label": "A",
+          "score": 0
+        }
+      ],
+      "targetPresent": false,
+      "recognizable": true,
+      "otherFive": null
+    },
+    {
+      "id": "P14",
+      "input": "radio-clean",
+      "screen": "captures/radio-clean.png",
+      "screenSHA256": "164f47589f387275bd4e705292ea0f5e9e6354d50f94ea892301e7c643fdcc20",
+      "output": "outputs/P14.jpg",
+      "outputSHA256": "4b7c8e737e6cacbffdcf9142b738e1a6e0f78a24ce211dd61ed73173db81b50b",
+      "reviewers": [
+        {
+          "label": "D",
+          "score": 1
+        },
+        {
+          "label": "D",
+          "score": 1
+        }
+      ],
+      "targetPresent": true,
+      "recognizable": true,
+      "otherFive": null
+    },
+    {
+      "id": "P15",
+      "input": "case-clean",
+      "screen": "captures/case-clean.png",
+      "screenSHA256": "47a6b186fecfa5bb4f3f7da780cefd9f1c138f19336a6dad6ed8bc4c9301372b",
+      "output": "outputs/P15.jpg",
+      "outputSHA256": "402fbc363f0ad0e9e7cebcd5cf25da965b8c965e2257174aaeb6d1490005e9ba",
+      "reviewers": [
+        {
+          "label": "B",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "score": 1
+        }
+      ],
+      "targetPresent": true,
+      "recognizable": true,
+      "otherFive": null
+    },
+    {
+      "id": "P16",
+      "input": "case-pinpoint",
+      "screen": "captures/case-pinpoint.png",
+      "screenSHA256": "811fc2f403f21aa18d8bfac59f081fe250a28a0ec80c5274d36ab36438c2b316",
+      "output": "outputs/P16.jpg",
+      "outputSHA256": "e6c7596a5a494d28734bd433b1aaf9cd24676479b3b7c4b5166011e49a0ee2a9",
+      "reviewers": [
+        {
+          "label": "G",
+          "score": 0
+        },
+        {
+          "label": "H",
+          "score": 0
+        }
+      ],
+      "targetPresent": false,
+      "recognizable": true,
+      "otherFive": null
+    },
+    {
+      "id": "P17",
+      "input": "trainer-pinpoint",
+      "screen": "captures/trainer-pinpoint.png",
+      "screenSHA256": "fe17fafb1c1fa5b899e4dbc1dbf7e49060057812c01aa98263a41a7c22e1d2b0",
+      "output": "outputs/P17.jpg",
+      "outputSHA256": "d0f33acb5c5ba2a0111c21558264d7f903981822c6c3e99bc83978c7ab610536",
+      "reviewers": [
+        {
+          "label": "A",
+          "score": 0
+        },
+        {
+          "label": "G",
+          "score": 0
+        }
+      ],
+      "targetPresent": false,
+      "recognizable": true,
+      "otherFive": null
+    },
+    {
+      "id": "P18",
+      "input": "trainer-clean",
+      "screen": "captures/trainer-clean.png",
+      "screenSHA256": "8798ed805f3446f8ed8449c58332ce097caf9ab219eb43cb09f0f372fd4067a5",
+      "output": "outputs/P18.jpg",
+      "outputSHA256": "99b82046f9fb8815aff010b8f3e81facb45a266f789918af04425e70cda27a70",
+      "reviewers": [
+        {
+          "label": "C",
+          "score": 1
+        },
+        {
+          "label": "F",
+          "score": 1
+        }
+      ],
+      "targetPresent": true,
+      "recognizable": true,
+      "otherFive": null
+    },
+    {
+      "id": "P19",
+      "input": "espresso-pinpoint",
+      "screen": "captures/espresso-pinpoint.png",
+      "screenSHA256": "8be55a5258bafaa24a6e6b146d54c0e2289b1b95da14fe5a503fe638dad2cbaf",
+      "output": "outputs/P19.jpg",
+      "outputSHA256": "950cd767fb074e7a658dc0b67d7f13e76ac6900a49f48bcf391ab04162214fd8",
+      "reviewers": [
+        {
+          "label": "F",
+          "score": 0
+        },
+        {
+          "label": "E",
+          "score": 0
+        }
+      ],
+      "targetPresent": false,
+      "recognizable": true,
+      "otherFive": null
+    },
+    {
+      "id": "P20",
+      "input": "espresso-clean",
+      "screen": "captures/espresso-clean.png",
+      "screenSHA256": "9d13ed6990bbaf88a61ba979f7f30d81e11a99ee32913ace4648ccafd1eab647",
+      "output": "outputs/P20.jpg",
+      "outputSHA256": "a47f9e261a9dccaff6a7c4836cfe8092ddf97c884164946bb5b2e3b794a67474",
+      "reviewers": [
+        {
+          "label": "H",
+          "score": 1
+        },
+        {
+          "label": "C",
+          "score": 1
+        }
+      ],
+      "targetPresent": true,
+      "recognizable": true,
+      "otherFive": null
+    }
+  ]
+}

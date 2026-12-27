@@ -13,7 +13,11 @@ Reviewed on 27 December 2026. This is a focused technical comparison, not a syst
 | [ReliaGuard](https://arxiv.org/abs/2611.16368) | Source attribution and localization when an editor reconstructs parts of the scene | Avoid interpreting residuals as an edit map. We do not infer which pixels were intentionally edited. |
 | [Self-Authenticating Diffusion Watermarking](https://arxiv.org/abs/2612.37383) | Distinguishing source evidence from integrity in diffusion watermarking | Separate edition similarity from integrity. An altered image may still correlate with an issued edition. |
 
-## Our research question
+## What if we withhold the detail before publishing?
+
+The [prevention experiments](../research/prevention/README.md) compare subtle processing with local reconstruction using the surrounding material. Existing methods such as [PhotoGuard](https://github.com/MadryLab/photoguard) and [VETO](https://arxiv.org/abs/2607.27292) helped frame the question of what happens during an edit. We use our own filters and a separate pixel exclusion check. Our tests do not benchmark those other systems.
+
+## Our earlier tracing question
 
 Can a publisher with a saved original and a small local key tell which of 16 subtle releases most resembles a regenerated image? The publisher has no access to the editor’s training process or weights. A casual viewer should also be able to check a complete screenshot using only the key. These two scenarios require different detectors.
 
@@ -21,6 +25,6 @@ The code uses established ideas including spread-spectrum watermarking, Walsh pa
 
 ## Credits and terms
 
-Brixxs ImageGuard is independently written. The [MIT license](../LICENSE) covers the project code and documentation. The four fictional product images and the generated examples were made with OpenAI image tools for these tests. Brixxs permits their reuse under the same terms to the extent it holds applicable rights. Do not infer a right to use third-party brands. Test JSON files contain disposable public research seeds.
+Brixxs ImageGuard is independently written. The [MIT license](../LICENSE) covers the project code and documentation. We made four fictional source photos and the 22 outputs of the first two studies with OpenAI image tools. The 20 JPEGs P01–P20 in studies 03 and 04 are downloads from Gemini using the Nano Banana 3 option. ImageGuard produced the corresponding public previews from the same four source photos. Brixxs permits their reuse under the same terms to the extent it holds applicable rights. Do not infer a right to use third-party brands. Test JSON files contain disposable public research seeds.
 
 The optional local tools use [Playwright](https://github.com/microsoft/playwright), [NumPy](https://numpy.org/), [Pillow](https://python-pillow.org/), [OpenCV](https://opencv.org/) and, for the texture experiment, [PyTorch](https://pytorch.org/) and [TorchVision](https://github.com/pytorch/vision). Those packages and the external [scikit-image examples](https://scikit-image.org/docs/stable/api/skimage.data.html) retain their own terms. They are not distributed in the offline download. Refer to the upstream pages before redistributing models or data.

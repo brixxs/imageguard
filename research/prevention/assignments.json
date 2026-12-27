@@ -1,0 +1,14 @@
+{
+  "P01": "radio-guard",
+  "P02": "radio-clean",
+  "P03": "radio-omit",
+  "P04": "case-clean",
+  "P05": "case-guard",
+  "P06": "case-omit",
+  "P07": "trainer-guard",
+  "P08": "trainer-clean",
+  "P09": "espresso-clean",
+  "P10": "espresso-guard",
+  "P11": "case-optics",
+  "P12": "radio-optics"
+}

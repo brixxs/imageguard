@@ -1,12 +1,12 @@
 {
   "name": "brixxs-imageguard",
-  "version": "0.2.0",
-  "description": "Browser image editions, selective masking and reproducible screenshot experiments",
+  "version": "0.3.0",
+  "description": "Withhold selected details, create image editions and test reconstruction from screenshots",
   "repository": "github:brixxs/imageguard",
   "license": "MIT",
   "private": true,
   "scripts": {
-    "test": "node tests/check.cjs && node tests/studio.cjs && node tests/privacy.cjs && node tests/seal.cjs && node tests/gallery.cjs && node tests/trace.cjs && node tests/experiment.cjs",
+    "test": "node tests/check.cjs && node tests/prevention-records.cjs && node tests/studio.cjs && node tests/privacy.cjs && node tests/seal.cjs && node tests/gallery.cjs && node tests/trace.cjs && node tests/experiment.cjs && node tests/prevent-ui.cjs && node tests/perception.cjs && node tests/nano.cjs && node tests/exclusion.cjs",
     "capture": "node tools/capture.cjs",
     "test:lab": "node tests/lab.cjs",
     "plot": "node tools/plot-data.cjs"

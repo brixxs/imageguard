@@ -1,0 +1,79 @@
+{
+  "chrome": "159.0.8154.113",
+  "rows": [
+    {
+      "name": "radio",
+      "source": "4e9659a82c2ccde9c7bf9968274b0b83f52233317acbd77b4e0713c96eddae4c",
+      "profile": {
+        "x": 0.3390625,
+        "y": 0.553125,
+        "radius": 0.1203125,
+        "texture": true
+      },
+      "files": {
+        "radio-clean.png": "164f47589f387275bd4e705292ea0f5e9e6354d50f94ea892301e7c643fdcc20",
+        "radio-guard.png": "afd42d43c8e0dac49fbb099e9deedc59e306d492f827879755a4f61a805d80a5",
+        "radio-optics.png": "1cfb93a2369ea134e2c44d64efc390da2f0681b05fefdf128d25eb1782e2b9a1",
+        "radio-omit.png": "f9ae8a6633e01f615715ca32dc5e3e79d458b4c2937b3b391c341cbe48147566"
+      },
+      "eligible": 262144,
+      "collapsed": 232737,
+      "changed": 900104,
+      "mask": {
+        "excluded": 47678,
+        "shift": [
+          -14,
+          0
+        ]
+      }
+    },
+    {
+      "name": "case",
+      "source": "0a58fee0b5624316d6738a5b980896984b839d00b98c108373f867dbebb259ea",
+      "profile": {
+        "x": 0.4984375,
+        "y": 0.5125,
+        "radius": 0.084375
+      },
+      "files": {
+        "case-clean.png": "47a6b186fecfa5bb4f3f7da780cefd9f1c138f19336a6dad6ed8bc4c9301372b",
+        "case-guard.png": "fb31baebe0603ec4a99ec729e1960786b42727e499e455d4d53f090f9133d132",
+        "case-optics.png": "e3f6095bbd64ecbe3cee9c08a22ec917c83814ed667628e4b5e7213385705ffa",
+        "case-omit.png": "43ef08fb88c19d134b5853a2ce39d9e040254118ac509c492bb5cf55961c0f70"
+      },
+      "eligible": 262144,
+      "collapsed": 193494,
+      "changed": 931903,
+      "mask": {
+        "excluded": 23456,
+        "shift": null
+      }
+    },
+    {
+      "name": "espresso",
+      "source": "17284e1d215d570965ad4d5ce115d9f040bc7575fd9aeb5eb41466e025fad5f0",
+      "profile": null,
+      "files": {
+        "espresso-clean.png": "9d13ed6990bbaf88a61ba979f7f30d81e11a99ee32913ace4648ccafd1eab647",
+        "espresso-guard.png": "c89ebdaae9843f1224bb3d734c04d2f64e71264e4d52be46a3c9272b93760175",
+        "espresso-optics.png": "e409e3ed504e7b143b4a898d4f3a2a9d9b76b575de6b42f81d4c08dec32b0938"
+      },
+      "eligible": 262144,
+      "collapsed": 240414,
+      "changed": 923010
+    },
+    {
+      "name": "trainer",
+      "source": "8ab6e7359740d5106f9cd6eddf76cbc476c984b9bf929dff5192843a11982d30",
+      "profile": null,
+      "files": {
+        "trainer-clean.png": "8798ed805f3446f8ed8449c58332ce097caf9ab219eb43cb09f0f372fd4067a5",
+        "trainer-guard.png": "da55092ad113c42f77ab1da288f2dce2153d3d168dc61d0e9e1291a090f9af72",
+        "trainer-optics.png": "1ca75a95c02675d511407a2d8afeafca498909cbc74fd4dcb2b11ef468bbcb31"
+      },
+      "eligible": 262144,
+      "collapsed": 222804,
+      "changed": 865156
+    }
+  ]
+}

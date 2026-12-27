@@ -1,0 +1,29 @@
+{
+  "chrome": "159.0.8154.113",
+  "data": [
+    {
+      "name": "radio-pinpoint.png",
+      "sha256": "8a29a57b9ccf9447d827138b8f6bf511c7a7cb60b259bd4afae3bb7d461df063",
+      "excluded": 102,
+      "total": 1048576
+    },
+    {
+      "name": "case-pinpoint.png",
+      "sha256": "811fc2f403f21aa18d8bfac59f081fe250a28a0ec80c5274d36ab36438c2b316",
+      "excluded": 105,
+      "total": 1048576
+    },
+    {
+      "name": "trainer-pinpoint.png",
+      "sha256": "fe17fafb1c1fa5b899e4dbc1dbf7e49060057812c01aa98263a41a7c22e1d2b0",
+      "excluded": 176,
+      "total": 1048576
+    },
+    {
+      "name": "espresso-pinpoint.png",
+      "sha256": "8be55a5258bafaa24a6e6b146d54c0e2289b1b95da14fe5a503fe638dad2cbaf",
+      "excluded": 333,
+      "total": 1048576
+    }
+  ]
+}

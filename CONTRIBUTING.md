@@ -1,10 +1,10 @@
 # Help test ImageGuard
 
-Start with [the live experiment](https://brixxs.github.io/imageguard/experiment/). A failed replication is especially useful. If you have an idea, [open an issue](https://github.com/brixxs/imageguard/issues/new/choose) or submit a small pull request. Never attach a private detection key, customer photo or a recipient list.
+Start with [the blinded matching task](https://brixxs.github.io/imageguard/perception/?set=pinpoint&task=match) before opening [the 20 screenshot trials](https://brixxs.github.io/imageguard/research/prevention/). A failed replication is especially useful. If you have an idea, [open an issue](https://github.com/brixxs/imageguard/issues/new/choose) or submit a small pull request. Never attach a private detection key, customer photo or a recipient list.
 
 ## Run locally
 
-The Studio and Trace lab run directly from index.html and trace/index.html. For tests, use Node.js 22 or newer and desktop Chrome.
+Open `prevent/index.html` for the detail editor, `perception/index.html` for the blind tests, `index.html` for Studio or `trace/index.html` for Trace lab. For tests, use Node.js 22 or newer and desktop Chrome.
 
 ```sh
 npm install
@@ -14,7 +14,11 @@ node tests/negatives.cjs
 
 The optional [source-assisted detector](docs/IDENTIFY_COPY.md) uses Python 3.12. For the [paired experiment](research/editions/README.md) keep trial inputs and all alignment choices fixed. Neither routine needs GPU access. Tests do not generate new AI images or call a hosted AI service. Package installation and the separate optional neural texture lab may download dependencies or model weights.
 
-## Propose a replication
+## Replicate a prevention result
+
+Choose unseen images. Decide in advance which detail matters, how you will score it, how many generations to keep and what counts as an unclear result. For each object, keep an unedited control and an edited capture at the same size. Record the service label and randomize which version goes first. A missing detail only counts as a change if the corresponding control reproduces it. Report the reverse cases too. Keep human visibility testing separate. [Full study](research/prevention/README.md) · [Prospective observer protocols](research/prevention/OBSERVERS.md)
+
+## Replicate edition tracing
 
 1. Use imagery you can publish, preferably new objects, portraits with consent, illustration, complex textures or photographs with a different camera angle.
 2. Before starting, write down the number of sources, edition assignment, capture sizes, prompts, thresholds, failure rule, and which original or key the evaluator may see. Freeze all decisions and record model details when available.

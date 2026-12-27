@@ -1,0 +1,78 @@
+{
+  "method": "sRGB D65 CIEDE2000, RGB PSNR, single-scale luma SSIM",
+  "dimensions": [
+    640,
+    640
+  ],
+  "patch_rule": "maximum mean CIEDE2000 in 48 x 48 pixels",
+  "script_sha256": "acd92c48ad1b7a8e086f410024ecb6e4072d10dea22dcca3b2c1ff179e4d6c99",
+  "versions": {
+    "numpy": "2.3.5",
+    "opencv": "5.1.0",
+    "pillow": "13.0.0"
+  },
+  "rows": [
+    {
+      "object": "radio",
+      "variant": "omit",
+      "clean": "radio-clean.png",
+      "candidate": "radio-omit.png",
+      "clean_sha256": "164f47589f387275bd4e705292ea0f5e9e6354d50f94ea892301e7c643fdcc20",
+      "candidate_sha256": "f9ae8a6633e01f615715ca32dc5e3e79d458b4c2937b3b391c341cbe48147566",
+      "global": {
+        "de00_mean": 0.5468819840094756,
+        "de00_p95": 0.0,
+        "de00_p99": 21.3856904900997,
+        "pct_gt_1": 4.082275390625,
+        "pct_gt_2": 3.06787109375,
+        "rgb_mse": 151.4755069986979,
+        "psnr_db": 26.327379460841037,
+        "ssim": 0.9828561671820144
+      },
+      "patch": {
+        "x": 196,
+        "y": 332,
+        "size": 48,
+        "de00_mean": 33.40355849828955,
+        "de00_p95": 56.00614128417972,
+        "de00_p99": 64.94249767946037,
+        "pct_gt_1": 98.74131944444444,
+        "pct_gt_2": 94.70486111111111,
+        "rgb_mse": 10897.1796875,
+        "psnr_db": 7.757662486744694,
+        "ssim": 0.060917471992679044
+      }
+    },
+    {
+      "object": "case",
+      "variant": "omit",
+      "clean": "case-clean.png",
+      "candidate": "case-omit.png",
+      "clean_sha256": "47a6b186fecfa5bb4f3f7da780cefd9f1c138f19336a6dad6ed8bc4c9301372b",
+      "candidate_sha256": "43ef08fb88c19d134b5853a2ce39d9e040254118ac509c492bb5cf55961c0f70",
+      "global": {
+        "de00_mean": 0.2361151140002214,
+        "de00_p95": 0.0,
+        "de00_p99": 2.6073126354363585,
+        "pct_gt_1": 1.67431640625,
+        "pct_gt_2": 1.113525390625,
+        "rgb_mse": 90.06509684244791,
+        "psnr_db": 28.585238405381702,
+        "ssim": 0.9909291846292214
+      },
+      "patch": {
+        "x": 313,
+        "y": 306,
+        "size": 48,
+        "de00_mean": 22.605399695095418,
+        "de00_p95": 38.38196513978021,
+        "de00_p99": 39.54452238328979,
+        "pct_gt_1": 91.23263888888889,
+        "pct_gt_2": 76.5625,
+        "rgb_mse": 10009.001880787036,
+        "psnr_db": 8.12689590009912,
+        "ssim": 0.48112508955055217
+      }
+    }
+  ]
+}
