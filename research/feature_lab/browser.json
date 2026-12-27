@@ -1,0 +1,91 @@
+{
+  "metric": "1 - cosine similarity to matched clean capture, all reduced to 224 square",
+  "captures": [
+    {
+      "file": "clean-640.png",
+      "file_sha256": "48006e75dbb088ef1cf7050650987ce6572365c8a0942dec8aa7c3cd2960517f",
+      "pixel_sha256": "8184676fa4d47c7fe3d0dd061f4cf3ff4f2abf852a9e3cc4e500831147b68967"
+    },
+    {
+      "file": "subtle-640.png",
+      "file_sha256": "09d089bcb05ff7634b86f1db336181c8a0b9bc0100d691d8be223b43d1b21cc2",
+      "pixel_sha256": "659d777322004f9ef9e4f2820ea8d6dbac7e134c42f0b9284af45d690d66d8b1"
+    },
+    {
+      "file": "control-640.png",
+      "file_sha256": "589da2c6a3c626d3f57b115a4b3105d75bd9117889dbc75b45f9da083df502cb",
+      "pixel_sha256": "b19c80b1983648d3dcb6990ecef59d8a5bccb14f4c80b443353e6acdf2b0c35b"
+    },
+    {
+      "file": "clean-960.png",
+      "file_sha256": "42b6b898e14aa0e01da069487fee133ca4f152474249228a03301604f156e0f2",
+      "pixel_sha256": "cf75f632096741b8ef929995d509132281e3503c27c8e5f04032ae97ac7b54ee"
+    },
+    {
+      "file": "subtle-960.png",
+      "file_sha256": "7cfbeaefe52f26ab0688e1594dd063ac833cb083dbfe1de009750cd62b615972",
+      "pixel_sha256": "0c67b81e92b2be0bbdf16c61b60b5fe7a492b8cb11bddb8ae8d29ca0de6bb8cb"
+    },
+    {
+      "file": "control-960.png",
+      "file_sha256": "a88f2246df1229f2b7dd03f78bf8bb4ccd4999ea13ddcad380a623984454ab0f",
+      "pixel_sha256": "999d0d305cc8f4a497d94fae54521eef7f30a13163726c747389f8b543c5afb7"
+    }
+  ],
+  "quality": [
+    {
+      "width": 640,
+      "variant": "subtle",
+      "max_change": 10.0,
+      "rms_change": 4.8529157638549805,
+      "psnr_db": 34.41074854936478
+    },
+    {
+      "width": 640,
+      "variant": "control",
+      "max_change": 10.0,
+      "rms_change": 4.818170547485352,
+      "psnr_db": 34.473160237894646
+    },
+    {
+      "width": 960,
+      "variant": "subtle",
+      "max_change": 9.0,
+      "rms_change": 4.8794169425964355,
+      "psnr_db": 34.363445011827174
+    },
+    {
+      "width": 960,
+      "variant": "control",
+      "max_change": 9.0,
+      "rms_change": 4.879064559936523,
+      "psnr_db": 34.364072313707055
+    }
+  ],
+  "distances": [
+    {
+      "width": 640,
+      "model": "squeezenet1_1",
+      "signal": 0.2940349,
+      "control": 0.0292801
+    },
+    {
+      "width": 640,
+      "model": "mobilenet_v3_small",
+      "signal": 0.03556,
+      "control": 0.0303003
+    },
+    {
+      "width": 960,
+      "model": "squeezenet1_1",
+      "signal": 0.2942995,
+      "control": 0.0296071
+    },
+    {
+      "width": 960,
+      "model": "mobilenet_v3_small",
+      "signal": 0.036141,
+      "control": 0.0309156
+    }
+  ]
+}

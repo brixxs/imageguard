@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "width": 1024,
+  "height": 1024,
+  "format": "int8 RGB, top-left row-major, add to decoded 8-bit RGB before rendering",
+  "source_file_sha256": "4e9659a82c2ccde9c7bf9968274b0b83f52233317acbd77b4e0713c96eddae4c",
+  "decoded_rgb_sha256": "b49c3b2527e9e770d6c6a7aa8d6a17df64f0fd1c3014d77a2192d2e5421e3b57",
+  "sha256": {
+    "rgb": "a6f1dfeb38db832f1845a5d0b036ff97ce53fd3402c133691c518955f10cab99",
+    "control.rgb": "fe09c2cba68257ba0047f452a5c2b641a0dca1bd31cdc9ab7d51779aee546172"
+  },
+  "seed": 271226,
+  "steps": 32,
+  "cap": 9,
+  "max_change": 9.0,
+  "rms_change": 4.9217915534973145,
+  "psnr_db": 34.28833927621077,
+  "fit_seconds": 0.962,
+  "training_distances": [
+    4.19e-05,
+    0.0034949,
+    0.013954,
+    0.0265711,
+    0.041405,
+    0.0684966,
+    0.0985192,
+    0.1036696,
+    0.1310648,
+    0.1373467,
+    0.1464866,
+    0.1749884,
+    0.1815516,
+    0.1809923,
+    0.1849313,
+    0.1772321,
+    0.2039202,
+    0.2304306,
+    0.20007,
+    0.2010912,
+    0.2185921,
+    0.2065827,
+    0.2054024,
+    0.2219095,
+    0.2420752,
+    0.2579944,
+    0.2325144,
+    0.2290312,
+    0.2736047,
+    0.2599956,
+    0.2575072,
+    0.2490194
+  ],
+  "cpu_threads": 4,
+  "torch": "2.16.0",
+  "torchvision": "0.29.2",
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "training_model": "squeezenet1_1",
+  "holdout_model": "mobilenet_v3_small",
+  "weights": "IMAGENET1K_V1",
+  "metric": "1 - cosine similarity to equally transformed clean image",
+  "audit": [
+    {
+      "model": "squeezenet1_1",
+      "view": "full_224",
+      "signal": 0.2938792,
+      "control": 0.029764
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "view": "full_224",
+      "signal": 0.0363622,
+      "control": 0.0310417
+    },
+    {
+      "model": "squeezenet1_1",
+      "view": "resize_411_217",
+      "signal": 0.2495203,
+      "control": 0.0248221
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "view": "resize_411_217",
+      "signal": 0.0469227,
+      "control": 0.036274
+    },
+    {
+      "model": "squeezenet1_1",
+      "view": "offset_crop_83pct_211",
+      "signal": 0.2150567,
+      "control": 0.0300741
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "view": "offset_crop_83pct_211",
+      "signal": 0.0280223,
+      "control": 0.02591
+    },
+    {
+      "model": "squeezenet1_1",
+      "view": "jpeg78_385_224",
+      "signal": 0.2633615,
+      "control": 0.0248436
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "view": "jpeg78_385_224",
+      "signal": 0.0312028,
+      "control": 0.0241162
+    }
+  ]
+}

@@ -1,0 +1,822 @@
+{
+  "browser": "159.0.8154.113",
+  "summary": {
+    "n": 26,
+    "control": {
+      "screenshot": 0,
+      "screenshotThenJpeg": 0
+    },
+    "marked": {
+      "screenshot": 21,
+      "screenshotThenJpeg": 20
+    }
+  },
+  "results": [
+    {
+      "file": "astronaut.png",
+      "size": [
+        512,
+        512
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": -0.009,
+          "peak": 3.89
+        },
+        "jpeg": {
+          "found": false,
+          "score": -0.24,
+          "peak": 3.62
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": true,
+          "score": 8.582,
+          "peak": 9.01
+        },
+        "jpeg": {
+          "found": true,
+          "score": 10.069,
+          "peak": 8.665
+        }
+      }
+    },
+    {
+      "file": "brick.png",
+      "size": [
+        512,
+        512
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": -0.415,
+          "peak": 3.351
+        },
+        "jpeg": {
+          "found": false,
+          "score": 0.577,
+          "peak": 3.107
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": true,
+          "score": 11.684,
+          "peak": 12.715
+        },
+        "jpeg": {
+          "found": true,
+          "score": 11.255,
+          "peak": 12.321
+        }
+      }
+    },
+    {
+      "file": "camera.png",
+      "size": [
+        512,
+        512
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": 0.985,
+          "peak": 4.01
+        },
+        "jpeg": {
+          "found": false,
+          "score": 1.456,
+          "peak": 3.38
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": true,
+          "score": 16.607,
+          "peak": 17.365
+        },
+        "jpeg": {
+          "found": true,
+          "score": 16.465,
+          "peak": 17.828
+        }
+      }
+    },
+    {
+      "file": "cell.png",
+      "size": [
+        550,
+        660
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": -0.28,
+          "peak": 3.377
+        },
+        "jpeg": {
+          "found": false,
+          "score": 0.462,
+          "peak": 3.556
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": true,
+          "score": 21.762,
+          "peak": 20.755
+        },
+        "jpeg": {
+          "found": true,
+          "score": 22.708,
+          "peak": 21.181
+        }
+      }
+    },
+    {
+      "file": "chelsea.png",
+      "size": [
+        451,
+        300
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": -0.786,
+          "peak": 3.576
+        },
+        "jpeg": {
+          "found": false,
+          "score": -1.36,
+          "peak": 3.376
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": true,
+          "score": 7.016,
+          "peak": 9.945
+        },
+        "jpeg": {
+          "found": false,
+          "score": 6.961,
+          "peak": 10.225
+        }
+      }
+    },
+    {
+      "file": "chessboard_GRAY.png",
+      "size": [
+        200,
+        200
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": 1.403,
+          "peak": 3.162
+        },
+        "jpeg": {
+          "found": false,
+          "score": 1.373,
+          "peak": 3.044
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": true,
+          "score": 14.79,
+          "peak": 14.273
+        },
+        "jpeg": {
+          "found": true,
+          "score": 14.844,
+          "peak": 14.647
+        }
+      }
+    },
+    {
+      "file": "chessboard_RGB.png",
+      "size": [
+        200,
+        200
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": 1.403,
+          "peak": 3.162
+        },
+        "jpeg": {
+          "found": false,
+          "score": 1.373,
+          "peak": 3.044
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": true,
+          "score": 14.79,
+          "peak": 14.273
+        },
+        "jpeg": {
+          "found": true,
+          "score": 14.844,
+          "peak": 14.647
+        }
+      }
+    },
+    {
+      "file": "clock_motion.png",
+      "size": [
+        400,
+        300
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": -0.855,
+          "peak": 4.174
+        },
+        "jpeg": {
+          "found": false,
+          "score": -1.397,
+          "peak": 3.98
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": true,
+          "score": 38.145,
+          "peak": 38.718
+        },
+        "jpeg": {
+          "found": true,
+          "score": 38.309,
+          "peak": 38.362
+        }
+      }
+    },
+    {
+      "file": "coffee.png",
+      "size": [
+        600,
+        400
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": 0.333,
+          "peak": 3.629
+        },
+        "jpeg": {
+          "found": false,
+          "score": 0.892,
+          "peak": 4.272
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": true,
+          "score": 11.754,
+          "peak": 13.458
+        },
+        "jpeg": {
+          "found": true,
+          "score": 11.376,
+          "peak": 13.43
+        }
+      }
+    },
+    {
+      "file": "coins.png",
+      "size": [
+        384,
+        303
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": 0.478,
+          "peak": 4.281
+        },
+        "jpeg": {
+          "found": false,
+          "score": -0.531,
+          "peak": 4.19
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": true,
+          "score": 9.683,
+          "peak": 11.767
+        },
+        "jpeg": {
+          "found": true,
+          "score": 9.719,
+          "peak": 11.32
+        }
+      }
+    },
+    {
+      "file": "color.png",
+      "size": [
+        371,
+        370
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": -0.176,
+          "peak": 3.03
+        },
+        "jpeg": {
+          "found": false,
+          "score": -1.289,
+          "peak": 3.04
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": true,
+          "score": 41.37,
+          "peak": 41.821
+        },
+        "jpeg": {
+          "found": true,
+          "score": 40.048,
+          "peak": 40.523
+        }
+      }
+    },
+    {
+      "file": "grass.png",
+      "size": [
+        512,
+        512
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": 1.267,
+          "peak": 4.117
+        },
+        "jpeg": {
+          "found": false,
+          "score": 0.699,
+          "peak": 4.022
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": false,
+          "score": 1.41,
+          "peak": 3.635
+        },
+        "jpeg": {
+          "found": false,
+          "score": 1.13,
+          "peak": 3.664
+        }
+      }
+    },
+    {
+      "file": "gravel.png",
+      "size": [
+        512,
+        512
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": -1.959,
+          "peak": 3.403
+        },
+        "jpeg": {
+          "found": false,
+          "score": -0.852,
+          "peak": 3.309
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": false,
+          "score": 0.092,
+          "peak": 3.332
+        },
+        "jpeg": {
+          "found": false,
+          "score": 0.887,
+          "peak": 3.311
+        }
+      }
+    },
+    {
+      "file": "horse.png",
+      "size": [
+        400,
+        328
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": 0.056,
+          "peak": 3.453
+        },
+        "jpeg": {
+          "found": false,
+          "score": -0.096,
+          "peak": 3.415
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": true,
+          "score": 30.45,
+          "peak": 30.765
+        },
+        "jpeg": {
+          "found": true,
+          "score": 29.097,
+          "peak": 29.1
+        }
+      }
+    },
+    {
+      "file": "hubble_deep_field.jpg",
+      "size": [
+        1000,
+        872
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": 2.533,
+          "peak": 4.19
+        },
+        "jpeg": {
+          "found": false,
+          "score": 0.017,
+          "peak": 4.095
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": true,
+          "score": 11.767,
+          "peak": 15.154
+        },
+        "jpeg": {
+          "found": true,
+          "score": 13.182,
+          "peak": 13.845
+        }
+      }
+    },
+    {
+      "file": "ihc.png",
+      "size": [
+        512,
+        512
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": 0.369,
+          "peak": 4.108
+        },
+        "jpeg": {
+          "found": false,
+          "score": 0.49,
+          "peak": 3.847
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": false,
+          "score": -1.172,
+          "peak": 3.979
+        },
+        "jpeg": {
+          "found": false,
+          "score": -1.542,
+          "peak": 3.685
+        }
+      }
+    },
+    {
+      "file": "logo.png",
+      "size": [
+        500,
+        500
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": 1.594,
+          "peak": 3.448
+        },
+        "jpeg": {
+          "found": false,
+          "score": -0.228,
+          "peak": 3.709
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": true,
+          "score": 19.594,
+          "peak": 21.704
+        },
+        "jpeg": {
+          "found": true,
+          "score": 20.336,
+          "peak": 20.835
+        }
+      }
+    },
+    {
+      "file": "microaneurysms.png",
+      "size": [
+        102,
+        102
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": 0.857,
+          "peak": 3.033
+        },
+        "jpeg": {
+          "found": false,
+          "score": -0.916,
+          "peak": 3.002
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": true,
+          "score": 23.909,
+          "peak": 23.743
+        },
+        "jpeg": {
+          "found": true,
+          "score": 22.537,
+          "peak": 22.836
+        }
+      }
+    },
+    {
+      "file": "moon.png",
+      "size": [
+        512,
+        512
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": 0.19,
+          "peak": 4.136
+        },
+        "jpeg": {
+          "found": false,
+          "score": 0.205,
+          "peak": 3.733
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": true,
+          "score": 27.244,
+          "peak": 28.681
+        },
+        "jpeg": {
+          "found": true,
+          "score": 28.124,
+          "peak": 27.851
+        }
+      }
+    },
+    {
+      "file": "motorcycle_left.png",
+      "size": [
+        741,
+        500
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": -0.629,
+          "peak": 3.538
+        },
+        "jpeg": {
+          "found": false,
+          "score": -1.594,
+          "peak": 3.818
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": false,
+          "score": 4.895,
+          "peak": 6.553
+        },
+        "jpeg": {
+          "found": false,
+          "score": 4.748,
+          "peak": 6.899
+        }
+      }
+    },
+    {
+      "file": "motorcycle_right.png",
+      "size": [
+        741,
+        500
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": 0.413,
+          "peak": 2.83
+        },
+        "jpeg": {
+          "found": false,
+          "score": 1.223,
+          "peak": 3.296
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": false,
+          "score": 5.261,
+          "peak": 4.689
+        },
+        "jpeg": {
+          "found": false,
+          "score": 4.629,
+          "peak": 4.688
+        }
+      }
+    },
+    {
+      "file": "page.png",
+      "size": [
+        384,
+        191
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": 2.239,
+          "peak": 3.569
+        },
+        "jpeg": {
+          "found": false,
+          "score": 0.908,
+          "peak": 3.531
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": true,
+          "score": 11.156,
+          "peak": 13.965
+        },
+        "jpeg": {
+          "found": true,
+          "score": 11.705,
+          "peak": 13.296
+        }
+      }
+    },
+    {
+      "file": "phantom.png",
+      "size": [
+        400,
+        400
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": 0.574,
+          "peak": 3.522
+        },
+        "jpeg": {
+          "found": false,
+          "score": 0.492,
+          "peak": 3.185
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": true,
+          "score": 30.583,
+          "peak": 29.353
+        },
+        "jpeg": {
+          "found": true,
+          "score": 29.858,
+          "peak": 28.489
+        }
+      }
+    },
+    {
+      "file": "retina.jpg",
+      "size": [
+        1411,
+        1411
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": 0.023,
+          "peak": 4.289
+        },
+        "jpeg": {
+          "found": false,
+          "score": 0.841,
+          "peak": 3.839
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": true,
+          "score": 18.202,
+          "peak": 19.503
+        },
+        "jpeg": {
+          "found": true,
+          "score": 19.565,
+          "peak": 19.91
+        }
+      }
+    },
+    {
+      "file": "rocket.jpg",
+      "size": [
+        640,
+        427
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": 1.104,
+          "peak": 4.219
+        },
+        "jpeg": {
+          "found": false,
+          "score": 0.941,
+          "peak": 3.619
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": true,
+          "score": 29,
+          "peak": 29.178
+        },
+        "jpeg": {
+          "found": true,
+          "score": 27.965,
+          "peak": 27.182
+        }
+      }
+    },
+    {
+      "file": "text.png",
+      "size": [
+        448,
+        172
+      ],
+      "control": {
+        "screenshot": {
+          "found": false,
+          "score": 0.145,
+          "peak": 3.418
+        },
+        "jpeg": {
+          "found": false,
+          "score": 0.412,
+          "peak": 3.421
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "found": true,
+          "score": 11.283,
+          "peak": 12.371
+        },
+        "jpeg": {
+          "found": true,
+          "score": 11.347,
+          "peak": 11.91
+        }
+      }
+    }
+  ]
+}

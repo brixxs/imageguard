@@ -1,0 +1,14 @@
+.DS_Store
+*.pyc
+__pycache__/
+node_modules/
+.venv/
+.lab/
+research/repeat/
+.private/
+.env
+.env.*
+imageguard-key-*.json
+imageguard-*.png
+*.rgb
+research/VOORONDERZOEK.md

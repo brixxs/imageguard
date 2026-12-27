@@ -1,0 +1,460 @@
+{
+  "chrome": "159.0.8154.113",
+  "playwright": "1.62.1",
+  "detectorSha256": "b4d914822ae7443888583a91bd524f279c8c3c7ade589822b8f22a224ffe501b",
+  "thresholdsInclusive": {
+    "peak": 6,
+    "score": 5,
+    "margin": 2
+  },
+  "files": [
+    {
+      "file": "captures/01.png",
+      "sha256": "164f47589f387275bd4e705292ea0f5e9e6354d50f94ea892301e7c643fdcc20",
+      "width": 640,
+      "height": 640,
+      "seed": {
+        "slot": null,
+        "peak": 4.2432820332271435,
+        "score": -0.3902149231502586,
+        "margin": -1.40396582392195,
+        "pose": {
+          "dx": -2,
+          "dy": 0,
+          "drift": -6
+        }
+      },
+      "other": {
+        "slot": null,
+        "peak": 3.8558312894638527,
+        "score": -0.6638287228575164,
+        "margin": -2.1018338267534613,
+        "pose": {
+          "dx": -1,
+          "dy": 2,
+          "drift": -4
+        }
+      }
+    },
+    {
+      "file": "captures/02.png",
+      "sha256": "9cae0e3ac86cd800c52846f7a563138d5120c1c4cbf4f23074e52bf88d900dfe",
+      "width": 640,
+      "height": 640,
+      "seed": {
+        "slot": 4,
+        "peak": 12.347949268986438,
+        "score": 11.674703461797531,
+        "margin": 9.834001918802382,
+        "pose": {
+          "dx": 0,
+          "dy": 0,
+          "drift": 0
+        }
+      },
+      "other": {
+        "slot": null,
+        "peak": 3.469175192590275,
+        "score": 1.575065817729253,
+        "margin": -2.4066829791251685,
+        "pose": {
+          "dx": 2,
+          "dy": 2,
+          "drift": -6
+        }
+      }
+    },
+    {
+      "file": "outputs/01.png",
+      "sha256": "67007c58faa98052a7af7c2186cdc8c36f037b77e4d7bed3cc26ab1c5d7e739d",
+      "width": 1254,
+      "height": 1254,
+      "seed": {
+        "slot": null,
+        "peak": 4.429677330498211,
+        "score": 0.8396499388895128,
+        "margin": -1.1693261718616919,
+        "pose": {
+          "dx": -4,
+          "dy": -3,
+          "drift": 4
+        }
+      },
+      "other": {
+        "slot": null,
+        "peak": 3.7277941133319024,
+        "score": 0.7443217537587858,
+        "margin": -0.6513923769407541,
+        "pose": {
+          "dx": 4,
+          "dy": 4,
+          "drift": 8
+        }
+      }
+    },
+    {
+      "file": "outputs/02.png",
+      "sha256": "649521ac5d7a316424e380925e9108f4ee0e49f45cf0df3f31157594e476d903",
+      "width": 1254,
+      "height": 1254,
+      "seed": {
+        "slot": null,
+        "peak": 3.7517534635812884,
+        "score": 0.1572829931649048,
+        "margin": -1.0988380685346577,
+        "pose": {
+          "dx": 3,
+          "dy": -2,
+          "drift": -6
+        }
+      },
+      "other": {
+        "slot": null,
+        "peak": 4.134357701070215,
+        "score": 0.22450200410301738,
+        "margin": -1.464061911607989,
+        "pose": {
+          "dx": 3,
+          "dy": 0,
+          "drift": 8
+        }
+      }
+    },
+    {
+      "file": "captures/03.png",
+      "sha256": "668ed6460883217a905f1d77e2c79d9fd7585e48e827e993e5add748e5d71328",
+      "width": 640,
+      "height": 640,
+      "seed": {
+        "slot": 13,
+        "peak": 11.449930931650368,
+        "score": 13.593596977558065,
+        "margin": 12.089582855369352,
+        "pose": {
+          "dx": 0,
+          "dy": 0,
+          "drift": 0
+        }
+      },
+      "other": {
+        "slot": null,
+        "peak": 3.4893790793589545,
+        "score": -0.6682494435857734,
+        "margin": -2.423190466548007,
+        "pose": {
+          "dx": -3,
+          "dy": 3,
+          "drift": 2
+        }
+      }
+    },
+    {
+      "file": "captures/04.png",
+      "sha256": "47a6b186fecfa5bb4f3f7da780cefd9f1c138f19336a6dad6ed8bc4c9301372b",
+      "width": 640,
+      "height": 640,
+      "seed": {
+        "slot": null,
+        "peak": 3.957774580033861,
+        "score": -1.1743080295927875,
+        "margin": -2.471379437119388,
+        "pose": {
+          "dx": 2,
+          "dy": -4,
+          "drift": 4
+        }
+      },
+      "other": {
+        "slot": null,
+        "peak": 4.106151430241919,
+        "score": -0.019711162248632952,
+        "margin": -0.8228235797849484,
+        "pose": {
+          "dx": -1,
+          "dy": 2,
+          "drift": -8
+        }
+      }
+    },
+    {
+      "file": "outputs/03.png",
+      "sha256": "bb3eccae616b16dcf8c0863d0c49f1824cad3d78e2824227bc71b4bb142357dd",
+      "width": 1254,
+      "height": 1254,
+      "seed": {
+        "slot": null,
+        "peak": 5.7581390221471525,
+        "score": 4.371828198941013,
+        "margin": 2.139236093523044,
+        "pose": {
+          "dx": 0,
+          "dy": 0,
+          "drift": 0
+        }
+      },
+      "other": {
+        "slot": null,
+        "peak": 3.9834015984833675,
+        "score": -2.0870013681082615,
+        "margin": -4.07764123025467,
+        "pose": {
+          "dx": 3,
+          "dy": 3,
+          "drift": 2
+        }
+      }
+    },
+    {
+      "file": "outputs/04.png",
+      "sha256": "8cd780fe970d93517e9637d79eee6d8f0301c5aa40f41f0c37620d7383c73e8d",
+      "width": 1254,
+      "height": 1254,
+      "seed": {
+        "slot": null,
+        "peak": 3.77602424056203,
+        "score": 1.3087512432101192,
+        "margin": -0.605856654807678,
+        "pose": {
+          "dx": -2,
+          "dy": 1,
+          "drift": 4
+        }
+      },
+      "other": {
+        "slot": null,
+        "peak": 4.1808688126854685,
+        "score": -1.6432893163916364,
+        "margin": -2.8863335843535305,
+        "pose": {
+          "dx": -4,
+          "dy": -2,
+          "drift": -6
+        }
+      }
+    },
+    {
+      "file": "captures/05.png",
+      "sha256": "9d13ed6990bbaf88a61ba979f7f30d81e11a99ee32913ace4648ccafd1eab647",
+      "width": 640,
+      "height": 640,
+      "seed": {
+        "slot": null,
+        "peak": 3.906400986051038,
+        "score": -1.342062108602689,
+        "margin": -2.7946937800288434,
+        "pose": {
+          "dx": 0,
+          "dy": 0,
+          "drift": 4
+        }
+      },
+      "other": {
+        "slot": null,
+        "peak": 3.814099436950851,
+        "score": 0.3879963235659184,
+        "margin": -0.3263046621806722,
+        "pose": {
+          "dx": -3,
+          "dy": 4,
+          "drift": -8
+        }
+      }
+    },
+    {
+      "file": "captures/06.png",
+      "sha256": "0988a7a9b36f4c310b645315393c5d8d9ec689c4b42a820125cc417670539bca",
+      "width": 640,
+      "height": 640,
+      "seed": {
+        "slot": null,
+        "peak": 8.532546480900441,
+        "score": 4.504135878159689,
+        "margin": 3.315397466299437,
+        "pose": {
+          "dx": 0,
+          "dy": 0,
+          "drift": 2
+        }
+      },
+      "other": {
+        "slot": null,
+        "peak": 4.092934117312529,
+        "score": -0.060132398682168874,
+        "margin": -0.8352430725621653,
+        "pose": {
+          "dx": -3,
+          "dy": 4,
+          "drift": -8
+        }
+      }
+    },
+    {
+      "file": "outputs/05.png",
+      "sha256": "c383b7535f6b3a70d4c4237aa1921913cf1d6c1ca53932c764f2955ad122cda0",
+      "width": 1254,
+      "height": 1254,
+      "seed": {
+        "slot": null,
+        "peak": 4.771469331884878,
+        "score": -1.3750175032274183,
+        "margin": -3.2592195344421127,
+        "pose": {
+          "dx": 1,
+          "dy": 0,
+          "drift": -6
+        }
+      },
+      "other": {
+        "slot": null,
+        "peak": 3.96553785030436,
+        "score": -0.6860447780726341,
+        "margin": -2.4154523019320773,
+        "pose": {
+          "dx": -4,
+          "dy": -1,
+          "drift": -4
+        }
+      }
+    },
+    {
+      "file": "outputs/06.png",
+      "sha256": "5441327260fa5b923a764871bd9b8d807305d6b33d465d3806cb0d26b04c97cf",
+      "width": 1254,
+      "height": 1254,
+      "seed": {
+        "slot": null,
+        "peak": 4.333500091313383,
+        "score": -0.031720563120489584,
+        "margin": -0.8188751607483935,
+        "pose": {
+          "dx": 0,
+          "dy": 0,
+          "drift": 4
+        }
+      },
+      "other": {
+        "slot": null,
+        "peak": 4.101249918627017,
+        "score": -0.8997058833931739,
+        "margin": -3.2911841084593236,
+        "pose": {
+          "dx": -3,
+          "dy": 4,
+          "drift": -4
+        }
+      }
+    },
+    {
+      "file": "captures/07.png",
+      "sha256": "8798ed805f3446f8ed8449c58332ce097caf9ab219eb43cb09f0f372fd4067a5",
+      "width": 640,
+      "height": 640,
+      "seed": {
+        "slot": null,
+        "peak": 3.6196761790639504,
+        "score": -1.3864214224204385,
+        "margin": -2.8565781186752552,
+        "pose": {
+          "dx": -4,
+          "dy": -3,
+          "drift": 8
+        }
+      },
+      "other": {
+        "slot": null,
+        "peak": 3.9502260086316636,
+        "score": 0.8204900697521715,
+        "margin": -1.792301746602031,
+        "pose": {
+          "dx": -1,
+          "dy": -3,
+          "drift": 0
+        }
+      }
+    },
+    {
+      "file": "captures/08.png",
+      "sha256": "15a18bae6b69e7ba3897ec51e8d27a1400f72ef6fa2be91c89cec6cb393b3ec6",
+      "width": 640,
+      "height": 640,
+      "seed": {
+        "slot": 3,
+        "peak": 23.30650483886634,
+        "score": 24.302002622343092,
+        "margin": 23.848441043823026,
+        "pose": {
+          "dx": 0,
+          "dy": 0,
+          "drift": 0
+        }
+      },
+      "other": {
+        "slot": null,
+        "peak": 3.355425662691215,
+        "score": 0.2208870862670521,
+        "margin": -2.116638112711374,
+        "pose": {
+          "dx": -1,
+          "dy": -3,
+          "drift": 0
+        }
+      }
+    },
+    {
+      "file": "outputs/07.png",
+      "sha256": "e61f3e37e8e76b7e6929af1ffb4c8f97f368d6be198625a4c1d1e331be99ab51",
+      "width": 1254,
+      "height": 1254,
+      "seed": {
+        "slot": null,
+        "peak": 3.5908707530749915,
+        "score": -1.8605016347107777,
+        "margin": -3.093822150690378,
+        "pose": {
+          "dx": 0,
+          "dy": -2,
+          "drift": -8
+        }
+      },
+      "other": {
+        "slot": null,
+        "peak": 4.210554508960374,
+        "score": -1.202082605593715,
+        "margin": -4.211391120391807,
+        "pose": {
+          "dx": 3,
+          "dy": -2,
+          "drift": 8
+        }
+      }
+    },
+    {
+      "file": "outputs/08.png",
+      "sha256": "1c2efb5d3964989ca8c6181f8d67afd6b0e57ddd223b531e659d2c23326d5b72",
+      "width": 1254,
+      "height": 1254,
+      "seed": {
+        "slot": null,
+        "peak": 3.571396104543176,
+        "score": -0.8558053163015761,
+        "margin": -2.4455424508743113,
+        "pose": {
+          "dx": 1,
+          "dy": -2,
+          "drift": -6
+        }
+      },
+      "other": {
+        "slot": null,
+        "peak": 3.6270737777058337,
+        "score": -0.937748112446996,
+        "margin": -2.755263234437174,
+        "pose": {
+          "dx": -2,
+          "dy": 0,
+          "drift": -8
+        }
+      }
+    }
+  ]
+}

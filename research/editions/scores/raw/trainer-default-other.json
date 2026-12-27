@@ -1,0 +1,357 @@
+{
+  "protocol_sha256": "f5f2705097fccc8dbf5062c81881e5dde88c1e0167b8511fdc33fbe534745867",
+  "script_sha256": "95330c346d5332364ba4e1757ea20c8fc337a9044bb27ecb1c0f309d96320a47",
+  "trace_sha256": "a9393c3e06d00eb5b3ab9c73a4a5c0d021ca9fc3b651f3539c6511bb64dd982c",
+  "opencv": "5.1.0",
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "polygon": [
+    [
+      128,
+      128
+    ],
+    [
+      896,
+      128
+    ],
+    [
+      896,
+      896
+    ],
+    [
+      128,
+      896
+    ]
+  ],
+  "thresholds_strictly_greater_than": {
+    "top1": 0.06,
+    "margin": 0.025,
+    "ncc_after": 0.7
+  },
+  "reference_sha256": {
+    "source": "8ab6e7359740d5106f9cd6eddf76cbc476c984b9bf929dff5192843a11982d30",
+    "clean": "8ab6e7359740d5106f9cd6eddf76cbc476c984b9bf929dff5192843a11982d30"
+  },
+  "template_sha256": {
+    "t00": "ad811447866643cff820d9cb663ecfc6b1d3cd9cfb3b2e81ea846b1ff9cc1bdf",
+    "t01": "f5945467807422de985536a6fb70bac168680cba81998dbf12f4c94ca01eeb06",
+    "t02": "d62f574d3a78736e40bb69a41824fed8f3dda37fd94b45c823aacb8e161ac2ab",
+    "t03": "97061510422dadb049a3ab39fe22e011777aa2854969055173159ceff5dfce96",
+    "t04": "2b3b197b3ee1d14fc4dd009f344b056df2cbb799df759d83b06f50b86af50a85",
+    "t05": "fa9c38409941cbbf4d200f46f841e24acd8bfedbc838d83d7eee7a2d724468f8",
+    "t06": "fc156eda41e493cf4bd89bcb2d2af9cf0cdd6e1835c25bdf5db00906f6d10007",
+    "t07": "500b99caf1ae7e8825a6f63df9aa92b249fc29004f2b1f059477bd4a49c22934",
+    "t08": "dc67047751fc37c725619b265572a9b4b28b754109c4c0ddee3ef26b66529b65",
+    "t09": "90158dc87f82ec8acc07bc48bbdf7fc79934aa6868d3e97b60f7585dd3181900",
+    "t10": "008ef1caa4fb57b3e6c724a554023904cc64844c2c1c73501feb0a933fc23e1e",
+    "t11": "19f120e84dc1b79a1ea7d729092f3bdf182b45d8dabaeb5b416d81acab5a2f25",
+    "t12": "d26defff6ee7e16ec7254c6cf4138f15b201a36848efc540b19dc0201312cf7e",
+    "t13": "0a2ec3c90b9d624e66e1cb9d9923000310bf0a52da330c85f0a2938978e2c1ec",
+    "t14": "db813a717291d9097c10e56f0996c32abab0ac62650689900a2db214b968187b",
+    "t15": "8c5df122810e0c5cf319facad5803f4a2e2493f8ecaba32637275c6d1652654f"
+  },
+  "files": [
+    {
+      "name": "07.png",
+      "sha256": "8798ed805f3446f8ed8449c58332ce097caf9ab219eb43cb09f0f372fd4067a5",
+      "geometry": {
+        "method": "grid",
+        "sift_inliers": 754,
+        "affine": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "ncc_before": 0.999804,
+        "ncc_after": 0.999806,
+        "coverage": 1.0
+      },
+      "status": "inconclusive",
+      "release": null,
+      "reasons": [
+        "weak_top_score",
+        "insufficient_margin"
+      ],
+      "top1": {
+        "id": "t05",
+        "score": 0.0251208
+      },
+      "top2": {
+        "id": "t14",
+        "score": 0.02368243
+      },
+      "margin": 0.00143837,
+      "ncc_after": 0.999806,
+      "ranking": [
+        "t05",
+        "t14",
+        "t08",
+        "t01",
+        "t11",
+        "t09",
+        "t03",
+        "t06",
+        "t12",
+        "t02",
+        "t04",
+        "t07",
+        "t15",
+        "t10",
+        "t13",
+        "t00"
+      ],
+      "correlations": {
+        "t00": -0.02402156,
+        "t01": 0.02276925,
+        "t02": 0.00529311,
+        "t03": 0.00892003,
+        "t04": 0.00476232,
+        "t05": 0.0251208,
+        "t06": 0.00749359,
+        "t07": -0.00346754,
+        "t08": 0.02317679,
+        "t09": 0.01024744,
+        "t10": -0.00733162,
+        "t11": 0.0136685,
+        "t12": 0.00657313,
+        "t13": -0.01750651,
+        "t14": 0.02368243,
+        "t15": -0.00490604
+      }
+    },
+    {
+      "name": "08.png",
+      "sha256": "15a18bae6b69e7ba3897ec51e8d27a1400f72ef6fa2be91c89cec6cb393b3ec6",
+      "geometry": {
+        "method": "grid",
+        "sift_inliers": 612,
+        "affine": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "ncc_before": 0.998748,
+        "ncc_after": 0.99875,
+        "coverage": 1.0
+      },
+      "status": "inconclusive",
+      "release": null,
+      "reasons": [
+        "weak_top_score",
+        "insufficient_margin"
+      ],
+      "top1": {
+        "id": "t07",
+        "score": 0.04815305
+      },
+      "top2": {
+        "id": "t08",
+        "score": 0.02887615
+      },
+      "margin": 0.0192769,
+      "ncc_after": 0.99875,
+      "ranking": [
+        "t07",
+        "t08",
+        "t06",
+        "t03",
+        "t01",
+        "t02",
+        "t15",
+        "t12",
+        "t13",
+        "t14",
+        "t04",
+        "t00",
+        "t05",
+        "t09",
+        "t10",
+        "t11"
+      ],
+      "correlations": {
+        "t00": -0.00551925,
+        "t01": 0.01707611,
+        "t02": 0.01636698,
+        "t03": 0.02136236,
+        "t04": -0.00367872,
+        "t05": -0.00623673,
+        "t06": 0.02352029,
+        "t07": 0.04815305,
+        "t08": 0.02887615,
+        "t09": -0.00967146,
+        "t10": -0.01068649,
+        "t11": -0.0243259,
+        "t12": 0.0111854,
+        "t13": 0.01073292,
+        "t14": 0.00351691,
+        "t15": 0.01416275
+      }
+    },
+    {
+      "name": "07.png",
+      "sha256": "e61f3e37e8e76b7e6929af1ffb4c8f97f368d6be198625a4c1d1e331be99ab51",
+      "geometry": {
+        "method": "grid",
+        "sift_inliers": 453,
+        "affine": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "ncc_before": 0.580661,
+        "ncc_after": 0.57608,
+        "coverage": 1.0
+      },
+      "status": "inconclusive",
+      "release": null,
+      "reasons": [
+        "weak_top_score",
+        "insufficient_margin",
+        "weak_alignment"
+      ],
+      "top1": {
+        "id": "t03",
+        "score": 0.03303512
+      },
+      "top2": {
+        "id": "t04",
+        "score": 0.01814283
+      },
+      "margin": 0.01489229,
+      "ncc_after": 0.57608,
+      "ranking": [
+        "t03",
+        "t04",
+        "t05",
+        "t08",
+        "t14",
+        "t01",
+        "t07",
+        "t00",
+        "t11",
+        "t10",
+        "t15",
+        "t02",
+        "t09",
+        "t12",
+        "t13",
+        "t06"
+      ],
+      "correlations": {
+        "t00": 0.00583042,
+        "t01": 0.0122181,
+        "t02": -0.00901609,
+        "t03": 0.03303512,
+        "t04": 0.01814283,
+        "t05": 0.01726255,
+        "t06": -0.02746464,
+        "t07": 0.01080993,
+        "t08": 0.01498589,
+        "t09": -0.01161481,
+        "t10": -0.0062254,
+        "t11": -0.00392142,
+        "t12": -0.01975559,
+        "t13": -0.02285343,
+        "t14": 0.01242485,
+        "t15": -0.00682604
+      }
+    },
+    {
+      "name": "08.png",
+      "sha256": "1c2efb5d3964989ca8c6181f8d67afd6b0e57ddd223b531e659d2c23326d5b72",
+      "geometry": {
+        "method": "grid",
+        "sift_inliers": 306,
+        "affine": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "ncc_before": 0.627243,
+        "ncc_after": 0.62501,
+        "coverage": 1.0
+      },
+      "status": "inconclusive",
+      "release": null,
+      "reasons": [
+        "weak_top_score",
+        "insufficient_margin",
+        "weak_alignment"
+      ],
+      "top1": {
+        "id": "t04",
+        "score": 0.02600961
+      },
+      "top2": {
+        "id": "t15",
+        "score": 0.01778189
+      },
+      "margin": 0.00822772,
+      "ncc_after": 0.62501,
+      "ranking": [
+        "t04",
+        "t15",
+        "t03",
+        "t07",
+        "t09",
+        "t02",
+        "t08",
+        "t11",
+        "t01",
+        "t05",
+        "t12",
+        "t00",
+        "t13",
+        "t06",
+        "t14",
+        "t10"
+      ],
+      "correlations": {
+        "t00": -0.00761077,
+        "t01": -0.00249143,
+        "t02": 0.00679204,
+        "t03": 0.01309096,
+        "t04": 0.02600961,
+        "t05": -0.00637789,
+        "t06": -0.01453506,
+        "t07": 0.00735772,
+        "t08": 0.00579981,
+        "t09": 0.00679931,
+        "t10": -0.01795534,
+        "t11": -0.00206808,
+        "t12": -0.00758995,
+        "t13": -0.01092389,
+        "t14": -0.01481545,
+        "t15": 0.01778189
+      }
+    }
+  ]
+}

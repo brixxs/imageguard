@@ -1,0 +1,1998 @@
+{
+  "dataset": "scikit-image 0.26.0 example directory, all PNG/JPEG files",
+  "browser": "159.0.8154.113",
+  "playwright": "1.62.1",
+  "widthCss": 640,
+  "deviceScaleFactor": 1,
+  "jpegQuality": 0.71,
+  "resizedWidth": 320,
+  "assignmentPrefix": "Brixxs ImageGuard/editions-holdout/v1/",
+  "detectorSha256": "b4d914822ae7443888583a91bd524f279c8c3c7ade589822b8f22a224ffe501b",
+  "scriptSha256": "2696b59694c65e13c6c3eb443cd7ce7c963b69f38618542c3db58ba2ba0a1f88",
+  "summary": {
+    "n": 26,
+    "clean": {
+      "screenshot": {
+        "correct": 0,
+        "inconclusive": 26,
+        "wrong": 0,
+        "correctRejections": 26
+      },
+      "jpeg71": {
+        "correct": 0,
+        "inconclusive": 26,
+        "wrong": 0,
+        "correctRejections": 26
+      },
+      "resize320": {
+        "correct": 0,
+        "inconclusive": 26,
+        "wrong": 0,
+        "correctRejections": 26
+      }
+    },
+    "marked": {
+      "screenshot": {
+        "correct": 23,
+        "inconclusive": 3,
+        "wrong": 0
+      },
+      "jpeg71": {
+        "correct": 23,
+        "inconclusive": 3,
+        "wrong": 0
+      },
+      "resize320": {
+        "correct": 23,
+        "inconclusive": 3,
+        "wrong": 0
+      }
+    },
+    "wrongSeed": {
+      "screenshot": {
+        "correct": 0,
+        "inconclusive": 26,
+        "wrong": 0,
+        "correctRejections": 26
+      },
+      "jpeg71": {
+        "correct": 0,
+        "inconclusive": 26,
+        "wrong": 0,
+        "correctRejections": 26
+      },
+      "resize320": {
+        "correct": 0,
+        "inconclusive": 26,
+        "wrong": 0,
+        "correctRejections": 26
+      }
+    }
+  },
+  "results": [
+    {
+      "file": "astronaut.png",
+      "sha256": "88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5",
+      "size": [
+        512,
+        512
+      ],
+      "slot": 6,
+      "seed": "89288420c443a8fa7cf39b03edabb2ba",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": 0.04280435093769253,
+          "margin": -2.745644725214764,
+          "peak": 4.040983177899606
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 0.030825668547583868,
+          "margin": -2.8800838740535615,
+          "peak": 4.163870825616127
+        },
+        "resize320": {
+          "slot": null,
+          "score": 0.04280435093769253,
+          "margin": -2.745644725214764,
+          "peak": 4.040983177899606
+        }
+      },
+      "screenshotSha256": {
+        "clean": "5899f940643bb1c6886ee390e1274c31d46e416cbb364911f37eff191e48d1c0",
+        "marked": "42966a88b9adbfbde9b1a715ded7bf170555d0c9f563f616f5b5a75b0c679112"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": 1.9622568484643395,
+          "margin": 0.35105790216669774,
+          "peak": 4.249055412591558
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 1.7276915922637708,
+          "margin": -0.281449391962034,
+          "peak": 4.185502373541635
+        },
+        "resize320": {
+          "slot": null,
+          "score": 1.9622568484643395,
+          "margin": 0.35105790216669774,
+          "peak": 4.249055412591558
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 6,
+          "score": 9.475627194219923,
+          "margin": 8.855886131667141,
+          "peak": 9.68164988462588
+        },
+        "jpeg71": {
+          "slot": 6,
+          "score": 9.167622436957311,
+          "margin": 8.49137341236529,
+          "peak": 9.724016344834691
+        },
+        "resize320": {
+          "slot": 6,
+          "score": 9.475627194219923,
+          "margin": 8.855886131667141,
+          "peak": 9.68164988462588
+        }
+      }
+    },
+    {
+      "file": "brick.png",
+      "sha256": "7966caf324f6ba843118d98f7a07746d22f6a343430add0233eca5f6eaaa8fcf",
+      "size": [
+        512,
+        512
+      ],
+      "slot": 9,
+      "seed": "b9b42c216d763519789a54d30751cb79",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": 0.2237039482623055,
+          "margin": -1.7947370745754063,
+          "peak": 3.594534938669244
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 1.6255794638951757,
+          "margin": -0.0733283395152966,
+          "peak": 3.582391491271606
+        },
+        "resize320": {
+          "slot": null,
+          "score": 0.2237039482623055,
+          "margin": -1.7947370745754063,
+          "peak": 3.594534938669244
+        }
+      },
+      "screenshotSha256": {
+        "clean": "31a32cea82ca526827bfac032d667fe57364e98ca3874dc392df74085f1bbab0",
+        "marked": "dccb6f4bd3e28eb3dcb053aa9181c1d516cbd2d9e2b2ff03823b98172f6c6abe"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": -1.0180633059279671,
+          "margin": -3.476663021418546,
+          "peak": 3.2141395713531424
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -2.1110278511683,
+          "margin": -4.37304237592709,
+          "peak": 3.495856519422024
+        },
+        "resize320": {
+          "slot": null,
+          "score": -1.0180633059279671,
+          "margin": -3.476663021418546,
+          "peak": 3.2141395713531424
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 9,
+          "score": 12.366296341613694,
+          "margin": 10.083313916570223,
+          "peak": 11.642320115954382
+        },
+        "jpeg71": {
+          "slot": 9,
+          "score": 10.565080263343559,
+          "margin": 8.762608888304017,
+          "peak": 11.279381723557892
+        },
+        "resize320": {
+          "slot": 9,
+          "score": 12.366296341613694,
+          "margin": 10.083313916570223,
+          "peak": 11.642320115954382
+        }
+      }
+    },
+    {
+      "file": "camera.png",
+      "sha256": "b0793d2adda0fa6ae899c03989482bff9a42d3d5690fc7e3648f2795d730c23a",
+      "size": [
+        512,
+        512
+      ],
+      "slot": 9,
+      "seed": "500cf0cde0be3dbba212641ec7335978",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": 0.5072359526670747,
+          "margin": -0.9007172658744411,
+          "peak": 3.639816446350902
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -1.7303162712752027,
+          "margin": -3.40217043080662,
+          "peak": 3.705323694349406
+        },
+        "resize320": {
+          "slot": null,
+          "score": 0.5072359526670747,
+          "margin": -0.9007172658744411,
+          "peak": 3.639816446350902
+        }
+      },
+      "screenshotSha256": {
+        "clean": "0c8669f25b7e299379e02e9820ca270e4fd2f90bff09c060e578931859672508",
+        "marked": "98ff5a04c3bda01255e4187de25c878d74f84bea9a42a0949b1a32e8fb8a6425"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": -1.4977790413482135,
+          "margin": -3.531896461007215,
+          "peak": 3.681259901484361
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 0.7630835103201431,
+          "margin": -0.959544562703284,
+          "peak": 3.877814148062956
+        },
+        "resize320": {
+          "slot": null,
+          "score": -1.4977790413482135,
+          "margin": -3.531896461007215,
+          "peak": 3.681259901484361
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 9,
+          "score": 16.35178503304341,
+          "margin": 15.271382872124374,
+          "peak": 16.191367895718034
+        },
+        "jpeg71": {
+          "slot": 9,
+          "score": 16.03708226721464,
+          "margin": 14.938407313331393,
+          "peak": 16.031530446019417
+        },
+        "resize320": {
+          "slot": 9,
+          "score": 16.35178503304341,
+          "margin": 15.271382872124374,
+          "peak": 16.191367895718034
+        }
+      }
+    },
+    {
+      "file": "cell.png",
+      "sha256": "8d23a7fb81f7cc877cd09f330357fc7f595651306e84e17252f6e0a1b3f61515",
+      "size": [
+        550,
+        660
+      ],
+      "slot": 6,
+      "seed": "4fa45868b821f9973986d38146b80b4f",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": 0.3837175919417052,
+          "margin": -1.4579805986949008,
+          "peak": 3.4601760389784495
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 0.9402735309335035,
+          "margin": -0.32687371137723775,
+          "peak": 3.243244340741531
+        },
+        "resize320": {
+          "slot": null,
+          "score": 0.34970429514270485,
+          "margin": -1.4164271515639348,
+          "peak": 3.5075538668413846
+        }
+      },
+      "screenshotSha256": {
+        "clean": "f9ff23fd6b3d4a68f07daeae20606a8240171e9d528df012903db2bb5d4e0599",
+        "marked": "b9fb5c1cc70a2677ad62575d6770bca382a83a5a5c84100e55337a0d1f2c673c"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": 0.09854612421135135,
+          "margin": -1.4798624892379209,
+          "peak": 4.038432492749257
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 0.6388671442504997,
+          "margin": -0.844919424946979,
+          "peak": 4.17358810846008
+        },
+        "resize320": {
+          "slot": null,
+          "score": -1.0693537077756088,
+          "margin": -3.138696824933169,
+          "peak": 3.9597938630684646
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 6,
+          "score": 24.955180936937523,
+          "margin": 23.74087050408144,
+          "peak": 26.298364484766104
+        },
+        "jpeg71": {
+          "slot": 6,
+          "score": 24.766103282633118,
+          "margin": 23.551974359994205,
+          "peak": 25.838406216075974
+        },
+        "resize320": {
+          "slot": 6,
+          "score": 25.093761768416112,
+          "margin": 23.83095717718657,
+          "peak": 26.273509508303274
+        }
+      }
+    },
+    {
+      "file": "chelsea.png",
+      "sha256": "596aa1e7cb875eb79f437e310381d26b338a81c2da23439704a73c4651e8c4bb",
+      "size": [
+        451,
+        300
+      ],
+      "slot": 12,
+      "seed": "d3e98de147d594ece6feba84ea73ed0c",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": 0.48775564312407094,
+          "margin": -0.8471843900709864,
+          "peak": 3.5639005177688
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 0.4284650518080956,
+          "margin": -0.6405711036887206,
+          "peak": 3.6733500442672518
+        },
+        "resize320": {
+          "slot": null,
+          "score": -0.9918436100657527,
+          "margin": -2.4647247308337987,
+          "peak": 3.321966940671359
+        }
+      },
+      "screenshotSha256": {
+        "clean": "e45947eb147463053a4a6ad09a0c69c93e45571e11745fca51ecc010bd5496ba",
+        "marked": "d2333edba1b4f3e0a9895129b763d71c171bf41031333663191813d80da26b69"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": -0.13522780749339314,
+          "margin": -1.3417237291603903,
+          "peak": 3.8687183748754865
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -0.5433215273483947,
+          "margin": -1.9282283134694527,
+          "peak": 3.7536806609327273
+        },
+        "resize320": {
+          "slot": null,
+          "score": -0.24553374689167906,
+          "margin": -2.102226802323071,
+          "peak": 3.748846653397448
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 12,
+          "score": 11.611881608885193,
+          "margin": 9.840877572753193,
+          "peak": 9.87083161825858
+        },
+        "jpeg71": {
+          "slot": 12,
+          "score": 10.031114976135848,
+          "margin": 8.06093295839448,
+          "peak": 9.626525670556635
+        },
+        "resize320": {
+          "slot": 12,
+          "score": 10.161228790619118,
+          "margin": 8.247594151259399,
+          "peak": 9.983169613020344
+        }
+      }
+    },
+    {
+      "file": "chessboard_GRAY.png",
+      "sha256": "3e51870774515af4d07d820bd8827364c70839bf9b573c746e485095e893df90",
+      "size": [
+        200,
+        200
+      ],
+      "slot": 4,
+      "seed": "c34ccabde6328c5a2310eb283c58cc80",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": 1.82417754372496,
+          "margin": -0.4744235538537922,
+          "peak": 3.43128488039756
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 1.944987231528636,
+          "margin": -0.6508187212509187,
+          "peak": 3.370896673324218
+        },
+        "resize320": {
+          "slot": null,
+          "score": 1.82417754372496,
+          "margin": -0.4744235538537922,
+          "peak": 3.43128488039756
+        }
+      },
+      "screenshotSha256": {
+        "clean": "29fc0635d2e711f303447441c0f4de0f483ca80b4ebaa896a1b97f0f54a8f421",
+        "marked": "dc2e8ca43849183da1414b72332ba7674891e66bd9f17fc15801b97667a66b3d"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": 2.5272123725252604,
+          "margin": 1.0068118806897228,
+          "peak": 3.4809859828698833
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 2.3938324294006263,
+          "margin": 0.8783959446241532,
+          "peak": 3.3256047798318313
+        },
+        "resize320": {
+          "slot": null,
+          "score": 2.5272123725252604,
+          "margin": 1.0068118806897228,
+          "peak": 3.4809859828698833
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 4,
+          "score": 16.288170931288892,
+          "margin": 14.057403878943651,
+          "peak": 17.443178505793345
+        },
+        "jpeg71": {
+          "slot": 4,
+          "score": 14.333289928390686,
+          "margin": 11.877350991366283,
+          "peak": 15.41304672577709
+        },
+        "resize320": {
+          "slot": 4,
+          "score": 16.288170931288892,
+          "margin": 14.057403878943651,
+          "peak": 17.443178505793345
+        }
+      }
+    },
+    {
+      "file": "chessboard_RGB.png",
+      "sha256": "1ac01eff2d4e50f4eda55a2ddecdc28a6576623a58d7a7ef84513c5cc19a0331",
+      "size": [
+        200,
+        200
+      ],
+      "slot": 0,
+      "seed": "e98a8256548e0ff80bb5276140731cee",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": -0.4904903526710725,
+          "margin": -1.7632064529950202,
+          "peak": 3.5755006526135875
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -0.42073619721213,
+          "margin": -1.7668531821766498,
+          "peak": 3.5514310988335436
+        },
+        "resize320": {
+          "slot": null,
+          "score": -0.4904903526710725,
+          "margin": -1.7632064529950202,
+          "peak": 3.5755006526135875
+        }
+      },
+      "screenshotSha256": {
+        "clean": "29fc0635d2e711f303447441c0f4de0f483ca80b4ebaa896a1b97f0f54a8f421",
+        "marked": "6be18953054602b0c3e43d70fd764397ae2b8850515297e6288f513b2f1a8fc0"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": -0.49256785630568156,
+          "margin": -2.1459261563618717,
+          "peak": 3.6228594907180796
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -0.5672060236955291,
+          "margin": -2.2262836307691662,
+          "peak": 3.5819777969211937
+        },
+        "resize320": {
+          "slot": null,
+          "score": -0.49256785630568156,
+          "margin": -2.1459261563618717,
+          "peak": 3.6228594907180796
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 0,
+          "score": 16.294641237487767,
+          "margin": 14.237506039439499,
+          "peak": 16.70229470222057
+        },
+        "jpeg71": {
+          "slot": 0,
+          "score": 14.37955008223734,
+          "margin": 12.067725304570708,
+          "peak": 14.75096085898874
+        },
+        "resize320": {
+          "slot": 0,
+          "score": 16.294641237487767,
+          "margin": 14.237506039439499,
+          "peak": 16.70229470222057
+        }
+      }
+    },
+    {
+      "file": "clock_motion.png",
+      "sha256": "f029226b28b642e80113d86622e9b215ee067a0966feaf5e60604a1e05733955",
+      "size": [
+        400,
+        300
+      ],
+      "slot": 9,
+      "seed": "83e0678d1cb2570ea590cac31c7609fd",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": 0.5704054799727606,
+          "margin": -1.9153965829201214,
+          "peak": 3.455574064299515
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -0.5523367094508266,
+          "margin": -2.3283359288312266,
+          "peak": 3.472688756694711
+        },
+        "resize320": {
+          "slot": null,
+          "score": 0.5510706748919436,
+          "margin": -2.029537360577116,
+          "peak": 3.4858713999262854
+        }
+      },
+      "screenshotSha256": {
+        "clean": "b06e7d1db8a12f0a4c5f9f272f471bc8391b01d0548be4e2b21ae9ff3a7d948b",
+        "marked": "6b0b07619a5c197e20545ea1d5961aa486553216feba14f7cbd8d8cf945b0919"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": -1.0951741671774042,
+          "margin": -3.580290957225359,
+          "peak": 3.751361721257785
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -0.407926589699735,
+          "margin": -1.8769842379074948,
+          "peak": 3.3095586211080485
+        },
+        "resize320": {
+          "slot": null,
+          "score": -0.7987464498401959,
+          "margin": -2.3927865142087965,
+          "peak": 3.2850762129883955
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 9,
+          "score": 35.826307887761175,
+          "margin": 35.473653974245885,
+          "peak": 35.55093368402144
+        },
+        "jpeg71": {
+          "slot": 9,
+          "score": 35.33793707478631,
+          "margin": 34.79539758866361,
+          "peak": 35.36772303713397
+        },
+        "resize320": {
+          "slot": 9,
+          "score": 35.73548126604345,
+          "margin": 35.07709255002054,
+          "peak": 35.54326689232161
+        }
+      }
+    },
+    {
+      "file": "coffee.png",
+      "sha256": "cc02f8ca188b167c775a7101b5d767d1e71792cf762c33d6fa15a4599b5a8de7",
+      "size": [
+        600,
+        400
+      ],
+      "slot": 14,
+      "seed": "95b9b59dca6e33a2b18ed38a3afc2bba",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": -1.1316012339215382,
+          "margin": -3.5900335143494395,
+          "peak": 4.543260378314965
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -1.9174985061077647,
+          "margin": -4.17230750144712,
+          "peak": 4.154678310374018
+        },
+        "resize320": {
+          "slot": null,
+          "score": -0.9421711979978766,
+          "margin": -3.295732689035062,
+          "peak": 4.258284351600286
+        }
+      },
+      "screenshotSha256": {
+        "clean": "7ad9813732751ccd4d60f6309d983be199063cc47477e0fd8fc1a60924077395",
+        "marked": "2ea08d5afbd9692553ffc9bed81100e2b97feb03d25e478000d5fc7ff3cd61d5"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": -0.4320172611913122,
+          "margin": -1.9105627524052404,
+          "peak": 3.3739004084220303
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -1.1516089993895007,
+          "margin": -2.2193444704964236,
+          "peak": 3.667451698018885
+        },
+        "resize320": {
+          "slot": null,
+          "score": -3.5062237034855044,
+          "margin": -4.999103964020448,
+          "peak": 3.2905966248379577
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 14,
+          "score": 10.09986126344137,
+          "margin": 8.492189647253719,
+          "peak": 11.803463912042385
+        },
+        "jpeg71": {
+          "slot": 14,
+          "score": 10.150042829360167,
+          "margin": 8.881863292640432,
+          "peak": 11.81074919422165
+        },
+        "resize320": {
+          "slot": 14,
+          "score": 11.221855462428513,
+          "margin": 10.569880638535654,
+          "peak": 11.863135120035977
+        }
+      }
+    },
+    {
+      "file": "coins.png",
+      "sha256": "f8d773fc9cfa6f4d8e5942dc34d0a0788fcaed2a4fefbbed0aef5398d7ef4cba",
+      "size": [
+        384,
+        303
+      ],
+      "slot": 0,
+      "seed": "040aa9a0f8fdc7b8614a112affbb27ec",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": -0.8523550084473546,
+          "margin": -2.122113473190451,
+          "peak": 4.071609006666157
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -0.5243488127141961,
+          "margin": -1.8000274103670066,
+          "peak": 3.904686751050327
+        },
+        "resize320": {
+          "slot": null,
+          "score": -1.1187380805991625,
+          "margin": -2.637767253103177,
+          "peak": 4.20044461583802
+        }
+      },
+      "screenshotSha256": {
+        "clean": "1fd02ee221601864008f77819b64536ee5b7f909358418bcd3330fee3b26c336",
+        "marked": "c9bdcf8eb2895f29b03f69bc4a8af111468e8d9ab84271e447e91e4e1289b14d"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": 1.5597365018959042,
+          "margin": 0.12741432025294364,
+          "peak": 4.133193470692929
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 1.587475396087677,
+          "margin": 0.2365510921078282,
+          "peak": 3.832161902710108
+        },
+        "resize320": {
+          "slot": null,
+          "score": 2.3014986443393304,
+          "margin": -0.35824307219058493,
+          "peak": 3.937344017935792
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 0,
+          "score": 10.654838389643121,
+          "margin": 9.579016999981683,
+          "peak": 12.20552280948133
+        },
+        "jpeg71": {
+          "slot": 0,
+          "score": 9.969695807905902,
+          "margin": 8.534457738976474,
+          "peak": 11.950455337801051
+        },
+        "resize320": {
+          "slot": 0,
+          "score": 10.769467621206726,
+          "margin": 9.68240712699263,
+          "peak": 12.474020227173261
+        }
+      }
+    },
+    {
+      "file": "color.png",
+      "sha256": "7d2df993de2b4fa2a78e04e5df8050f49a9c511aa75e59ab3bd56ac9c98aef7e",
+      "size": [
+        371,
+        370
+      ],
+      "slot": 10,
+      "seed": "d89b9fd55e15d3ae23a0a25ff46755fb",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": 0.46245949018276616,
+          "margin": -1.5786630465409417,
+          "peak": 3.0226330493009144
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -1.0082991404744606,
+          "margin": -2.2536081787586038,
+          "peak": 3.6565366836015047
+        },
+        "resize320": {
+          "slot": null,
+          "score": 0.46245949018276616,
+          "margin": -1.5786630465409417,
+          "peak": 3.0226330493009144
+        }
+      },
+      "screenshotSha256": {
+        "clean": "c07ca0a7b9130c071d7f77b44f304651b828109b5eab0e12508a843db0132a3c",
+        "marked": "36ae300aa36490c3f1c66005acfa180961b544b960ad11a7ef16f7936f864fac"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": -0.213452283100172,
+          "margin": -1.5168010595829349,
+          "peak": 3.6866148615190375
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -0.20458002673650236,
+          "margin": -1.6306576766225456,
+          "peak": 3.9012895773176006
+        },
+        "resize320": {
+          "slot": null,
+          "score": -0.213452283100172,
+          "margin": -1.5168010595829349,
+          "peak": 3.6866148615190375
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 10,
+          "score": 36.66881467823885,
+          "margin": 35.962711652013866,
+          "peak": 37.23097302701806
+        },
+        "jpeg71": {
+          "slot": 10,
+          "score": 35.95704166717886,
+          "margin": 34.935556069778286,
+          "peak": 36.78464675807903
+        },
+        "resize320": {
+          "slot": 10,
+          "score": 36.66881467823885,
+          "margin": 35.962711652013866,
+          "peak": 37.23097302701806
+        }
+      }
+    },
+    {
+      "file": "grass.png",
+      "sha256": "b6b6022426b38936c43a4ac09635cd78af074e90f42ffa8227ac8b7452d39f89",
+      "size": [
+        512,
+        512
+      ],
+      "slot": 15,
+      "seed": "858fbb71821e872d911fc7a7d3807c6d",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": 1.3311019160606576,
+          "margin": -0.26547581299812895,
+          "peak": 4.355205004628647
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 0.9928189676264232,
+          "margin": -0.5901792826982541,
+          "peak": 4.219022859947384
+        },
+        "resize320": {
+          "slot": null,
+          "score": 1.3311019160606576,
+          "margin": -0.26547581299812895,
+          "peak": 4.355205004628647
+        }
+      },
+      "screenshotSha256": {
+        "clean": "0835c2495234716b0382176f2a793393c7f0e9b1babaae40b72cc194c9fafeef",
+        "marked": "f483b2e354fe27a82fa4be1d67eca10be8665cd692e4c3bbbbb99e3c8a5a4f2f"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": -0.7626398608594539,
+          "margin": -2.7399972663055805,
+          "peak": 4.128348670641044
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -1.0595932524891036,
+          "margin": -1.882897337350258,
+          "peak": 3.8813498396625503
+        },
+        "resize320": {
+          "slot": null,
+          "score": -0.7626398608594539,
+          "margin": -2.7399972663055805,
+          "peak": 4.128348670641044
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": null,
+          "score": 4.544558560467527,
+          "margin": 2.013666138339627,
+          "peak": 4.957682841504347
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 4.013082527767413,
+          "margin": 1.8940794935756062,
+          "peak": 4.824968705778726
+        },
+        "resize320": {
+          "slot": null,
+          "score": 4.544558560467527,
+          "margin": 2.013666138339627,
+          "peak": 4.957682841504347
+        }
+      }
+    },
+    {
+      "file": "gravel.png",
+      "sha256": "c48615b451bf1e606fbd72c0aa9f8cc0f068ab7111ef7d93bb9b0f2586440c12",
+      "size": [
+        512,
+        512
+      ],
+      "slot": 15,
+      "seed": "900ebb710004e979631dde9a9e406e5e",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": 0.42650658663831786,
+          "margin": -0.951516493512046,
+          "peak": 3.7026917827641723
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 0.22985094701538705,
+          "margin": -1.3296506032176931,
+          "peak": 3.7022754524208463
+        },
+        "resize320": {
+          "slot": null,
+          "score": 0.42650658663831786,
+          "margin": -0.951516493512046,
+          "peak": 3.7026917827641723
+        }
+      },
+      "screenshotSha256": {
+        "clean": "c49dc119aed32e37de64fedc9c42ef0db1f61907392f2b78d551ed4bc348c61f",
+        "marked": "65b68981221ccebf72134ddcf4d7bcb69e043ba011741c7184f9e2f58e2f8f90"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": 0.6689066038510225,
+          "margin": -1.5566909020929305,
+          "peak": 4.7373280249071135
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 0.8779347300905238,
+          "margin": -1.7900363540388655,
+          "peak": 4.70470589462369
+        },
+        "resize320": {
+          "slot": null,
+          "score": 0.6689066038510225,
+          "margin": -1.5566909020929305,
+          "peak": 4.7373280249071135
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": null,
+          "score": 0.8324138209536991,
+          "margin": -1.6871312967609025,
+          "peak": 4.618796091829226
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 1.0165620805024185,
+          "margin": -1.8472913271544185,
+          "peak": 4.519307872862126
+        },
+        "resize320": {
+          "slot": null,
+          "score": 0.8324138209536991,
+          "margin": -1.6871312967609025,
+          "peak": 4.618796091829226
+        }
+      }
+    },
+    {
+      "file": "horse.png",
+      "sha256": "c7fb60789fe394c485f842291ea3b21e50d140f39d6dcb5fb9917cc178225455",
+      "size": [
+        400,
+        328
+      ],
+      "slot": 2,
+      "seed": "716fbc578afac755037cc7d5c1fe26c0",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": 0.6423985136046358,
+          "margin": -0.5523559833758699,
+          "peak": 3.3213157079799247
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -0.704025186274781,
+          "margin": -1.9764976576364806,
+          "peak": 3.3231544094174583
+        },
+        "resize320": {
+          "slot": null,
+          "score": 0.5282835977126007,
+          "margin": -0.6720378946242057,
+          "peak": 3.4609724015419223
+        }
+      },
+      "screenshotSha256": {
+        "clean": "e11993f0828c0f3a8aac73a47ad33689b2538e51cb860b55825a7a2401091049",
+        "marked": "4280733275cdc1a62f707140b98de68a8c9bcf6c4c16d4f655845c437b99f94b"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": 0.031293923222866046,
+          "margin": -1.9387333073652795,
+          "peak": 3.4124590336938434
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 2.3225053732238856,
+          "margin": 0.9814568033359459,
+          "peak": 3.415550380349546
+        },
+        "resize320": {
+          "slot": null,
+          "score": 0.053442255711006505,
+          "margin": -2.0669289289857544,
+          "peak": 3.4322511699885974
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 2,
+          "score": 26.52126132924688,
+          "margin": 25.650623820160728,
+          "peak": 26.000768973784385
+        },
+        "jpeg71": {
+          "slot": 2,
+          "score": 25.086139342906662,
+          "margin": 24.13976254479377,
+          "peak": 24.58725363846766
+        },
+        "resize320": {
+          "slot": 2,
+          "score": 26.307663742473995,
+          "margin": 25.4299277775395,
+          "peak": 25.801375566707904
+        }
+      }
+    },
+    {
+      "file": "hubble_deep_field.jpg",
+      "sha256": "3a19c5dd8a927a9334bb1229a6d63711b1c0c767fb27e2286e7c84a3e2c2f5f4",
+      "size": [
+        1000,
+        872
+      ],
+      "slot": 14,
+      "seed": "2b4dd3a93330c07ea66804d1f42bcf6f",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": -0.8896665762326866,
+          "margin": -3.4996855566716514,
+          "peak": 4.279452158573693
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -0.5668038877398061,
+          "margin": -3.848409455842381,
+          "peak": 4.389618675452617
+        },
+        "resize320": {
+          "slot": null,
+          "score": -0.3372581746388583,
+          "margin": -1.8448257536750339,
+          "peak": 3.6847644477225936
+        }
+      },
+      "screenshotSha256": {
+        "clean": "cd4109ce1b11e915c63b81eb0af91a69217d33e049552bfd99bdd8af506e4437",
+        "marked": "e6b7715bd0618eac1a824eedd965055303eb90bdd9b7bb1ac5f9a434b674dfa4"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": 0.12177340154113345,
+          "margin": -1.2509817910620888,
+          "peak": 4.4230989918628465
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 0.7983874900441204,
+          "margin": 0.04771704459291448,
+          "peak": 4.68633462267767
+        },
+        "resize320": {
+          "slot": null,
+          "score": -0.2667096607220466,
+          "margin": -0.9222530894293507,
+          "peak": 4.875580767578026
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 14,
+          "score": 15.825562081335914,
+          "margin": 14.667312184799947,
+          "peak": 15.154315204851057
+        },
+        "jpeg71": {
+          "slot": 14,
+          "score": 13.334307333621169,
+          "margin": 11.953974935376541,
+          "peak": 14.407174496234953
+        },
+        "resize320": {
+          "slot": 14,
+          "score": 13.83313759391537,
+          "margin": 12.553931336526347,
+          "peak": 15.236655060420551
+        }
+      }
+    },
+    {
+      "file": "ihc.png",
+      "sha256": "f8dd1aa387ddd1f49d8ad13b50921b237df8e9b262606d258770687b0ef93cef",
+      "size": [
+        512,
+        512
+      ],
+      "slot": 8,
+      "seed": "426dfc88eb5b8fa76cfe0dead27b8941",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": 1.0918107774110148,
+          "margin": -0.4339787052578463,
+          "peak": 3.5043154538769667
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 1.0411917922082605,
+          "margin": -0.24415876833389882,
+          "peak": 3.455717599074384
+        },
+        "resize320": {
+          "slot": null,
+          "score": 1.0918107774110148,
+          "margin": -0.4339787052578463,
+          "peak": 3.5043154538769667
+        }
+      },
+      "screenshotSha256": {
+        "clean": "4adbb4ebd74d9c6ff978621305bbeffb647dc74bb2543944e715d06eea9c39cf",
+        "marked": "bf020bcf76f5328ee72800a35003c8d06cff11d381b434b1f34e39a2fb6cfdc0"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": -0.7074344713970896,
+          "margin": -3.124383615575063,
+          "peak": 3.4387808423954325
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -0.5279243069617823,
+          "margin": -2.771668156968169,
+          "peak": 3.5248179216287263
+        },
+        "resize320": {
+          "slot": null,
+          "score": -0.7074344713970896,
+          "margin": -3.124383615575063,
+          "peak": 3.4387808423954325
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": null,
+          "score": 5.075812475892427,
+          "margin": 3.271306326945642,
+          "peak": 4.939031277021054
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 5.515946377987584,
+          "margin": 3.255512656587956,
+          "peak": 5.057857120396837
+        },
+        "resize320": {
+          "slot": null,
+          "score": 5.075812475892427,
+          "margin": 3.271306326945642,
+          "peak": 4.939031277021054
+        }
+      }
+    },
+    {
+      "file": "logo.png",
+      "sha256": "f2c57fe8af089f08b5ba523d95573c26e62904ac5967f4c8851b27d033690168",
+      "size": [
+        500,
+        500
+      ],
+      "slot": 4,
+      "seed": "25e956104587e57603c7dd9696c0c88b",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": -1.9654849446856608,
+          "margin": -4.169570858876577,
+          "peak": 3.8063992293844184
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -0.5083143408852554,
+          "margin": -2.461170311396804,
+          "peak": 3.6767356408287286
+        },
+        "resize320": {
+          "slot": null,
+          "score": -1.9654849446856608,
+          "margin": -4.169570858876577,
+          "peak": 3.8063992293844184
+        }
+      },
+      "screenshotSha256": {
+        "clean": "24785b478c4f257c178535796adf2ed0be30f5e3e30552b993fa3a08428278fb",
+        "marked": "cafa884790b8e0d45ad3248d50cf5f6221bbe6c8c646a6a3e792dc1124587588"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": 0.6739799008732716,
+          "margin": -1.594323630424881,
+          "peak": 3.6036482840900828
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 0.5916312432183026,
+          "margin": -1.3363464460258379,
+          "peak": 3.682222085173695
+        },
+        "resize320": {
+          "slot": null,
+          "score": 0.6739799008732716,
+          "margin": -1.594323630424881,
+          "peak": 3.6036482840900828
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 4,
+          "score": 19.04820112038198,
+          "margin": 17.045194479281072,
+          "peak": 20.988378396570674
+        },
+        "jpeg71": {
+          "slot": 4,
+          "score": 18.520074816433347,
+          "margin": 16.288890208102195,
+          "peak": 20.360189711363677
+        },
+        "resize320": {
+          "slot": 4,
+          "score": 19.04820112038198,
+          "margin": 17.045194479281072,
+          "peak": 20.988378396570674
+        }
+      }
+    },
+    {
+      "file": "microaneurysms.png",
+      "sha256": "a1e1be59aa447f8ce082f7fa809997ab369a2b137cb6c4202abc647c7ccf6456",
+      "size": [
+        102,
+        102
+      ],
+      "slot": 0,
+      "seed": "9647a6b285fe096c66d518c86cbf44a4",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": -1.7762689526434996,
+          "margin": -4.373750726251487,
+          "peak": 2.9224107420850043
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -0.756526873027868,
+          "margin": -2.745901002045171,
+          "peak": 3.3466100622341193
+        },
+        "resize320": {
+          "slot": null,
+          "score": -1.7762689526434996,
+          "margin": -4.373750726251487,
+          "peak": 2.9224107420850043
+        }
+      },
+      "screenshotSha256": {
+        "clean": "51d1954040b128ef8fb19ed912b89d38c005c16709e64ade2df01cf2047827db",
+        "marked": "0bca78e00246bc105d8fd8e901baf41bdf91feb6381228be2b78aa375965df9a"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": 0.14880676833430492,
+          "margin": -1.0735585828012935,
+          "peak": 4.118996840589005
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 0.4274460475794842,
+          "margin": -0.6740173025065384,
+          "peak": 3.9655434019221842
+        },
+        "resize320": {
+          "slot": null,
+          "score": 0.14880676833430492,
+          "margin": -1.0735585828012935,
+          "peak": 4.118996840589005
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 0,
+          "score": 24.496623472578342,
+          "margin": 23.495365478174413,
+          "peak": 25.45654234572857
+        },
+        "jpeg71": {
+          "slot": 0,
+          "score": 23.79971302258438,
+          "margin": 23.05947492176731,
+          "peak": 24.975278255375304
+        },
+        "resize320": {
+          "slot": 0,
+          "score": 24.496623472578342,
+          "margin": 23.495365478174413,
+          "peak": 25.45654234572857
+        }
+      }
+    },
+    {
+      "file": "moon.png",
+      "sha256": "78739619d11f7eb9c165bb5d2efd4772cee557812ec847532dbb1d92ef71f577",
+      "size": [
+        512,
+        512
+      ],
+      "slot": 9,
+      "seed": "268976879b0c5cc0e4caff1ad670186c",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": -0.043096448844982614,
+          "margin": -1.157618409524028,
+          "peak": 3.5256342385746735
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -0.8672612977639662,
+          "margin": -2.523739438910275,
+          "peak": 3.6822184720608266
+        },
+        "resize320": {
+          "slot": null,
+          "score": -0.043096448844982614,
+          "margin": -1.157618409524028,
+          "peak": 3.5256342385746735
+        }
+      },
+      "screenshotSha256": {
+        "clean": "734817b076d5ccd8ec7a0c93287e9d228d85897e18ce8a8acbe79d0b1ca198e7",
+        "marked": "7d564cb141c5fd2c2037cb3c0462b68e8760c486a4b1636491cc4cc9de0bef60"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": -0.7225887009418672,
+          "margin": -2.3610910173056885,
+          "peak": 3.884350808745436
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -2.4115752360406293,
+          "margin": -3.974658204261917,
+          "peak": 3.397831063884317
+        },
+        "resize320": {
+          "slot": null,
+          "score": -0.7225887009418672,
+          "margin": -2.3610910173056885,
+          "peak": 3.884350808745436
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 9,
+          "score": 30.533269559861026,
+          "margin": 29.439064661998373,
+          "peak": 28.697139232540465
+        },
+        "jpeg71": {
+          "slot": 9,
+          "score": 29.04603018812384,
+          "margin": 27.658779252605395,
+          "peak": 27.512216250562464
+        },
+        "resize320": {
+          "slot": 9,
+          "score": 30.533269559861026,
+          "margin": 29.439064661998373,
+          "peak": 28.697139232540465
+        }
+      }
+    },
+    {
+      "file": "motorcycle_left.png",
+      "sha256": "db18e9c4157617403c3537a6ba355dfeafe9a7eabb6b9b94cb33f6525dd49179",
+      "size": [
+        741,
+        500
+      ],
+      "slot": 12,
+      "seed": "9d3957b5619eb2af18fa123ee4ac75df",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": 1.6761291963426208,
+          "margin": -0.17651040385665184,
+          "peak": 3.4922006537011336
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 1.18665684679968,
+          "margin": -0.05156238274764924,
+          "peak": 3.8600433557275395
+        },
+        "resize320": {
+          "slot": null,
+          "score": 1.3412545012012407,
+          "margin": -0.555908751780894,
+          "peak": 3.6578500412334973
+        }
+      },
+      "screenshotSha256": {
+        "clean": "fbb43ae75fa1a7c40fc040f641167d21168ff9a3f971031ac160dcb1bb06ae8d",
+        "marked": "36453d27a944f1d601917beec250bdf75967c92a2fa976687454e9df1538d005"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": 0.2508876517522931,
+          "margin": -1.2296195238453758,
+          "peak": 3.57138055664786
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 0.10514156590786672,
+          "margin": -1.2751704118043057,
+          "peak": 3.240459620833217
+        },
+        "resize320": {
+          "slot": null,
+          "score": 1.1019406731920498,
+          "margin": -0.2620959198151702,
+          "peak": 3.3859020346651105
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 12,
+          "score": 5.088630022121956,
+          "margin": 3.222174841737412,
+          "peak": 7.330927675958053
+        },
+        "jpeg71": {
+          "slot": 12,
+          "score": 5.119812554395734,
+          "margin": 2.904072309412703,
+          "peak": 7.432524096840498
+        },
+        "resize320": {
+          "slot": 12,
+          "score": 5.392085015220549,
+          "margin": 3.4669988736514337,
+          "peak": 7.566610927064193
+        }
+      }
+    },
+    {
+      "file": "motorcycle_right.png",
+      "sha256": "5fc913ae870e42a4b662314bc904d1786bcad8e2f0b9b67dba5a229406357797",
+      "size": [
+        741,
+        500
+      ],
+      "slot": 9,
+      "seed": "80250e825592c85ce475cffa7c800563",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": 1.214882003791312,
+          "margin": -0.8115416449815558,
+          "peak": 3.369995029453351
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 0.8808828360171259,
+          "margin": -1.5658070547910707,
+          "peak": 3.6115535413874786
+        },
+        "resize320": {
+          "slot": null,
+          "score": 1.3129999377349384,
+          "margin": -0.8083370401348031,
+          "peak": 3.469487631917372
+        }
+      },
+      "screenshotSha256": {
+        "clean": "70bc4be97f3bfaebcac4c4ee5c02cebcd2e8c869c43d99c205b75eeb2be1dbd1",
+        "marked": "1c96370d0e03adf7b01583e5e4bdda5ce507ee3e4ecc2a6c6fb22a0c16faff4e"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": 1.1187533017067843,
+          "margin": -0.49436005692015605,
+          "peak": 3.335292233067814
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -0.5061489820980863,
+          "margin": -2.7962505116692267,
+          "peak": 3.287586324726543
+        },
+        "resize320": {
+          "slot": null,
+          "score": 1.6437396397916126,
+          "margin": 0.4755964877458514,
+          "peak": 3.3077350401256167
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 9,
+          "score": 8.084942692548495,
+          "margin": 6.96392683073762,
+          "peak": 7.58557934499309
+        },
+        "jpeg71": {
+          "slot": 9,
+          "score": 8.259763684447734,
+          "margin": 6.965593782539377,
+          "peak": 7.283825544973964
+        },
+        "resize320": {
+          "slot": 9,
+          "score": 8.693543233325624,
+          "margin": 7.608660614979819,
+          "peak": 7.349947854901125
+        }
+      }
+    },
+    {
+      "file": "page.png",
+      "sha256": "341a6f0a61557662b02734a9b6e56ec33a915b2c41886b97509dedf2a43b47a3",
+      "size": [
+        384,
+        191
+      ],
+      "slot": 12,
+      "seed": "d7c2653720b8a4891f2e3baf00fc802d",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": 0.7087099909310699,
+          "margin": -0.844214886151474,
+          "peak": 3.9937387759071994
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 1.2386716506884967,
+          "margin": -0.09645168309973928,
+          "peak": 4.210196243421564
+        },
+        "resize320": {
+          "slot": null,
+          "score": 0.7256567272306087,
+          "margin": -0.6702853389376469,
+          "peak": 3.731069243499041
+        }
+      },
+      "screenshotSha256": {
+        "clean": "ff664b04e83bc4aee08dd7bffe1069be11cf57529da5f6a3a586172eb761ddaa",
+        "marked": "dd9f0ccdc3292de93577ade82643cf433f14cbe46d6c6be8ded804c0e31d7149"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": -1.052130088939986,
+          "margin": -2.406561524121768,
+          "peak": 3.8509436040894034
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -0.8179278161373061,
+          "margin": -1.6079144516745982,
+          "peak": 3.8741961024559353
+        },
+        "resize320": {
+          "slot": null,
+          "score": -1.104739586647635,
+          "margin": -3.070728098025854,
+          "peak": 3.863229161121213
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 12,
+          "score": 13.16598260295671,
+          "margin": 11.887190358957806,
+          "peak": 12.604024073572072
+        },
+        "jpeg71": {
+          "slot": 12,
+          "score": 12.729387770380196,
+          "margin": 11.42880173106806,
+          "peak": 12.143157204974871
+        },
+        "resize320": {
+          "slot": 12,
+          "score": 12.741245444291641,
+          "margin": 11.482874133775764,
+          "peak": 12.126813949645683
+        }
+      }
+    },
+    {
+      "file": "phantom.png",
+      "sha256": "552ff698167aa402cceb17981130607a228a0a0aa7c519299eaa4d5f301ba36c",
+      "size": [
+        400,
+        400
+      ],
+      "slot": 2,
+      "seed": "b3ab0fcaaa538b769fc8cd7b4ac5fbad",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": -0.8970096998073994,
+          "margin": -2.1141048282687294,
+          "peak": 3.819967717713002
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -1.4170561677262725,
+          "margin": -2.9047796080619026,
+          "peak": 3.266631769830469
+        },
+        "resize320": {
+          "slot": null,
+          "score": -0.8970096998073994,
+          "margin": -2.1141048282687294,
+          "peak": 3.819967717713002
+        }
+      },
+      "screenshotSha256": {
+        "clean": "a62c9fd4abbe72749525ce6525f78717a4231de365f1aa043de4649bb19b24c0",
+        "marked": "91cc0d426a20b903c2266ccdaed8b69a3d91f1c9e92915a2845c52eb70934efa"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": 0.5375807926956387,
+          "margin": -0.8389071815067931,
+          "peak": 4.141662220384943
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": 0.4425702702009787,
+          "margin": -1.0594521031238209,
+          "peak": 4.256147302213616
+        },
+        "resize320": {
+          "slot": null,
+          "score": 0.5375807926956387,
+          "margin": -0.8389071815067931,
+          "peak": 4.141662220384943
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 2,
+          "score": 26.494454563654077,
+          "margin": 25.139969821104362,
+          "peak": 26.93190442831849
+        },
+        "jpeg71": {
+          "slot": 2,
+          "score": 26.127452563010404,
+          "margin": 24.787451389578276,
+          "peak": 26.419666658827847
+        },
+        "resize320": {
+          "slot": 2,
+          "score": 26.494454563654077,
+          "margin": 25.139969821104362,
+          "peak": 26.93190442831849
+        }
+      }
+    },
+    {
+      "file": "retina.jpg",
+      "sha256": "38a07f36f27f095e818aea7b96d34202c05176d30253c66733f2e00379e9e0e6",
+      "size": [
+        1411,
+        1411
+      ],
+      "slot": 14,
+      "seed": "7c7c9e962c515f9ce939c98b9aebde71",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": -0.14301811160149303,
+          "margin": -2.555551944314994,
+          "peak": 4.133373807495428
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -0.23059604295122466,
+          "margin": -2.293987920406698,
+          "peak": 4.159967652456801
+        },
+        "resize320": {
+          "slot": null,
+          "score": -0.14301811160149303,
+          "margin": -2.555551944314994,
+          "peak": 4.133373807495428
+        }
+      },
+      "screenshotSha256": {
+        "clean": "a51e6ab3584962df5abffcde6524a17aa31a6b31f51ba54b55df4ac52aeafa5d",
+        "marked": "7ed5169ca86ad00a79e8f4da4ff71d594b61148603ce417c89be2e64f437ccf0"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": -1.16637160375083,
+          "margin": -3.3432469395328392,
+          "peak": 3.4882149001712235
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -0.956724103270047,
+          "margin": -3.2056509958266863,
+          "peak": 3.819311477586237
+        },
+        "resize320": {
+          "slot": null,
+          "score": -1.16637160375083,
+          "margin": -3.3432469395328392,
+          "peak": 3.4882149001712235
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 14,
+          "score": 21.911893808318037,
+          "margin": 21.03572048104114,
+          "peak": 20.839287868708787
+        },
+        "jpeg71": {
+          "slot": 14,
+          "score": 21.85416958691294,
+          "margin": 20.979493139199473,
+          "peak": 21.148707093148403
+        },
+        "resize320": {
+          "slot": 14,
+          "score": 21.911893808318037,
+          "margin": 21.03572048104114,
+          "peak": 20.839287868708787
+        }
+      }
+    },
+    {
+      "file": "rocket.jpg",
+      "sha256": "c2dd0de7c538df8d111e479619b129464d0269d0ae5fd18ca91d33a7fdfea95c",
+      "size": [
+        640,
+        427
+      ],
+      "slot": 14,
+      "seed": "6b823bdbdfb49115da0156bbeb69e6f7",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": -2.2717575993170267,
+          "margin": -3.7420807213115994,
+          "peak": 3.783235723354082
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -1.723379623264324,
+          "margin": -3.181445465185978,
+          "peak": 3.812747222695048
+        },
+        "resize320": {
+          "slot": null,
+          "score": -0.2926009798602539,
+          "margin": -1.950326143194784,
+          "peak": 3.450400338807936
+        }
+      },
+      "screenshotSha256": {
+        "clean": "a1c8cfd76d21a5d27ae0f952bea175e24b558c41cc18a81eaa5667b69a04a566",
+        "marked": "eee017c2c79472cc4bcddaaa03cdedf9373d41b11fd032696d98433ae09e9d4a"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": -0.2675810800930818,
+          "margin": -1.9875456355494372,
+          "peak": 4.021273139130975
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -0.11271479833056693,
+          "margin": -1.513627627596487,
+          "peak": 3.7639332632519773
+        },
+        "resize320": {
+          "slot": null,
+          "score": -1.0231573855695526,
+          "margin": -2.544300626316237,
+          "peak": 3.74966979040084
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 14,
+          "score": 27.470080471235168,
+          "margin": 26.10483254615266,
+          "peak": 27.337048016858446
+        },
+        "jpeg71": {
+          "slot": 14,
+          "score": 26.847076759302748,
+          "margin": 25.43267088730956,
+          "peak": 27.246470022817807
+        },
+        "resize320": {
+          "slot": 14,
+          "score": 27.394251489610408,
+          "margin": 26.290174035553836,
+          "peak": 27.48382362542689
+        }
+      }
+    },
+    {
+      "file": "text.png",
+      "sha256": "bd84aa3a6e3c9887850d45d606c96b2e59433fbef50338570b63c319e668e6d1",
+      "size": [
+        448,
+        172
+      ],
+      "slot": 3,
+      "seed": "c39fc46dbcda7ec72534a1e8cc2b7702",
+      "wrongSeed": {
+        "screenshot": {
+          "slot": null,
+          "score": -1.9826126725188498,
+          "margin": -3.6035334640072976,
+          "peak": 3.578634334907702
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -1.4221242162264933,
+          "margin": -3.917761733748415,
+          "peak": 3.829543425153253
+        },
+        "resize320": {
+          "slot": null,
+          "score": -2.3579652263098274,
+          "margin": -3.6297915830182954,
+          "peak": 3.6116549899712713
+        }
+      },
+      "screenshotSha256": {
+        "clean": "2e5685615a55a488056da6e71569156bfe2e0946a80255a63815d897a3020317",
+        "marked": "8e039566a3b13bcfd2e45ab50d6ce79a3a17d6c4dff89c17f1bcd3a545ec84e1"
+      },
+      "clean": {
+        "screenshot": {
+          "slot": null,
+          "score": 0.0021084918512479706,
+          "margin": -0.9850836944634779,
+          "peak": 4.070207350663788
+        },
+        "jpeg71": {
+          "slot": null,
+          "score": -0.7463720542256759,
+          "margin": -2.020339826322154,
+          "peak": 4.002640001123346
+        },
+        "resize320": {
+          "slot": null,
+          "score": -0.011632797679419498,
+          "margin": -1.1839916819541745,
+          "peak": 3.839999605090829
+        }
+      },
+      "marked": {
+        "screenshot": {
+          "slot": 3,
+          "score": 15.81152726269588,
+          "margin": 14.244444394239641,
+          "peak": 13.28461779776472
+        },
+        "jpeg71": {
+          "slot": 3,
+          "score": 15.749703708427855,
+          "margin": 14.148614931191165,
+          "peak": 13.281362817723695
+        },
+        "resize320": {
+          "slot": 3,
+          "score": 15.170904751149617,
+          "margin": 13.891977800052898,
+          "peak": 12.715880614190743
+        }
+      }
+    }
+  ]
+}

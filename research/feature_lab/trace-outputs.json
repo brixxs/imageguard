@@ -1,0 +1,420 @@
+{
+  "plan_sha256": "3345092e0280acdedc29bcb34c97e8f5db95ee63ac51691c4815c36fa1fc29d9",
+  "script_sha256": "a9393c3e06d00eb5b3ab9c73a4a5c0d021ca9fc3b651f3539c6511bb64dd982c",
+  "opencv": "5.1.0",
+  "numpy": "2.3.5",
+  "polygon": [
+    [
+      234,
+      322
+    ],
+    [
+      365,
+      288
+    ],
+    [
+      785,
+      284
+    ],
+    [
+      876,
+      350
+    ],
+    [
+      906,
+      460
+    ],
+    [
+      884,
+      694
+    ],
+    [
+      832,
+      792
+    ],
+    [
+      747,
+      818
+    ],
+    [
+      242,
+      818
+    ],
+    [
+      144,
+      763
+    ],
+    [
+      94,
+      645
+    ],
+    [
+      100,
+      494
+    ],
+    [
+      138,
+      402
+    ]
+  ],
+  "reference_sha256": {
+    "source": "4e9659a82c2ccde9c7bf9968274b0b83f52233317acbd77b4e0713c96eddae4c",
+    "clean": "42b6b898e14aa0e01da069487fee133ca4f152474249228a03301604f156e0f2",
+    "subtle": "7cfbeaefe52f26ab0688e1594dd063ac833cb083dbfe1de009750cd62b615972",
+    "seal": "db0e76b9deb2a1c3a2b3aa325fdde9c14877826d7113c6b8ee7be29cc5ffb01d"
+  },
+  "shuffles": 4095,
+  "seed": 271226,
+  "files": [
+    {
+      "name": "A.png",
+      "sha256": "518b7378ca06b5b6bed141b115305a5ba6dc34084bcd179c2f33fe4c31c32ffb",
+      "geometry": {
+        "method": "sift",
+        "sift_inliers": 210,
+        "affine": [
+          [
+            0.9407051205635071,
+            0.0007380925235338509,
+            31.32416343688965
+          ],
+          [
+            -0.0007380925235338509,
+            0.9407051205635071,
+            12.546128273010254
+          ]
+        ],
+        "ncc_before": 0.933942,
+        "ncc_after": 0.955348,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": -0.00568653,
+        "shuffled_ge": 3087,
+        "shuffle_sd": 0.00847346,
+        "occupied_blocks": 116
+      },
+      "seal": {
+        "correlation": 0.00259523,
+        "shuffled_ge": 1679,
+        "shuffle_sd": 0.01328794,
+        "occupied_blocks": 116
+      }
+    },
+    {
+      "name": "B.png",
+      "sha256": "54cab8bf8ccf3272fd469e03d87363c462383d88f9e4b503d915c2f8f9917349",
+      "geometry": {
+        "method": "sift",
+        "sift_inliers": 240,
+        "affine": [
+          [
+            0.9463056921958923,
+            0.006008659489452839,
+            17.742843627929688
+          ],
+          [
+            -0.006008659489452839,
+            0.9463056921958923,
+            17.582469940185547
+          ]
+        ],
+        "ncc_before": 0.968352,
+        "ncc_after": 0.991864,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": 0.00239998,
+        "shuffled_ge": 1574,
+        "shuffle_sd": 0.00923779,
+        "occupied_blocks": 116
+      },
+      "seal": {
+        "correlation": -0.02224811,
+        "shuffled_ge": 3857,
+        "shuffle_sd": 0.01399211,
+        "occupied_blocks": 116
+      }
+    },
+    {
+      "name": "C.png",
+      "sha256": "07190c852feed18cdc2df65e1d21dc7b17ef83dfc8ca63905f6d31d3fbc029bc",
+      "geometry": {
+        "method": "sift",
+        "sift_inliers": 350,
+        "affine": [
+          [
+            0.9573876857757568,
+            0.00163647357840091,
+            22.07132911682129
+          ],
+          [
+            -0.00163647357840091,
+            0.9573876857757568,
+            13.987395286560059
+          ]
+        ],
+        "ncc_before": 0.984152,
+        "ncc_after": 0.996539,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": -0.02258166,
+        "shuffled_ge": 4079,
+        "shuffle_sd": 0.00894076,
+        "occupied_blocks": 116
+      },
+      "seal": {
+        "correlation": 0.0011242,
+        "shuffled_ge": 1891,
+        "shuffle_sd": 0.01672413,
+        "occupied_blocks": 116
+      }
+    },
+    {
+      "name": "D.png",
+      "sha256": "ddc6af29ff8261f614d6d836097ed4e469f4e6d63933e6eb81534aff43c518ef",
+      "geometry": {
+        "method": "sift",
+        "sift_inliers": 301,
+        "affine": [
+          [
+            0.9566267728805542,
+            0.005032702814787626,
+            11.492154121398926
+          ],
+          [
+            -0.005032702814787626,
+            0.9566267728805542,
+            8.158997535705566
+          ]
+        ],
+        "ncc_before": 0.954756,
+        "ncc_after": 0.994159,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": 0.27264736,
+        "shuffled_ge": 0,
+        "shuffle_sd": 0.03501851,
+        "occupied_blocks": 116
+      },
+      "seal": {
+        "correlation": 0.01844713,
+        "shuffled_ge": 613,
+        "shuffle_sd": 0.01764963,
+        "occupied_blocks": 116
+      }
+    },
+    {
+      "name": "E.png",
+      "sha256": "f913a8b997f430890be8984f18656c15d93b3f38e03536ff915419b1583c958a",
+      "geometry": {
+        "method": "sift",
+        "sift_inliers": 323,
+        "affine": [
+          [
+            0.9734544157981873,
+            0.0033341655507683754,
+            6.960512638092041
+          ],
+          [
+            -0.0033341655507683754,
+            0.9734544157981873,
+            6.276592254638672
+          ]
+        ],
+        "ncc_before": 0.988316,
+        "ncc_after": 0.990985,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": 0.00496496,
+        "shuffled_ge": 1323,
+        "shuffle_sd": 0.01068726,
+        "occupied_blocks": 116
+      },
+      "seal": {
+        "correlation": 0.00262302,
+        "shuffled_ge": 1824,
+        "shuffle_sd": 0.01612391,
+        "occupied_blocks": 116
+      }
+    },
+    {
+      "name": "F.png",
+      "sha256": "ca32e0ccc6f63f354f3aa51e901e7de18410debf2f047d35aa2d9013779ed24f",
+      "geometry": {
+        "method": "sift",
+        "sift_inliers": 191,
+        "affine": [
+          [
+            0.9521989226341248,
+            0.004802695009857416,
+            12.08105182647705
+          ],
+          [
+            -0.004802695009857416,
+            0.9521989226341248,
+            5.635705947875977
+          ]
+        ],
+        "ncc_before": 0.949405,
+        "ncc_after": 0.994216,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": -0.00034116,
+        "shuffled_ge": 2108,
+        "shuffle_sd": 0.00886884,
+        "occupied_blocks": 116
+      },
+      "seal": {
+        "correlation": 0.00091392,
+        "shuffled_ge": 1941,
+        "shuffle_sd": 0.01392424,
+        "occupied_blocks": 116
+      }
+    },
+    {
+      "name": "G.png",
+      "sha256": "dd24c40208bc2179240ac57eb30ae47dc6ea5b4aeef8e8f2c2755f0e4d686f67",
+      "geometry": {
+        "method": "sift",
+        "sift_inliers": 272,
+        "affine": [
+          [
+            0.9646346569061279,
+            0.002947054570540786,
+            14.083456039428711
+          ],
+          [
+            -0.002947054570540786,
+            0.9646346569061279,
+            10.763075828552246
+          ]
+        ],
+        "ncc_before": 0.97748,
+        "ncc_after": 0.994229,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": 0.36568094,
+        "shuffled_ge": 0,
+        "shuffle_sd": 0.0459519,
+        "occupied_blocks": 116
+      },
+      "seal": {
+        "correlation": -0.00077594,
+        "shuffled_ge": 2113,
+        "shuffle_sd": 0.01465483,
+        "occupied_blocks": 116
+      }
+    },
+    {
+      "name": "H.png",
+      "sha256": "67eb8f76583d0a05aa45a156b4d899ab7b5394ded5f323ff4225dc700656ab0c",
+      "geometry": {
+        "method": "sift",
+        "sift_inliers": 218,
+        "affine": [
+          [
+            0.9578070640563965,
+            0.002994132461026311,
+            16.202980041503906
+          ],
+          [
+            -0.002994132461026311,
+            0.9578070640563965,
+            6.0702900886535645
+          ]
+        ],
+        "ncc_before": 0.925157,
+        "ncc_after": 0.95703,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": -0.01801907,
+        "shuffled_ge": 4042,
+        "shuffle_sd": 0.00824079,
+        "occupied_blocks": 116
+      },
+      "seal": {
+        "correlation": -0.01486449,
+        "shuffled_ge": 3657,
+        "shuffle_sd": 0.01177481,
+        "occupied_blocks": 116
+      }
+    },
+    {
+      "name": "I.png",
+      "sha256": "444502c1ed941f26ee57ef6cf4867867d322e46efaad10410207ffdba11ac4d3",
+      "geometry": {
+        "method": "sift",
+        "sift_inliers": 220,
+        "affine": [
+          [
+            0.9166386723518372,
+            -0.0024150449316948652,
+            39.76824188232422
+          ],
+          [
+            0.0024150449316948652,
+            0.9166386723518372,
+            2.8851072788238525
+          ]
+        ],
+        "ncc_before": 0.957364,
+        "ncc_after": 0.991255,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": 0.01916158,
+        "shuffled_ge": 127,
+        "shuffle_sd": 0.01043753,
+        "occupied_blocks": 116
+      },
+      "seal": {
+        "correlation": 0.11568773,
+        "shuffled_ge": 0,
+        "shuffle_sd": 0.02022542,
+        "occupied_blocks": 116
+      }
+    },
+    {
+      "name": "J.png",
+      "sha256": "1040af29c5b1174f055b82b8ca7461242512f3c8c449b06acc4a3c417ee16ad7",
+      "geometry": {
+        "method": "sift",
+        "sift_inliers": 277,
+        "affine": [
+          [
+            0.9476824402809143,
+            0.00023319477622862905,
+            23.430879592895508
+          ],
+          [
+            -0.00023319477622862905,
+            0.9476824402809143,
+            15.417496681213379
+          ]
+        ],
+        "ncc_before": 0.960044,
+        "ncc_after": 0.995451,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": -0.01583973,
+        "shuffled_ge": 3910,
+        "shuffle_sd": 0.00892875,
+        "occupied_blocks": 116
+      },
+      "seal": {
+        "correlation": 0.17596604,
+        "shuffled_ge": 0,
+        "shuffle_sd": 0.02325969,
+        "occupied_blocks": 116
+      }
+    }
+  ]
+}

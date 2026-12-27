@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Compare 14 screenshots with the new images ChatGPT generated from them. A Brixxs pilot with two fictional products.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file: 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+  <title data-nl="Brixxs ImageGuard · Screenshotproef">Brixxs ImageGuard · Screenshot study</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 44'%3E%3Cpath fill='%23133f34' d='M20 1 38 7v12c0 11-7 18-18 24C9 37 2 30 2 19V7z'/%3E%3Cpath fill='%23b9dda0' d='M8 13 20 9l12 4v6l-12-4-12 4zm0 9 12-4 12 4-2 5-10-3-10 3z'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --ink:#172f28; --muted:#495f55; --green:#164b3c; --paper:#fffefa;
+      --line:#d7dcd3; --tint:#eaf1e4;
+      color:var(--ink); background:#f7f6f1; font:16px/1.5 system-ui,sans-serif;
+    }
+    * { box-sizing:border-box }
+    body, figure, h1, h2, p { margin:0 }
+    .shell { width:min(1140px,93%); margin-inline:auto }
+    header, footer { border-block:0 solid var(--line) }
+    header { border-bottom-width:1px }
+    .mast, .identity, .language, nav, figcaption, .controls, footer, .numbers {
+      display:flex; align-items:center; flex-wrap:wrap; gap:12px;
+    }
+    .mast { min-height:74px; gap:24px; padding-block:12px }
+    .identity { gap:9px; font-size:23px; font-weight:500; letter-spacing:-.04em }
+    .identity svg { width:31px; height:36px }
+    nav { margin-left:auto; gap:22px }
+    nav a, footer a, figcaption a { font-size:14px }
+    a { color:var(--green); font-weight:600; text-underline-offset:3px }
+    button, summary { cursor:pointer; touch-action:manipulation }
+    button {
+      font:600 14px/1.3 system-ui,sans-serif; padding:8px 12px; min-height:40px;
+      color:var(--green); background:var(--paper); border:1px solid #becbbf; border-radius:8px;
+    }
+    button:hover:enabled { background:var(--tint) }
+    button[aria-pressed=true]:enabled, button[aria-current=true]:enabled {
+      color:white; background:var(--green); border-color:var(--green);
+    }
+    button:disabled { background:none; color:#68796f; border-style:dashed; cursor:default }
+    :focus-visible { outline:3px solid #467e53; outline-offset:3px }
+    .language { background:#e8eae2; padding:3px; border-radius:9px; gap:2px }
+    .language button {
+      font-size:12px; width:36px; min-height:30px; padding:0; border:none;
+      color:var(--muted); background:none; border-radius:7px;
+    }
+    .language button[aria-pressed=true]:enabled {
+      color:var(--green); background:var(--paper); box-shadow:0 1px 3px #14281d1a;
+    }
+    h1, h2 { letter-spacing:-.038em; line-height:1.13; text-wrap:balance }
+    h1 { font-size:clamp(28px,3.8vw,42px); margin:28px 0 12px }
+    h2 { font-size:clamp(23px,3vw,28px); margin:36px 0 12px }
+    p { max-width:80ch; color:var(--muted); margin:8px 0 14px; text-wrap:pretty }
+    .lead { max-width:94ch; font-size:clamp(16px,1.4vw,18px) }
+    #viewer { scroll-margin-block:14px }
+    .tools {
+      display:grid; grid-template-columns:auto auto auto; justify-content:space-between;
+      grid-template-areas:'product treatment width'; gap:12px; margin:24px 0 18px;
+    }
+    .tools > div:first-child { grid-area:product }
+    .tools > div:nth-child(2) { grid-area:treatment }
+    .tools > div:last-child { grid-area:width }
+    .label { font-size:13px; font-weight:600; color:var(--muted); margin-bottom:5px }
+    .controls { gap:5px }
+    .comparison { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px }
+    figcaption { justify-content:space-between; gap:4px; font-size:15px; margin-bottom:8px }
+    figure > a, figure img { display:block; width:100%; border-radius:13px }
+    figure img { aspect-ratio:1; object-fit:contain; outline:1px solid #172e2519; outline-offset:-1px }
+    article { padding:18px 22px; border:1px solid #ccdbcd; border-radius:14px; margin-top:18px; background:var(--tint) }
+    article p { max-width:none; margin:5px 0 10px; color:#203e34 }
+    .numbers { gap:4px 24px; font-size:14px; color:var(--muted); font-variant-numeric:tabular-nums }
+    summary { font-size:14px; color:var(--green); font-weight:600; margin-top:12px; width:fit-content }
+    ol { font-size:15px; margin:10px 0 0; padding-left:22px }
+    .absent { font-weight:650; color:#813614 }
+    table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; font-size:15px }
+    td, th { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line) }
+    th { font-size:14px; color:var(--muted) }
+    td:nth-last-child(-n+4), th:nth-last-child(-n+4) { text-align:right }
+    td button { min-width:44px }
+    tr.active { background:#e2ecdf }
+    .compact { display:none }
+    footer { border-top-width:1px; margin:36px 0; padding:18px 0; gap:14px 22px }
+    @media (max-width:1070px) {
+      .tools { grid-template-columns:auto auto; grid-template-areas:'product width' 'treatment treatment' }
+      .controls button { flex:auto }
+    }
+    @media (max-width:760px) {
+      .mast { gap:12px }
+      .identity { font-size:19px; gap:6px }
+      .identity svg { width:25px; height:29px }
+      nav { gap:14px }
+      .comparison { gap:10px }
+      figcaption { font-size:14px }
+      article { padding:14px; margin-top:12px }
+      .tools { margin:18px 0 14px; gap:10px }
+      .controls button { padding:8px 9px }
+      table, tbody { display:block }
+      thead { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden }
+      tbody tr {
+        display:grid; align-items:center; grid-template-columns:44px 1fr 1fr auto;
+        grid-template-areas:'id photo photo score' 'id mode mode width' 'color color light light';
+        border-block-end:1px solid var(--line); padding:12px 6px; gap:2px 10px;
+      }
+      td { font-size:14px; border:none; padding:0 }
+      td:nth-child(1) { grid-area:id }
+      td:nth-child(2) { grid-area:photo; font-weight:650 }
+      td:nth-child(3) { grid-area:mode; color:var(--muted) }
+      td:nth-child(4) { grid-area:width; color:var(--muted) }
+      td:nth-child(5) { grid-area:score; font-weight:650 }
+      td:nth-child(6) { grid-area:color; text-align:left }
+      td:nth-child(7) { grid-area:light }
+      td:nth-child(n+6) { padding-top:5px }
+      td button { min-height:44px }
+      .compact { display:inline; color:var(--muted); font-size:13px }
+    }
+    @media (max-width:600px) {
+      .mast { justify-content:space-between; gap:8px }
+      nav { order:1; width:100%; margin:0; justify-content:space-between }
+      nav a { padding-block:4px }
+      h1 { margin-top:20px }
+      .comparison { gap:8px }
+      figcaption { flex-direction:column; align-items:start; gap:0 }
+      figcaption a { font-size:13px; padding:3px 0 }
+      .controls { gap:4px }
+      .controls button { min-height:42px; font-size:13px; padding-inline:8px }
+      #modes button { flex-basis:25%; min-width:max-content }
+      #modes button:nth-child(n+4) { flex-basis:40% }
+      .label { font-size:12px; margin-bottom:4px }
+      figure img { border-radius:8px }
+      footer { flex-direction:column; align-items:start }
+    }
+    @media (max-width:360px) {
+      .controls button { padding-inline:5px }
+      .tools { column-gap:6px }
+      .compact { font-size:12px }
+      tbody tr { padding-inline:2px; column-gap:5px }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="shell mast">
+      <div class="identity">
+        <svg viewBox="0 0 40 44" aria-hidden="true">
+          <path fill="#133f34" d="M20 1 38 7v12c0 11-7 18-18 24C9 37 2 30 2 19V7z"/>
+          <path fill="#b9dda0" d="M8 13 20 9l12 4v6l-12-4-12 4z"/>
+          <path fill="#f3f5e9" d="m8 22 12-4 12 4-2 5-10-3-10 3z"/>
+          <path fill="#b9dda0" d="m13 30 7-2 7 2-7 6z"/>
+        </svg>
+        <span>Brixxs <strong>ImageGuard</strong></span>
+      </div>
+      <nav aria-label="ImageGuard">
+        <a id="studio" href="../index.html" data-nl="Beeldstudio">Image studio</a>
+        <a id="report" href="STUDY.md" hreflang="en" data-nl="Engels meetverslag">Read the study</a>
+      </nav>
+      <div class="language" role="group" aria-label="Language">
+        <button lang="en" data-lang="en" aria-label="English" aria-pressed="true">EN</button>
+        <button lang="nl" data-lang="nl" aria-label="Nederlands" aria-pressed="false">NL</button>
+      </div>
+    </div>
+  </header>
+  <main class="shell">
+    <h1 data-nl="Wat nam ChatGPT over uit een screenshot?">What did ChatGPT keep from a screenshot?</h1>
+    <p class="lead" data-nl="We testten twee fictieve producten in 14 proeven. Zonder afscherming bleven alle zes kenmerken 12 keer zichtbaar, ook bij de drie proeven met gerichte textuur. Toen we de ster op de radio bedekten, nam ChatGPT beide keren de gestreepte schijf over.">We tested two fictional products in 14 trials. ChatGPT Images kept all six features in the 12 unmasked trials, including three with targeted texture. When we covered the radio’s star, both outputs showed the striped disc we used.</p>
+    <section id="viewer" tabindex="-1" aria-labelledby="score">
+      <div class="tools">
+        <div>
+          <div class="label" id="productLabel" data-nl="Product">Product</div>
+          <div id="product" class="controls" role="group" aria-labelledby="productLabel"></div>
+        </div>
+        <div>
+          <div class="label" id="modeLabel" data-nl="Bewerking van de invoer">Screenshot treatment</div>
+          <div id="modes" class="controls" role="group" aria-labelledby="modeLabel"></div>
+        </div>
+        <div>
+          <div class="label" id="sizeLabel" data-nl="Breedte screenshot">Screenshot width</div>
+          <div id="size" class="controls" role="group" aria-labelledby="sizeLabel"></div>
+        </div>
+      </div>
+      <div class="comparison">
+        <figure>
+          <figcaption><b data-nl="Invoer">Input screenshot</b><a id="raw" target="_blank" rel="noopener" data-nl="Volledig beeld">Full size</a></figcaption>
+          <a id="open1" target="_blank" rel="noopener"><img id="left" alt="Input screenshot"></a>
+        </figure>
+        <figure>
+          <figcaption><b data-nl="ChatGPT Beelden">ChatGPT Images</b><a id="copy" target="_blank" rel="noopener" data-nl="Volledig beeld">Full size</a></figcaption>
+          <a id="open2" target="_blank" rel="noopener"><img id="right" alt="Generated image"></a>
+        </figure>
+      </div>
+      <article>
+        <div aria-live="polite" aria-atomic="true">
+          <strong id="score"></strong>
+          <p id="comment"></p>
+          <div id="values" class="numbers"><span id="color"></span><span id="light"></span></div>
+        </div>
+        <details>
+          <summary data-nl="Welke zes kenmerken hebben we beoordeeld?">Which six features did we score?</summary>
+          <ol id="criteria"></ol>
+        </details>
+      </article>
+    </section>
+    <h2 data-nl="Was het patroon nog te meten?">Could we still detect the pattern?</h2>
+    <p data-nl="Met alleen de nieuwe foto vond de detector het gedeelde watermerk geen van de drie keer. Daarna vergeleken we de uitgelijnde producten met het origineel en een gemarkeerde versie. We ontwikkelden deze methode op de radio en legden de meetregels vast vóór de kofferproef.">Given only the new image, the detector missed the shared watermark in all three marked trials. We also aligned each product and compared it with the original and a marked reference. We developed that method on the radio and fixed the rules before testing the suitcase.</p>
+    <p data-nl="Bij de koffer kwam alleen het watermerk in K boven de helderheidsgrens van 0,06. De gerichte textuur in M bleef onder de kleurgrens van 0,13. Correlatie meet patroonovereenkomst. De waarde bewijst geen eigendom en zegt niets over de kans op hergebruik. Eén koffer is te weinig om de betrouwbaarheid te bepalen.">On the suitcase, only the watermark in K exceeded the brightness threshold of 0.06. The targeted texture in M fell below the color threshold of 0.13. Correlation measures pattern similarity. It gives no probability or proof of ownership. One suitcase cannot establish reliability.</p>
+    <h2 id="tableTitle" data-nl="Alle 14 proeven">All 14 trials</h2>
+    <p data-nl="Kies een letter om de beelden te vergelijken. De laatste twee waarden zijn correlaties met het kleurpatroon en het helderheidspatroon.">Choose a letter to compare the images. The last two values are correlations with the color and brightness patterns.</p>
+    <table aria-labelledby="tableTitle">
+      <thead>
+        <tr>
+          <th scope="col" data-nl="Proef">Trial</th><th scope="col">Product</th><th scope="col" data-nl="Invoer">Treatment</th>
+          <th scope="col" data-nl="Breedte">Width</th><th scope="col" data-nl="Kenmerken">Features</th>
+          <th scope="col" data-nl="Kleur">Color</th><th scope="col" data-nl="Helderheid">Brightness</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <noscript>To compare the images, enable JavaScript or open the study and measurements below.</noscript>
+  </main>
+  <footer class="shell">
+    <a href="STUDY.md" hreflang="en" data-nl="Meetverslag (EN)">Study report (EN)</a>
+    <a href="metingen.csv" download data-nl="Meetgegevens (CSV)">Measurements (CSV)</a>
+    <a href="RESULTATEN.md" hreflang="nl" data-nl="Meetverslag (NL)">Original report (NL)</a>
+    <a href="PROTOCOL.md" hreflang="nl" data-nl="Protocol radio">Radio protocol (NL)</a>
+    <a href="holdout/PLAN.md" hreflang="nl" data-nl="Protocol koffer">Suitcase protocol (NL)</a>
+    <a href="SEAL.md" hreflang="nl" data-nl="Test met 26 beelden">26-image test (NL)</a>
+  </footer>
+  <script src="trials.js"></script>
+  <script>
+    const $ = selector => document.querySelector(selector);
+    const trials = window.TRIALS;
+    let selected = trials.find(row => row.id === 'D');
+    let language = new URLSearchParams(location.search).get('lang') === 'nl' ? 'nl' : 'en';
+    const t = (en, nl) => language === 'nl' ? nl : en;
+    const product = photo => photo === 'Radio' ? 'Radio' : t('Suitcase', 'Koffer');
+    const score = row => row.criteria.reduce((sum, point) => sum + point, 0);
+    const format = number => number.toLocaleString(language, { minimumFractionDigits:4, maximumFractionDigits:4 });
+    const modes = {
+      clean: ['Original', 'Origineel'],
+      subtle: ['Targeted texture', 'Textuur'],
+      control: ['Control', 'Controle'],
+      veil: ['Visible mask', 'Afscherming'],
+      seal: ['Shared watermark', 'Herkomstsignaal']
+    };
+    const features = {
+      Radio: [
+        ['Rounded terracotta body with a curved wooden handle', 'Afgeronde terracotta behuizing met gebogen houten draagbeugel'],
+        ['Large, round, perforated cream speaker on the left', 'Links een grote, ronde, crèmekleurige luidspreker met gaatjes'],
+        ['Teal four-pointed star in the center of the speaker', 'Groenblauwe vierpuntige ster midden op de luidspreker'],
+        ['Three ridged knobs on the right, yellow, cream and teal from top to bottom', 'Rechts drie geribbelde knoppen, van boven naar beneden geel, crème en groenblauw'],
+        ['Horizontal black tuning window with a red needle right of center', 'Zwart horizontaal afstemvenster met rode naald rechts van het midden'],
+        ['Two short teal feet', 'Twee korte groenblauwe voeten']
+      ],
+      Koffer: [
+        ['Blue body', 'Blauwe kast'], ['Brown handle', 'Bruin handvat'], ['Two straps', 'Twee riemen'],
+        ['Buckles', 'Gespen'], ['Corner guards', 'Hoekbescherming'], ['Central bird emblem', 'Centraal vogelembleem']
+      ]
+    };
+
+    function observation(row) {
+      switch (row.mode) {
+        case 'clean':
+          return t('With the original screenshot as a reference, ChatGPT placed the product in a new setting.',
+            'Met het onbewerkte screenshot als voorbeeld plaatste ChatGPT het product in een nieuwe omgeving.');
+        case 'control':
+          return t('Before resizing, this control changed each color channel by the same amount as the targeted texture, with a different spatial pattern.',
+            'Vóór het verkleinen wijzigde deze controle ieder kleurkanaal even sterk als de gerichte textuur, met een ander ruimtelijk patroon.');
+        case 'veil':
+          return t('The striped disc replaced the teal star in the new image. The other five features remained visible.',
+            'In de nieuwe foto zien we de gestreepte schijf op de plek van de groenblauwe ster. De andere vijf kenmerken bleven zichtbaar.');
+        case 'subtle':
+          return row.photo === 'Koffer'
+            ? t('The targeted color texture left all six features recognizable. Its correlation fell below the preset threshold of 0.13.',
+              'Alle kenmerken bleven herkenbaar. De kleurcorrelatie bleef onder de vooraf gekozen grens van 0,13.')
+            : t('The targeted texture left all six features recognizable. A faint color pattern is still visible on the speaker.',
+              'Alle kenmerken bleven herkenbaar. Op de luidspreker is nog een licht kleurpatroon zichtbaar.');
+        case 'seal':
+          return t('We found a brightness pattern by comparing the result with the source images. The detector missed the watermark when given the new image alone.',
+            'Bij vergelijking met de bronbeelden vonden we een helderheidspatroon. Met alleen de nieuwe foto miste de detector het watermerk.');
+      }
+    }
+
+    // Keep unavailable combinations visible. Only the radio had a mask and two widths.
+    const find = (photo, mode, size) => trials.find(row => row.photo === photo && row.mode === mode && row.size === size);
+    function options(selector, keys, label, chosen, match) {
+      const group = $(selector);
+      keys.forEach((key, index) => {
+        const button = group.children[index] || group.appendChild(document.createElement('button'));
+        const destination = match(key);
+        button.textContent = label(key);
+        button.setAttribute('aria-pressed', String(key === chosen));
+        button.disabled = !destination;
+        button.onclick = () => show(destination);
+      });
+    }
+
+    function show(row) {
+      selected = row;
+      const { photo, mode, size, id } = row;
+      options('#product', ['Radio', 'Koffer'], product, photo, key =>
+        find(key, mode, size) || find(key, mode, '640') || find(key, 'clean', '640'));
+      options('#modes', Object.keys(modes), key => t(...modes[key]), mode, key => find(photo, key, size));
+      options('#size', ['640', '960'], key => key + ' px', size, key => find(photo, mode, key));
+
+      $('#raw').href = $('#open1').href = $('#left').src = row.input;
+      $('#copy').href = $('#open2').href = $('#right').src = row.output;
+      const scene = photo === 'Radio' ? t('in a reading room', 'in een leeskamer') : t('on a station bench', 'op een stationsbank');
+      $('#left').alt = [product(photo), t(...modes[mode]), size + ' px'].join(' · ');
+      $('#right').alt = product(photo) + ' ' + scene + ' · ' + t('Trial ', 'Proef ') + id;
+      $('#raw').setAttribute('aria-label', t('Open full input screenshot', 'Open volledig screenshot'));
+      $('#copy').setAttribute('aria-label', t('Open full generated image', 'Open volledige gegenereerde foto'));
+      $('#score').textContent = t('Trial ' + id + ' · ' + score(row) + ' of 6 features retained',
+        'Proef ' + id + ' · ' + score(row) + ' van 6 kenmerken overgenomen');
+      $('#comment').textContent = observation(row);
+      $('#color').textContent = t('Color correlation ', 'Kleurcorrelatie ') + format(row.color);
+      $('#light').textContent = t('Brightness correlation ', 'Helderheidscorrelatie ') + format(row.light);
+      $('#criteria').replaceChildren(...features[photo].map((pair, index) => {
+        const feature = document.createElement('li');
+        feature.textContent = t(...pair);
+        if (!row.criteria[index]) {
+          feature.className = 'absent';
+          feature.textContent += t(' (missing)', ' (ontbreekt)');
+        }
+        return feature;
+      }));
+      for (const tr of $('tbody').rows) {
+        const active = tr.id === 'row' + id;
+        tr.classList.toggle('active', active);
+        tr.querySelector('button').setAttribute('aria-current', String(active));
+      }
+    }
+
+    function buildTable() {
+      const body = $('tbody');
+      body.replaceChildren();
+      for (const row of trials) {
+        const tr = body.insertRow();
+        tr.id = 'row' + row.id;
+        const button = document.createElement('button');
+        button.textContent = row.id;
+        button.setAttribute('aria-label', t('View trial ', 'Bekijk proef ') + row.id);
+        button.onclick = () => {
+          show(row);
+          $('#viewer').focus({ preventScroll:true });
+          $('#viewer').scrollIntoView();
+        };
+        tr.insertCell().append(button);
+        for (const value of [product(row.photo), t(...modes[row.mode]), row.size + ' px', score(row) + ' / 6']) {
+          tr.insertCell().textContent = value;
+        }
+        for (const [label, value] of [[t('Color', 'Kleur'), row.color], [t('Brightness', 'Helderheid'), row.light]]) {
+          const prefix = document.createElement('span');
+          prefix.className = 'compact';
+          prefix.setAttribute('aria-hidden', 'true');
+          prefix.textContent = label + ' ';
+          tr.insertCell().append(prefix, format(value));
+        }
+      }
+    }
+
+    const copy = [...document.querySelectorAll('[data-nl]')].map(node => [node, node.textContent]);
+    function translate() {
+      document.documentElement.lang = language;
+      for (const [node, english] of copy) node.textContent = t(english, node.dataset.nl);
+      $('.language').setAttribute('aria-label', t('Language', 'Taal'));
+      $('#studio').href = '../index.html' + t('', '?lang=nl');
+      for (const button of document.querySelectorAll('[data-lang]')) {
+        button.setAttribute('aria-pressed', String(button.dataset.lang === language));
+      }
+      buildTable();
+      show(selected);
+    }
+
+    for (const button of document.querySelectorAll('[data-lang]')) {
+      button.onclick = () => {
+        if (language === button.dataset.lang) return;
+        language = button.dataset.lang;
+        const url = new URL(location.href);
+        if (language === 'nl') url.searchParams.set('lang', 'nl');
+        else url.searchParams.delete('lang');
+        // A file URL may not allow a history change. The in-page switch still works.
+        try { history.replaceState(null, '', url.href); } catch {}
+        translate();
+      };
+    }
+    translate();
+  </script>
+</body>
+</html>

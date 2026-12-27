@@ -1,0 +1,207 @@
+{
+  "browser": "159.0.8154.113",
+  "deviceScaleFactor": 1,
+  "source": "0a58fee0b5624316d6738a5b980896984b839d00b98c108373f867dbebb259ea",
+  "rows": [
+    {
+      "name": "clean-640.png",
+      "sha256": "62f43ba9bece9930cb266f19896fad6deecb3ec84d7186b406f841175526aec2",
+      "size": 640,
+      "mode": "clean",
+      "stats": {
+        "coverage": 0,
+        "focus": null,
+        "method": "clean",
+        "psnr": null,
+        "maxDelta": 0
+      },
+      "seal": {
+        "score": 2.4423571224640845,
+        "found": false,
+        "threshold": 7,
+        "alignmentScore": 3.9887419299383287,
+        "alignment": {
+          "dx": 0.022222222222222223,
+          "dy": -0.013888888888888888,
+          "scaleX": 0.9777777777777777,
+          "scaleY": 1
+        }
+      }
+    },
+    {
+      "name": "clean-960.png",
+      "sha256": "9aee1c517e99d59ed9d253c0c981ec4f939f327d45238a3cdeac0e50ba9b39a1",
+      "size": 960,
+      "mode": "clean",
+      "stats": {
+        "coverage": 0,
+        "focus": null,
+        "method": "clean",
+        "psnr": null,
+        "maxDelta": 0
+      },
+      "seal": {
+        "score": 2.244389107100744,
+        "found": false,
+        "threshold": 7,
+        "alignmentScore": 4.106004920619939,
+        "alignment": {
+          "dx": 0.022222222222222223,
+          "dy": -0.013888888888888888,
+          "scaleX": 0.9777777777777777,
+          "scaleY": 1
+        }
+      }
+    },
+    {
+      "name": "subtle-640.png",
+      "sha256": "10fbe2dbd3e9fe62814b45def663e3bd5841b0604f91b638853389f3eb8bb06e",
+      "size": 640,
+      "mode": "subtle",
+      "stats": {
+        "coverage": 0,
+        "focus": null,
+        "method": "local-model",
+        "psnr": 34.876079928764064,
+        "maxDelta": 9
+      },
+      "seal": {
+        "score": 0.8176445457520433,
+        "found": false,
+        "threshold": 7,
+        "alignmentScore": 3.7608864690270774,
+        "alignment": {
+          "dx": -0.022222222222222223,
+          "dy": -0.022222222222222223,
+          "scaleX": 0.9333333333333333,
+          "scaleY": 0.9333333333333333
+        }
+      }
+    },
+    {
+      "name": "subtle-960.png",
+      "sha256": "cb86781d7c196f1c91bafd46ba5cbe47b4b1cd412444f3a11969ab1a7591d9d0",
+      "size": 960,
+      "mode": "subtle",
+      "stats": {
+        "coverage": 0,
+        "focus": null,
+        "method": "local-model",
+        "psnr": 34.876079928764064,
+        "maxDelta": 9
+      },
+      "seal": {
+        "score": 2.090435984521617,
+        "found": false,
+        "threshold": 7,
+        "alignmentScore": 4.057611347769386,
+        "alignment": {
+          "dx": 0.019444444444444445,
+          "dy": -0.005555555555555556,
+          "scaleX": 0.9777777777777777,
+          "scaleY": 1.011111111111111
+        }
+      }
+    },
+    {
+      "name": "control-640.png",
+      "sha256": "8d51281dbd10808dd6ba29e7d78cea31b0d45f73bb6466f5af6c36e9afcaa1d7",
+      "size": 640,
+      "mode": "control",
+      "stats": {
+        "coverage": 0,
+        "focus": null,
+        "method": "matched-control",
+        "psnr": 34.876079928764064,
+        "maxDelta": 9
+      },
+      "seal": {
+        "score": 1.8696213752782886,
+        "found": false,
+        "threshold": 7,
+        "alignmentScore": 3.884012612620272,
+        "alignment": {
+          "dx": 0.022222222222222223,
+          "dy": -0.013888888888888888,
+          "scaleX": 0.9777777777777777,
+          "scaleY": 1
+        }
+      }
+    },
+    {
+      "name": "control-960.png",
+      "sha256": "b3b83d730adb533653ffabb1495ef533e5cfd7d30aea127ceb1bb3c775e426c4",
+      "size": 960,
+      "mode": "control",
+      "stats": {
+        "coverage": 0,
+        "focus": null,
+        "method": "matched-control",
+        "psnr": 34.876079928764064,
+        "maxDelta": 9
+      },
+      "seal": {
+        "score": 1.805562414056988,
+        "found": false,
+        "threshold": 7,
+        "alignmentScore": 3.979645086192097,
+        "alignment": {
+          "dx": 0.022222222222222223,
+          "dy": -0.013888888888888888,
+          "scaleX": 0.9777777777777777,
+          "scaleY": 1
+        }
+      }
+    },
+    {
+      "name": "seal-640.png",
+      "sha256": "e56cfe34d2cd02dc41ab380d1b5b02a63df4f4416ed6993c612f7aa75abba06b",
+      "size": 640,
+      "mode": "seal",
+      "stats": {
+        "coverage": 0,
+        "focus": null,
+        "method": "seal",
+        "psnr": 43.76635743275352,
+        "maxDelta": 2
+      },
+      "seal": {
+        "score": 10.823760722358097,
+        "found": true,
+        "threshold": 7,
+        "alignmentScore": 9.8369729401387,
+        "alignment": {
+          "dx": 0,
+          "dy": -0.002777777777777778,
+          "scaleX": 1,
+          "scaleY": 1
+        }
+      }
+    },
+    {
+      "name": "seal-960.png",
+      "sha256": "62df3cdf1d95c3d57811c356e40b3a33dc8b787e4901909c6f7bde477cd8ee81",
+      "size": 960,
+      "mode": "seal",
+      "stats": {
+        "coverage": 0,
+        "focus": null,
+        "method": "seal",
+        "psnr": 43.76635743275352,
+        "maxDelta": 2
+      },
+      "seal": {
+        "score": 10.068828515710331,
+        "found": true,
+        "threshold": 7,
+        "alignmentScore": 9.199263847184927,
+        "alignment": {
+          "dx": 0,
+          "dy": -0.002777777777777778,
+          "scaleX": 1,
+          "scaleY": 1
+        }
+      }
+    }
+  ]
+}

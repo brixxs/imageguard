@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brixxs ImageGuard · Lokaal lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;width:min(1040px,93%);font:16px/1.5 system-ui,sans-serif;background:#f7f6f1;color:#172f28}
+header{display:flex;align-items:center;justify-content:space-between;font-size:19px;letter-spacing:-.7px;padding:22px 0;border-bottom:1px solid #d5dad3}header small{font-size:13px;color:#51665a;letter-spacing:0}
+main{padding:36px 0}h1{font-size:clamp(28px,4vw,40px);margin:0 0 8px;letter-spacing:-1.6px;line-height:1.12}p{margin:8px 0 18px;max-width:76ch;color:#495f55}label{cursor:pointer}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 30px}
+button,a{font:600 15px system-ui,sans-serif;border:1px solid #c8d1c6;border-radius:9px;cursor:pointer;background:white;padding:11px 18px;color:#164b3c;text-decoration:none}
+button[aria-pressed=true],#run,a{background:#164b3c;color:white;border-color:#164b3c}button:disabled{opacity:.6;cursor:wait}
+#files{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:18px;margin:26px 0 16px}
+#files label{display:flex;flex-direction:column;gap:12px;background:#fffefa;border:1px solid #d7dcd3;border-radius:16px;padding:16px;font-weight:600;min-width:0}
+#files img{object-fit:contain;display:block;width:100%;height:clamp(120px,24vh,240px);background:#e8ebe3;border-radius:8px}img:not([src]){opacity:.55}
+input{max-width:100%;cursor:pointer;color:#395048}
+input::file-selector-button{border:1px solid #c8d1c6;background:white;padding:9px;border-radius:7px;cursor:pointer;color:#164b3c}
+[hidden]{display:none!important}.bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:22px}
+aside{background:#e5efdf;border-radius:12px;padding:16px 21px;margin:25px 0;white-space:pre-line}
+#go{display:inline-block;margin-top:10px}select{font:inherit;padding:6px;border:1px solid #b5c3b4;border-radius:6px;background:white;color:#16382d}
+@media(max-width:600px){main{padding:18px 0}header small{display:none}h1{letter-spacing:-1px}}
+</style></head>
+<body><header><span>Brixxs <strong>ImageGuard</strong> · Lab</span><small>Lokale verwerking op deze Mac</small></header>
+<main><nav><button id="trace" aria-pressed="true">Hergebruik onderzoeken</button><button id="fit" aria-pressed="false">Textuur berekenen</button></nav>
+<h1 id="headline"></h1><p id="lead"></p>
+<div id="files">
+<label>1 · Origineel<img alt=""><input id="source" type="file" accept="image/png,image/jpeg,image/webp"></label>
+<label>2 · Beschermde versie<img alt=""><input id="marked" type="file" accept="image/png,image/jpeg,image/webp"></label>
+<label>3 · Mogelijke kopie<img alt=""><input id="candidate" type="file" accept="image/png,image/jpeg,image/webp"></label>
+</div>
+<small>Vierkante beelden van 224 t/m 2048 pixels zonder transparantie. <span id="pair">Gebruik voor de eerste twee dezelfde uitsnede en afmetingen.</span></small>
+<div class="bar"><label id="kind">Methode <select id="mode"><option value="seal">Herkomstsignaal</option><option value="subtle">Gerichte textuur</option></select></label><button id="run">Vergelijk beelden</button></div>
+<aside aria-live="polite" hidden><strong id="result"></strong><p id="note"></p><a id="go" download="imageguard.rgb" hidden>Bewaar .rgb</a></aside>
+<p id="info"></p>
+</main>
+<script>
+'use strict';
+const $=s=>document.querySelector(s), inputs=[...document.querySelectorAll('input')];
+let fit=false, link, generation=0;
+function reset(){
+ generation++;$('aside').hidden=true;$('#go').hidden=true;
+ if(link){URL.revokeObjectURL(link);link=null}
+}
+function select(which){
+ fit=which;reset();
+ for(const el of inputs.slice(1))el.parentElement.hidden=fit;
+ $('#pair').hidden=fit;$('#kind').hidden=fit;
+ $('#fit').setAttribute('aria-pressed',String(fit));$('#trace').setAttribute('aria-pressed',String(!fit));
+ $('#headline').textContent=fit?'Bereken een patroon voor je eigen foto':'Is er een spoor van je foto terug te vinden?';
+ $('#lead').textContent=fit?'Het lab berekent een begrensde kleurtextuur voor één afbeelding. Dit kan zichtbaar zijn. In onze proef voorkwam het geen nabootsing.':'Het lab lijnt de mogelijke kopie uit met het origineel en vergelijkt die met de veranderingen in de beschermde versie. Gebruik ook een ongemarkeerde tegenproef.';
+ $('#info').textContent=fit?'Bij het eerste gebruik kunnen modelgewichten van TorchVision worden gedownload. Foto’s blijven lokaal. De berekening kan even duren.':'Dit is een verkennende correlatiemeting. Een hoge score kan ook ontstaan bij een gedeeld patroon of toevallige overeenkomst. De score is geen kans en bewijst geen eigendom. Sterke perspectiefwisselingen en andere uitsneden bemoeilijken de vergelijking.';
+ $('#run').textContent=fit?'Bereken textuur':'Vergelijk beelden';
+}
+$('#fit').onclick=()=>select(true);$('#trace').onclick=()=>select(false);
+$('#mode').onchange=reset; select(false);
+for(const el of inputs)el.onchange=()=>{
+ reset();
+ const img=el.previousElementSibling;
+ if(img.src)URL.revokeObjectURL(img.src);
+ if(el.files[0])img.src=URL.createObjectURL(el.files[0]);else img.removeAttribute('src');
+};
+async function png(input){
+ if(!input.files.length)throw Error('Kies voor elk veld een foto.');
+ const img=input.previousElementSibling;await img.decode();
+ const n=img.naturalWidth;
+ if(n!==img.naturalHeight||n<224||n>2048)throw Error('Gebruik vierkante foto’s van 224 tot en met 2048 px.');
+ const c=document.createElement('canvas');c.width=n;c.height=n;c.getContext('2d').drawImage(img,0,0);
+ return c.toDataURL('image/png');
+}
+function f(num){return Number(num).toLocaleString('nl-NL',{maximumFractionDigits:4,minimumFractionDigits:3})}
+$('#run').onclick=async()=>{
+ reset();const token=generation;
+ $('aside').hidden=false;$('#result').textContent='Bezig met meten…';$('#note').textContent='';
+ document.querySelectorAll('button,input,select').forEach(x=>x.disabled=true);
+ try{
+  const args={mode:$('#mode').value};
+  for(const input of inputs.slice(0,fit?1:3))args[input.id]=await png(input);
+  const resp=await fetch(fit?'fit':'trace',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(args)});
+  const ans=await resp.json();if(!ans.ok)throw Error(ans.error);
+  if(token!==generation)return;
+  if(fit){
+    const bytes=Uint8Array.from(atob(ans.delta),x=>x.charCodeAt(0));
+    link=URL.createObjectURL(new Blob([bytes],{type:'application/octet-stream'})); $('#go').href=link;$('#go').hidden=false;
+    $('#result').textContent='Textuur gereed · PSNR '+f(ans.psnr)+' dB';
+    $('#note').textContent='Open dezelfde foto in de beeldstudio. Kies Subtiele textuur en laad het .rgb-bestand. De normale instelling is 1,0×.';
+  }else{
+    $('#result').textContent='Patrooncorrelatie '+f(ans.correlation);
+    $('#note').textContent='Overeenkomst na uitlijning '+f(ans.alignment)+' over '+ans.blocks+' blokken. Vergelijk met een schone controle van hetzelfde ontwerp. De onderzoeksgrenzen van de radio zijn geen algemene drempels.';
+  }
+ }catch(e){$('#result').textContent=e.message;$('#note').textContent='Controleer je invoer en of het lokale lab nog actief is.'}
+ finally{document.querySelectorAll('button,input,select').forEach(x=>x.disabled=false)}
+};
+</script></body></html>

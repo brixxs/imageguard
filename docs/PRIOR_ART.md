@@ -1,0 +1,26 @@
+# What we learned from other projects
+
+Reviewed on 27 December 2026. This is a focused technical comparison, not a systematic review or a novelty search. These are links to the authors’ work. No implementation or trained weights from the projects below are bundled in ImageGuard.
+
+| Project or paper | What the authors study | Decision in ImageGuard |
+|---|---|---|
+| [Adobe TrustMark](https://github.com/adobe/trustmark) | Embedding and reading a message in an image, with model and code options | Publish a runnable example and explain exactly what the decoder can return. We keep the browser demo independent of a model download. |
+| [Meta Watermark Anything](https://github.com/facebookresearch/watermark-anything) | Localizing watermarks, including multiple messages in a single image | Distinguish a local region from a whole image. Our current edition detector assigns at most one label and cannot resolve collages. |
+| [VINE and W-Bench](https://github.com/Shilin-LU/VINE) | Testing watermark robustness under generative editing | Separate the original, display capture and regenerated image. Show the actual edits and include clean comparisons. |
+| [WAVES](https://github.com/umd-huang-lab/WAVES) | Benchmarking watermark robustness alongside image quality | Publish both the decision rule and visible examples. Document misses and unrelated-key checks. |
+| [PhotoGuard](https://github.com/MadryLab/photoguard) and [VETO](https://arxiv.org/abs/2607.27292) | Making image editing or reference-based reuse harder | Score the visible design features independently of detectable traces. Our learned color texture did not prevent the tested copies. |
+| [TRACEMARK](https://arxiv.org/abs/2611.07632) | Learning identifiers through a particular editor to attribute an edit to a registered user | Ask a narrower question about an edition of a specific image. Keep the editor independent and allow an inconclusive outcome. |
+| [ReliaGuard](https://arxiv.org/abs/2611.16368) | Source attribution and localization when an editor reconstructs parts of the scene | Avoid interpreting residuals as an edit map. We do not infer which pixels were intentionally edited. |
+| [Self-Authenticating Diffusion Watermarking](https://arxiv.org/abs/2612.37383) | Distinguishing source evidence from integrity in diffusion watermarking | Separate edition similarity from integrity. An altered image may still correlate with an issued edition. |
+
+## Our research question
+
+Can a publisher with a saved original and a small local key tell which of 16 subtle releases most resembles a regenerated image? The publisher has no access to the editor’s training process or weights. A casual viewer should also be able to check a complete screenshot using only the key. These two scenarios require different detectors.
+
+The code uses established ideas including spread-spectrum watermarking, Walsh patterns, normalized correlation, geometric registration and optical flow. Local orthogonality describes the discrete code grid only. Resizing, image boundaries, interpolation and editing change it. Our contribution here is a particular implementation and an inspectable paired experiment, with evidence of where it fails. No claim of priority or superior accuracy is implied.
+
+## Credits and terms
+
+Brixxs ImageGuard is independently written. The [MIT license](../LICENSE) covers the project code and documentation. The four fictional product images and the generated examples were made with OpenAI image tools for these tests. Brixxs permits their reuse under the same terms to the extent it holds applicable rights. Do not infer a right to use third-party brands. Test JSON files contain disposable public research seeds.
+
+The optional local tools use [Playwright](https://github.com/microsoft/playwright), [NumPy](https://numpy.org/), [Pillow](https://python-pillow.org/), [OpenCV](https://opencv.org/) and, for the texture experiment, [PyTorch](https://pytorch.org/) and [TorchVision](https://github.com/pytorch/vision). Those packages and the external [scikit-image examples](https://scikit-image.org/docs/stable/api/skimage.data.html) retain their own terms. They are not distributed in the offline download. Refer to the upstream pages before redistributing models or data.

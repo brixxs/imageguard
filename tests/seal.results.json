@@ -1,0 +1,657 @@
+{
+  "image": [
+    1024,
+    1024
+  ],
+  "maxDelta": 2,
+  "psnr": 43.76,
+  "rows": {
+    "control": {
+      "png": {
+        "found": false,
+        "score": -0.61,
+        "peak": 3.292
+      },
+      "scale640": {
+        "found": false,
+        "score": -0.783,
+        "peak": 3.399
+      },
+      "scale320": {
+        "found": false,
+        "score": -1.143,
+        "peak": 3.316
+      },
+      "jpeg85": {
+        "found": false,
+        "score": -0.41,
+        "peak": 3.611
+      },
+      "scale640jpeg71": {
+        "found": false,
+        "score": 0.094,
+        "peak": 3.176
+      },
+      "shift": {
+        "found": false,
+        "score": -0.672,
+        "peak": 3.562
+      },
+      "crop": {
+        "found": false,
+        "score": -0.13,
+        "peak": 3.177
+      },
+      "crop10pct": {
+        "found": false,
+        "score": 0.71,
+        "peak": 3.76
+      },
+      "crop25pct": {
+        "found": false,
+        "score": 1.01,
+        "peak": 2.888
+      },
+      "screenshot": {
+        "found": false,
+        "score": -0.783,
+        "peak": 3.399
+      }
+    },
+    "seal": {
+      "png": {
+        "found": true,
+        "score": 12.991,
+        "peak": 13.914
+      },
+      "scale640": {
+        "found": true,
+        "score": 13.047,
+        "peak": 13.771
+      },
+      "scale320": {
+        "found": true,
+        "score": 12.678,
+        "peak": 13.202
+      },
+      "jpeg85": {
+        "found": true,
+        "score": 12.672,
+        "peak": 13.32
+      },
+      "scale640jpeg71": {
+        "found": true,
+        "score": 12.778,
+        "peak": 13.096
+      },
+      "shift": {
+        "found": true,
+        "score": 12.944,
+        "peak": 14.133
+      },
+      "crop": {
+        "found": true,
+        "score": 12.54,
+        "peak": 14.184
+      },
+      "crop10pct": {
+        "found": true,
+        "score": 8.817,
+        "peak": 9.199
+      },
+      "crop25pct": {
+        "found": false,
+        "score": 0.412,
+        "peak": 3.05
+      },
+      "screenshot": {
+        "found": true,
+        "score": 13.047,
+        "peak": 13.771
+      }
+    },
+    "low": {
+      "png": {
+        "found": true,
+        "score": 8.358,
+        "peak": 8.991
+      },
+      "scale640": {
+        "found": true,
+        "score": 8.94,
+        "peak": 9.465
+      },
+      "scale320": {
+        "found": true,
+        "score": 9.181,
+        "peak": 9.355
+      },
+      "jpeg85": {
+        "found": true,
+        "score": 8.445,
+        "peak": 9.087
+      },
+      "scale640jpeg71": {
+        "found": true,
+        "score": 8.452,
+        "peak": 8.809
+      },
+      "shift": {
+        "found": true,
+        "score": 8.672,
+        "peak": 9.56
+      },
+      "crop": {
+        "found": true,
+        "score": 8.211,
+        "peak": 9.826
+      },
+      "crop10pct": {
+        "found": false,
+        "score": 5.431,
+        "peak": 6.03
+      },
+      "crop25pct": {
+        "found": false,
+        "score": 0.715,
+        "peak": 3.267
+      },
+      "screenshot": {
+        "found": true,
+        "score": 8.94,
+        "peak": 9.465
+      }
+    }
+  },
+  "synth": [
+    {
+      "type": "shapes",
+      "clean": {
+        "found": false,
+        "score": -1.065,
+        "peak": 3.48
+      },
+      "marked": {
+        "found": true,
+        "score": 29.514,
+        "peak": 29.888
+      }
+    },
+    {
+      "type": "type",
+      "clean": {
+        "found": false,
+        "score": -0.146,
+        "peak": 2.84
+      },
+      "marked": {
+        "found": true,
+        "score": 11.238,
+        "peak": 11.165
+      }
+    },
+    {
+      "type": "noise",
+      "clean": {
+        "found": false,
+        "score": -1.459,
+        "peak": 3.7
+      },
+      "marked": {
+        "found": false,
+        "score": -1.046,
+        "peak": 4.391
+      }
+    },
+    {
+      "type": "shapes",
+      "clean": {
+        "found": false,
+        "score": -0.402,
+        "peak": 2.861
+      },
+      "marked": {
+        "found": true,
+        "score": 24.826,
+        "peak": 24.839
+      }
+    },
+    {
+      "type": "type",
+      "clean": {
+        "found": false,
+        "score": -0.679,
+        "peak": 2.841
+      },
+      "marked": {
+        "found": true,
+        "score": 7.703,
+        "peak": 8.849
+      }
+    },
+    {
+      "type": "noise",
+      "clean": {
+        "found": false,
+        "score": 0.745,
+        "peak": 4.364
+      },
+      "marked": {
+        "found": false,
+        "score": 1.168,
+        "peak": 4.105
+      }
+    },
+    {
+      "type": "shapes",
+      "clean": {
+        "found": false,
+        "score": -0.986,
+        "peak": 3.15
+      },
+      "marked": {
+        "found": true,
+        "score": 28.307,
+        "peak": 27.535
+      }
+    },
+    {
+      "type": "type",
+      "clean": {
+        "found": false,
+        "score": -1.539,
+        "peak": 2.626
+      },
+      "marked": {
+        "found": true,
+        "score": 18.669,
+        "peak": 20.706
+      }
+    },
+    {
+      "type": "noise",
+      "clean": {
+        "found": false,
+        "score": 1.311,
+        "peak": 3.658
+      },
+      "marked": {
+        "found": false,
+        "score": 1.084,
+        "peak": 3.665
+      }
+    },
+    {
+      "type": "shapes",
+      "clean": {
+        "found": false,
+        "score": -0.347,
+        "peak": 3.228
+      },
+      "marked": {
+        "found": true,
+        "score": 25.971,
+        "peak": 25.116
+      }
+    },
+    {
+      "type": "type",
+      "clean": {
+        "found": false,
+        "score": 0.106,
+        "peak": 3.43
+      },
+      "marked": {
+        "found": true,
+        "score": 16.095,
+        "peak": 16.782
+      }
+    },
+    {
+      "type": "noise",
+      "clean": {
+        "found": false,
+        "score": 0.562,
+        "peak": 3.761
+      },
+      "marked": {
+        "found": false,
+        "score": 0.315,
+        "peak": 3.645
+      }
+    },
+    {
+      "type": "shapes",
+      "clean": {
+        "found": false,
+        "score": 0.455,
+        "peak": 2.889
+      },
+      "marked": {
+        "found": true,
+        "score": 26.7,
+        "peak": 28.167
+      }
+    },
+    {
+      "type": "type",
+      "clean": {
+        "found": false,
+        "score": 0.084,
+        "peak": 2.237
+      },
+      "marked": {
+        "found": true,
+        "score": 12.352,
+        "peak": 13.616
+      }
+    },
+    {
+      "type": "noise",
+      "clean": {
+        "found": false,
+        "score": -1.218,
+        "peak": 4.044
+      },
+      "marked": {
+        "found": false,
+        "score": -1.423,
+        "peak": 3.937
+      }
+    },
+    {
+      "type": "shapes",
+      "clean": {
+        "found": false,
+        "score": 0.489,
+        "peak": 4.397
+      },
+      "marked": {
+        "found": true,
+        "score": 25.416,
+        "peak": 24.706
+      }
+    },
+    {
+      "type": "type",
+      "clean": {
+        "found": false,
+        "score": -0.668,
+        "peak": 3.495
+      },
+      "marked": {
+        "found": false,
+        "score": 5.624,
+        "peak": 6.25
+      }
+    },
+    {
+      "type": "noise",
+      "clean": {
+        "found": false,
+        "score": 0.683,
+        "peak": 3.775
+      },
+      "marked": {
+        "found": false,
+        "score": 0.681,
+        "peak": 3.783
+      }
+    },
+    {
+      "type": "shapes",
+      "clean": {
+        "found": false,
+        "score": 0.635,
+        "peak": 3.338
+      },
+      "marked": {
+        "found": true,
+        "score": 25.323,
+        "peak": 26.424
+      }
+    },
+    {
+      "type": "type",
+      "clean": {
+        "found": false,
+        "score": 0.628,
+        "peak": 2.503
+      },
+      "marked": {
+        "found": true,
+        "score": 19.19,
+        "peak": 20.286
+      }
+    },
+    {
+      "type": "noise",
+      "clean": {
+        "found": false,
+        "score": 1.572,
+        "peak": 3.533
+      },
+      "marked": {
+        "found": false,
+        "score": 0.941,
+        "peak": 3.908
+      }
+    },
+    {
+      "type": "shapes",
+      "clean": {
+        "found": false,
+        "score": 0.669,
+        "peak": 3.656
+      },
+      "marked": {
+        "found": true,
+        "score": 25.213,
+        "peak": 25.493
+      }
+    },
+    {
+      "type": "type",
+      "clean": {
+        "found": false,
+        "score": -1.328,
+        "peak": 2.26
+      },
+      "marked": {
+        "found": true,
+        "score": 14.261,
+        "peak": 16.024
+      }
+    },
+    {
+      "type": "noise",
+      "clean": {
+        "found": false,
+        "score": 1.363,
+        "peak": 3.373
+      },
+      "marked": {
+        "found": false,
+        "score": 0.743,
+        "peak": 3.723
+      }
+    },
+    {
+      "type": "shapes",
+      "clean": {
+        "found": false,
+        "score": -0.569,
+        "peak": 3.743
+      },
+      "marked": {
+        "found": true,
+        "score": 26.971,
+        "peak": 28.203
+      }
+    },
+    {
+      "type": "type",
+      "clean": {
+        "found": false,
+        "score": 1.23,
+        "peak": 2.602
+      },
+      "marked": {
+        "found": true,
+        "score": 11.012,
+        "peak": 10.948
+      }
+    },
+    {
+      "type": "noise",
+      "clean": {
+        "found": false,
+        "score": 2.622,
+        "peak": 3.7
+      },
+      "marked": {
+        "found": false,
+        "score": 2.692,
+        "peak": 3.544
+      }
+    },
+    {
+      "type": "shapes",
+      "clean": {
+        "found": false,
+        "score": -0.858,
+        "peak": 3.411
+      },
+      "marked": {
+        "found": true,
+        "score": 23.993,
+        "peak": 25.485
+      }
+    },
+    {
+      "type": "type",
+      "clean": {
+        "found": false,
+        "score": 1.071,
+        "peak": 3.215
+      },
+      "marked": {
+        "found": false,
+        "score": 6.153,
+        "peak": 7.175
+      }
+    },
+    {
+      "type": "noise",
+      "clean": {
+        "found": false,
+        "score": 0.091,
+        "peak": 4.297
+      },
+      "marked": {
+        "found": false,
+        "score": -0.146,
+        "peak": 4.128
+      }
+    },
+    {
+      "type": "shapes",
+      "clean": {
+        "found": false,
+        "score": 0.929,
+        "peak": 3.231
+      },
+      "marked": {
+        "found": true,
+        "score": 23.71,
+        "peak": 24.709
+      }
+    },
+    {
+      "type": "type",
+      "clean": {
+        "found": false,
+        "score": -0.361,
+        "peak": 2.875
+      },
+      "marked": {
+        "found": true,
+        "score": 19.422,
+        "peak": 20.575
+      }
+    },
+    {
+      "type": "noise",
+      "clean": {
+        "found": false,
+        "score": -0.072,
+        "peak": 3.934
+      },
+      "marked": {
+        "found": false,
+        "score": -0.051,
+        "peak": 3.623
+      }
+    },
+    {
+      "type": "shapes",
+      "clean": {
+        "found": false,
+        "score": 0.774,
+        "peak": 3.136
+      },
+      "marked": {
+        "found": true,
+        "score": 25.424,
+        "peak": 27.51
+      }
+    },
+    {
+      "type": "type",
+      "clean": {
+        "found": false,
+        "score": -1.42,
+        "peak": 2.649
+      },
+      "marked": {
+        "found": true,
+        "score": 16.311,
+        "peak": 15.212
+      }
+    },
+    {
+      "type": "noise",
+      "clean": {
+        "found": false,
+        "score": 0.199,
+        "peak": 3.828
+      },
+      "marked": {
+        "found": false,
+        "score": 1.705,
+        "peak": 4.016
+      }
+    }
+  ],
+  "browser": "159.0.8154.113",
+  "synthetic": {
+    "shapes": {
+      "n": 12,
+      "falsePositives": 0,
+      "truePositives": 12,
+      "maxNullScore": 0.929
+    },
+    "type": {
+      "n": 12,
+      "falsePositives": 0,
+      "truePositives": 10,
+      "maxNullScore": 1.23
+    },
+    "noise": {
+      "n": 12,
+      "falsePositives": 0,
+      "truePositives": 0,
+      "maxNullScore": 2.622
+    }
+  }
+}

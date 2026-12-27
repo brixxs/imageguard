@@ -1,0 +1,420 @@
+{
+  "plan_sha256": "3345092e0280acdedc29bcb34c97e8f5db95ee63ac51691c4815c36fa1fc29d9",
+  "script_sha256": "a9393c3e06d00eb5b3ab9c73a4a5c0d021ca9fc3b651f3539c6511bb64dd982c",
+  "opencv": "5.1.0",
+  "numpy": "2.3.5",
+  "polygon": [
+    [
+      234,
+      322
+    ],
+    [
+      365,
+      288
+    ],
+    [
+      785,
+      284
+    ],
+    [
+      876,
+      350
+    ],
+    [
+      906,
+      460
+    ],
+    [
+      884,
+      694
+    ],
+    [
+      832,
+      792
+    ],
+    [
+      747,
+      818
+    ],
+    [
+      242,
+      818
+    ],
+    [
+      144,
+      763
+    ],
+    [
+      94,
+      645
+    ],
+    [
+      100,
+      494
+    ],
+    [
+      138,
+      402
+    ]
+  ],
+  "reference_sha256": {
+    "source": "4e9659a82c2ccde9c7bf9968274b0b83f52233317acbd77b4e0713c96eddae4c",
+    "clean": "42b6b898e14aa0e01da069487fee133ca4f152474249228a03301604f156e0f2",
+    "subtle": "7cfbeaefe52f26ab0688e1594dd063ac833cb083dbfe1de009750cd62b615972",
+    "seal": "db0e76b9deb2a1c3a2b3aa325fdde9c14877826d7113c6b8ee7be29cc5ffb01d"
+  },
+  "shuffles": 4095,
+  "seed": 271226,
+  "files": [
+    {
+      "name": "clean-640.png",
+      "sha256": "48006e75dbb088ef1cf7050650987ce6572365c8a0942dec8aa7c3cd2960517f",
+      "geometry": {
+        "method": "grid",
+        "sift_inliers": 1937,
+        "affine": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "ncc_before": 0.999607,
+        "ncc_after": 0.999606,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": 0.00764909,
+        "shuffled_ge": 871,
+        "shuffle_sd": 0.00915368,
+        "occupied_blocks": 116
+      },
+      "seal": {
+        "correlation": 0.01958778,
+        "shuffled_ge": 275,
+        "shuffle_sd": 0.01310119,
+        "occupied_blocks": 116
+      }
+    },
+    {
+      "name": "clean-960.png",
+      "sha256": "42b6b898e14aa0e01da069487fee133ca4f152474249228a03301604f156e0f2",
+      "geometry": {
+        "method": "grid",
+        "sift_inliers": 2268,
+        "affine": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "ncc_before": 0.999872,
+        "ncc_after": 0.999871,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": 0.00395688,
+        "shuffled_ge": 1404,
+        "shuffle_sd": 0.00927807,
+        "occupied_blocks": 116
+      },
+      "seal": {
+        "correlation": 0.02746324,
+        "shuffled_ge": 115,
+        "shuffle_sd": 0.01430714,
+        "occupied_blocks": 116
+      }
+    },
+    {
+      "name": "control-640.png",
+      "sha256": "589da2c6a3c626d3f57b115a4b3105d75bd9117889dbc75b45f9da083df502cb",
+      "geometry": {
+        "method": "grid",
+        "sift_inliers": 793,
+        "affine": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "ncc_before": 0.998245,
+        "ncc_after": 0.998241,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": 0.00904741,
+        "shuffled_ge": 1493,
+        "shuffle_sd": 0.02670695,
+        "occupied_blocks": 116
+      },
+      "seal": {
+        "correlation": -0.01142562,
+        "shuffled_ge": 3154,
+        "shuffle_sd": 0.0148414,
+        "occupied_blocks": 116
+      }
+    },
+    {
+      "name": "control-960.png",
+      "sha256": "a88f2246df1229f2b7dd03f78bf8bb4ccd4999ea13ddcad380a623984454ab0f",
+      "geometry": {
+        "method": "grid",
+        "sift_inliers": 895,
+        "affine": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "ncc_before": 0.9985,
+        "ncc_after": 0.998497,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": 0.00865525,
+        "shuffled_ge": 1518,
+        "shuffle_sd": 0.02679239,
+        "occupied_blocks": 116
+      },
+      "seal": {
+        "correlation": -0.01251623,
+        "shuffled_ge": 3254,
+        "shuffle_sd": 0.01480844,
+        "occupied_blocks": 116
+      }
+    },
+    {
+      "name": "seal-640.png",
+      "sha256": "e92fe63bdcef049a7dd215a58790eb3b4747b1af704a02f8353e9b2e3f2ab446",
+      "geometry": {
+        "method": "grid",
+        "sift_inliers": 1565,
+        "affine": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "ncc_before": 0.999267,
+        "ncc_after": 0.999265,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": 0.00461728,
+        "shuffled_ge": 1279,
+        "shuffle_sd": 0.00886522,
+        "occupied_blocks": 116
+      },
+      "seal": {
+        "correlation": 0.82970686,
+        "shuffled_ge": 0,
+        "shuffle_sd": 0.08299241,
+        "occupied_blocks": 116
+      }
+    },
+    {
+      "name": "seal-960.png",
+      "sha256": "db0e76b9deb2a1c3a2b3aa325fdde9c14877826d7113c6b8ee7be29cc5ffb01d",
+      "geometry": {
+        "method": "grid",
+        "sift_inliers": 1768,
+        "affine": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "ncc_before": 0.999521,
+        "ncc_after": 0.999519,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": 0.00223871,
+        "shuffled_ge": 1637,
+        "shuffle_sd": 0.00835586,
+        "occupied_blocks": 116
+      },
+      "seal": {
+        "correlation": 0.93412693,
+        "shuffled_ge": 0,
+        "shuffle_sd": 0.09317547,
+        "occupied_blocks": 116
+      }
+    },
+    {
+      "name": "subtle-640.png",
+      "sha256": "09d089bcb05ff7634b86f1db336181c8a0b9bc0100d691d8be223b43d1b21cc2",
+      "geometry": {
+        "method": "grid",
+        "sift_inliers": 929,
+        "affine": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "ncc_before": 0.997698,
+        "ncc_after": 0.997693,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": 0.98725981,
+        "shuffled_ge": 0,
+        "shuffle_sd": 0.10926229,
+        "occupied_blocks": 116
+      },
+      "seal": {
+        "correlation": 0.00211247,
+        "shuffled_ge": 1817,
+        "shuffle_sd": 0.01575807,
+        "occupied_blocks": 116
+      }
+    },
+    {
+      "name": "subtle-960.png",
+      "sha256": "7cfbeaefe52f26ab0688e1594dd063ac833cb083dbfe1de009750cd62b615972",
+      "geometry": {
+        "method": "grid",
+        "sift_inliers": 1062,
+        "affine": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "ncc_before": 0.997969,
+        "ncc_after": 0.997971,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": 0.99309573,
+        "shuffled_ge": 0,
+        "shuffle_sd": 0.1098159,
+        "occupied_blocks": 116
+      },
+      "seal": {
+        "correlation": 0.00100029,
+        "shuffled_ge": 1936,
+        "shuffle_sd": 0.01661244,
+        "occupied_blocks": 116
+      }
+    },
+    {
+      "name": "veil-640.png",
+      "sha256": "f585ac5d799e74fd6ebe2881913107ae65a0df8af818a8fae42b06cdfaa3d9de",
+      "geometry": {
+        "method": "grid",
+        "sift_inliers": 1342,
+        "affine": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "ncc_before": 0.958852,
+        "ncc_after": 0.958787,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": -0.00101588,
+        "shuffled_ge": 2263,
+        "shuffle_sd": 0.01117119,
+        "occupied_blocks": 116
+      },
+      "seal": {
+        "correlation": 0.0095504,
+        "shuffled_ge": 695,
+        "shuffle_sd": 0.01031551,
+        "occupied_blocks": 116
+      }
+    },
+    {
+      "name": "veil-960.png",
+      "sha256": "5d663b4638cfe30a90c10829d0c923ff767f27ccb3bcbd7a94b2594a6324eef7",
+      "geometry": {
+        "method": "grid",
+        "sift_inliers": 1578,
+        "affine": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "ncc_before": 0.959186,
+        "ncc_after": 0.959132,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": -0.00288367,
+        "shuffled_ge": 2540,
+        "shuffle_sd": 0.01071901,
+        "occupied_blocks": 116
+      },
+      "seal": {
+        "correlation": 0.00777859,
+        "shuffled_ge": 805,
+        "shuffle_sd": 0.00942579,
+        "occupied_blocks": 116
+      }
+    }
+  ]
+}

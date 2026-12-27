@@ -1,0 +1,411 @@
+{
+  "numbering": "01 to 16. A null decision is inconclusive. Rank is one-based and diagnostic only.",
+  "totals": {
+    "captures": {
+      "polygon": {
+        "marked": {
+          "n": 4,
+          "correct": 4,
+          "wrong": 0,
+          "inconclusive": 0
+        },
+        "clean": {
+          "n": 4,
+          "accepted": 0
+        },
+        "unrelated": {
+          "n": 8,
+          "accepted": 0
+        }
+      },
+      "default": {
+        "marked": {
+          "n": 4,
+          "correct": 4,
+          "wrong": 0,
+          "inconclusive": 0
+        },
+        "clean": {
+          "n": 4,
+          "accepted": 0
+        },
+        "unrelated": {
+          "n": 8,
+          "accepted": 0
+        }
+      },
+      "browser": {
+        "marked": {
+          "n": 4,
+          "correct": 3,
+          "wrong": 0,
+          "inconclusive": 1
+        },
+        "clean": {
+          "n": 4,
+          "accepted": 0
+        },
+        "unrelated": {
+          "n": 8,
+          "accepted": 0
+        }
+      }
+    },
+    "outputs": {
+      "polygon": {
+        "marked": {
+          "n": 4,
+          "correct": 3,
+          "wrong": 0,
+          "inconclusive": 1
+        },
+        "clean": {
+          "n": 4,
+          "accepted": 0
+        },
+        "unrelated": {
+          "n": 8,
+          "accepted": 0
+        }
+      },
+      "default": {
+        "marked": {
+          "n": 4,
+          "correct": 3,
+          "wrong": 0,
+          "inconclusive": 1
+        },
+        "clean": {
+          "n": 4,
+          "accepted": 0
+        },
+        "unrelated": {
+          "n": 8,
+          "accepted": 0
+        }
+      },
+      "browser": {
+        "marked": {
+          "n": 4,
+          "correct": 0,
+          "wrong": 0,
+          "inconclusive": 4
+        },
+        "clean": {
+          "n": 4,
+          "accepted": 0
+        },
+        "unrelated": {
+          "n": 8,
+          "accepted": 0
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "file": "captures/01.png",
+      "object": "radio",
+      "expected": null,
+      "polygon": {
+        "edition": null,
+        "rank": null,
+        "unrelated": null
+      },
+      "default": {
+        "edition": null,
+        "rank": null,
+        "unrelated": null
+      },
+      "browser": {
+        "edition": null,
+        "unrelated": null
+      }
+    },
+    {
+      "file": "captures/02.png",
+      "object": "radio",
+      "expected": "05",
+      "polygon": {
+        "edition": "05",
+        "rank": 1,
+        "unrelated": null
+      },
+      "default": {
+        "edition": "05",
+        "rank": 1,
+        "unrelated": null
+      },
+      "browser": {
+        "edition": "05",
+        "unrelated": null
+      }
+    },
+    {
+      "file": "outputs/01.png",
+      "object": "radio",
+      "expected": null,
+      "polygon": {
+        "edition": null,
+        "rank": null,
+        "unrelated": null
+      },
+      "default": {
+        "edition": null,
+        "rank": null,
+        "unrelated": null
+      },
+      "browser": {
+        "edition": null,
+        "unrelated": null
+      }
+    },
+    {
+      "file": "outputs/02.png",
+      "object": "radio",
+      "expected": "05",
+      "polygon": {
+        "edition": "05",
+        "rank": 1,
+        "unrelated": null
+      },
+      "default": {
+        "edition": "05",
+        "rank": 1,
+        "unrelated": null
+      },
+      "browser": {
+        "edition": null,
+        "unrelated": null
+      }
+    },
+    {
+      "file": "captures/03.png",
+      "object": "case",
+      "expected": "14",
+      "polygon": {
+        "edition": "14",
+        "rank": 1,
+        "unrelated": null
+      },
+      "default": {
+        "edition": "14",
+        "rank": 1,
+        "unrelated": null
+      },
+      "browser": {
+        "edition": "14",
+        "unrelated": null
+      }
+    },
+    {
+      "file": "captures/04.png",
+      "object": "case",
+      "expected": null,
+      "polygon": {
+        "edition": null,
+        "rank": null,
+        "unrelated": null
+      },
+      "default": {
+        "edition": null,
+        "rank": null,
+        "unrelated": null
+      },
+      "browser": {
+        "edition": null,
+        "unrelated": null
+      }
+    },
+    {
+      "file": "outputs/03.png",
+      "object": "case",
+      "expected": "14",
+      "polygon": {
+        "edition": "14",
+        "rank": 1,
+        "unrelated": null
+      },
+      "default": {
+        "edition": "14",
+        "rank": 1,
+        "unrelated": null
+      },
+      "browser": {
+        "edition": null,
+        "unrelated": null
+      }
+    },
+    {
+      "file": "outputs/04.png",
+      "object": "case",
+      "expected": null,
+      "polygon": {
+        "edition": null,
+        "rank": null,
+        "unrelated": null
+      },
+      "default": {
+        "edition": null,
+        "rank": null,
+        "unrelated": null
+      },
+      "browser": {
+        "edition": null,
+        "unrelated": null
+      }
+    },
+    {
+      "file": "captures/05.png",
+      "object": "espresso",
+      "expected": null,
+      "polygon": {
+        "edition": null,
+        "rank": null,
+        "unrelated": null
+      },
+      "default": {
+        "edition": null,
+        "rank": null,
+        "unrelated": null
+      },
+      "browser": {
+        "edition": null,
+        "unrelated": null
+      }
+    },
+    {
+      "file": "captures/06.png",
+      "object": "espresso",
+      "expected": "10",
+      "polygon": {
+        "edition": "10",
+        "rank": 1,
+        "unrelated": null
+      },
+      "default": {
+        "edition": "10",
+        "rank": 1,
+        "unrelated": null
+      },
+      "browser": {
+        "edition": null,
+        "unrelated": null
+      }
+    },
+    {
+      "file": "outputs/05.png",
+      "object": "espresso",
+      "expected": null,
+      "polygon": {
+        "edition": null,
+        "rank": null,
+        "unrelated": null
+      },
+      "default": {
+        "edition": null,
+        "rank": null,
+        "unrelated": null
+      },
+      "browser": {
+        "edition": null,
+        "unrelated": null
+      }
+    },
+    {
+      "file": "outputs/06.png",
+      "object": "espresso",
+      "expected": "10",
+      "polygon": {
+        "edition": "10",
+        "rank": 1,
+        "unrelated": null
+      },
+      "default": {
+        "edition": "10",
+        "rank": 1,
+        "unrelated": null
+      },
+      "browser": {
+        "edition": null,
+        "unrelated": null
+      }
+    },
+    {
+      "file": "captures/07.png",
+      "object": "trainer",
+      "expected": null,
+      "polygon": {
+        "edition": null,
+        "rank": null,
+        "unrelated": null
+      },
+      "default": {
+        "edition": null,
+        "rank": null,
+        "unrelated": null
+      },
+      "browser": {
+        "edition": null,
+        "unrelated": null
+      }
+    },
+    {
+      "file": "captures/08.png",
+      "object": "trainer",
+      "expected": "04",
+      "polygon": {
+        "edition": "04",
+        "rank": 1,
+        "unrelated": null
+      },
+      "default": {
+        "edition": "04",
+        "rank": 1,
+        "unrelated": null
+      },
+      "browser": {
+        "edition": "04",
+        "unrelated": null
+      }
+    },
+    {
+      "file": "outputs/07.png",
+      "object": "trainer",
+      "expected": null,
+      "polygon": {
+        "edition": null,
+        "rank": null,
+        "unrelated": null
+      },
+      "default": {
+        "edition": null,
+        "rank": null,
+        "unrelated": null
+      },
+      "browser": {
+        "edition": null,
+        "unrelated": null
+      }
+    },
+    {
+      "file": "outputs/08.png",
+      "object": "trainer",
+      "expected": "04",
+      "polygon": {
+        "edition": null,
+        "rank": 1,
+        "unrelated": null
+      },
+      "default": {
+        "edition": null,
+        "rank": 1,
+        "unrelated": null
+      },
+      "browser": {
+        "edition": null,
+        "unrelated": null
+      }
+    }
+  ]
+}

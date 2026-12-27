@@ -1,0 +1,174 @@
+{
+  "plan_sha256": "3345092e0280acdedc29bcb34c97e8f5db95ee63ac51691c4815c36fa1fc29d9",
+  "script_sha256": "a9393c3e06d00eb5b3ab9c73a4a5c0d021ca9fc3b651f3539c6511bb64dd982c",
+  "opencv": "5.1.0",
+  "numpy": "2.3.5",
+  "polygon": [
+    [
+      128,
+      128
+    ],
+    [
+      896,
+      128
+    ],
+    [
+      896,
+      896
+    ],
+    [
+      128,
+      896
+    ]
+  ],
+  "reference_sha256": {
+    "source": "0a58fee0b5624316d6738a5b980896984b839d00b98c108373f867dbebb259ea",
+    "clean": "9aee1c517e99d59ed9d253c0c981ec4f939f327d45238a3cdeac0e50ba9b39a1",
+    "subtle": "cb86781d7c196f1c91bafd46ba5cbe47b4b1cd412444f3a11969ab1a7591d9d0",
+    "seal": "62df3cdf1d95c3d57811c356e40b3a33dc8b787e4901909c6f7bde477cd8ee81"
+  },
+  "shuffles": 4095,
+  "seed": 271226,
+  "files": [
+    {
+      "name": "K.png",
+      "sha256": "4f8d0771139b1bd754aee1a08f0dd078a28db074d644ca3e97a66380903dce8f",
+      "geometry": {
+        "method": "sift",
+        "sift_inliers": 215,
+        "affine": [
+          [
+            0.8909479975700378,
+            0.0004095141193829477,
+            55.951534271240234
+          ],
+          [
+            -0.0004095141193829477,
+            0.8909479975700378,
+            41.48197937011719
+          ]
+        ],
+        "ncc_before": 0.924354,
+        "ncc_after": 0.946138,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": -0.00742957,
+        "shuffled_ge": 3164,
+        "shuffle_sd": 0.00962355,
+        "occupied_blocks": 169
+      },
+      "seal": {
+        "correlation": 0.22421434,
+        "shuffled_ge": 0,
+        "shuffle_sd": 0.0233058,
+        "occupied_blocks": 169
+      }
+    },
+    {
+      "name": "L.png",
+      "sha256": "0d9275d7edf40bc0ef66ff47424ccb5c94a95f20297d39cb1c4c86b2dd50a786",
+      "geometry": {
+        "method": "sift",
+        "sift_inliers": 201,
+        "affine": [
+          [
+            0.8591585755348206,
+            0.000600792292971164,
+            72.50282287597656
+          ],
+          [
+            -0.000600792292971164,
+            0.8591585755348206,
+            37.934513092041016
+          ]
+        ],
+        "ncc_before": 0.891173,
+        "ncc_after": 0.905049,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": -0.01231177,
+        "shuffled_ge": 3520,
+        "shuffle_sd": 0.01142218,
+        "occupied_blocks": 169
+      },
+      "seal": {
+        "correlation": 0.03047727,
+        "shuffled_ge": 71,
+        "shuffle_sd": 0.0144571,
+        "occupied_blocks": 169
+      }
+    },
+    {
+      "name": "M.png",
+      "sha256": "5b43c3be47d55cff0646d09972e64906cb61d68bc31f4f726fcdaa3712afe997",
+      "geometry": {
+        "method": "sift",
+        "sift_inliers": 198,
+        "affine": [
+          [
+            0.8676997423171997,
+            0.00042505425517447293,
+            66.82013702392578
+          ],
+          [
+            -0.00042505425517447293,
+            0.8676997423171997,
+            50.63448715209961
+          ]
+        ],
+        "ncc_before": 0.88028,
+        "ncc_after": 0.887657,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": 0.07996259,
+        "shuffled_ge": 0,
+        "shuffle_sd": 0.01512901,
+        "occupied_blocks": 169
+      },
+      "seal": {
+        "correlation": 0.01642177,
+        "shuffled_ge": 405,
+        "shuffle_sd": 0.01277573,
+        "occupied_blocks": 169
+      }
+    },
+    {
+      "name": "N.png",
+      "sha256": "4b1273c7e451e0f2a68b25b0a50852ed5f021c5fead61d47b93087d799c0a8f2",
+      "geometry": {
+        "method": "sift",
+        "sift_inliers": 213,
+        "affine": [
+          [
+            0.8470788598060608,
+            0.0013050405541434884,
+            77.27880096435547
+          ],
+          [
+            -0.0013050405541434884,
+            0.8470788598060608,
+            55.911861419677734
+          ]
+        ],
+        "ncc_before": 0.933691,
+        "ncc_after": 0.941452,
+        "coverage": 1.0
+      },
+      "subtle": {
+        "correlation": 0.00463651,
+        "shuffled_ge": 1451,
+        "shuffle_sd": 0.01209296,
+        "occupied_blocks": 169
+      },
+      "seal": {
+        "correlation": -0.00146612,
+        "shuffled_ge": 2282,
+        "shuffle_sd": 0.01256489,
+        "occupied_blocks": 169
+      }
+    }
+  ]
+}

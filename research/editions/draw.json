@@ -1,0 +1,46 @@
+[
+  {
+    "name": "radio",
+    "seed": "ff2fab2093238757174cd4c29c700ec9",
+    "other": "716cf4b4130bf2b1e24ae3c6033e49ce",
+    "slot": 4,
+    "marked": 1,
+    "names": [
+      "01",
+      "02"
+    ]
+  },
+  {
+    "name": "case",
+    "seed": "d906768d053ffa1c24e8ba172cca9a66",
+    "other": "4a4cfd12bc73aede9680e7cb6fbe821f",
+    "slot": 13,
+    "marked": 0,
+    "names": [
+      "03",
+      "04"
+    ]
+  },
+  {
+    "name": "espresso",
+    "seed": "ac1f91ee02c77c07ba9a274ea120ca6d",
+    "other": "3c898e9ba09bf7b5e96a2150092bbe18",
+    "slot": 9,
+    "marked": 1,
+    "names": [
+      "05",
+      "06"
+    ]
+  },
+  {
+    "name": "trainer",
+    "seed": "fbb46f7b34584d8039c735ce048c5c16",
+    "other": "a9c46cfefc0add99caae55d62f06cc39",
+    "slot": 3,
+    "marked": 1,
+    "names": [
+      "07",
+      "08"
+    ]
+  }
+]

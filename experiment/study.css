@@ -1,0 +1,38 @@
+h1{font-size:clamp(39px,4.7vw,72px);margin-top:28px}
+.select,#objects,figcaption,.explain{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.select{margin:23px 0 17px}
+#objects{gap:7px}
+#objects button{padding:5px 16px;min-height:38px;border-color:var(--stroke)}
+#objects [aria-pressed=true]{color:white;background:var(--green)}
+.tabs button{font-size:15px;padding:4px 14px;min-height:36px}
+.study{display:grid;grid-template-columns:repeat(2,minmax(0,1.08fr)) minmax(295px,1fr);gap:16px}
+figure,.panel{background:var(--paper);border:1px solid var(--stroke);border-radius:16px;margin:0;overflow:hidden}
+figure{display:flex;flex-direction:column}
+figure a{display:block;flex:1;background:#ede5da;position:relative;min-height:0;aspect-ratio:1}
+figure img{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:contain}
+figcaption{padding:16px;font-size:15px;flex-wrap:wrap;gap:4px}
+figcaption strong{color:var(--green)}
+.panel{padding:clamp(15px,1.6vw,24px);display:flex;flex-direction:column}
+.kicker{font-size:11px;letter-spacing:.13em;color:#40604f;font-weight:600}
+.panel h2{margin:6px 0;font-size:27px}
+.panel p{font-size:15px}
+.panel a{margin-top:auto;padding-top:13px;font-size:14px;text-decoration:underline;text-underline-offset:3px;color:var(--green)}
+#plot{display:flex;position:relative;gap:3px;margin:12px 0 27px;min-height:128px;flex:1;background:linear-gradient(to bottom,transparent 83%,#97a49b 83%,#97a49b calc(83% + 1px),transparent calc(83% + 1px))}
+#plot:after{content:'';position:absolute;top:66.4%;left:0;right:0;border-top:1px dashed #aa502e}
+.cell{flex:1;position:relative}
+.barplot{position:absolute;background:#88a88c;left:2px;right:2px;border-radius:2px}
+.barplot.best{background:#124d3e}
+.number{position:absolute;font-size:10px;top:100%;left:50%;transform:translateX(-50%)}
+p.muted{color:#4d5b53;font-size:13px}
+.explain{align-items:flex-start;gap:6vw;margin:16px 0 30px}
+.explain div{flex:1}.explain p{max-width:62ch}.explain h2{font-size:22px}
+@media(max-width:1100px){
+  .study{grid-template-columns:repeat(2,minmax(0,1fr))}.panel{grid-column:1/-1}
+  #plot{min-height:120px}.select{flex-wrap:wrap}figure a{flex:auto}
+}
+@media(max-width:800px){
+  .study{gap:10px}figcaption{font-size:13px;padding:10px}#objects{width:100%;gap:3px}#objects button{padding:5px 6px;font-size:14px;flex:1}
+  .tabs{width:100%}.explain{display:block}#plot{gap:0}figure,.panel{border-radius:11px}.number{font-size:9px}
+}
+figcaption #verdict{font-size:inherit;letter-spacing:inherit}
+@media(max-width:800px){h1{font-size:clamp(29px,8.2vw,45px)}figcaption{display:grid;min-height:64px;align-content:center}}

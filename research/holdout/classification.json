@@ -1,0 +1,42 @@
+[
+  {
+    "file": "K.png",
+    "color": -0.00742957,
+    "light": 0.22421434,
+    "positiveColor": false,
+    "positiveLight": true,
+    "blind": false,
+    "blindScore": -1.6708035096627583,
+    "alignment": 3.75382347405374
+  },
+  {
+    "file": "L.png",
+    "color": -0.01231177,
+    "light": 0.03047727,
+    "positiveColor": false,
+    "positiveLight": false,
+    "blind": false,
+    "blindScore": -0.1625045616379715,
+    "alignment": 3.853035702213812
+  },
+  {
+    "file": "M.png",
+    "color": 0.07996259,
+    "light": 0.01642177,
+    "positiveColor": false,
+    "positiveLight": false,
+    "blind": false,
+    "blindScore": -0.7146938466598908,
+    "alignment": 3.5330021116206445
+  },
+  {
+    "file": "N.png",
+    "color": 0.00463651,
+    "light": -0.00146612,
+    "positiveColor": false,
+    "positiveLight": false,
+    "blind": false,
+    "blindScore": 0.36645182516874164,
+    "alignment": 3.8297033965845633
+  }
+]

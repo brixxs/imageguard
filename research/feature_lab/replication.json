@@ -1,0 +1,903 @@
+{
+  "dataset": "scikit-image 0.26.0, fixed center squares, no files redistributed",
+  "cap": 9,
+  "steps": 32,
+  "seed": 271226,
+  "sign_control_seeds": [
+    271227,
+    271228,
+    271229,
+    271230,
+    271231,
+    271232,
+    271233,
+    271234
+  ],
+  "metric": "1 - cosine similarity to equally transformed clean image",
+  "control": "Median of eight 64x64 random-sign grids per image and view, same RGB power before resampling",
+  "aggregation": "Per model, average four views within an image. Report median across images.",
+  "inputs": [
+    {
+      "image": "astronaut.png",
+      "source_sha256": "88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5",
+      "side": 512,
+      "max_change": 9.0,
+      "rms_change": 4.947880744934082,
+      "psnr_db": 34.24241913651081
+    },
+    {
+      "image": "camera.png",
+      "source_sha256": "b0793d2adda0fa6ae899c03989482bff9a42d3d5690fc7e3648f2795d730c23a",
+      "side": 512,
+      "max_change": 9.0,
+      "rms_change": 3.7341527938842773,
+      "psnr_db": 36.6869619203323
+    },
+    {
+      "image": "chelsea.png",
+      "source_sha256": "596aa1e7cb875eb79f437e310381d26b338a81c2da23439704a73c4651e8c4bb",
+      "side": 300,
+      "max_change": 9.0,
+      "rms_change": 4.661983966827393,
+      "psnr_db": 34.759388096847076
+    },
+    {
+      "image": "coffee.png",
+      "source_sha256": "cc02f8ca188b167c775a7101b5d767d1e71792cf762c33d6fa15a4599b5a8de7",
+      "side": 400,
+      "max_change": 9.0,
+      "rms_change": 4.201506614685059,
+      "psnr_db": 35.662702576363856
+    },
+    {
+      "image": "hubble_deep_field.jpg",
+      "source_sha256": "3a19c5dd8a927a9334bb1229a6d63711b1c0c767fb27e2286e7c84a3e2c2f5f4",
+      "side": 872,
+      "max_change": 9.0,
+      "rms_change": 4.209451198577881,
+      "psnr_db": 35.6462940290932
+    },
+    {
+      "image": "rocket.jpg",
+      "source_sha256": "c2dd0de7c538df8d111e479619b129464d0269d0ae5fd18ca91d33a7fdfea95c",
+      "side": 427,
+      "max_change": 9.0,
+      "rms_change": 2.8689374923706055,
+      "psnr_db": 38.976381887497396
+    }
+  ],
+  "summary": {
+    "mobilenet_v3_small": {
+      "n": 6,
+      "larger_than_control": 6,
+      "median_signal": 0.1139851,
+      "median_control": 0.0396739,
+      "median_paired_difference": 0.0537902
+    },
+    "squeezenet1_1": {
+      "n": 6,
+      "larger_than_control": 6,
+      "median_signal": 0.5518361,
+      "median_control": 0.0349646,
+      "median_paired_difference": 0.5138095
+    }
+  },
+  "results": [
+    {
+      "image": "astronaut.png",
+      "model": "squeezenet1_1",
+      "view": "full_224",
+      "signal": 0.4933033,
+      "signed_controls": [
+        0.0437971,
+        0.035398,
+        0.0357525,
+        0.034706,
+        0.0389369,
+        0.0442394,
+        0.0471072,
+        0.0449229
+      ],
+      "control": 0.041367
+    },
+    {
+      "image": "astronaut.png",
+      "model": "mobilenet_v3_small",
+      "view": "full_224",
+      "signal": 0.0387527,
+      "signed_controls": [
+        0.0226089,
+        0.0219686,
+        0.0222637,
+        0.0194043,
+        0.0228012,
+        0.0228769,
+        0.0252927,
+        0.0235508
+      ],
+      "control": 0.0227051
+    },
+    {
+      "image": "astronaut.png",
+      "model": "squeezenet1_1",
+      "view": "resize_411_217",
+      "signal": 0.4472063,
+      "signed_controls": [
+        0.0374627,
+        0.0309584,
+        0.0329916,
+        0.0252305,
+        0.0284058,
+        0.0286901,
+        0.0332649,
+        0.0324407
+      ],
+      "control": 0.0316995
+    },
+    {
+      "image": "astronaut.png",
+      "model": "mobilenet_v3_small",
+      "view": "resize_411_217",
+      "signal": 0.0466942,
+      "signed_controls": [
+        0.019524,
+        0.0210518,
+        0.0210762,
+        0.0201293,
+        0.0209437,
+        0.0199067,
+        0.0221842,
+        0.0221549
+      ],
+      "control": 0.0209977
+    },
+    {
+      "image": "astronaut.png",
+      "model": "squeezenet1_1",
+      "view": "offset_crop_83pct_211",
+      "signal": 0.4077738,
+      "signed_controls": [
+        0.0455077,
+        0.0322994,
+        0.0393332,
+        0.0314934,
+        0.0331719,
+        0.0337403,
+        0.0388036,
+        0.0400631
+      ],
+      "control": 0.0362719
+    },
+    {
+      "image": "astronaut.png",
+      "model": "mobilenet_v3_small",
+      "view": "offset_crop_83pct_211",
+      "signal": 0.0438359,
+      "signed_controls": [
+        0.0239712,
+        0.0241885,
+        0.0296668,
+        0.0247815,
+        0.0305584,
+        0.0244614,
+        0.026123,
+        0.0239429
+      ],
+      "control": 0.0246215
+    },
+    {
+      "image": "astronaut.png",
+      "model": "squeezenet1_1",
+      "view": "jpeg78_385_224",
+      "signal": 0.4526722,
+      "signed_controls": [
+        0.0369987,
+        0.0297043,
+        0.0300417,
+        0.0278403,
+        0.0307639,
+        0.0331005,
+        0.0371169,
+        0.0347788
+      ],
+      "control": 0.0319322
+    },
+    {
+      "image": "astronaut.png",
+      "model": "mobilenet_v3_small",
+      "view": "jpeg78_385_224",
+      "signal": 0.0311233,
+      "signed_controls": [
+        0.0167788,
+        0.0156947,
+        0.0157833,
+        0.0149049,
+        0.0163017,
+        0.0177866,
+        0.0175307,
+        0.0161576
+      ],
+      "control": 0.0162296
+    },
+    {
+      "image": "camera.png",
+      "model": "squeezenet1_1",
+      "view": "full_224",
+      "signal": 0.725475,
+      "signed_controls": [
+        0.0762671,
+        0.0755535,
+        0.0675179,
+        0.0659062,
+        0.0732031,
+        0.0736609,
+        0.0734847,
+        0.0718279
+      ],
+      "control": 0.0733439
+    },
+    {
+      "image": "camera.png",
+      "model": "mobilenet_v3_small",
+      "view": "full_224",
+      "signal": 0.1793042,
+      "signed_controls": [
+        0.0647279,
+        0.0701816,
+        0.0859764,
+        0.0752323,
+        0.0770764,
+        0.0668374,
+        0.0713298,
+        0.0846956
+      ],
+      "control": 0.0732811
+    },
+    {
+      "image": "camera.png",
+      "model": "squeezenet1_1",
+      "view": "resize_411_217",
+      "signal": 0.6690347,
+      "signed_controls": [
+        0.0638067,
+        0.0725224,
+        0.0577171,
+        0.0636611,
+        0.0717458,
+        0.0717402,
+        0.0680215,
+        0.0780137
+      ],
+      "control": 0.0698808
+    },
+    {
+      "image": "camera.png",
+      "model": "mobilenet_v3_small",
+      "view": "resize_411_217",
+      "signal": 0.1905204,
+      "signed_controls": [
+        0.0515574,
+        0.0485839,
+        0.06477,
+        0.0567776,
+        0.0455246,
+        0.0479119,
+        0.0524338,
+        0.0524094
+      ],
+      "control": 0.0519834
+    },
+    {
+      "image": "camera.png",
+      "model": "squeezenet1_1",
+      "view": "offset_crop_83pct_211",
+      "signal": 0.6443979,
+      "signed_controls": [
+        0.0895928,
+        0.0783887,
+        0.0775873,
+        0.0863594,
+        0.0935832,
+        0.082351,
+        0.071746,
+        0.0890716
+      ],
+      "control": 0.0843552
+    },
+    {
+      "image": "camera.png",
+      "model": "mobilenet_v3_small",
+      "view": "offset_crop_83pct_211",
+      "signal": 0.1859304,
+      "signed_controls": [
+        0.0566014,
+        0.0694991,
+        0.0770822,
+        0.0677745,
+        0.066692,
+        0.0657559,
+        0.0718313,
+        0.0671064
+      ],
+      "control": 0.0674404
+    },
+    {
+      "image": "camera.png",
+      "model": "squeezenet1_1",
+      "view": "jpeg78_385_224",
+      "signal": 0.7063161,
+      "signed_controls": [
+        0.0606875,
+        0.0707986,
+        0.0684474,
+        0.067444,
+        0.0596082,
+        0.0618962,
+        0.0704379,
+        0.0662619
+      ],
+      "control": 0.0668529
+    },
+    {
+      "image": "camera.png",
+      "model": "mobilenet_v3_small",
+      "view": "jpeg78_385_224",
+      "signal": 0.1569527,
+      "signed_controls": [
+        0.0495899,
+        0.0571502,
+        0.0704628,
+        0.0573856,
+        0.054068,
+        0.0473418,
+        0.0484926,
+        0.0683151
+      ],
+      "control": 0.0556091
+    },
+    {
+      "image": "chelsea.png",
+      "model": "squeezenet1_1",
+      "view": "full_224",
+      "signal": 0.7442783,
+      "signed_controls": [
+        0.0207391,
+        0.0215456,
+        0.027213,
+        0.0218214,
+        0.0327877,
+        0.0288309,
+        0.0180864,
+        0.0251211
+      ],
+      "control": 0.0234712
+    },
+    {
+      "image": "chelsea.png",
+      "model": "mobilenet_v3_small",
+      "view": "full_224",
+      "signal": 0.0535406,
+      "signed_controls": [
+        0.0170804,
+        0.0217519,
+        0.0203567,
+        0.0171786,
+        0.0166882,
+        0.0180061,
+        0.0177602,
+        0.0187041
+      ],
+      "control": 0.0178832
+    },
+    {
+      "image": "chelsea.png",
+      "model": "squeezenet1_1",
+      "view": "resize_411_217",
+      "signal": 0.6928148,
+      "signed_controls": [
+        0.0183254,
+        0.0178176,
+        0.0247977,
+        0.0225455,
+        0.0225105,
+        0.0177392,
+        0.015893,
+        0.0198695
+      ],
+      "control": 0.0190974
+    },
+    {
+      "image": "chelsea.png",
+      "model": "mobilenet_v3_small",
+      "view": "resize_411_217",
+      "signal": 0.0439869,
+      "signed_controls": [
+        0.0153739,
+        0.0171797,
+        0.0140967,
+        0.0153468,
+        0.0158272,
+        0.015708,
+        0.0150881,
+        0.0151159
+      ],
+      "control": 0.0153604
+    },
+    {
+      "image": "chelsea.png",
+      "model": "squeezenet1_1",
+      "view": "offset_crop_83pct_211",
+      "signal": 0.6447027,
+      "signed_controls": [
+        0.0304202,
+        0.0296717,
+        0.0282445,
+        0.0269507,
+        0.0337008,
+        0.0306125,
+        0.0221606,
+        0.0298413
+      ],
+      "control": 0.0297565
+    },
+    {
+      "image": "chelsea.png",
+      "model": "mobilenet_v3_small",
+      "view": "offset_crop_83pct_211",
+      "signal": 0.0502913,
+      "signed_controls": [
+        0.0167034,
+        0.0216526,
+        0.0148957,
+        0.0164391,
+        0.0236769,
+        0.0187203,
+        0.017427,
+        0.022347
+      ],
+      "control": 0.0180737
+    },
+    {
+      "image": "chelsea.png",
+      "model": "squeezenet1_1",
+      "view": "jpeg78_385_224",
+      "signal": 0.7072034,
+      "signed_controls": [
+        0.0151593,
+        0.015703,
+        0.0194665,
+        0.0166934,
+        0.0229589,
+        0.0204817,
+        0.0156184,
+        0.0186688
+      ],
+      "control": 0.0176811
+    },
+    {
+      "image": "chelsea.png",
+      "model": "mobilenet_v3_small",
+      "view": "jpeg78_385_224",
+      "signal": 0.0511115,
+      "signed_controls": [
+        0.0109613,
+        0.0140502,
+        0.0140607,
+        0.0119458,
+        0.0112601,
+        0.0130203,
+        0.0116031,
+        0.0133939
+      ],
+      "control": 0.012483
+    },
+    {
+      "image": "coffee.png",
+      "model": "squeezenet1_1",
+      "view": "full_224",
+      "signal": 0.3983141,
+      "signed_controls": [
+        0.0511497,
+        0.0492781,
+        0.0413534,
+        0.0442067,
+        0.0411367,
+        0.051468,
+        0.0453514,
+        0.0446228
+      ],
+      "control": 0.0449871
+    },
+    {
+      "image": "coffee.png",
+      "model": "mobilenet_v3_small",
+      "view": "full_224",
+      "signal": 0.1143402,
+      "signed_controls": [
+        0.0617977,
+        0.0638558,
+        0.0611545,
+        0.0647116,
+        0.0618079,
+        0.0625976,
+        0.062076,
+        0.061008
+      ],
+      "control": 0.0619419
+    },
+    {
+      "image": "coffee.png",
+      "model": "squeezenet1_1",
+      "view": "resize_411_217",
+      "signal": 0.3078117,
+      "signed_controls": [
+        0.0342183,
+        0.0305701,
+        0.0290833,
+        0.0336138,
+        0.0302865,
+        0.0311311,
+        0.0358973,
+        0.0318666
+      ],
+      "control": 0.0314989
+    },
+    {
+      "image": "coffee.png",
+      "model": "mobilenet_v3_small",
+      "view": "resize_411_217",
+      "signal": 0.0954013,
+      "signed_controls": [
+        0.0569744,
+        0.060894,
+        0.064651,
+        0.0627007,
+        0.063044,
+        0.0613119,
+        0.0545793,
+        0.0540364
+      ],
+      "control": 0.061103
+    },
+    {
+      "image": "coffee.png",
+      "model": "squeezenet1_1",
+      "view": "offset_crop_83pct_211",
+      "signal": 0.3423603,
+      "signed_controls": [
+        0.0560236,
+        0.0543486,
+        0.0454529,
+        0.0566683,
+        0.0518979,
+        0.0574342,
+        0.0558266,
+        0.0555871
+      ],
+      "control": 0.0557069
+    },
+    {
+      "image": "coffee.png",
+      "model": "mobilenet_v3_small",
+      "view": "offset_crop_83pct_211",
+      "signal": 0.1308045,
+      "signed_controls": [
+        0.0797462,
+        0.0760571,
+        0.0753205,
+        0.0753706,
+        0.0820839,
+        0.076963,
+        0.0740263,
+        0.0772169
+      ],
+      "control": 0.07651
+    },
+    {
+      "image": "coffee.png",
+      "model": "squeezenet1_1",
+      "view": "jpeg78_385_224",
+      "signal": 0.3252218,
+      "signed_controls": [
+        0.0323645,
+        0.0332907,
+        0.0292622,
+        0.0296293,
+        0.0255309,
+        0.034264,
+        0.0307065,
+        0.0295674
+      ],
+      "control": 0.0301679
+    },
+    {
+      "image": "coffee.png",
+      "model": "mobilenet_v3_small",
+      "view": "jpeg78_385_224",
+      "signal": 0.0911381,
+      "signed_controls": [
+        0.0477468,
+        0.0521541,
+        0.0495018,
+        0.0499974,
+        0.046339,
+        0.0501053,
+        0.0482778,
+        0.0488321
+      ],
+      "control": 0.049167
+    },
+    {
+      "image": "hubble_deep_field.jpg",
+      "model": "squeezenet1_1",
+      "view": "full_224",
+      "signal": 0.4605534,
+      "signed_controls": [
+        0.0164459,
+        0.0158931,
+        0.0136704,
+        0.0219913,
+        0.0190849,
+        0.0192862,
+        0.0188072,
+        0.0123328
+      ],
+      "control": 0.0176265
+    },
+    {
+      "image": "hubble_deep_field.jpg",
+      "model": "mobilenet_v3_small",
+      "view": "full_224",
+      "signal": 0.2518537,
+      "signed_controls": [
+        0.0222817,
+        0.0196874,
+        0.0184857,
+        0.0246599,
+        0.0195993,
+        0.0204504,
+        0.0189676,
+        0.0224054
+      ],
+      "control": 0.0200689
+    },
+    {
+      "image": "hubble_deep_field.jpg",
+      "model": "squeezenet1_1",
+      "view": "resize_411_217",
+      "signal": 0.4227559,
+      "signed_controls": [
+        0.0185227,
+        0.0170931,
+        0.0141232,
+        0.0208905,
+        0.0117384,
+        0.0180107,
+        0.0145991,
+        0.0117491
+      ],
+      "control": 0.0158461
+    },
+    {
+      "image": "hubble_deep_field.jpg",
+      "model": "mobilenet_v3_small",
+      "view": "resize_411_217",
+      "signal": 0.0939209,
+      "signed_controls": [
+        0.0179403,
+        0.010605,
+        0.0115394,
+        0.012096,
+        0.0136101,
+        0.013097,
+        0.0177308,
+        0.0139557
+      ],
+      "control": 0.0133535
+    },
+    {
+      "image": "hubble_deep_field.jpg",
+      "model": "squeezenet1_1",
+      "view": "offset_crop_83pct_211",
+      "signal": 0.348263,
+      "signed_controls": [
+        0.0167935,
+        0.0146462,
+        0.0127709,
+        0.0166981,
+        0.0242016,
+        0.0166625,
+        0.0192801,
+        0.0141466
+      ],
+      "control": 0.0166803
+    },
+    {
+      "image": "hubble_deep_field.jpg",
+      "model": "mobilenet_v3_small",
+      "view": "offset_crop_83pct_211",
+      "signal": 0.1245936,
+      "signed_controls": [
+        0.0269539,
+        0.0176965,
+        0.0183458,
+        0.024756,
+        0.0238655,
+        0.0249504,
+        0.024884,
+        0.0247308
+      ],
+      "control": 0.0247434
+    },
+    {
+      "image": "hubble_deep_field.jpg",
+      "model": "squeezenet1_1",
+      "view": "jpeg78_385_224",
+      "signal": 0.4010367,
+      "signed_controls": [
+        0.0112022,
+        0.0079285,
+        0.0127634,
+        0.0133399,
+        0.0139114,
+        0.0145636,
+        0.0140178,
+        0.0117189
+      ],
+      "control": 0.0130516
+    },
+    {
+      "image": "hubble_deep_field.jpg",
+      "model": "mobilenet_v3_small",
+      "view": "jpeg78_385_224",
+      "signal": 0.2604212,
+      "signed_controls": [
+        0.0117366,
+        0.013295,
+        0.0132025,
+        0.0216019,
+        0.0140473,
+        0.0159572,
+        0.011146,
+        0.017199
+      ],
+      "control": 0.0136711
+    },
+    {
+      "image": "rocket.jpg",
+      "model": "squeezenet1_1",
+      "view": "full_224",
+      "signal": 0.709981,
+      "signed_controls": [
+        0.0337673,
+        0.0359659,
+        0.0327815,
+        0.0470338,
+        0.0345418,
+        0.0319363,
+        0.033624,
+        0.0385032
+      ],
+      "control": 0.0341545
+    },
+    {
+      "image": "rocket.jpg",
+      "model": "mobilenet_v3_small",
+      "view": "full_224",
+      "signal": 0.1186212,
+      "signed_controls": [
+        0.053809,
+        0.0491824,
+        0.0672758,
+        0.0569984,
+        0.0544858,
+        0.0578038,
+        0.0610415,
+        0.0621699
+      ],
+      "control": 0.0574011
+    },
+    {
+      "image": "rocket.jpg",
+      "model": "squeezenet1_1",
+      "view": "resize_411_217",
+      "signal": 0.6872742,
+      "signed_controls": [
+        0.0265404,
+        0.0289528,
+        0.0302061,
+        0.0307394,
+        0.0300776,
+        0.0325665,
+        0.0296043,
+        0.0319448
+      ],
+      "control": 0.0301418
+    },
+    {
+      "image": "rocket.jpg",
+      "model": "mobilenet_v3_small",
+      "view": "resize_411_217",
+      "signal": 0.1241927,
+      "signed_controls": [
+        0.0589737,
+        0.0607265,
+        0.0688923,
+        0.0710572,
+        0.0613983,
+        0.0627028,
+        0.0695438,
+        0.0602993
+      ],
+      "control": 0.0620506
+    },
+    {
+      "image": "rocket.jpg",
+      "model": "squeezenet1_1",
+      "view": "offset_crop_83pct_211",
+      "signal": 0.5744693,
+      "signed_controls": [
+        0.0403059,
+        0.0501166,
+        0.0398522,
+        0.0556359,
+        0.0549347,
+        0.0441391,
+        0.0352752,
+        0.0442708
+      ],
+      "control": 0.0442049
+    },
+    {
+      "image": "rocket.jpg",
+      "model": "mobilenet_v3_small",
+      "view": "offset_crop_83pct_211",
+      "signal": 0.126954,
+      "signed_controls": [
+        0.0665363,
+        0.064839,
+        0.0642766,
+        0.0639105,
+        0.0627296,
+        0.0589372,
+        0.0594205,
+        0.0574254
+      ],
+      "control": 0.06332
+    },
+    {
+      "image": "rocket.jpg",
+      "model": "squeezenet1_1",
+      "view": "jpeg78_385_224",
+      "signal": 0.642009,
+      "signed_controls": [
+        0.0252949,
+        0.0268602,
+        0.0228386,
+        0.0404112,
+        0.030207,
+        0.0296834,
+        0.0343415,
+        0.032718
+      ],
+      "control": 0.0299452
+    },
+    {
+      "image": "rocket.jpg",
+      "model": "mobilenet_v3_small",
+      "view": "jpeg78_385_224",
+      "signal": 0.1104288,
+      "signed_controls": [
+        0.04536,
+        0.0365605,
+        0.0576859,
+        0.0524749,
+        0.0452743,
+        0.0476569,
+        0.0537306,
+        0.0588098
+      ],
+      "control": 0.0500659
+    }
+  ]
+}
