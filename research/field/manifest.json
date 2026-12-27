@@ -1,0 +1,254 @@
+[
+  {
+    "id": "G01",
+    "object": "radio",
+    "output": "outputs/G01.jpg",
+    "mode": "quiet",
+    "service": "gemini",
+    "capture": false,
+    "width": 2048
+  },
+  {
+    "id": "G02",
+    "object": "radio",
+    "output": "outputs/G02.jpg",
+    "mode": "clean",
+    "service": "gemini",
+    "capture": false,
+    "width": 2048
+  },
+  {
+    "id": "G03",
+    "object": "case",
+    "output": "outputs/G03.jpg",
+    "mode": "clean",
+    "service": "gemini",
+    "capture": false,
+    "width": 2048
+  },
+  {
+    "id": "G04",
+    "object": "case",
+    "output": "outputs/G04.jpg",
+    "mode": "quiet",
+    "service": "gemini",
+    "capture": false,
+    "width": 2048
+  },
+  {
+    "id": "G05",
+    "object": "trainer",
+    "output": "outputs/G05.jpg",
+    "mode": "quiet",
+    "service": "gemini",
+    "capture": false,
+    "width": 2048
+  },
+  {
+    "id": "G06",
+    "object": "trainer",
+    "output": "outputs/G06.jpg",
+    "mode": "clean",
+    "service": "gemini",
+    "capture": false,
+    "width": 2048
+  },
+  {
+    "id": "G07",
+    "object": "espresso",
+    "output": "outputs/G07.jpg",
+    "mode": "clean",
+    "service": "gemini",
+    "capture": false,
+    "width": 2048
+  },
+  {
+    "id": "G08",
+    "object": "espresso",
+    "output": "outputs/G08.jpg",
+    "mode": "quiet",
+    "service": "gemini",
+    "capture": false,
+    "width": 2048
+  },
+  {
+    "id": "G09",
+    "object": "radio",
+    "output": "outputs/G09.png",
+    "mode": "placebo",
+    "service": "gemini",
+    "capture": true,
+    "width": 516
+  },
+  {
+    "id": "G10",
+    "object": "radio",
+    "output": "outputs/G10.png",
+    "mode": "full",
+    "service": "gemini",
+    "capture": true,
+    "width": 516
+  },
+  {
+    "id": "G11",
+    "object": "case",
+    "output": "outputs/G11.png",
+    "mode": "full",
+    "service": "gemini",
+    "capture": true,
+    "width": 516
+  },
+  {
+    "id": "G12",
+    "object": "case",
+    "output": "outputs/G12.png",
+    "mode": "placebo",
+    "service": "gemini",
+    "capture": true,
+    "width": 516
+  },
+  {
+    "id": "O01",
+    "object": "radio",
+    "output": "outputs/O01.png",
+    "mode": "quiet",
+    "service": "openai",
+    "capture": false,
+    "width": 1254
+  },
+  {
+    "id": "O02",
+    "object": "radio",
+    "output": "outputs/O02.png",
+    "mode": "clean",
+    "service": "openai",
+    "capture": false,
+    "width": 1254
+  },
+  {
+    "id": "O03",
+    "object": "case",
+    "output": "outputs/O03.png",
+    "mode": "clean",
+    "service": "openai",
+    "capture": false,
+    "width": 1254
+  },
+  {
+    "id": "O04",
+    "object": "case",
+    "output": "outputs/O04.png",
+    "mode": "quiet",
+    "service": "openai",
+    "capture": false,
+    "width": 1254
+  },
+  {
+    "id": "O05",
+    "object": "trainer",
+    "output": "outputs/O05.png",
+    "mode": "quiet",
+    "service": "openai",
+    "capture": false,
+    "width": 1254
+  },
+  {
+    "id": "O06",
+    "object": "trainer",
+    "output": "outputs/O06.png",
+    "mode": "clean",
+    "service": "openai",
+    "capture": false,
+    "width": 1254
+  },
+  {
+    "id": "O07",
+    "object": "espresso",
+    "output": "outputs/O07.png",
+    "mode": "clean",
+    "service": "openai",
+    "capture": false,
+    "width": 1254
+  },
+  {
+    "id": "O08",
+    "object": "espresso",
+    "output": "outputs/O08.png",
+    "mode": "quiet",
+    "service": "openai",
+    "capture": false,
+    "width": 1254
+  },
+  {
+    "id": "O09",
+    "object": "radio",
+    "output": "outputs/O09.png",
+    "mode": "placebo",
+    "service": "openai",
+    "capture": false,
+    "width": 1254
+  },
+  {
+    "id": "O10",
+    "object": "radio",
+    "output": "outputs/O10.png",
+    "mode": "full",
+    "service": "openai",
+    "capture": false,
+    "width": 1254
+  },
+  {
+    "id": "O11",
+    "object": "case",
+    "output": "outputs/O11.png",
+    "mode": "full",
+    "service": "openai",
+    "capture": false,
+    "width": 1254
+  },
+  {
+    "id": "O12",
+    "object": "case",
+    "output": "outputs/O12.png",
+    "mode": "placebo",
+    "service": "openai",
+    "capture": false,
+    "width": 1254
+  },
+  {
+    "id": "O13",
+    "object": "trainer",
+    "output": "outputs/O13.png",
+    "mode": "full",
+    "service": "openai",
+    "capture": false,
+    "width": 1254
+  },
+  {
+    "id": "O14",
+    "object": "trainer",
+    "output": "outputs/O14.png",
+    "mode": "placebo",
+    "service": "openai",
+    "capture": false,
+    "width": 1254
+  },
+  {
+    "id": "O15",
+    "object": "espresso",
+    "output": "outputs/O15.png",
+    "mode": "placebo",
+    "service": "openai",
+    "capture": false,
+    "width": 1254
+  },
+  {
+    "id": "O16",
+    "object": "espresso",
+    "output": "outputs/O16.png",
+    "mode": "full",
+    "service": "openai",
+    "capture": false,
+    "width": 1254
+  }
+]

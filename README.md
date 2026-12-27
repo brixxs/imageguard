@@ -1,8 +1,31 @@
 # Brixxs ImageGuard
 
-**Can you tell which photo matches the reference?** [Try four blind comparisons](https://brixxs.github.io/imageguard/perception/?set=pinpoint&task=match) before looking at the close-ups.
+**Can you remove information from 512 places in a photo and still recognize the product?** [Try the blind test](https://brixxs.github.io/imageguard/perception/?set=field&task=match) before looking at the results.
 
-[**Open the editor**](https://brixxs.github.io/imageguard/prevent/) · [**Download for offline use**](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip) · [**Explore all 20 Nano Banana 3 outputs**](https://brixxs.github.io/imageguard/research/prevention/) · [Nederlands](docs/README.nl.md)
+[**Open the editor**](https://brixxs.github.io/imageguard/field/) · [**Two sources, one export**](https://brixxs.github.io/imageguard/field/proof.html) · [**Inspect 28 recreations**](https://brixxs.github.io/imageguard/research/field/) · [**Download the offline app**](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip) · [Nederlands](docs/README.nl.md)
+
+You can keep some source pixels private while publishing a useful preview. Can you also stop an image generator from rebuilding the whole design? We tried it on four fictional product photos with Nano Banana 3 and the OpenAI image generator built into the ChatGPT environment.
+
+**The products survived.** All eight primary comparisons preserved the six features we specified in advance. Even our strongest, visibly damaging treatment left recognizable products. We kept each result, including the failures.
+
+[![Matched OpenAI generations made from a clean screenshot and a screenshot with 512 small regions replaced. Both preserve the original radio’s design.](docs/field.webp)](https://brixxs.github.io/imageguard/research/field/)
+
+## A result you can verify without trusting a model
+
+Open [Two sources, one export](https://brixxs.github.io/imageguard/field/proof.html). Switch between two constructed versions of a radio that differ in **25,088 pixels**. Turn on the difference view. Now compare their public files. The editor runs twice, selects the same sites and produces two **byte-identical PNGs**.
+
+In a separate [test on four photographs](research/field/REPORT.md), a simple brightness comparison distinguished every deliberately added difference at all 512 locations before processing. After processing, the two screenshots matched exactly at 320, 640 and 960 pixels. This is a result about deliberately constructed variations. A generator can still infer plausible detail or copy the shared design.
+
+## Try it on your own photo
+
+1. Open [the editor](https://brixxs.github.io/imageguard/field/) and select a photo. Everything runs in your browser. The editor needs no account, upload, API key or model download.
+2. Choose 128, 256, 512 or 1,024 small patches. **Quiet** limits the change to 12 of 255 levels per color channel. **Random** is a placement control. **Full** allows visible damage. The editor reports how many patches were actually eligible.
+3. Switch between the photo, export and highlighted changes. Inspect the 8× views before saving. Keep the master private. Use [the manual editor](https://brixxs.github.io/imageguard/prevent/) if you need to omit a specific mark.
+
+**There is no evidence of human invisibility yet.** The [observer task](https://brixxs.github.io/imageguard/perception/?set=field&task=match) runs locally and submits no answers. The [full report](research/field/REPORT.md) covers 144 local screenshot comparisons, both model interfaces, two blinded AI reviewers, four unavailable follow-ups and a close look at the suitcase. [Research review](research/field/RELATED.md) · [Code](src/field.js) · [Reproduce the scores](research/field/FIDELITY.md)
+
+<details>
+<summary>Earlier study · What if you replace one detail by hand?</summary>
 
 You want to show a product before launch and keep one design detail under wraps. ImageGuard replaces that detail with material estimated from the surrounding photo. Anyone taking a screenshot gets the public preview. Your original stays on your device.
 
@@ -35,6 +58,8 @@ The first three rows share controls. We chose the small details after seeing the
 **What did we verify locally?** We substituted four different sets of values for the selected pixels on six examples. All 96 comparisons of PNGs and screenshots matched their baselines. All 24 tests that changed the surrounding ring differed. [See how the pixel test works](research/prevention/EXCLUSION.md).
 
 **Can viewers see the change?** Try [matching a reference](https://brixxs.github.io/imageguard/perception/?set=pinpoint&task=match) or [identifying the edited side](https://brixxs.github.io/imageguard/perception/?set=pinpoint). Answers stay on your device. A single score cannot establish invisibility. [Observer study design](research/prevention/OBSERVERS.md) · [Color and structure](research/prevention/VISIBILITY.md)
+
+</details>
 
 ## Other tools in ImageGuard
 
@@ -103,7 +128,7 @@ The browser uses alternating blocks to search for alignment and choose an editio
 
 ## Run offline or contribute
 
-For normal use, [download the ZIP](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip), extract the folder and open `prevent/index.html`. The blind tests, editor, Studio and Trace lab work offline. The research galleries link to the web. Studio and Trace lab resize the longest side to 2048 pixels when necessary.
+For normal use, [download the ZIP](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip), extract the folder and open `field/index.html`. The blind tests, editor, Studio and Trace lab work offline. The research galleries link to the web. Studio and Trace lab resize the longest side to 2048 pixels when necessary.
 
 For development, install Node.js 22 or later and Google Chrome. The browser code has no build step.
 
@@ -126,4 +151,4 @@ node tools/identify-copy.cjs --key .private/key.json \
 
 Can you repeat this with another image service, hand-drawn illustration or a new camera angle? [Share a replication](https://github.com/brixxs/imageguard/issues/new/choose) with clean controls, misses and false matches. [Contributing guide](CONTRIBUTING.md) · [Watch releases](https://github.com/brixxs/imageguard/releases)
 
-Built by [Brixxs](https://github.com/brixxs). [MIT license](LICENSE). Research prototype v0.3.0. [Image credits and prior work](docs/PRIOR_ART.md)
+Built by [Brixxs](https://github.com/brixxs). [MIT license](LICENSE). Research prototype v0.4.0. [Image credits and prior work](docs/PRIOR_ART.md)

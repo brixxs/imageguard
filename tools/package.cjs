@@ -14,18 +14,26 @@ function copy(f){
     .replaceAll('="research/index.html','="'+full+'research/index.html')
     .replaceAll('="../research/prevention/index.html','="'+full+'research/prevention/index.html')
     .replaceAll('="research/prevention/index.html','="'+full+'research/prevention/index.html')
+    .replaceAll('="../research/field/index.html','="'+full+'research/field/index.html')
+    .replaceAll('="research/field/index.html','="'+full+'research/field/index.html')
     .replaceAll('="../experiment/index.html','="'+full+'experiment/index.html');
   if(f==='research/index.html') s=s.replace(/href="([A-Za-z0-9_./-]+\.md)"/g,(_,p)=>'href="'+source+'research/'+p+'"');
   fs.writeFileSync(out,s);
  }else fs.copyFileSync(path.join(root,f),out);
 }
 for (const f of ['LICENSE','index.html','studio.js','style.css','src/preview.js','src/sample.js','src/signal.js','src/seal.js','src/guard.js','src/editions.js','trace/index.html','trace/trace.js','trace/trace.css']) copy(f);
-for (const f of ['src/prevent.js','prevent/index.html','prevent/prevent.css','prevent/prevent.js',
+for (const f of ['src/field.js','field/index.html','field/editor.css','field/editor.js','field/proof.html','field/proof.js','field/proof.css','src/prevent.js','prevent/index.html','prevent/prevent.css','prevent/prevent.js',
   'perception/index.html','perception/perception.css','perception/perception.js']) copy(f);
 for(const object of ['case','radio','trainer','espresso']){
+ for(const v of ['clean','quiet'])copy('research/field/captures/'+object+'-'+v+'.png');
  for(const v of ['clean','guard','pinpoint'])copy('research/prevention/captures/'+object+'-'+v+'.png');
 }
 if(kind==='site'){
+ for(const f of ['index.html','results.css','results.js','data.js'])copy('research/field/'+f);
+ for(const dir of ['captures','outputs']){
+  const part='research/field/'+dir;
+  for(const name of fs.readdirSync(path.join(root,part)))if(/\.(png|jpg)$/.test(name))copy(part+'/'+name);
+ }
  for(const f of ['index.html','results.css','results.js']) copy('research/prevention/'+f);
  for(const dir of ['captures','outputs']){
   const part='research/prevention/'+dir;
@@ -38,8 +46,8 @@ if(kind==='site'){
  }
 }else{
  fs.writeFileSync(path.join(dest,'START.txt'),[
- 'Brixxs ImageGuard 0.3.0 | MIT', '',
- 'Open prevent/index.html to withhold a detail, or perception/index.html for the comparison tests.',
+ 'Brixxs ImageGuard 0.4.0 | MIT', '',
+ 'Open field/index.html for the 512-patch experiment, or prevent/index.html for manual selection.','Use the blind test link in the field editor to compare screenshots locally.',
  'Studio is in index.html. Use trace/index.html to make 16 editions.',
  'Keep the folder together. Chrome was used for testing. Switch to NL for Dutch.',
  'Your images stay in the browser. The research galleries and GitHub links open online.',

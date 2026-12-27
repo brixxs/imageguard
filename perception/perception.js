@@ -11,7 +11,11 @@
   const certainty = {guess:['Guess','Gegokt'],unsure:['Unsure','Twijfel'],sure:['Sure','Zeker']};
   const sourceWidth = 640, answers = [], samples = {};
   const query = new URLSearchParams(location.search);
-  const set = query.get('set') === 'pinpoint' ? 'pinpoint' : 'guard';
+  const set = ['pinpoint','field'].includes(query.get('set')) ? query.get('set') : 'guard';
+  const isField = set==='field';
+  const folder = isField?'research/field/captures/':'research/prevention/captures/';
+  const treatment = isField?'quiet':set;
+  document.querySelector('[data-set="field"]').hidden=!isField;
   const matching = query.get('task') === 'match';
   const references = [];
   let showingX=false, xViews=0, xModes=new Set();
@@ -55,7 +59,7 @@
   }
   async function loadImage(id, variant) {
     const img = new Image();
-    img.src = '../research/prevention/captures/' + id + '-' + variant + '.png';
+    img.src = '../' + folder + id + '-' + variant + '.png';
     await img.decode();
     if(img.naturalWidth!==sourceWidth || img.naturalHeight!==sourceWidth) throw Error('Wrong stimulus dimensions');
     return img;
@@ -67,7 +71,10 @@
     for(const b of all('[data-lang]')) setPressed(b,b.dataset.lang===locale);
     $('home').href = $('studio').href = '../index.html'+t('','?lang=nl');
     const alternate=new URL('index.html',location.href);
-    if(!matching || set==='pinpoint') alternate.searchParams.set('set','pinpoint');
+    if(isField) {
+      alternate.searchParams.set('set','field');
+      $('missing').textContent=$('missing').textContent.replace('research/prevention','research/field');
+    } else if(!matching || set==='pinpoint') alternate.searchParams.set('set','pinpoint');
     if(!matching) alternate.searchParams.set('task','match');
     if(locale==='nl') alternate.searchParams.set('lang','nl');
     $('taskLink').href=alternate.href;
@@ -80,6 +87,7 @@
       $('answerLabel').textContent=t('Matches X','Gelijk aan X');
     }
     for (const link of all('[data-set]')) {
+      if(link.hidden)continue;
       if(link.dataset.set===set) {
         link.removeAttribute('href');
         link.setAttribute('aria-current','page');
@@ -290,7 +298,7 @@
       protocol:matching?
         'ABX. Four shuffled unique objects. Edited side and X match side drawn independently and fairly per object. Both X panels show the identical sample at the same scale. View X at least once, then choose the pixel-identical side A or B. Repeat views allowed. No feedback between trials.':
         'Four unique objects, one forced A/B response per object, independently randomized sides and shuffled order. No feedback between trials.',
-      assets:'research/prevention/captures/{object}-{clean,'+set+'}.png',
+      assets:folder+'{object}-{clean,'+treatment+'}.png',
       sourcePixels:[sourceWidth,sourceWidth],
       views:{fit:'Fit to panel',native:'One source pixel per device pixel using browser devicePixelRatio. Panning is synchronized.'},
       score:{
@@ -340,7 +348,7 @@
   (async()=>{
     // Deliberately request every asset in a fixed order unrelated to assignment.
     await Promise.all(Object.keys(specimens).map(async id=>{
-      const [clean,edited]=await Promise.all([loadImage(id,'clean'),loadImage(id,set)]);
+      const [clean,edited]=await Promise.all([loadImage(id,'clean'),loadImage(id,treatment)]);
       samples[id]={clean,[set]:edited};
     }));
     trials=randomize();

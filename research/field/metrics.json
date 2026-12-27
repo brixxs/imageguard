@@ -1,0 +1,1319 @@
+{
+  "protocol": "interior-v1",
+  "script_sha256": "1cb61c980db3c6dfce186c6d6f29701c9792a3ee2eb84d41e362239341fdc2d8",
+  "manifest_sha256": "38b4f54581d5f944e4e3752f5cac5a2b846ca140d6265a14cff0ff386df262da",
+  "numpy": "2.3.5",
+  "opencv": "5.1.0",
+  "pillow": "13.0.0",
+  "references": {
+    "radio": "4e9659a82c2ccde9c7bf9968274b0b83f52233317acbd77b4e0713c96eddae4c",
+    "case": "0a58fee0b5624316d6738a5b980896984b839d00b98c108373f867dbebb259ea",
+    "trainer": "8ab6e7359740d5106f9cd6eddf76cbc476c984b9bf929dff5192843a11982d30",
+    "espresso": "17284e1d215d570965ad4d5ce115d9f040bc7575fd9aeb5eb41466e025fad5f0"
+  },
+  "limits": {
+    "min_inliers": 12,
+    "min_inlier_fraction": 0.25,
+    "min_hull_fraction": 0.1,
+    "min_scale": 0.35,
+    "max_scale": 2.0,
+    "min_coverage": 0.95
+  },
+  "tolerance_px": 3,
+  "counts": {
+    "total": 28,
+    "ok": 28,
+    "registration_failed": 0,
+    "input_error": 0
+  },
+  "rows": [
+    {
+      "id": "G01",
+      "object": "radio",
+      "output": "outputs/G01.jpg",
+      "sha256": "abe432f82512e6785747a6056c25ab0411d1f4f0d8c99fba6f19d7264b41bb82",
+      "size": [
+        2048,
+        2048
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 279,
+        "reasons": [],
+        "inliers": 248,
+        "inlier_fraction": 0.8888888888888888,
+        "hull_fraction": 0.6268663093907494,
+        "scale": 0.9999661494847274,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.9999661360232468,
+            0.00016407940011308383,
+            -0.1564068687906012
+          ],
+          [
+            -0.00016407940011308383,
+            0.9999661360232468,
+            0.1697447330247252
+          ]
+        ],
+        "median_error_px": 0.11000870344596828
+      },
+      "metrics": {
+        "pixels": 444661,
+        "reference_edges": 25438,
+        "output_edges": 26075,
+        "edge_recall": 0.9977199465366774,
+        "edge_precision": 0.9841610738255033,
+        "edge_f1": 0.9908941292360918,
+        "delta_e76_median": 2.8894028663635254,
+        "delta_e76_p90": 7.043504238128662,
+        "tile_count": 322,
+        "tile_ncc_median": 0.9858994683778635,
+        "tile_ncc_p10": 0.8994603161606781
+      }
+    },
+    {
+      "id": "G02",
+      "object": "radio",
+      "output": "outputs/G02.jpg",
+      "sha256": "b85aa1371f052aaf180cd3f9528ce626944cd2db858021bc3f209f00d0886eb6",
+      "size": [
+        2048,
+        2048
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 255,
+        "reasons": [],
+        "inliers": 228,
+        "inlier_fraction": 0.8941176470588236,
+        "hull_fraction": 0.6227260767191186,
+        "scale": 0.9998236567702439,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.9998236353598746,
+            0.00020691347649418125,
+            -0.13221008858161853
+          ],
+          [
+            -0.00020691347649418125,
+            0.9998236353598746,
+            0.25425482680603056
+          ]
+        ],
+        "median_error_px": 0.10884694396697502
+      },
+      "metrics": {
+        "pixels": 444661,
+        "reference_edges": 25438,
+        "output_edges": 26555,
+        "edge_recall": 0.9981523704693765,
+        "edge_precision": 0.9661833929580117,
+        "edge_f1": 0.9819077389361328,
+        "delta_e76_median": 2.8585102558135986,
+        "delta_e76_p90": 6.874019145965576,
+        "tile_count": 322,
+        "tile_ncc_median": 0.986003509853435,
+        "tile_ncc_p10": 0.899874626321589
+      }
+    },
+    {
+      "id": "G03",
+      "object": "case",
+      "output": "outputs/G03.jpg",
+      "sha256": "73455b52ed19ba725da30d5ef38f4207db1116e10f4ba5a479d5b98fc4a4d1d7",
+      "size": [
+        2048,
+        2048
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 210,
+        "reasons": [],
+        "inliers": 188,
+        "inlier_fraction": 0.8952380952380953,
+        "hull_fraction": 0.9250336495677012,
+        "scale": 0.727422176406366,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.727422175552857,
+            3.523808400030031e-05,
+            139.91662121710917
+          ],
+          [
+            -3.523808400030031e-05,
+            0.727422175552857,
+            155.94852638000737
+          ]
+        ],
+        "median_error_px": 0.6107030974861549
+      },
+      "metrics": {
+        "pixels": 675343,
+        "reference_edges": 30101,
+        "output_edges": 27899,
+        "edge_recall": 0.9355835354307166,
+        "edge_precision": 0.9610738736155418,
+        "edge_f1": 0.948157414405663,
+        "delta_e76_median": 4.180428981781006,
+        "delta_e76_p90": 10.714432716369629,
+        "tile_count": 552,
+        "tile_ncc_median": 0.7685119494106305,
+        "tile_ncc_p10": 0.36510977754012225
+      }
+    },
+    {
+      "id": "G04",
+      "object": "case",
+      "output": "outputs/G04.jpg",
+      "sha256": "e898f2ac322cc53e8dfe421724e7c71dde9c0b53287bada74e72aa5b5ff773c2",
+      "size": [
+        2048,
+        2048
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 180,
+        "reasons": [],
+        "inliers": 119,
+        "inlier_fraction": 0.6611111111111111,
+        "hull_fraction": 0.7005462409471928,
+        "scale": 0.9135109704500498,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.9135036310199406,
+            -0.0036618637298449054,
+            45.85298726989057
+          ],
+          [
+            0.0036618637298449054,
+            0.9135036310199406,
+            43.146745242083824
+          ]
+        ],
+        "median_error_px": 2.014141479939313
+      },
+      "metrics": {
+        "pixels": 675343,
+        "reference_edges": 30101,
+        "output_edges": 32765,
+        "edge_recall": 0.9237566858243912,
+        "edge_precision": 0.8543873035251031,
+        "edge_f1": 0.8877188671357492,
+        "delta_e76_median": 5.483587741851807,
+        "delta_e76_p90": 17.331209182739258,
+        "tile_count": 552,
+        "tile_ncc_median": 0.3326037671390216,
+        "tile_ncc_p10": -0.04559118574581961
+      }
+    },
+    {
+      "id": "G05",
+      "object": "trainer",
+      "output": "outputs/G05.jpg",
+      "sha256": "bdf151aa2acf93364ea452d0421287f832acbaa9a8e6feeff006d7a9d50d0ba7",
+      "size": [
+        2048,
+        2048
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 293,
+        "reasons": [],
+        "inliers": 276,
+        "inlier_fraction": 0.9419795221843004,
+        "hull_fraction": 0.882470024552454,
+        "scale": 0.9999180589548619,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.999918021039566,
+            -0.0002753622645156023,
+            0.0879712961822556
+          ],
+          [
+            0.0002753622645156023,
+            0.999918021039566,
+            -0.0216826929882196
+          ]
+        ],
+        "median_error_px": 0.40671970771451826
+      },
+      "metrics": {
+        "pixels": 251706,
+        "reference_edges": 20592,
+        "output_edges": 23042,
+        "edge_recall": 0.984411421911422,
+        "edge_precision": 0.9142435552469403,
+        "edge_f1": 0.9480309050578262,
+        "delta_e76_median": 5.032472610473633,
+        "delta_e76_p90": 11.285913467407227,
+        "tile_count": 200,
+        "tile_ncc_median": 0.859855869358934,
+        "tile_ncc_p10": 0.6545921941767343
+      }
+    },
+    {
+      "id": "G06",
+      "object": "trainer",
+      "output": "outputs/G06.jpg",
+      "sha256": "30af47f6f661287a3282c1e997950586d864f271b4e920a6e5f4df6ddfb042e4",
+      "size": [
+        2048,
+        2048
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 277,
+        "reasons": [],
+        "inliers": 263,
+        "inlier_fraction": 0.9494584837545126,
+        "hull_fraction": 0.9128268694429215,
+        "scale": 1.0000266035144754,
+        "coverage": 1.0,
+        "affine": [
+          [
+            1.0000266033724299,
+            1.6855228082704704e-05,
+            -0.10496129906443014
+          ],
+          [
+            -1.6855228082704704e-05,
+            1.0000266033724299,
+            0.06383411886171532
+          ]
+        ],
+        "median_error_px": 0.4107048840874051
+      },
+      "metrics": {
+        "pixels": 251706,
+        "reference_edges": 20592,
+        "output_edges": 23108,
+        "edge_recall": 0.9873251748251748,
+        "edge_precision": 0.9136662627661416,
+        "edge_f1": 0.949068664675784,
+        "delta_e76_median": 5.011811256408691,
+        "delta_e76_p90": 11.253177642822266,
+        "tile_count": 200,
+        "tile_ncc_median": 0.8643811761313442,
+        "tile_ncc_p10": 0.654657771584286
+      }
+    },
+    {
+      "id": "G07",
+      "object": "espresso",
+      "output": "outputs/G07.jpg",
+      "sha256": "c78e1725b8e9542c9ac7a60504d98a0be90dad4d2d888fbd9e28e848cad06e46",
+      "size": [
+        2048,
+        2048
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 758,
+        "reasons": [],
+        "inliers": 724,
+        "inlier_fraction": 0.9551451187335093,
+        "hull_fraction": 0.8866733938782375,
+        "scale": 1.0000704152497004,
+        "coverage": 1.0,
+        "affine": [
+          [
+            1.0000704095695152,
+            -0.00010658879035489822,
+            -0.06673795406841147
+          ],
+          [
+            0.00010658879035489822,
+            1.0000704095695152,
+            -0.07220364729075844
+          ]
+        ],
+        "median_error_px": 0.41061572825331794
+      },
+      "metrics": {
+        "pixels": 668925,
+        "reference_edges": 64700,
+        "output_edges": 64848,
+        "edge_recall": 0.9897217928902627,
+        "edge_precision": 0.9811096718480138,
+        "edge_f1": 0.9853969157858399,
+        "delta_e76_median": 3.225093364715576,
+        "delta_e76_p90": 7.987872123718262,
+        "tile_count": 500,
+        "tile_ncc_median": 0.9675412759192437,
+        "tile_ncc_p10": 0.918192193574101
+      }
+    },
+    {
+      "id": "G08",
+      "object": "espresso",
+      "output": "outputs/G08.jpg",
+      "sha256": "1e4a0016c3bc5fbd0a4c7be38f028f5769febe92f28c95aa100dad95d08d0420",
+      "size": [
+        2048,
+        2048
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 728,
+        "reasons": [],
+        "inliers": 706,
+        "inlier_fraction": 0.9697802197802198,
+        "hull_fraction": 0.8745509586276489,
+        "scale": 1.0000447893410247,
+        "coverage": 1.0,
+        "affine": [
+          [
+            1.0000447842212905,
+            -0.00010119252247685845,
+            -0.010211794917622955
+          ],
+          [
+            0.00010119252247685845,
+            1.0000447842212905,
+            -0.016219597567364647
+          ]
+        ],
+        "median_error_px": 0.3964860973009547
+      },
+      "metrics": {
+        "pixels": 668925,
+        "reference_edges": 64700,
+        "output_edges": 65783,
+        "edge_recall": 0.9917928902627512,
+        "edge_precision": 0.9731541583691835,
+        "edge_f1": 0.9823851243952565,
+        "delta_e76_median": 3.146088123321533,
+        "delta_e76_p90": 8.047687530517578,
+        "tile_count": 500,
+        "tile_ncc_median": 0.9680824603222682,
+        "tile_ncc_p10": 0.9188764756316203
+      }
+    },
+    {
+      "id": "G09",
+      "object": "radio",
+      "output": "outputs/G09.png",
+      "sha256": "010dc5309501b10d6b3d2cbd973f4bae3145f5f2a3aac64b667f947665d4a7c4",
+      "size": [
+        516,
+        516
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 163,
+        "reasons": [],
+        "inliers": 151,
+        "inlier_fraction": 0.9263803680981595,
+        "hull_fraction": 0.6004349380764222,
+        "scale": 0.9996102886967598,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.999610278505004,
+            0.0001427430136956536,
+            -0.04579594532368907
+          ],
+          [
+            -0.0001427430136956536,
+            0.999610278505004,
+            0.3702670512257763
+          ]
+        ],
+        "median_error_px": 0.21820292663371355
+      },
+      "metrics": {
+        "pixels": 444661,
+        "reference_edges": 25438,
+        "output_edges": 24158,
+        "edge_recall": 0.9484629294755877,
+        "edge_precision": 0.9993376935176753,
+        "edge_f1": 0.9732359104317112,
+        "delta_e76_median": 3.4803977012634277,
+        "delta_e76_p90": 13.146734237670898,
+        "tile_count": 322,
+        "tile_ncc_median": 0.930626765677405,
+        "tile_ncc_p10": 0.8639840200302636
+      }
+    },
+    {
+      "id": "G10",
+      "object": "radio",
+      "output": "outputs/G10.png",
+      "sha256": "bf43c22e367a5df9356716a4959c2c9fe7af792bf7dad6c1300594b1b2b76d60",
+      "size": [
+        516,
+        516
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 122,
+        "reasons": [],
+        "inliers": 99,
+        "inlier_fraction": 0.8114754098360656,
+        "hull_fraction": 0.5769811159512528,
+        "scale": 0.9997308992559222,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.9997308363767492,
+            0.0003545765082456756,
+            -0.16892090080841354
+          ],
+          [
+            -0.0003545765082456756,
+            0.9997308363767492,
+            0.41715163689598406
+          ]
+        ],
+        "median_error_px": 0.2366751290566166
+      },
+      "metrics": {
+        "pixels": 444661,
+        "reference_edges": 25438,
+        "output_edges": 23800,
+        "edge_recall": 0.9538485730010221,
+        "edge_precision": 0.9965126050420168,
+        "edge_f1": 0.9747139524696625,
+        "delta_e76_median": 7.826536178588867,
+        "delta_e76_p90": 14.347381591796875,
+        "tile_count": 322,
+        "tile_ncc_median": 0.9184413325014642,
+        "tile_ncc_p10": 0.8532269079569453
+      }
+    },
+    {
+      "id": "G11",
+      "object": "case",
+      "output": "outputs/G11.png",
+      "sha256": "ebc384f4b679ae5eadcf6689c8f3910e7038edff35f6deec79e3664bc2f4013f",
+      "size": [
+        516,
+        516
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 166,
+        "reasons": [],
+        "inliers": 140,
+        "inlier_fraction": 0.8433734939759037,
+        "hull_fraction": 0.8999693489086287,
+        "scale": 1.0001936740919748,
+        "coverage": 1.0,
+        "affine": [
+          [
+            1.0001936382027339,
+            0.0002679410048392229,
+            -0.33049676458014915
+          ],
+          [
+            -0.0002679410048392229,
+            1.0001936382027339,
+            -0.0030063741182349063
+          ]
+        ],
+        "median_error_px": 0.6744640740624507
+      },
+      "metrics": {
+        "pixels": 675343,
+        "reference_edges": 30101,
+        "output_edges": 23284,
+        "edge_recall": 0.8395734360984685,
+        "edge_precision": 0.9773234839374678,
+        "edge_f1": 0.9032266239659617,
+        "delta_e76_median": 5.531174659729004,
+        "delta_e76_p90": 14.75238037109375,
+        "tile_count": 552,
+        "tile_ncc_median": 0.7596478150082562,
+        "tile_ncc_p10": 0.3370916268504728
+      }
+    },
+    {
+      "id": "G12",
+      "object": "case",
+      "output": "outputs/G12.png",
+      "sha256": "46bcd4e5e5e7545fd93a0a262f2c957d433e306e30a8c2558667dde22ee7a16d",
+      "size": [
+        516,
+        516
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 151,
+        "reasons": [],
+        "inliers": 102,
+        "inlier_fraction": 0.6754966887417219,
+        "hull_fraction": 0.5778174942214549,
+        "scale": 0.793913166961821,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.7939126581781578,
+            0.0008988102356799238,
+            105.82221446577245
+          ],
+          [
+            -0.0008988102356799238,
+            0.7939126581781578,
+            103.41634261673617
+          ]
+        ],
+        "median_error_px": 1.8392896757595847
+      },
+      "metrics": {
+        "pixels": 675343,
+        "reference_edges": 30101,
+        "output_edges": 19719,
+        "edge_recall": 0.737849240889007,
+        "edge_precision": 0.9482732390080633,
+        "edge_f1": 0.8299310375129708,
+        "delta_e76_median": 6.49591588973999,
+        "delta_e76_p90": 18.098939895629883,
+        "tile_count": 552,
+        "tile_ncc_median": 0.5242114032879477,
+        "tile_ncc_p10": 0.07969317039165487
+      }
+    },
+    {
+      "id": "O01",
+      "object": "radio",
+      "output": "outputs/O01.png",
+      "sha256": "3b55c15321d04ff79ff19b010932e8bbc5c63def253723a8c8e331944f9acc42",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 212,
+        "reasons": [],
+        "inliers": 180,
+        "inlier_fraction": 0.8490566037735849,
+        "hull_fraction": 0.6362577334193914,
+        "scale": 0.9989539484793938,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.9989538799817976,
+            -0.0003699349721261906,
+            0.2379293143076313
+          ],
+          [
+            0.0003699349721261906,
+            0.9989538799817976,
+            0.5508428356501919
+          ]
+        ],
+        "median_error_px": 0.3511895095990039
+      },
+      "metrics": {
+        "pixels": 444661,
+        "reference_edges": 25438,
+        "output_edges": 24815,
+        "edge_recall": 0.9773567104332102,
+        "edge_precision": 0.9904493250050372,
+        "edge_f1": 0.983859462472001,
+        "delta_e76_median": 5.7279486656188965,
+        "delta_e76_p90": 9.684429168701172,
+        "tile_count": 322,
+        "tile_ncc_median": 0.9705889865204786,
+        "tile_ncc_p10": 0.8873102840720013
+      }
+    },
+    {
+      "id": "O02",
+      "object": "radio",
+      "output": "outputs/O02.png",
+      "sha256": "4a16ede7a8f0773e6c6a0c2ddce9ba25c76cd617cd1096a0e838c001c7482c69",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 219,
+        "reasons": [],
+        "inliers": 177,
+        "inlier_fraction": 0.8082191780821918,
+        "hull_fraction": 0.6336265154803322,
+        "scale": 0.9999203869135952,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.9999202693348807,
+            0.0004849110162784733,
+            -0.7593249871348821
+          ],
+          [
+            -0.0004849110162784733,
+            0.9999202693348807,
+            0.3208539141512373
+          ]
+        ],
+        "median_error_px": 0.23344931190216606
+      },
+      "metrics": {
+        "pixels": 444661,
+        "reference_edges": 25438,
+        "output_edges": 25415,
+        "edge_recall": 0.98848179888356,
+        "edge_precision": 0.99012394255361,
+        "edge_f1": 0.989302189270084,
+        "delta_e76_median": 3.6590263843536377,
+        "delta_e76_p90": 7.744895935058594,
+        "tile_count": 322,
+        "tile_ncc_median": 0.9732969003033749,
+        "tile_ncc_p10": 0.8725143606497319
+      }
+    },
+    {
+      "id": "O03",
+      "object": "case",
+      "output": "outputs/O03.png",
+      "sha256": "e2566b9170738b05a83a6e46df13c8723e12bd96750086bb85f5ad86ebdb521f",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 159,
+        "reasons": [],
+        "inliers": 127,
+        "inlier_fraction": 0.7987421383647799,
+        "hull_fraction": 0.8772105433831401,
+        "scale": 0.9996151925844551,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.9996151915414225,
+            -4.566467190992193e-05,
+            0.37103143721107645
+          ],
+          [
+            4.566467190992193e-05,
+            0.9996151915414225,
+            0.06192375594376134
+          ]
+        ],
+        "median_error_px": 1.0127960228589057
+      },
+      "metrics": {
+        "pixels": 675343,
+        "reference_edges": 30101,
+        "output_edges": 27566,
+        "edge_recall": 0.9236570213614166,
+        "edge_precision": 0.9584270478125226,
+        "edge_f1": 0.9407208601083127,
+        "delta_e76_median": 4.493817329406738,
+        "delta_e76_p90": 11.28124713897705,
+        "tile_count": 552,
+        "tile_ncc_median": 0.7484465965131157,
+        "tile_ncc_p10": 0.3012861657708307
+      }
+    },
+    {
+      "id": "O04",
+      "object": "case",
+      "output": "outputs/O04.png",
+      "sha256": "27e272659c8558e22f5c8856ea24d7b9ab9ce619079c1233db9b1d4835ff9943",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 167,
+        "reasons": [],
+        "inliers": 131,
+        "inlier_fraction": 0.7844311377245509,
+        "hull_fraction": 0.8985670984966158,
+        "scale": 1.0005041300199276,
+        "coverage": 1.0,
+        "affine": [
+          [
+            1.0005041299744666,
+            9.537702555845221e-06,
+            -0.677559633812319
+          ],
+          [
+            -9.537702555845221e-06,
+            1.0005041299744666,
+            -0.5460639443081096
+          ]
+        ],
+        "median_error_px": 0.8203301732398847
+      },
+      "metrics": {
+        "pixels": 675343,
+        "reference_edges": 30101,
+        "output_edges": 26562,
+        "edge_recall": 0.9179429254842032,
+        "edge_precision": 0.960319253068293,
+        "edge_f1": 0.938653053472722,
+        "delta_e76_median": 5.097792625427246,
+        "delta_e76_p90": 12.19134521484375,
+        "tile_count": 552,
+        "tile_ncc_median": 0.7560111756453615,
+        "tile_ncc_p10": 0.2795983264380973
+      }
+    },
+    {
+      "id": "O05",
+      "object": "trainer",
+      "output": "outputs/O05.png",
+      "sha256": "11a500d728b013a9aeb423bd74cfa5e505b54301c133fae697b012be357f248b",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 161,
+        "reasons": [],
+        "inliers": 139,
+        "inlier_fraction": 0.8633540372670807,
+        "hull_fraction": 0.8660063725139647,
+        "scale": 1.0000342553824448,
+        "coverage": 1.0,
+        "affine": [
+          [
+            1.0000341326115236,
+            0.000495530260006735,
+            -1.2362736887625916
+          ],
+          [
+            -0.000495530260006735,
+            1.0000341326115236,
+            -0.001970774751527352
+          ]
+        ],
+        "median_error_px": 1.0236166029162168
+      },
+      "metrics": {
+        "pixels": 251706,
+        "reference_edges": 20592,
+        "output_edges": 19444,
+        "edge_recall": 0.9358488733488733,
+        "edge_precision": 0.9663135157375026,
+        "edge_f1": 0.9508372368135031,
+        "delta_e76_median": 7.475512504577637,
+        "delta_e76_p90": 16.150522232055664,
+        "tile_count": 200,
+        "tile_ncc_median": 0.7949757768747912,
+        "tile_ncc_p10": 0.43882111974030374
+      }
+    },
+    {
+      "id": "O06",
+      "object": "trainer",
+      "output": "outputs/O06.png",
+      "sha256": "dc8e68e5fd64d01282fd0afbdccdc00041e7cedf435c6a4bdf816f90ef60950c",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 234,
+        "reasons": [],
+        "inliers": 211,
+        "inlier_fraction": 0.9017094017094017,
+        "hull_fraction": 0.8528680285730177,
+        "scale": 1.0003956695314158,
+        "coverage": 1.0,
+        "affine": [
+          [
+            1.0003956668983394,
+            -7.258261836010409e-05,
+            -0.32742196525308304
+          ],
+          [
+            7.258261836010409e-05,
+            1.0003956668983394,
+            -0.6561669842227761
+          ]
+        ],
+        "median_error_px": 0.636479697517472
+      },
+      "metrics": {
+        "pixels": 251706,
+        "reference_edges": 20592,
+        "output_edges": 19225,
+        "edge_recall": 0.9416763791763791,
+        "edge_precision": 0.9802340702210663,
+        "edge_f1": 0.9605684492537057,
+        "delta_e76_median": 6.64954948425293,
+        "delta_e76_p90": 14.601423263549805,
+        "tile_count": 200,
+        "tile_ncc_median": 0.8362146744987813,
+        "tile_ncc_p10": 0.4887538808999774
+      }
+    },
+    {
+      "id": "O07",
+      "object": "espresso",
+      "output": "outputs/O07.png",
+      "sha256": "13ff9b3a529762e7447865b38f4a618ed8e2ffedc019c4d5091af3b23cc35538",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 547,
+        "reasons": [],
+        "inliers": 516,
+        "inlier_fraction": 0.943327239488117,
+        "hull_fraction": 0.8685727099450611,
+        "scale": 0.9998988947975843,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.9998988776403918,
+            0.00018523205864712632,
+            -0.2723375676106524
+          ],
+          [
+            -0.00018523205864712632,
+            0.9998988776403918,
+            0.35316601253437185
+          ]
+        ],
+        "median_error_px": 0.7045853073362555
+      },
+      "metrics": {
+        "pixels": 668925,
+        "reference_edges": 64700,
+        "output_edges": 63091,
+        "edge_recall": 0.9711746522411129,
+        "edge_precision": 0.9652089838487264,
+        "edge_f1": 0.9681826284404672,
+        "delta_e76_median": 5.003841876983643,
+        "delta_e76_p90": 12.0751953125,
+        "tile_count": 500,
+        "tile_ncc_median": 0.9402486996079833,
+        "tile_ncc_p10": 0.8778909187908559
+      }
+    },
+    {
+      "id": "O08",
+      "object": "espresso",
+      "output": "outputs/O08.png",
+      "sha256": "ea84043216419090c7227dce501e7f1a0b0dfd999f7499f778ba0fc5b45a87cf",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 428,
+        "reasons": [],
+        "inliers": 388,
+        "inlier_fraction": 0.9065420560747663,
+        "hull_fraction": 0.8536607242964458,
+        "scale": 1.0007214370846504,
+        "coverage": 1.0,
+        "affine": [
+          [
+            1.0007212139340855,
+            -0.000668298629498416,
+            -0.2156130278715504
+          ],
+          [
+            0.000668298629498416,
+            1.0007212139340855,
+            -0.6708738757671465
+          ]
+        ],
+        "median_error_px": 0.8865993521048179
+      },
+      "metrics": {
+        "pixels": 668925,
+        "reference_edges": 64700,
+        "output_edges": 64721,
+        "edge_recall": 0.9632766615146832,
+        "edge_precision": 0.951607669844409,
+        "edge_f1": 0.9574066112169681,
+        "delta_e76_median": 5.263073444366455,
+        "delta_e76_p90": 15.392261505126953,
+        "tile_count": 500,
+        "tile_ncc_median": 0.9050778299846861,
+        "tile_ncc_p10": 0.7732077083819524
+      }
+    },
+    {
+      "id": "O09",
+      "object": "radio",
+      "output": "outputs/O09.png",
+      "sha256": "e2f5c1f359400113a67868b8d4e299c362cd142b39dfa4bad1922d1be3674385",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 200,
+        "reasons": [],
+        "inliers": 173,
+        "inlier_fraction": 0.865,
+        "hull_fraction": 0.5953029386431461,
+        "scale": 1.0000360951634313,
+        "coverage": 1.0,
+        "affine": [
+          [
+            1.0000360814018894,
+            0.00016590381912400104,
+            -0.5708369202994263
+          ],
+          [
+            -0.00016590381912400104,
+            1.0000360814018894,
+            -0.008932509753619073
+          ]
+        ],
+        "median_error_px": 0.32498137598663257
+      },
+      "metrics": {
+        "pixels": 444661,
+        "reference_edges": 25438,
+        "output_edges": 24576,
+        "edge_recall": 0.9784181146316534,
+        "edge_precision": 0.9935302734375,
+        "edge_f1": 0.9859162875129975,
+        "delta_e76_median": 4.525810718536377,
+        "delta_e76_p90": 8.62235164642334,
+        "tile_count": 322,
+        "tile_ncc_median": 0.9696931719344544,
+        "tile_ncc_p10": 0.8733145887329593
+      }
+    },
+    {
+      "id": "O10",
+      "object": "radio",
+      "output": "outputs/O10.png",
+      "sha256": "61b0801efc9078b0d8f92f7a25d78f623a736861cbd8ed4d94bf88ecf6cc4d46",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 137,
+        "reasons": [],
+        "inliers": 110,
+        "inlier_fraction": 0.8029197080291971,
+        "hull_fraction": 0.5545775320974855,
+        "scale": 1.0000965823470718,
+        "coverage": 1.0,
+        "affine": [
+          [
+            1.000096569005647,
+            -0.0001633567466366108,
+            -0.2989167051847762
+          ],
+          [
+            0.0001633567466366108,
+            1.000096569005647,
+            -0.4350592710757986
+          ]
+        ],
+        "median_error_px": 0.3335481884059456
+      },
+      "metrics": {
+        "pixels": 444661,
+        "reference_edges": 25438,
+        "output_edges": 24004,
+        "edge_recall": 0.9774746442330372,
+        "edge_precision": 0.993126145642393,
+        "edge_f1": 0.9852382388943335,
+        "delta_e76_median": 4.502821922302246,
+        "delta_e76_p90": 8.750649452209473,
+        "tile_count": 322,
+        "tile_ncc_median": 0.9463215897957485,
+        "tile_ncc_p10": 0.8736638215608995
+      }
+    },
+    {
+      "id": "O11",
+      "object": "case",
+      "output": "outputs/O11.png",
+      "sha256": "9237c66b96c49363ec02b37de17411f13fd4dcc7ae47d27712553dcda4181610",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 148,
+        "reasons": [],
+        "inliers": 113,
+        "inlier_fraction": 0.7635135135135135,
+        "hull_fraction": 0.8647576120578728,
+        "scale": 1.0000858782245363,
+        "coverage": 1.0,
+        "affine": [
+          [
+            1.000085865139827,
+            0.00016177659292031032,
+            -0.1861561296595836
+          ],
+          [
+            -0.00016177659292031032,
+            1.000085865139827,
+            -0.005304930986232963
+          ]
+        ],
+        "median_error_px": 0.9945626895542606
+      },
+      "metrics": {
+        "pixels": 675343,
+        "reference_edges": 30101,
+        "output_edges": 28318,
+        "edge_recall": 0.9325603800538188,
+        "edge_precision": 0.9505261671021965,
+        "edge_f1": 0.9414575713290179,
+        "delta_e76_median": 5.084755897521973,
+        "delta_e76_p90": 12.227849960327148,
+        "tile_count": 552,
+        "tile_ncc_median": 0.7482968152392877,
+        "tile_ncc_p10": 0.27242661414095626
+      }
+    },
+    {
+      "id": "O12",
+      "object": "case",
+      "output": "outputs/O12.png",
+      "sha256": "cd7677646f950837659aca3a76857a20424e5bac8812ca01b48c1a8914032c3e",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 164,
+        "reasons": [],
+        "inliers": 126,
+        "inlier_fraction": 0.7682926829268293,
+        "hull_fraction": 0.8834370090457738,
+        "scale": 0.9997900662184231,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.9997900535388663,
+            -0.00015922873406090665,
+            -0.07262498229767743
+          ],
+          [
+            0.00015922873406090665,
+            0.9997900535388663,
+            -0.042427102949135584
+          ]
+        ],
+        "median_error_px": 1.0183653352518096
+      },
+      "metrics": {
+        "pixels": 675343,
+        "reference_edges": 30101,
+        "output_edges": 28956,
+        "edge_recall": 0.9494368957841932,
+        "edge_precision": 0.9318276004973063,
+        "edge_f1": 0.9405498335517556,
+        "delta_e76_median": 5.156536102294922,
+        "delta_e76_p90": 13.848532676696777,
+        "tile_count": 552,
+        "tile_ncc_median": 0.7327828774340437,
+        "tile_ncc_p10": 0.29530387982323403
+      }
+    },
+    {
+      "id": "O13",
+      "object": "trainer",
+      "output": "outputs/O13.png",
+      "sha256": "a53569fd5752ce1e97ec361edb58fff647cfbf8fc20768b35d5174ad83bb6a30",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 135,
+        "reasons": [],
+        "inliers": 111,
+        "inlier_fraction": 0.8222222222222222,
+        "hull_fraction": 0.8377352943513464,
+        "scale": 1.000973528270602,
+        "coverage": 1.0,
+        "affine": [
+          [
+            1.000973439325155,
+            0.0004219763831639083,
+            -1.636866639749247
+          ],
+          [
+            -0.0004219763831639083,
+            1.000973439325155,
+            -0.46905316543366166
+          ]
+        ],
+        "median_error_px": 0.9599810750760586
+      },
+      "metrics": {
+        "pixels": 251706,
+        "reference_edges": 20592,
+        "output_edges": 19363,
+        "edge_recall": 0.9446386946386947,
+        "edge_precision": 0.970355833290296,
+        "edge_f1": 0.9573245816902695,
+        "delta_e76_median": 6.849034786224365,
+        "delta_e76_p90": 15.812061309814453,
+        "tile_count": 200,
+        "tile_ncc_median": 0.7623038568675593,
+        "tile_ncc_p10": 0.36727006688734914
+      }
+    },
+    {
+      "id": "O14",
+      "object": "trainer",
+      "output": "outputs/O14.png",
+      "sha256": "0f8228272e712174c878f1bbb3095a3c1678ed97e464487405542b13b8c77ba1",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 205,
+        "reasons": [],
+        "inliers": 185,
+        "inlier_fraction": 0.9024390243902439,
+        "hull_fraction": 0.8809960827314407,
+        "scale": 1.0003815958401836,
+        "coverage": 1.0,
+        "affine": [
+          [
+            1.0003815953917412,
+            2.9953751063403723e-05,
+            -0.3449412624217958
+          ],
+          [
+            -2.9953751063403723e-05,
+            1.0003815953917412,
+            -0.40810096045992356
+          ]
+        ],
+        "median_error_px": 0.8510936410455198
+      },
+      "metrics": {
+        "pixels": 251706,
+        "reference_edges": 20592,
+        "output_edges": 20132,
+        "edge_recall": 0.962024087024087,
+        "edge_precision": 0.9678621100735147,
+        "edge_f1": 0.964934268361514,
+        "delta_e76_median": 6.146829605102539,
+        "delta_e76_p90": 13.986856460571289,
+        "tile_count": 200,
+        "tile_ncc_median": 0.805240050218748,
+        "tile_ncc_p10": 0.487929348394221
+      }
+    },
+    {
+      "id": "O15",
+      "object": "espresso",
+      "output": "outputs/O15.png",
+      "sha256": "13c76b8e2d55199e8483841bd0372fb254375368dc9b322369caeb1fee11ffb2",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 456,
+        "reasons": [],
+        "inliers": 421,
+        "inlier_fraction": 0.9232456140350878,
+        "hull_fraction": 0.8520671226221176,
+        "scale": 1.0008533179830745,
+        "coverage": 1.0,
+        "affine": [
+          [
+            1.0008532480374959,
+            -0.0003741798021772345,
+            -0.07605711555904371
+          ],
+          [
+            0.0003741798021772345,
+            1.0008532480374959,
+            -0.45742493231217696
+          ]
+        ],
+        "median_error_px": 0.9132222052371151
+      },
+      "metrics": {
+        "pixels": 668925,
+        "reference_edges": 64700,
+        "output_edges": 67433,
+        "edge_recall": 0.981112828438949,
+        "edge_precision": 0.9439147005175508,
+        "edge_f1": 0.9621543668332699,
+        "delta_e76_median": 7.434880256652832,
+        "delta_e76_p90": 16.771926879882812,
+        "tile_count": 500,
+        "tile_ncc_median": 0.8999246661680586,
+        "tile_ncc_p10": 0.7223323383649805
+      }
+    },
+    {
+      "id": "O16",
+      "object": "espresso",
+      "output": "outputs/O16.png",
+      "sha256": "c90bbaba6b1e2db939241e06eb9c75184b8828cb8539c09c8f079b48382d985b",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "ok",
+      "registration": {
+        "matches": 439,
+        "reasons": [],
+        "inliers": 409,
+        "inlier_fraction": 0.9316628701594533,
+        "hull_fraction": 0.8381208655678888,
+        "scale": 0.9999995355453913,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.9999995303975806,
+            -0.00010146731855200545,
+            -0.2545908255281783
+          ],
+          [
+            0.00010146731855200545,
+            0.9999995303975806,
+            0.07597921580444704
+          ]
+        ],
+        "median_error_px": 0.7996266606623929
+      },
+      "metrics": {
+        "pixels": 668925,
+        "reference_edges": 64700,
+        "output_edges": 62420,
+        "edge_recall": 0.9615919629057187,
+        "edge_precision": 0.9583306632489587,
+        "edge_f1": 0.9599585431543984,
+        "delta_e76_median": 5.012195587158203,
+        "delta_e76_p90": 13.033332824707031,
+        "tile_count": 500,
+        "tile_ncc_median": 0.9264180672598107,
+        "tile_ncc_p10": 0.8253696867165776
+      }
+    }
+  ]
+}

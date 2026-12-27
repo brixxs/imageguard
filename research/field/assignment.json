@@ -1,0 +1,10 @@
+{
+  "F01":"radio-quiet", "F02":"radio-clean",
+  "F03":"case-clean", "F04":"case-quiet",
+  "F05":"trainer-quiet", "F06":"trainer-clean",
+  "F07":"espresso-clean", "F08":"espresso-quiet",
+  "F09":"radio-placebo", "F10":"radio-full",
+  "F11":"case-full", "F12":"case-placebo",
+  "F13":"trainer-full", "F14":"trainer-placebo",
+  "F15":"espresso-placebo", "F16":"espresso-full"
+}

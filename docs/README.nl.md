@@ -1,8 +1,26 @@
 # Brixxs ImageGuard
 
-**Zie jij het verschil?** [Doe eerst de blinde vergelijking](https://brixxs.github.io/imageguard/perception/?lang=nl&set=pinpoint&task=match). Kies bij vier foto's welke versie precies overeenkomt met het voorbeeld. Als je de uitvergrotingen al hebt gezien, weet je waar je moet zoeken.
+**Zie jij welke foto precies overeenkomt met het voorbeeld?** [Doe de blindtest](https://brixxs.github.io/imageguard/perception/?lang=nl&set=field&task=match) voordat je de uitvergrotingen bekijkt.
 
-[Open de editor](https://brixxs.github.io/imageguard/prevent/?lang=nl) · [Bekijk de 20 AI-foto’s](https://brixxs.github.io/imageguard/research/prevention/?lang=nl) · [Download de offline versie](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip)
+[Open de editor](https://brixxs.github.io/imageguard/field/?lang=nl) · [Twee bronnen, één export](https://brixxs.github.io/imageguard/field/proof.html?lang=nl) · [Bekijk alle 28 AI-foto’s](https://brixxs.github.io/imageguard/research/field/?lang=nl) · [Download de offline versie](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip)
+
+## Wat gebeurt er als je 512 plekken tegelijk vervangt?
+
+We gaven Nano Banana 3 en de ingebouwde OpenAI-beeldgenerator in de ChatGPT-omgeving steeds één screenshot van 640 × 640 pixels. De opdracht was om het product zo nauwkeurig mogelijk opnieuw te fotograferen in een showroom. **In alle acht hoofdvergelijkingen bleef het ontwerp herkenbaar, met alle zes de vooraf gekozen kenmerken.** De ChatGPT-website zelf is niet getest.
+
+In totaal kregen we 28 van de 32 geplande beelden. Van vier aanvullende Gemini-resultaten is alleen de schermweergave bewaard. Google vroeg om menselijke verificatie voor de vier resterende vervolgproeven. Alle hoofdproeven zijn compleet. Twee AI-beoordelaars bekeken de resultaten in verschillende volgordes zonder versielabels. Er zijn nog geen metingen met menselijke deelnemers.
+
+[![De nieuwe radio’s naast elkaar met het detail uitvergroot](field.webp)](https://brixxs.github.io/imageguard/research/field/?lang=nl)
+
+## Welke informatie kan wél verdwijnen?
+
+In [de interactieve demonstratie](https://brixxs.github.io/imageguard/field/proof.html?lang=nl) verschillen twee speciaal gemaakte versies van de radio op 25.088 pixels. De editor kiest voor elke versie zelfstandig dezelfde 512 plaatsen. De twee nieuwe PNG’s zijn vervolgens byte voor byte identiek. Dit werkte in de lokale proef bij vier producten op drie schermformaten. De oorspronkelijke pixelverschillen zijn daarin verdwenen. Het gedeelde ontwerp is nog steeds te kopiëren.
+
+Open [de editor](https://brixxs.github.io/imageguard/field/?lang=nl), kies een foto en wissel tussen 128, 256, 512 en 1.024 plekken. Bekijk het origineel, de export en de gemarkeerde verschillen met de loep. De foto blijft op je apparaat. Als je een specifiek ontwerpdetail wilt achterhouden, kies dan [de handmatige editor](https://brixxs.github.io/imageguard/prevent/?lang=nl).
+
+[Volledig rapport](../research/field/REPORT.md) · [Verwante onderzoeken](../research/field/RELATED.md) · [Zelf de broncode bekijken](../src/field.js)
+
+## Eerdere proef met één gekozen detail
 
 Je wilt een productfoto laten zien en één ontwerpdetail nog even voor jezelf houden. Met ImageGuard vervang je dat stukje vóór publicatie. De editor gebruikt daarvoor de kleuren en het patroon rond je selectie. Wie een screenshot maakt van de gedeelde PNG krijgt de aangepaste versie.
 

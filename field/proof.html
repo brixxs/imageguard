@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title data-nl="Twee bronnen · Brixxs ImageGuard">Two sources · Brixxs ImageGuard</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="editor.css">
+  <link rel="stylesheet" href="proof.css">
+  <script defer src="../src/sample.js"></script>
+  <script defer src="../src/field.js"></script>
+  <script defer src="proof.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" data-local href="../index.html">
+      <svg viewBox="0 0 40 44" width="32" height="36" aria-hidden="true">
+        <path fill="#133f34" d="M20 1 38 7v12c0 11-7 18-18 24C9 37 2 30 2 19V7z"/>
+        <path fill="#b9dda0" d="M8 13 20 9l12 4v6l-12-4-12 4z"/>
+        <path fill="#f3f5e9" d="m8 22 12-4 12 4-2 5-10-3-10 3z"/>
+        <path fill="#b9dda0" d="m13 30 7-2 7 2-7 6z"/>
+      </svg>Brixxs ImageGuard
+    </a>
+    <nav>
+      <a data-local href="index.html" data-nl="Naar de editor">Open editor</a>
+      <a data-local href="../research/field/index.html" data-nl="Onderzoeksresultaten">Study results</a>
+    </nav>
+    <div class="languages" role="group" aria-label="English / Nederlands">
+      <button lang="en" data-lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button lang="nl" data-lang="nl" aria-label="Nederlands" aria-pressed="false">NL</button>
+    </div>
+  </header>
+  <main>
+    <div class="eyebrow"><span class="dots" aria-hidden="true"></span><span data-nl="Detailveld · Lokale proef">Detail field · Local experiment</span></div>
+    <h1 data-nl="Twee bronnen, één PNG?">Two sources, one PNG?</h1>
+    <p class="lead" data-nl="We maken twee varianten van dezelfde radio. Wissel tussen A en B en kijk welke verschillen na het exporteren overblijven.">We construct two variants of the same radio. Switch between A and B to see which differences survive export.</p>
+    <p id="status" role="status" data-nl="Varianten maken en PNG-bestanden vergelijken…">Building variants and comparing PNG files…</p>
+    <div id="experiment" hidden>
+      <section class="display">
+        <div class="switch" id="stage" role="group" aria-label="Stage">
+          <button data-stage="source" data-nl="Bronnen">Sources</button>
+          <button data-stage="public" data-nl="Publieke PNG’s">Public PNGs</button>
+        </div>
+        <div id="image">
+          <button id="sample" aria-describedby="instruction"></button>
+          <i id="target" aria-hidden="true"></i>
+        </div>
+        <div class="switch" id="layers" role="group" aria-label="View">
+          <button data-layer="a">A</button>
+          <button data-layer="b">B</button>
+          <button data-layer="map" data-nl="Verschil ×20">Difference ×20</button>
+        </div>
+        <p id="instruction"></p>
+      </section>
+      <section class="inspection">
+        <div class="loupehead">
+          <h2 id="detail"></h2>
+          <button id="jump" data-nl="Volgende plek →">Next patch →</button>
+        </div>
+        <div class="loupes">
+          <figure><canvas id="zoomA"></canvas><figcaption>A</figcaption></figure>
+          <figure><canvas id="zoomB"></canvas><figcaption>B</figcaption></figure>
+        </div>
+        <div class="values"><span id="rgbA"></span><span id="rgbB"></span></div>
+        <div class="position"><label for="patch" data-nl="Plek">Patch</label><input id="patch" type="range" min="1" max="512" value="1"><output id="ordinal" for="patch"></output></div>
+        <p id="pixel" data-nl="RGB-waarden van de middelste pixel. De loepen tonen altijd de echte kleuren.">RGB values at the centre pixel. The loupes always show the actual colours.</p>
+        <dl aria-live="polite">
+          <div><dt data-nl="Verschillende bronpixels">Different source pixels</dt><dd id="sources"></dd></div>
+          <div><dt data-nl="Verschillende exportpixels">Different export pixels</dt><dd id="published"></dd></div>
+          <div><dt data-nl="Dezelfde gekozen plekken">Matching patch positions</dt><dd id="sites"></dd></div>
+          <div><dt data-nl="Verschillende PNG-bytes">Different PNG bytes</dt><dd id="bytes"></dd></div>
+        </dl>
+        <p id="check"></p>
+      </section>
+    </div>
+    <section class="method">
+      <div>
+        <h2 data-nl="Zo maken we de twee bronnen">How we build the pair</h2>
+        <p data-nl="Op de radio van 1024 × 1024 pixels kiest Subtiel 512 cirkels met een straal van 4 pixels. In elke cirkel gebruiken we de door de editor berekende kleur. We tellen per kleurkanaal 6 op bij A en trekken 6 af bij B, of andersom. De richting wisselt volgens een vaste reeks. Waarden blijven binnen 0–255. Buiten de cirkels blijven de bronnen gelijk.">Quiet selects 512 disks of radius 4 pixels on the 1024 × 1024 radio. Inside each disk we use the colour estimated by the editor. We add 6 to each channel in A and subtract 6 in B, or vice versa, following a fixed sequence. Values stay within 0–255. Outside the disks the two sources agree.</p>
+      </div>
+      <div>
+        <h2 data-nl="Wat deze proef kan aantonen">What this test can establish</h2>
+        <p data-nl="De editor kiest de plekken opnieuw voor elke bron. Bij identieke PNG’s kun je uit die ene export niet afleiden of A of B de bron was. De twee bronnen zijn speciaal hiervoor gemaakt. Andere foto’s kunnen andere plekken opleveren. De radio blijft kopieerbaar. Deze lokale proef meet geen menselijke waarneming of AI-reconstructie.">The editor selects patches afresh for each source. If the PNG files are identical, the export alone cannot tell you whether it came from A or B. These sources were built for this test. Other photos can lead to different selections. The radio remains copyable. This local test measures neither human perception nor AI reconstruction.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <strong data-nl="Lokaal berekend · Geen uploads">Computed locally · No uploads</strong>
+    <a href="https://github.com/brixxs/imageguard/blob/main/research/field/alternatives.cjs" target="_blank" rel="noopener noreferrer" data-nl="Bekijk de proefcode ↗">View the experiment code ↗</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,534 @@
+[
+  {
+    "id": "G01",
+    "reviewers": [
+      {
+        "label": "X06",
+        "object": "radio",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X11",
+        "object": "radio",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "G02",
+    "reviewers": [
+      {
+        "label": "X12",
+        "object": "radio",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X25",
+        "object": "radio",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "G03",
+    "reviewers": [
+      {
+        "label": "X16",
+        "object": "case",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X14",
+        "object": "case",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "G04",
+    "reviewers": [
+      {
+        "label": "X08",
+        "object": "case",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X16",
+        "object": "case",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "G05",
+    "reviewers": [
+      {
+        "label": "X22",
+        "object": "trainer",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X15",
+        "object": "trainer",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "G06",
+    "reviewers": [
+      {
+        "label": "X01",
+        "object": "trainer",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X12",
+        "object": "trainer",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "G07",
+    "reviewers": [
+      {
+        "label": "X03",
+        "object": "espresso",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X02",
+        "object": "espresso",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "G08",
+    "reviewers": [
+      {
+        "label": "X23",
+        "object": "espresso",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X06",
+        "object": "espresso",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "G09",
+    "reviewers": [
+      {
+        "label": "X02",
+        "object": "radio",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X08",
+        "object": "radio",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "G10",
+    "reviewers": [
+      {
+        "label": "X25",
+        "object": "radio",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X01",
+        "object": "radio",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "G11",
+    "reviewers": [
+      {
+        "label": "X27",
+        "object": "case",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X22",
+        "object": "case",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "G12",
+    "reviewers": [
+      {
+        "label": "X09",
+        "object": "case",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X24",
+        "object": "case",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "O01",
+    "reviewers": [
+      {
+        "label": "X04",
+        "object": "radio",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X17",
+        "object": "radio",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "O02",
+    "reviewers": [
+      {
+        "label": "X14",
+        "object": "radio",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X26",
+        "object": "radio",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "O03",
+    "reviewers": [
+      {
+        "label": "X05",
+        "object": "case",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X28",
+        "object": "case",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "O04",
+    "reviewers": [
+      {
+        "label": "X28",
+        "object": "case",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X07",
+        "object": "case",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "O05",
+    "reviewers": [
+      {
+        "label": "X21",
+        "object": "trainer",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X04",
+        "object": "trainer",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "O06",
+    "reviewers": [
+      {
+        "label": "X11",
+        "object": "trainer",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X27",
+        "object": "trainer",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "O07",
+    "reviewers": [
+      {
+        "label": "X19",
+        "object": "espresso",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X03",
+        "object": "espresso",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "O08",
+    "reviewers": [
+      {
+        "label": "X24",
+        "object": "espresso",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X23",
+        "object": "espresso",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "O09",
+    "reviewers": [
+      {
+        "label": "X17",
+        "object": "radio",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X20",
+        "object": "radio",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "O10",
+    "reviewers": [
+      {
+        "label": "X13",
+        "object": "radio",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X13",
+        "object": "radio",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "O11",
+    "reviewers": [
+      {
+        "label": "X15",
+        "object": "case",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X19",
+        "object": "case",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "O12",
+    "reviewers": [
+      {
+        "label": "X26",
+        "object": "case",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X09",
+        "object": "case",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "O13",
+    "reviewers": [
+      {
+        "label": "X20",
+        "object": "trainer",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X18",
+        "object": "trainer",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "O14",
+    "reviewers": [
+      {
+        "label": "X18",
+        "object": "trainer",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X21",
+        "object": "trainer",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "O15",
+    "reviewers": [
+      {
+        "label": "X07",
+        "object": "espresso",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X05",
+        "object": "espresso",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "O16",
+    "reviewers": [
+      {
+        "label": "X10",
+        "object": "espresso",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      },
+      {
+        "label": "X10",
+        "object": "espresso",
+        "recognized": true,
+        "features": "111111",
+        "note": ""
+      }
+    ]
+  }
+]

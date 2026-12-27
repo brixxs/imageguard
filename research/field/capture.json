@@ -1,0 +1,1511 @@
+{
+  "chrome": "159.0.8154.113",
+  "deviceScaleFactor": 1,
+  "renderer": "260edff71ed930347067a5e136401552fb1d4f5e6ccd4ced2641d82f70726004",
+  "rows": [
+    {
+      "object": "radio",
+      "mode": "clean",
+      "source": "4e9659a82c2ccde9c7bf9968274b0b83f52233317acbd77b4e0713c96eddae4c",
+      "screens": {
+        "320": "ed079761cd7ec2c61ce19f5299971f9adcd50ea0c751579e1b046d7badc5f99d",
+        "640": "164f47589f387275bd4e705292ea0f5e9e6354d50f94ea892301e7c643fdcc20",
+        "960": "42b6b898e14aa0e01da069487fee133ca4f152474249228a03301604f156e0f2"
+      }
+    },
+    {
+      "object": "radio",
+      "mode": "quiet",
+      "request": 512,
+      "count": 512,
+      "excluded": 25088,
+      "changed": 24223,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 4651,
+      "screens": {
+        "320": "e388fdb5aa0a1abcfb524e3ae860f849c41299a9d4049ed81ee5076cef369399",
+        "640": "d2c0e1321fedcfb3cae9c975190630164c798087a848a2930287e371e87ac8d0",
+        "960": "fa3999c63dcbe908125f8e8c26f28240782aa784eda05633db45f661b6c15db2"
+      },
+      "alternates": [
+        {
+          "seed": 0,
+          "channelsChanged": 73978,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 1,
+          "channelsChanged": 74362,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 7,
+          "channelsChanged": 74173,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 915,
+          "channelsChanged": 74222,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        }
+      ]
+    },
+    {
+      "object": "radio",
+      "mode": "placebo",
+      "request": 512,
+      "count": 512,
+      "excluded": 25088,
+      "changed": 22219,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 4651,
+      "screens": {
+        "320": "68df9b371380f90b5b0b376ab8734c3c84e7097614fb9a6065c96dd7807c93d7",
+        "640": "67c38cdd1cdecc2d4d555820ae853e29526ffb160d45592e734a33db4933806e",
+        "960": "707bd665df0fbaa7295f5e08dab64b2719030af30feccc67b3cae13e86dd4a81"
+      },
+      "alternates": [
+        {
+          "seed": 0,
+          "channelsChanged": 74889,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 1,
+          "channelsChanged": 74966,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 7,
+          "channelsChanged": 74927,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 915,
+          "channelsChanged": 74953,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        }
+      ]
+    },
+    {
+      "object": "radio",
+      "mode": "full",
+      "request": 512,
+      "count": 512,
+      "excluded": 25088,
+      "changed": 24986,
+      "maxDelta": 237,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 8649,
+      "screens": {
+        "320": "654ed775e478f243f33b25a4d34b206d45d9b945511551c62122ccc86cec283b",
+        "640": "1b64c8b5d195f4fd685a97e108119e844f2bd8203930b39d3ac6626666030b1d",
+        "960": "31751a844a31f7e00382a1e07da46b0da2ae1652cbd2c342464ec02fa6776818"
+      },
+      "alternates": [
+        {
+          "seed": 0,
+          "channelsChanged": 74107,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 1,
+          "channelsChanged": 73353,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 7,
+          "channelsChanged": 73790,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 915,
+          "channelsChanged": 73696,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        }
+      ]
+    },
+    {
+      "object": "radio",
+      "mode": "quiet",
+      "request": 128,
+      "count": 128,
+      "excluded": 6272,
+      "changed": 6073,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 4651,
+      "screens": {
+        "320": "a849cc8a6372aa52972433dc5d19c774524544ff80ffe096ed52fd68b3f82537",
+        "640": "63ba27bad662b724dd86ab60c8ae18c64dc14cae755afaa1106d5bd6c970cafe",
+        "960": "690a2f1c718d5dc7000d97a40c5dd0dd303f909ff9f308aaa644f36851165afd"
+      }
+    },
+    {
+      "object": "radio",
+      "mode": "placebo",
+      "request": 128,
+      "count": 128,
+      "excluded": 6272,
+      "changed": 5596,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 4651,
+      "screens": {
+        "320": "805f880715045cfd8fcb8125d83b03d4567316e70a2bc19a354aee977bd2f7fc",
+        "640": "334be6cf1049823da7b3779945b18fcf26139f04ce644e8b5dbb3daf6f098360",
+        "960": "bc1c05b0696ee55cc73d5538c11d33fa1c028f2afd6fc6668eb4f6b20b89e441"
+      }
+    },
+    {
+      "object": "radio",
+      "mode": "full",
+      "request": 128,
+      "count": 128,
+      "excluded": 6272,
+      "changed": 6250,
+      "maxDelta": 231,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 8649,
+      "screens": {
+        "320": "24e68e72a56931af1451e49b5bc7774ee73be65cfcf3a7312f4cc79c5b6de07d",
+        "640": "5541bc9e21425628dddd1e7c711f4000857425ddce3d2a13d7049fafc1e953e4",
+        "960": "7fdaa336bcc2ecc639cf547819fbb9ca57f3f24947c3c7bcae963de8e8d6a167"
+      }
+    },
+    {
+      "object": "radio",
+      "mode": "quiet",
+      "request": 256,
+      "count": 256,
+      "excluded": 12544,
+      "changed": 12087,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 4651,
+      "screens": {
+        "320": "12f50af468ddb36fec390e8f0745d1a4037f584ab10d893ef3f342a24d300dfb",
+        "640": "b34675df792c7888510d9fb0d9ee646c26c75793a8eeb7679361323218d2c8f6",
+        "960": "1da4a99aa71985d5339e9db0b9f4de3077067da7416b5127cdc02a926b809942"
+      }
+    },
+    {
+      "object": "radio",
+      "mode": "placebo",
+      "request": 256,
+      "count": 256,
+      "excluded": 12544,
+      "changed": 11166,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 4651,
+      "screens": {
+        "320": "d7a52ca379393f3ed51c3c4c06674a24e55c02a6a402a282c026947c6d095805",
+        "640": "db3a9781506f4ffc4b0ff1750fb8bc9f345e0ff63f4be32aa9dd1069d109fe10",
+        "960": "0ad43b10793a385171fe7746674beecbcc659c1d31f76e2b05afccab8175538b"
+      }
+    },
+    {
+      "object": "radio",
+      "mode": "full",
+      "request": 256,
+      "count": 256,
+      "excluded": 12544,
+      "changed": 12502,
+      "maxDelta": 233,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 8649,
+      "screens": {
+        "320": "d4f31063827d2b597f8a9a3553a93f26a5270edf36c939278725344dbafd7411",
+        "640": "f45f341efc0890748fcecaac60d3d1093f1b49cecac6bbd2033774458df28631",
+        "960": "b3e9ef0d3d54f948ec2299ec9bd5ae196e24c92b8a2e2ec8643fe456fc83aa49"
+      }
+    },
+    {
+      "object": "radio",
+      "mode": "quiet",
+      "request": 1024,
+      "count": 1024,
+      "excluded": 50176,
+      "changed": 48689,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 4651,
+      "screens": {
+        "320": "bbbe3877d6a26db394a1383768528f16a1d8a383c2d26502c4e8f0ae8a543134",
+        "640": "b1a3bf05434c64ab52402f796e169513bf402efb7dc5c5f690cab0d7b0796c1c",
+        "960": "c182ced1265affb515fb05a3e49a5db7aa73ef3837f138c95b668161a230825e"
+      }
+    },
+    {
+      "object": "radio",
+      "mode": "placebo",
+      "request": 1024,
+      "count": 1024,
+      "excluded": 50176,
+      "changed": 44288,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 4651,
+      "screens": {
+        "320": "5d6c5bfb4895fdd3611baa9c9f917e1f908a64845ac72426acb08b1f1fda51cf",
+        "640": "76c5bd2b8136b022e1f2992312f19520d33be8b172440a8ea64d09472548f120",
+        "960": "e8a3a8359967b6465f22f8edbb72e56828d36660b67e68ce18f48dd044880121"
+      }
+    },
+    {
+      "object": "radio",
+      "mode": "full",
+      "request": 1024,
+      "count": 1024,
+      "excluded": 50176,
+      "changed": 49964,
+      "maxDelta": 237,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 8649,
+      "screens": {
+        "320": "30b07aaad3cac6ae3f121090b955d72c75a5daa1338906f9dd302af28b19dfd8",
+        "640": "81beb37a791c5676c94c630966967f164cd1b7c26f25f7c44b1ab81069f9a28d",
+        "960": "625f18bc8f1c0a0e4602c72a299510c7609efec8859fe548486b0e4aca6d8fa1"
+      }
+    },
+    {
+      "object": "case",
+      "mode": "clean",
+      "source": "0a58fee0b5624316d6738a5b980896984b839d00b98c108373f867dbebb259ea",
+      "screens": {
+        "320": "6f20f9baa5680031f2d7bce6e71c3cb844ae362b448451d9a0c0e23c2b40b1ff",
+        "640": "47a6b186fecfa5bb4f3f7da780cefd9f1c138f19336a6dad6ed8bc4c9301372b",
+        "960": "9aee1c517e99d59ed9d253c0c981ec4f939f327d45238a3cdeac0e50ba9b39a1"
+      }
+    },
+    {
+      "object": "case",
+      "mode": "quiet",
+      "request": 512,
+      "count": 512,
+      "excluded": 25088,
+      "changed": 24353,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 2746,
+      "screens": {
+        "320": "5b20805b3884243c8db70867fec6a4177c1ded9c4a85ad35a7ac242e1df6be7e",
+        "640": "3863b4c8df54accaf3d13b8e97c529ee6e82e1195a87cb13d71d37cf132b09e5",
+        "960": "05f7d7916975af858d0b942ababc4b5f40852c6326d4712c74597d72b2fbb573"
+      },
+      "alternates": [
+        {
+          "seed": 0,
+          "channelsChanged": 73969,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 1,
+          "channelsChanged": 74488,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 7,
+          "channelsChanged": 74243,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 915,
+          "channelsChanged": 74207,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        }
+      ]
+    },
+    {
+      "object": "case",
+      "mode": "placebo",
+      "request": 512,
+      "count": 512,
+      "excluded": 25088,
+      "changed": 22401,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 2746,
+      "screens": {
+        "320": "41a84878e3b20c67c0d496731f16bbb138546c2c11a708e7cd8be21792acf174",
+        "640": "634f2df245acfc84f9bab398c465d7674f089d4c4c45accd8a869e489f5b74c0",
+        "960": "d140eed6fe12ef839eefeb08f5bdb4918cb33578b9ce3662a057314eb73dfe92"
+      },
+      "alternates": [
+        {
+          "seed": 0,
+          "channelsChanged": 74630,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 1,
+          "channelsChanged": 74934,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 7,
+          "channelsChanged": 74781,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 915,
+          "channelsChanged": 74745,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        }
+      ]
+    },
+    {
+      "object": "case",
+      "mode": "full",
+      "request": 512,
+      "count": 512,
+      "excluded": 25088,
+      "changed": 24909,
+      "maxDelta": 234,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 8649,
+      "screens": {
+        "320": "f3e21a0b5a35a108df7fd3d049050798ca380f1ea06e8fcdedaf5256df107a32",
+        "640": "2b04641308418f5caa9b5d35d147ef3202e4472560d9012e32c8d1aafd7a773d",
+        "960": "ebb3d362461261ff843394a2d5ebc4736ab6528a0c349854ff0c4c5a35f256b4"
+      },
+      "alternates": [
+        {
+          "seed": 0,
+          "channelsChanged": 73526,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 1,
+          "channelsChanged": 74107,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 7,
+          "channelsChanged": 73781,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 915,
+          "channelsChanged": 73814,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        }
+      ]
+    },
+    {
+      "object": "case",
+      "mode": "quiet",
+      "request": 128,
+      "count": 128,
+      "excluded": 6272,
+      "changed": 6086,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 2746,
+      "screens": {
+        "320": "ed579a81abbd823a1c7b980583489560d482b9776459594c2a03978133b32cb6",
+        "640": "ff1be42ef3b3163e2e5e405a7c0c62a3991cbd49c30231778ed591897a77bdb9",
+        "960": "ea92258decb5e82a67c1152f8cb8962ae1c75671aa16ec8e4515a91026630589"
+      }
+    },
+    {
+      "object": "case",
+      "mode": "placebo",
+      "request": 128,
+      "count": 128,
+      "excluded": 6272,
+      "changed": 5654,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 2746,
+      "screens": {
+        "320": "16c899b3faad7a907c934fd75e8283510f9f75d0d751addc9b44f341085efdb6",
+        "640": "293242d0c5ddf5de7689eca3ea5e05346b53bee8816baa6eb43b3567a8f5f539",
+        "960": "5c6977b4b0b3558093001a3f54e625c5c70252dbffe95f404416ed3774ed4032"
+      }
+    },
+    {
+      "object": "case",
+      "mode": "full",
+      "request": 128,
+      "count": 128,
+      "excluded": 6272,
+      "changed": 6247,
+      "maxDelta": 209,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 8649,
+      "screens": {
+        "320": "3dfe55cd77b808bd8e84d310ca9ed6e6a00fe7149b79ae7babc35d00dec09c60",
+        "640": "a7c14e125430087b67a1e1173ae22b4f5319b9ec6c2da40e84e4f176d0c17a2f",
+        "960": "80040e35fe099b2c861033e3b353a925624627583b97abd3abef49142c1c2e51"
+      }
+    },
+    {
+      "object": "case",
+      "mode": "quiet",
+      "request": 256,
+      "count": 256,
+      "excluded": 12544,
+      "changed": 12169,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 2746,
+      "screens": {
+        "320": "80e3e875a7a4429f7255e850b611e1c05c9c31aafa492e9031b785d389bfe089",
+        "640": "2c4a47357930c71b55fca23266f642ac12d8069267a008b4d4c14a7b7cac5709",
+        "960": "da74abeddcdc6da3433a4e59bbb24dc30553c3638bdf9689a67434894001f6a5"
+      }
+    },
+    {
+      "object": "case",
+      "mode": "placebo",
+      "request": 256,
+      "count": 256,
+      "excluded": 12544,
+      "changed": 11194,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 2746,
+      "screens": {
+        "320": "a194bed5b758dfbb9cf614a73e621251ccc0d437eaa045c88bf6bc711b93fed2",
+        "640": "a44041f5a48ba7d83d5110e0fb35b3dc211085b63581dbed5a28fbf631873d8a",
+        "960": "169777f34311f53d4a930b6bd9f024420b55a99c42792d17a7f3019906577a3e"
+      }
+    },
+    {
+      "object": "case",
+      "mode": "full",
+      "request": 256,
+      "count": 256,
+      "excluded": 12544,
+      "changed": 12481,
+      "maxDelta": 222,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 8649,
+      "screens": {
+        "320": "e58165bb0fa4d79b1b66b122c6c0c1a05cd4221ba013eafc3c7b4005a62bd05a",
+        "640": "006d5b5a23b581482b35e90101801e9944e4c8d7848bc46978a57701035a02f2",
+        "960": "e7fcf565067ffd1c1aefa4d5ceb575083e14bb243907280b7703bfd7fb48ed0c"
+      }
+    },
+    {
+      "object": "case",
+      "mode": "quiet",
+      "request": 1024,
+      "count": 1024,
+      "excluded": 50176,
+      "changed": 48707,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 2746,
+      "screens": {
+        "320": "e8defd7ada2b43fc3f21384f6269c3511cc075fd798bd5633c587f37665be856",
+        "640": "802bb3cb86478533076819f5d3d7212edde408a0054069c6f3a0ff902d6258a2",
+        "960": "91212148f45ba731305ab77b0a2e0056101cf9a72e16da156d91929152628f80"
+      }
+    },
+    {
+      "object": "case",
+      "mode": "placebo",
+      "request": 1024,
+      "count": 1024,
+      "excluded": 50176,
+      "changed": 44656,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 2746,
+      "screens": {
+        "320": "46f5a8f14d2666218ff76bba976ecbdf3988aeadedc74fc6be7a74026a5fe16a",
+        "640": "2f53ef7258a4be1cd244770ca05d48b6349479ce536735a9613dea5e7fe0eb4d",
+        "960": "2bfab89a0113dc9fb78f0d8bde4858fb0a6f1d3ff1ea31e12242d58906dafe60"
+      }
+    },
+    {
+      "object": "case",
+      "mode": "full",
+      "request": 1024,
+      "count": 1024,
+      "excluded": 50176,
+      "changed": 49930,
+      "maxDelta": 234,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 8649,
+      "screens": {
+        "320": "fce149e14bf402dde8c7572c07f84bd67064555ddeb71214294c2171cdd8557a",
+        "640": "a214934c7b6f51e02c73aa0f0ec7ff7a164896032c3cbeea03e0379333b5d8df",
+        "960": "c92e9642e74f57d450545d08a021e8b9a482ca61d7497c7cff16c2dde3523b4b"
+      }
+    },
+    {
+      "object": "trainer",
+      "mode": "clean",
+      "source": "8ab6e7359740d5106f9cd6eddf76cbc476c984b9bf929dff5192843a11982d30",
+      "screens": {
+        "320": "63b6ca64f545321d364dbb2c4cf943efc489a242b9015dd01760459b3704b152",
+        "640": "8798ed805f3446f8ed8449c58332ce097caf9ab219eb43cb09f0f372fd4067a5",
+        "960": "7cf8a10a083d662a7c7811be31bd863fd15a8e70a77322f20a3fc4bc7abe6a3b"
+      }
+    },
+    {
+      "object": "trainer",
+      "mode": "quiet",
+      "request": 512,
+      "count": 512,
+      "excluded": 25088,
+      "changed": 23208,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 5997,
+      "screens": {
+        "320": "52acdea5514816049c437149e4c1f4558edd5b8bb22605ef62a02bac541abd8d",
+        "640": "1559fe30d8410c5a5b616bf83c98b106bbf2ceac8df2f6e4fe8ebaa6652f7799",
+        "960": "ca561a612536a704ae92ddb3a750b5d48cb9f65dd578e053fc24bce0b77149b2"
+      },
+      "alternates": [
+        {
+          "seed": 0,
+          "channelsChanged": 74794,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 1,
+          "channelsChanged": 74701,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 7,
+          "channelsChanged": 74719,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 915,
+          "channelsChanged": 74752,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        }
+      ]
+    },
+    {
+      "object": "trainer",
+      "mode": "placebo",
+      "request": 512,
+      "count": 512,
+      "excluded": 25088,
+      "changed": 21781,
+      "maxDelta": 11,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 5997,
+      "screens": {
+        "320": "9ce56da8403d9ea1c5e59029063460769c8fc0a0a3dc1047a5ce5deb9d3b7bc1",
+        "640": "abe196541d85c0a837793593d51df48ee63b7289c54d6fdbdee33bd32954425d",
+        "960": "91c0b0730390523b4e7d096e6a4282793d8de9c1ab23657b6a28fa57df493595"
+      },
+      "alternates": [
+        {
+          "seed": 0,
+          "channelsChanged": 75243,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 1,
+          "channelsChanged": 75227,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 7,
+          "channelsChanged": 75233,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 915,
+          "channelsChanged": 75241,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        }
+      ]
+    },
+    {
+      "object": "trainer",
+      "mode": "full",
+      "request": 512,
+      "count": 512,
+      "excluded": 25088,
+      "changed": 25017,
+      "maxDelta": 172,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 8649,
+      "screens": {
+        "320": "1857851d8cd1d79663834f3638dfd870f2d2bcdb214d5f0597b7c91a81730d40",
+        "640": "c62b42b407c6b5474465f3fba7fb220cc81229aa361cd4ec48945c6ffe403548",
+        "960": "00235fddfe041b178adab9e2c39d14b96633b0b2d30add45c9abf300e419109b"
+      },
+      "alternates": [
+        {
+          "seed": 0,
+          "channelsChanged": 73873,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 1,
+          "channelsChanged": 73708,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 7,
+          "channelsChanged": 73761,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 915,
+          "channelsChanged": 73767,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        }
+      ]
+    },
+    {
+      "object": "trainer",
+      "mode": "quiet",
+      "request": 128,
+      "count": 128,
+      "excluded": 6272,
+      "changed": 6109,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 5997,
+      "screens": {
+        "320": "974883e54697af19bc469c2f5e7b4e3fc6b8fd56d4376f2099ab96ba0bc8e1a0",
+        "640": "4541e9182357209d2ed2838dfb95c4da88955c647dbceb3a3a2b94d5de7bf64c",
+        "960": "d314fa53739dea4f08bb71567ec584360cefb8233f721e89526c45b82cb79c57"
+      }
+    },
+    {
+      "object": "trainer",
+      "mode": "placebo",
+      "request": 128,
+      "count": 128,
+      "excluded": 6272,
+      "changed": 5441,
+      "maxDelta": 10,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 5997,
+      "screens": {
+        "320": "c6328b794ce5ab209c4030f0f3e42e23d7d641e455fa4f0452eaa51c577d38e0",
+        "640": "e41d9c43fc5497f3d4bf22a41d5f8b1c08ec4e7740fa53bd743c57a0b8a2d42b",
+        "960": "8dc839238140400c85b39b806b386f891173a6cc2917126cf7ac4183aed9526a"
+      }
+    },
+    {
+      "object": "trainer",
+      "mode": "full",
+      "request": 128,
+      "count": 128,
+      "excluded": 6272,
+      "changed": 6246,
+      "maxDelta": 159,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 8649,
+      "screens": {
+        "320": "d788df01f01d68d61b8499165650fc7057b6535fca857d8f5650ec3a64582774",
+        "640": "8a0eb7f7c747fb0f59fdfa7176adbea13a1043bd62f673d86f21208c5ac5ed42",
+        "960": "05fd8ce7aef96cf68b14dd2a25d1e5548828ab9855a7d0c7c783669f2a0d8f0c"
+      }
+    },
+    {
+      "object": "trainer",
+      "mode": "quiet",
+      "request": 256,
+      "count": 256,
+      "excluded": 12544,
+      "changed": 12021,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 5997,
+      "screens": {
+        "320": "de50a131ca9f84ae2d6559523876d887e1e60b2e4be3c9fce3023f29f0f71bf4",
+        "640": "e5a70fe50c4db836c192eac14f3f0de1afbf17debc776fa69dac2d663c2dc74b",
+        "960": "2f0054aaa2b3c6403591493e778fa2739602ff10f18ef7c2525d8ef332053730"
+      }
+    },
+    {
+      "object": "trainer",
+      "mode": "placebo",
+      "request": 256,
+      "count": 256,
+      "excluded": 12544,
+      "changed": 10896,
+      "maxDelta": 11,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 5997,
+      "screens": {
+        "320": "a22c577d383baa5586f61d1320482741b2148178a91d7d28020fbebb2173a554",
+        "640": "74141f6f9e8a4bf5411ed096c4bbc0b22964b8e24b01e9c1192634f6d3d99657",
+        "960": "2ec497180c9a8a4e89251fdc91105cebd8cc295c7b3d87339b623dfb082d9f1f"
+      }
+    },
+    {
+      "object": "trainer",
+      "mode": "full",
+      "request": 256,
+      "count": 256,
+      "excluded": 12544,
+      "changed": 12501,
+      "maxDelta": 172,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 8649,
+      "screens": {
+        "320": "ab496a827b12360adf1997ce2b114471d605134efb953da494b55edd1ec9b8b4",
+        "640": "c4fed62e2974a474e631afc4bf51e7e41c21e0c2c7fb2519c0e94799bff17dd0",
+        "960": "9750dfc2c2824fc59890d841ab3f9ceb77ca881fe1f123c3140eb853dd9f19bb"
+      }
+    },
+    {
+      "object": "trainer",
+      "mode": "quiet",
+      "request": 1024,
+      "count": 1024,
+      "excluded": 50176,
+      "changed": 45038,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 5997,
+      "screens": {
+        "320": "2e029e78d479de4e250c17d64f994efb26f73563e184205b56acfe097bd9cb27",
+        "640": "57d1719a50de45e58325d3305b2d13fbb67b5555c304b510efcf391f9926ddfe",
+        "960": "ee0ccc5dddd2fb7368dc3f6c2be402650a4eae9939abc9acf73e5eaf7911eaf4"
+      }
+    },
+    {
+      "object": "trainer",
+      "mode": "placebo",
+      "request": 1024,
+      "count": 1024,
+      "excluded": 50176,
+      "changed": 43722,
+      "maxDelta": 11,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 5997,
+      "screens": {
+        "320": "0054a269b39b8a8327be5b5b3a04b0ae919d3713fa5fd1cef48381634bd6e54e",
+        "640": "7a9d5ce45a8a6a6912a392a2c58d6f9132cc460005d8f4f7c53aa129f07a6b17",
+        "960": "9dd0df4b16ad9f5506ae816158371028cd47609c545a11994594e1cd232efc33"
+      }
+    },
+    {
+      "object": "trainer",
+      "mode": "full",
+      "request": 1024,
+      "count": 1024,
+      "excluded": 50176,
+      "changed": 50050,
+      "maxDelta": 187,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 8649,
+      "screens": {
+        "320": "a7bd3038d14fefef7cee8ca60341e4ee679462708356240f9dd73cb462c5aae5",
+        "640": "24bf20c616ddcb798cbef72382ccc94582aa9939084385e7b248532e289e7d77",
+        "960": "397ce4e566c73eb1ba48044863b869e84b5520cf6c5933cbd9ba3a3a03ed9b11"
+      }
+    },
+    {
+      "object": "espresso",
+      "mode": "clean",
+      "source": "17284e1d215d570965ad4d5ce115d9f040bc7575fd9aeb5eb41466e025fad5f0",
+      "screens": {
+        "320": "4dd92a44e6df78d73e141a5425b57aba55fdb99453fc70f1f56f9ddc39a9da17",
+        "640": "9d13ed6990bbaf88a61ba979f7f30d81e11a99ee32913ace4648ccafd1eab647",
+        "960": "9b352ed8fa99a586efcd828fe439fcc1fc8263c29107969f2bf0b49e368d9a3a"
+      }
+    },
+    {
+      "object": "espresso",
+      "mode": "quiet",
+      "request": 512,
+      "count": 512,
+      "excluded": 25088,
+      "changed": 24415,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 4345,
+      "screens": {
+        "320": "50155b2cbc11efbccc4a77248972188a2362270cd8f42172b3c9c290593e0e32",
+        "640": "43e48fccdabe0b313d267468c3399daa495d29cf7dd39234c0431944532e8ecc",
+        "960": "48a5ea8c5d1ab26e174848ae5174f1e48c16dcf3ac5d0c8db1697a52eae6b07b"
+      },
+      "alternates": [
+        {
+          "seed": 0,
+          "channelsChanged": 74021,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 1,
+          "channelsChanged": 74110,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 7,
+          "channelsChanged": 73976,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 915,
+          "channelsChanged": 74096,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        }
+      ]
+    },
+    {
+      "object": "espresso",
+      "mode": "placebo",
+      "request": 512,
+      "count": 512,
+      "excluded": 25088,
+      "changed": 23551,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 4345,
+      "screens": {
+        "320": "c3f66ab80ce42539852026307e184475616e49a729937fae561f542764fc3760",
+        "640": "54519fa43c00cc71171a1b5d651779f2b2e215e415a97c153e9fb63d535326a3",
+        "960": "797b5132e47b5f73e6e1635a5dcf4b8b929cae83016331af4b20cda0560935fa"
+      },
+      "alternates": [
+        {
+          "seed": 0,
+          "channelsChanged": 73532,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 1,
+          "channelsChanged": 74750,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 7,
+          "channelsChanged": 74064,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 915,
+          "channelsChanged": 74158,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        }
+      ]
+    },
+    {
+      "object": "espresso",
+      "mode": "full",
+      "request": 512,
+      "count": 512,
+      "excluded": 25088,
+      "changed": 24996,
+      "maxDelta": 221,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 8649,
+      "screens": {
+        "320": "a5fb1ca61690ce66cd9f4edfccf3b681b49cf0383be2a69fa21047fae0e7d0bf",
+        "640": "59e86d373fcc8b5a167be7ee0435380499b129890450ba8f40dce23098508c30",
+        "960": "ee554b205ecd2d44e78cdb11402c747c59b8006948c8a8557e7f620b9bc21071"
+      },
+      "alternates": [
+        {
+          "seed": 0,
+          "channelsChanged": 73691,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 1,
+          "channelsChanged": 73844,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 7,
+          "channelsChanged": 73821,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        },
+        {
+          "seed": 915,
+          "channelsChanged": 73754,
+          "sameMask": true,
+          "samePixels": true,
+          "sameExport": true,
+          "sameScreens": [
+            320,
+            640,
+            960
+          ]
+        }
+      ]
+    },
+    {
+      "object": "espresso",
+      "mode": "quiet",
+      "request": 128,
+      "count": 128,
+      "excluded": 6272,
+      "changed": 6124,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 4345,
+      "screens": {
+        "320": "2c36300736ae9f55d990c821403571f4204951f49a5eb6ffd679dabed1ab9308",
+        "640": "dd7210d2550e9356a6f48ba5915aeaa8b62a2efa3522f2587fce6e5337ea0d81",
+        "960": "9bbb08dca17ce4fab8463062baf29d269e2e4a65df6457b3c985b8ca1d1e513c"
+      }
+    },
+    {
+      "object": "espresso",
+      "mode": "placebo",
+      "request": 128,
+      "count": 128,
+      "excluded": 6272,
+      "changed": 5894,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 4345,
+      "screens": {
+        "320": "8789bb23e762b564a64f91d60150fb2ad998b0371e48a76c4accd310619d2505",
+        "640": "0c6f6aec41e55a556ed6d1af5baaad527ac3708abb66a90d1dc8a9895636f369",
+        "960": "306c198216655a2f1277f65827d6014839113e9e2ce921005d6995b81b56174c"
+      }
+    },
+    {
+      "object": "espresso",
+      "mode": "full",
+      "request": 128,
+      "count": 128,
+      "excluded": 6272,
+      "changed": 6258,
+      "maxDelta": 188,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 8649,
+      "screens": {
+        "320": "b60e1a23f0e47517502aec6063c775a62867df056c49125279b46ae8f5e83696",
+        "640": "c521ac12220fbaed4005dbca717b01331b7a8a61e22d4ae25e3c7c1fe56f3ae3",
+        "960": "60dd8ec2ea552ea795156be6666388729fdc2512131622d78a3a103568e2ec0b"
+      }
+    },
+    {
+      "object": "espresso",
+      "mode": "quiet",
+      "request": 256,
+      "count": 256,
+      "excluded": 12544,
+      "changed": 12216,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 4345,
+      "screens": {
+        "320": "13cce5eaba2b234fc29a02ff72a563a489927f60d7b076f9dbb8db43f4d752a8",
+        "640": "131d556ce3a26c1d8d87e7ceacf42c34203a6d52ffa9c72a80b0dfbe331cbefc",
+        "960": "3ebef133856dfc16fbde953219c107d2973a0d7066f9021cd02d30af01767244"
+      }
+    },
+    {
+      "object": "espresso",
+      "mode": "placebo",
+      "request": 256,
+      "count": 256,
+      "excluded": 12544,
+      "changed": 11773,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 4345,
+      "screens": {
+        "320": "8ca8eb9f8eac73a02eb4fda9e13e8451a6c300f546cf3d019bd53f736b9d854d",
+        "640": "3d5520da5a0aa20fc09e8e2b58ea86c8e08fa02c6de5d79be2c2c35940393d3b",
+        "960": "98f4146b3e6e3a8320d3b46fedb6d642fa37643bf70c7437ffdca6baf02a14aa"
+      }
+    },
+    {
+      "object": "espresso",
+      "mode": "full",
+      "request": 256,
+      "count": 256,
+      "excluded": 12544,
+      "changed": 12505,
+      "maxDelta": 195,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 8649,
+      "screens": {
+        "320": "abdfa6bd31588d59b02ad6c016ece3306afff2f122664b6ed5bf9b5032969579",
+        "640": "4187a604691eea48584873cd622fc6c3de35e537f6ddedb800d3dbe2db39428f",
+        "960": "b8c3d31518ef8621f89edefcc9eaa8e5f95fb2d224b7c53f3036fbee869ad66a"
+      }
+    },
+    {
+      "object": "espresso",
+      "mode": "quiet",
+      "request": 1024,
+      "count": 1024,
+      "excluded": 50176,
+      "changed": 48879,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 4345,
+      "screens": {
+        "320": "7b79647fff889b758c16dda7b004dd60e892ef9ca7ed247b9346cd754dde5bd4",
+        "640": "22ece580b52e7de8c4c659731b4d6df6917cdc94f6a0a8fed3e9193fdc13fea7",
+        "960": "8a320e8c8a2d8c6beada434a28bfddbf715f1cd6a832264d2805f355b616a6f2"
+      }
+    },
+    {
+      "object": "espresso",
+      "mode": "placebo",
+      "request": 1024,
+      "count": 1024,
+      "excluded": 50176,
+      "changed": 46982,
+      "maxDelta": 12,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 4345,
+      "screens": {
+        "320": "0a49d90f4b23ef73370df5a197cb80e464ef11af4b3d4fb56996186bee632bff",
+        "640": "039a4a94fe7c42b89aed520d5350515e5ab7a66ce64a2207f01146205e1aee98",
+        "960": "344f444896d70fd5c5b975788aab827d4d8162e0d53b438e64728bb38720e3f9"
+      }
+    },
+    {
+      "object": "espresso",
+      "mode": "full",
+      "request": 1024,
+      "count": 1024,
+      "excluded": 50176,
+      "changed": 49967,
+      "maxDelta": 226,
+      "verified": true,
+      "radius": 4,
+      "pitch": 11,
+      "eligible": 8649,
+      "screens": {
+        "320": "7401a98869b63c89f5f2aede094312da381ffc7f9476a38bf411c01eedf92905",
+        "640": "56e7d62e2430dc6bf90398a6f48bd5a6c98614a1bf09380c6a4fd1e112ad91fd",
+        "960": "ea48aba1506925f5f6f6fc890a870217a0bc87e12c06aef290e538ba3fadeb9b"
+      }
+    }
+  ]
+}

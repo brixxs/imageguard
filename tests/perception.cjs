@@ -16,6 +16,8 @@ const destination = process.argv[2];
 const errors = [];
 
 async function check(browser,total,locale,width,height,dpr,set='guard',match=false) {
+  const variant=set==='field'?'quiet':set;
+  const folder=set==='field'?'research/field/captures/':'research/prevention/captures/';
   const page = await browser.newPage({viewport:{width,height},deviceScaleFactor:dpr,hasTouch:width<600});
   page.setDefaultTimeout(7500);
   const downloads = [], requests = [];
@@ -40,18 +42,23 @@ async function check(browser,total,locale,width,height,dpr,set='guard',match=fal
   try {
     const url=new URL(target);
     if(locale==='nl')url.searchParams.set('lang','nl');
-    if(set==='pinpoint')url.searchParams.set('set',set);
+    if(set!=='guard')url.searchParams.set('set',set);
     if(match)url.searchParams.set('task','match');
     await page.goto(url.href);
     await page.locator('#trial').waitFor();
-    assert.deepEqual(requests.sort(),assets(set));
+    assert.deepEqual(requests.sort(),assets(variant));
     assert.equal(await page.locator('#sets [aria-current=page]').getAttribute('data-set'),set);
     assert.equal(await page.locator('html').getAttribute('lang'),locale);
     assert.equal(await page.locator('img').count(),0);
     assert.equal(await page.locator('canvas').count(),match?4:2);
     assert.equal(await page.locator('#abx').isVisible(),match);
     assert(await page.locator('#taskLink').isVisible());
-    assert(!/-(clean|guard|pinpoint)\.png/.test(await page.content()));
+    assert(!/-(clean|guard|pinpoint|quiet)\.png/.test(await page.content()));
+    if(set==='field'){
+      const other=new URL(await page.locator('#taskLink').getAttribute('href'));
+      assert.equal(other.searchParams.get('set'),'field');
+      assert.equal(other.searchParams.get('task'),match?null:'match');
+    }
     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
     const shot=async label=>{
       if(!destination) return;
@@ -68,8 +75,8 @@ async function check(browser,total,locale,width,height,dpr,set='guard',match=fal
       const allDraws=await recent();
       const draws=allDraws.slice(0,2);
       const object=draws[0].split('-')[0];
-      assert.deepEqual([...draws].sort(),[object+'-clean.png',object+'-'+set+'.png']);
-      const edited=draws[0].endsWith('-'+set+'.png')?'A':'B';
+      assert.deepEqual([...draws].sort(),[object+'-clean.png',object+'-'+variant+'.png']);
+      const edited=draws[0].endsWith('-'+variant+'.png')?'A':'B';
       const key=match?(allDraws[2]===draws[0]?'A':'B'):edited;
       const chosen=i<total ? key : (key==='A'?'B':'A');
       order.push({object,edited,chosen,...(match?{match:key}:{})});
@@ -158,7 +165,7 @@ async function check(browser,total,locale,width,height,dpr,set='guard',match=fal
     const data=JSON.parse(await fs.readFile(await download.path(),'utf8'));
     await download.delete();
     assert.equal(data.set,set);
-    assert.equal(data.assets,'research/prevention/captures/{object}-{clean,'+set+'}.png');
+    assert.equal(data.assets,folder+'{object}-{clean,'+variant+'}.png');
     assert.equal(data.score.viewers,1);assert.equal(data.score.objects,4);
     assert.equal(data.score.guesses,2);assert.equal(data.score.correct,total);
     assert.equal(data.score.chanceOfAtLeastThisManyCorrectUnderGuessing,[1,15/16,11/16,5/16,1/16][total]);
@@ -192,6 +199,9 @@ async function check(browser,total,locale,width,height,dpr,set='guard',match=fal
     await check(browser,2,'nl',390,844,2,'pinpoint');
     await check(browser,2,'en',1366,850,1,'pinpoint',true);
     await check(browser,3,'nl',320,760,2,'pinpoint',true);
+    await check(browser,2,'en',1366,850,1,'field',true);
+    await check(browser,3,'nl',320,760,2,'field',true);
+    await check(browser,2,'nl',390,844,2,'field');
     const p=await browser.newPage({viewport:{width:320,height:780}});
     p.setDefaultTimeout(7500);
     p.on('pageerror',err=>errors.push(err.message));
@@ -216,6 +226,6 @@ async function check(browser,total,locale,width,height,dpr,set='guard',match=fal
     assert.equal(new URL(p.url()).searchParams.get('task'),'match');
     await p.close();
     assert.deepEqual(errors,[]);
-    console.log('Visibility UI passed. Both sets, eight PNGs each, shuffled labels, 0–4 score branches, ABX reference pixels and scoring, language and set switching, touch and desktop, 1:1 at DPR 1/1.25/2/3, JSON export. No HTTP requests. Automated checks only.');
+    console.log('Visibility UI passed. Three sets, eight PNGs each, shuffled labels, 0–4 score branches, ABX reference pixels and scoring, language and set switching, touch and desktop, 1:1 at DPR 1/1.25/2/3, JSON export. No HTTP requests. Automated checks only.');
   } finally {await browser.close();}
 })().catch(err=>{console.error(err);process.exitCode=1;});
