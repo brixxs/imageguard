@@ -1,0 +1,89 @@
+main{margin-top:24px}
+h1{font-size:clamp(36px,4.1vw,56px)}
+.lead{font-size:clamp(16px,1.3vw,19px)}
+#abx{font:inherit;text-decoration:none;margin:0}
+#abx:hover{text-decoration:underline}
+.tools{margin-top:18px;gap:12px}
+#examples button{flex:auto}
+#examples [aria-pressed=true]{background:var(--green);color:white}
+#filename{margin-left:auto;font-size:14px}
+#size{font-size:13px;font-variant-numeric:tabular-nums}
+#offline{margin:0 0 12px;color:var(--muted);font-size:13px}
+#offline a{text-decoration:underline}
+.workspace{grid-template-columns:minmax(0,1.55fr) minmax(350px,1fr)}
+#surface{min-height:clamp(356px,32vw,455px);background:#e8e8df}
+#board{touch-action:none}
+#board.pan{touch-action:manipulation}
+#board #marker{width:9%;height:9%;border:1.5px solid white;box-shadow:0 0 0 1.5px var(--green)}
+#outlines,#rubber,.outline{position:absolute;pointer-events:none}
+#outlines{inset:0}
+.outline,#rubber{border:2px solid white;outline:1.5px solid #163f35;border-radius:4px;box-shadow:0 0 0 1px #163f35 inset}
+.outline.selected{outline-color:#913500;background:#fc7f1a10;box-shadow:0 0 0 1px #913500 inset}
+#rubber{background:#e2ffac35;border-style:dashed}
+.num{width:21px;height:21px;display:grid;place-items:center;flex:none;background:var(--green);color:white;border-radius:50%;font:600 12px/1 ui-monospace,Menlo,monospace}
+.selected .num{background:#b74008}
+.outline .num{position:absolute;top:-11px;left:-11px;outline:1.5px solid white}
+#hint{padding:9px 14px}
+figure{height:clamp(106px,9vw,132px)}
+.section-head,.region{display:flex;align-items:center;justify-content:space-between}
+#toggle{font-size:14px;background:none;border:none;padding:0;min-height:30px}
+#toggle:enabled:hover{text-decoration:underline}
+.settings{padding:clamp(14px,1.5vw,22px)}
+.settings .switch{margin-top:6px}
+#regions{margin:6px 0;max-height:364px;overflow:auto;overscroll-behavior:contain}
+.region{border-top:1px solid #dfe3d8;gap:6px}
+.region:last-child{border-bottom:1px solid #dfe3d8}
+.region input{width:18px;height:18px;flex-shrink:0;cursor:pointer;margin:0 4px;accent-color:var(--green)}
+.region button{padding:7px 2px;background:none;display:flex;align-items:center;gap:9px;font-size:14px;min-height:44px;text-align:left;line-height:1.22;color:inherit;border:0;border-radius:4px;font-weight:450}
+.region button:first-of-type{flex:1}
+.region button svg{margin-left:auto;color:var(--muted);flex:none}
+.region button:last-child.remove{justify-content:center;min-width:28px;font-size:22px}
+.region button:focus-visible{outline-offset:-3px}
+.region input:not(:checked)+button{color:var(--muted)}
+.region input:not(:checked)+button .num{background:#e7e8e1;color:#4e5651}
+.region.selected button{font-weight:550}
+#manual{font-size:13px;margin:6px 0 14px;color:var(--green)}
+summary{cursor:pointer;font-weight:550}
+#manual p,#empty,#note{font-size:14px;color:var(--muted);margin:7px 0}
+#overlap{color:var(--muted);font-size:13px;margin:2px 0 6px}
+#coords{display:flex;gap:8px}
+#coords label{flex:1;min-width:0}
+#coords input{font-size:16px;display:block;width:100%;border:1px solid var(--line);border-radius:4px;padding:6px;color:var(--green);margin-top:3px}
+#add{margin-top:10px;font-size:14px}
+#description{margin:8px 0;min-height:2.88em}
+dl{margin:5px 0 13px}
+dl>div{padding-block:6px}
+#note{margin:0 0 12px;padding:8px;color:var(--green);background:var(--tint);border-radius:6px}
+@media(max-width:980px){
+  .workspace{grid-template-columns:minmax(0,1fr) 325px;gap:10px}
+  #views button{min-width:0;padding-inline:9px;flex:auto;font-size:14px}
+  #examples button{font-size:14px;padding-inline:9px}
+  #open{font-size:14px;padding-inline:10px}
+}
+@media(max-width:790px){
+  .tools{flex-wrap:wrap;gap:8px}
+  #examples{width:100%}
+  #filename{max-width:28%;margin-left:0}
+  #size{margin-left:auto}
+}
+@media(max-width:736px){
+  main{margin-top:15px}
+  h1{font-size:clamp(29px,8.5vw,44px)}
+  .workspace{display:flex}
+  .tools{margin-top:12px}
+  .tools::after{display:none}
+  #open{min-height:35px;font-size:13px;padding:6px 8px;gap:4px}
+  #examples button{min-height:32px;font-size:13px;padding-inline:4px}
+  #views button{font-size:13px;padding-inline:4px}
+  #views i{width:6px;height:6px;margin-right:3px}
+  #filename{display:none}
+  #size{font-size:12px}
+  #hint{padding:8px}
+  #surface{min-height:0;height:min(83vw,420px)}
+  figure{height:min(24vw,110px)}
+  .outline{border-width:1px;outline-width:1px}
+  .outline .num{font-size:11px;width:17px;height:17px;top:-9px;left:-9px}
+  #description{min-height:0}
+}
+#save{margin-top:6px}
+.caution{margin-top:auto}

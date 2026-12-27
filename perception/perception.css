@@ -125,8 +125,8 @@ aside p { font-size:15px; margin-top:10px }
   .toolbar { padding:10px 0 8px; gap:8px }
   .view button { min-width:48px; padding-inline:7px }
   #sets a,#activeSet { font-size:12px; padding-inline:8px }
-  .toolbar:has([data-set=field]:not([hidden])) { flex-wrap:wrap }
-  #sets:has([data-set=field]:not([hidden])) { max-width:100% }
+  .toolbar:has([data-set=field]:not([hidden]),[data-set=contour]:not([hidden])) { flex-wrap:wrap }
+  #sets:has([data-set=field]:not([hidden]),[data-set=contour]:not([hidden])) { max-width:100% }
   h1 { font-size:clamp(30px,8.2vw,43px) }
   .lead { font-size:15px }
   h2 { font-size:18px }

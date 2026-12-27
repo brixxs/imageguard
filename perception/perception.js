@@ -11,10 +11,11 @@
   const certainty = {guess:['Guess','Gegokt'],unsure:['Unsure','Twijfel'],sure:['Sure','Zeker']};
   const sourceWidth = 640, answers = [], samples = {};
   const query = new URLSearchParams(location.search);
-  const set = ['pinpoint','field'].includes(query.get('set')) ? query.get('set') : 'guard';
-  const isField = set==='field';
-  const folder = isField?'research/field/captures/':'research/prevention/captures/';
-  const treatment = isField?'quiet':set;
+  const set = ['pinpoint','field','contour'].includes(query.get('set')) ? query.get('set') : 'guard';
+  const isField = set==='field', isContour=set==='contour';
+  const folder = (isField||isContour)?'research/'+set+'/captures/':'research/prevention/captures/';
+  const treatment = isContour?'medium':isField?'quiet':set;
+  document.querySelector('[data-set="contour"]').hidden=!isContour;
   document.querySelector('[data-set="field"]').hidden=!isField;
   const matching = query.get('task') === 'match';
   const references = [];
@@ -71,9 +72,9 @@
     for(const b of all('[data-lang]')) setPressed(b,b.dataset.lang===locale);
     $('home').href = $('studio').href = '../index.html'+t('','?lang=nl');
     const alternate=new URL('index.html',location.href);
-    if(isField) {
-      alternate.searchParams.set('set','field');
-      $('missing').textContent=$('missing').textContent.replace('research/prevention','research/field');
+    if(isField||isContour) {
+      alternate.searchParams.set('set',set);
+      $('missing').textContent=$('missing').textContent.replace('research/prevention','research/'+set);
     } else if(!matching || set==='pinpoint') alternate.searchParams.set('set','pinpoint');
     if(!matching) alternate.searchParams.set('task','match');
     if(locale==='nl') alternate.searchParams.set('lang','nl');

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title data-nl="Contouren · Brixxs ImageGuard">Contours · Brixxs ImageGuard</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../field/editor.css">
+  <link rel="stylesheet" href="editor.css">
+  <script defer src="../src/contour.js"></script>
+  <script defer src="../research/contour/targets.js"></script>
+  <script defer src="editor.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" data-local href="../index.html">
+      <svg viewBox="0 0 40 44" width="32" height="36" aria-hidden="true">
+        <path fill="#133f34" d="M20 1 38 7v12c0 11-7 18-18 24C9 37 2 30 2 19V7z"/>
+        <path fill="#b9dda0" d="M8 13 20 9l12 4v6l-12-4-12 4z"/>
+        <path fill="#f3f5e9" d="m8 22 12-4 12 4-2 5-10-3-10 3z"/>
+        <path fill="#b9dda0" d="m13 30 7-2 7 2-7 6z"/>
+      </svg>Brixxs ImageGuard
+    </a>
+    <nav>
+      <a id="abx" data-local href="../perception/index.html?set=contour&amp;task=match" data-nl="Blindtest">Blind test</a>
+      <a data-local href="../research/contour/index.html" data-nl="Onderzoek">Study</a>
+      <a href="https://github.com/brixxs/imageguard" rel="noopener noreferrer" target="_blank">GitHub ↗</a>
+    </nav>
+    <div class="languages" role="group" aria-label="English / Nederlands">
+      <button lang="en" data-lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button lang="nl" data-lang="nl" aria-label="Nederlands" aria-pressed="false">NL</button>
+    </div>
+  </header>
+  <main>
+    <div class="eyebrow">
+      <svg aria-hidden="true" width="24" height="18" viewBox="0 0 24 18" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M1 7c9 0 8-6 14-6s3 3 8 3M1 12c12 0 9-6 14-6s3 3 8 3M1 17c15 0 10-6 14-6s3 3 8 3"/>
+      </svg>
+      <span data-nl="Contouren · Experiment 06">Contours · Experiment 06</span>
+    </div>
+    <h1 data-nl="Welke details blijven zichtbaar?">Which details survive?</h1>
+    <p class="lead" data-nl="Kies een opvallende vorm, vereenvoudig de kleinste bochten en vergelijk de randen onder de loep.">Pick a distinctive shape, simplify its smallest curves and compare the edges up close.</p>
+    <div class="tools">
+      <div id="examples" class="switch" role="group">
+        <button data-example="radio">Radio</button>
+        <button data-example="case" data-nl="Koffer">Suitcase</button>
+        <button data-example="trainer" data-nl="Sneaker">Trainer</button>
+        <button data-example="espresso">Espresso</button>
+      </div>
+      <button id="open">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="8" cy="9" r="1.5"/><path d="m4 18 5-5 3 3 4-5 5 6"/></svg>
+        <span data-nl="Eigen foto openen">Open your photo</span>
+      </button>
+      <input type="file" id="file" accept="image/png,image/jpeg,image/webp" hidden>
+      <span id="filename" dir="auto"></span><span id="size"></span>
+    </div>
+    <p id="offline" hidden>
+      <span data-nl="In deze bronmap kun je de radio en je eigen foto's gebruiken. Alle voorbeelden staan in de">This source folder supports the radio and your own photos. Find all four examples in the</span>
+      <a href="https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip" data-nl="offline versie ↗">offline version ↗</a>
+    </p>
+    <p id="error" role="alert" hidden></p>
+    <div class="workspace" id="workspace" aria-busy="true">
+      <section class="view">
+        <div class="switch" id="views" role="group">
+          <button data-view="boxes" aria-pressed="true" data-nl="Selectie">Selection</button>
+          <button data-view="source" aria-pressed="false" data-nl="Origineel">Original</button>
+          <button data-view="result" aria-pressed="false">Export</button>
+          <button data-view="changes" aria-pressed="false"><i></i><span data-nl="Verschil">Changes</span></button>
+        </div>
+        <div id="surface">
+          <div id="board" tabindex="0" role="group" aria-describedby="hint">
+            <div id="photo"></div>
+            <div id="outlines" aria-hidden="true"></div>
+            <span id="marker" aria-hidden="true" hidden></span>
+            <div id="rubber" hidden></div>
+          </div>
+          <p id="pending" role="status" data-nl="Foto laden…">Loading photo…</p>
+        </div>
+        <p id="hint"></p>
+      </section>
+      <section class="inspector">
+        <div class="loupehead">
+          <h2 data-nl="Loep · 6×">Loupe · 6×</h2>
+          <button id="jump" data-nl="Volgend detail →">Next detail →</button>
+        </div>
+        <div class="loupes">
+          <figure><canvas id="before"></canvas><figcaption data-nl="Origineel">Original</figcaption></figure>
+          <figure><canvas id="after"></canvas><figcaption data-nl="Export">Export</figcaption></figure>
+        </div>
+      </section>
+      <section class="settings">
+        <div class="section-head">
+          <h2 id="regionsLabel" data-nl="Details">Details</h2>
+          <button id="toggle"></button>
+        </div>
+        <div id="regions" role="group" aria-labelledby="regionsLabel"></div>
+        <p id="overlap" hidden data-nl="Sommige selecties overlappen. Zet alle vakken rond een detail uit om het ongewijzigd te laten.">Some regions overlap. Deselect every box around a detail to leave it unchanged.</p>
+        <p id="empty" hidden data-nl="Sleep op de foto om een detail te selecteren of voer hieronder de afmetingen in.">Drag on the photo to select a detail or enter its dimensions below.</p>
+        <details id="manual">
+          <summary data-nl="Selectie met coördinaten toevoegen">Add a selection by coordinates</summary>
+          <p data-nl="Linkerbovenhoek en afmetingen in pixels. De eerste pixel is (0, 0).">Top left corner and size in pixels. The first pixel is (0, 0).</p>
+          <div id="coords">
+            <label>X<input type="number" min="0" value="0" required id="x"></label>
+            <label>Y<input type="number" min="0" value="0" required id="y"></label>
+            <label><span data-nl="Breedte">Width</span><input type="number" min="4" required id="w"></label>
+            <label><span data-nl="Hoogte">Height</span><input type="number" min="4" required id="h"></label>
+          </div>
+          <button id="add" data-nl="Toevoegen">Add region</button>
+        </details>
+        <h2 id="level" data-nl="Sterkte">Strength</h2>
+        <div id="modes" class="switch" role="group" aria-labelledby="level">
+          <button data-mode="fine" data-nl="Licht">Light</button>
+          <button data-mode="medium" data-nl="Middel" aria-pressed="true">Medium</button>
+          <button data-mode="strong" data-nl="Sterk">Strong</button>
+          <button data-mode="open" data-nl="Voluit">Full</button>
+        </div>
+        <p id="description"></p>
+        <dl aria-live="polite">
+          <div><dt data-nl="Pixels in hele blokjes van 4 × 4">Pixels in full 4 × 4 blocks</dt><dd id="selected">—</dd></div>
+          <div><dt data-nl="Gewijzigde pixels">Changed pixels</dt><dd id="changed">—</dd></div>
+          <div><dt data-nl="Grootste verschil per kanaal">Max change per channel</dt><dd id="maxDelta">—</dd></div>
+        </dl>
+        <p id="note" role="status" hidden></p>
+        <button id="save" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+          <span data-nl="Download PNG">Download PNG</span>
+        </button>
+        <p class="caption" data-nl="Bewerkte foto op ware grootte zonder markeringen.">Full-size edited image without overlays.</p>
+        <p class="caution" data-nl="De bewerking kan opvallen. Ook na bewerking kan iemand het ontwerp nog namaken.">Edits can be visible. Someone may still be able to recreate the design.</p>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <strong data-nl="Lokaal in je browser · Geen uploads">In your browser · No uploads</strong>
+    <span data-nl="PNG, JPEG of WebP · transparantie wordt wit · max. 32 MiB, 4.194.304 pixels en 4096 px per zijde">PNG, JPEG or WebP · Transparency becomes white · Up to 32 MiB, 4,194,304 pixels and 4096 px per side</span>
+  </footer>
+</body>
+</html>

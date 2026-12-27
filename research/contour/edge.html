@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title data-nl="Eén pixel verschil · Brixxs ImageGuard">One pixel apart · Brixxs ImageGuard</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../field/editor.css">
+  <link rel="stylesheet" href="edge.css">
+  <script defer src="../../src/contour.js"></script>
+  <script defer src="edge.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" data-local href="../../index.html">Brixxs ImageGuard</a>
+    <nav>
+      <a data-local href="index.html" data-nl="Onderzoeksresultaten">Study results</a>
+      <a href="https://github.com/brixxs/imageguard/blob/main/research/contour/AMBIGUITY.md" data-nl="Methode ↗">Methods ↗</a>
+    </nav>
+    <div class="languages" role="group" aria-label="English / Nederlands">
+      <button lang="en" data-lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button lang="nl" data-lang="nl" aria-label="Nederlands" aria-pressed="false">NL</button>
+    </div>
+  </header>
+  <main>
+    <div class="eyebrow"><span class="dots" aria-hidden="true"></span><span data-nl="Studie 06 · 16 pixels uit de radiofoto">Study 06 · 16 pixels from the radio photo</span></div>
+    <h1 data-nl="Twee randen, één uitkomst">Two edges, one result</h1>
+    <p class="lead" data-nl="Wissel tussen A en B. De oranje lijn verschuift één pixel. Verandert de voorvertoning mee?">Switch between A and B. The orange line moves one pixel. Does the preview change too?</p>
+    <noscript>JavaScript is required to calculate the preview. Voor deze berekening is JavaScript nodig.</noscript>
+    <div id="lab" hidden>
+      <div class="switch" id="choice" role="group" aria-label="Source">
+        <button data-version="A" data-nl="A · Origineel">A · Original</button>
+        <button data-version="B" data-nl="B · Variant">B · Variant</button>
+        <button data-version="C" data-nl="C · Tegenproef">C · Control</button>
+      </div>
+      <div id="panels">
+        <section>
+          <h2 data-nl="Bron">Source</h2>
+          <div class="grid" id="source" aria-hidden="true"></div>
+          <p class="readout"><b id="input"></b><span data-nl="Helderheid">Luma</span></p>
+        </section>
+        <section>
+          <h2 data-nl="Grens bij 128">Cut at 128</h2>
+          <div class="grid" id="mask" aria-hidden="true"></div>
+          <p class="readout"><b id="bit"></b><span data-nl="Indeling">Label</span></p>
+        </section>
+        <section>
+          <h2 data-nl="Uitvoer">Preview</h2>
+          <div class="grid" id="output" aria-hidden="true"></div>
+          <p class="readout"><b id="processed"></b><span data-nl="Helderheid">Luma</span></p>
+        </section>
+      </div>
+      <div id="result" role="status" aria-atomic="true">
+        <strong id="verdict"></strong>
+        <span id="explain"></span>
+      </div>
+      <p class="caption" id="key" data-nl="De punt markeert steeds dezelfde pixel. In het midden is elke pixel met een helderheid vanaf 128 licht. De oranje lijn volgt de grens in de tweede rij.">The dot marks the same pixel throughout. In the middle grid, pixels with luma of 128 or more are light. The orange line tracks the boundary in the second row.</p>
+    </div>
+    <details>
+      <summary data-nl="Wat rekent mijn browser uit?">What is my browser calculating?</summary>
+      <p data-nl="Dit blok van 4 × 4 pixels begint op (248, 456) in de oorspronkelijke radiofoto. In rij twee veranderen we de laatste drie pixels. B telt in elk kleurkanaal achtereenvolgens 1, −2 en 1 op. C draait de tekens om.">This 4 × 4 block starts at (248, 456) in the original radio photo. We change the last three pixels in row two. B adds 1, −2 and 1 to each colour channel in turn. C reverses the signs.</p>
+      <p data-nl="ImageGuard schat het helderheidsverloop en rondt de afwijkingen af in stappen. De stand Medium levert voor A en B dezelfde 64 bytes op. De omgekeerde wijziging bij C valt over een afrondingsgrens. Elke klik berekent de gekozen uitvoer opnieuw en vergelijkt die met A.">ImageGuard estimates the brightness gradient and rounds deviations in steps. Medium gives A and B the same 64 bytes. Reversing the change in C crosses a rounding boundary. Every click recomputes the selected preview and compares it with A.</p>
+    </details>
+    <p class="limit" data-nl="Deze proef gaat over één digitale helderheidsgrens. Of mensen het verschil zien en of een beeldgenerator het ontwerp verkeerd overneemt, vergt aparte tests.">This checks one digital brightness boundary. Human visibility and design errors in generated images require separate tests.</p>
+  </main>
+  <footer>
+    <a data-local href="index.html" data-nl="Bekijk de nagemaakte producten →">Explore the recreated products →</a>
+    <a href="https://github.com/brixxs/imageguard/blob/main/src/contour.js" data-nl="Broncode ↗">Source code ↗</a>
+  </footer>
+</body>
+</html>
