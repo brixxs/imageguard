@@ -4,20 +4,24 @@
   const all = selector => [...document.querySelectorAll(selector)];
   const labels = all('[data-nl]').map(node => [node,node.textContent,node.dataset.nl]);
   const layers = all('canvas'), panes = all('.window');
-  const specimens = {
+  const query = new URLSearchParams(location.search);
+  const set = ['pinpoint','field','contour','shared'].includes(query.get('set')) ? query.get('set') : 'guard';
+  const isField = set==='field', isContour=set==='contour', isShared=set==='shared';
+  const specimens = isShared ? {
+    'fine-A':['Fine 1','Fijn 1'], 'fine-B':['Fine 2','Fijn 2'],
+    'large-A':['Large 1','Groot 1'], 'large-B':['Large 2','Groot 2']
+  } : {
     radio:['Radio','Radio'], case:['Suitcase','Koffer'],
     espresso:['Espresso machine','Espressomachine'], trainer:['Trainer','Sneaker']
   };
   const certainty = {guess:['Guess','Gegokt'],unsure:['Unsure','Twijfel'],sure:['Sure','Zeker']};
   const sourceWidth = 640, answers = [], samples = {};
-  const query = new URLSearchParams(location.search);
-  const set = ['pinpoint','field','contour'].includes(query.get('set')) ? query.get('set') : 'guard';
-  const isField = set==='field', isContour=set==='contour';
-  const folder = (isField||isContour)?'research/'+set+'/captures/':'research/prevention/captures/';
+  const folder = isShared?'research/shared/':(isField||isContour)?'research/'+set+'/captures/':'research/prevention/captures/';
   const treatment = isContour?'medium':isField?'quiet':set;
   document.querySelector('[data-set="contour"]').hidden=!isContour;
   document.querySelector('[data-set="field"]').hidden=!isField;
-  const matching = query.get('task') === 'match';
+  if(isShared) for(const link of all('[data-set]')) link.hidden=link.dataset.set!=='shared';
+  const matching = isShared || query.get('task') === 'match';
   const references = [];
   let showingX=false, xViews=0, xModes=new Set();
   if(matching) {
@@ -54,7 +58,7 @@
       const j = randomBelow(i+1);
       [ids[i],ids[j]] = [ids[j],ids[i]];
     }
-    // Side assignment is independent for each object. No forced balance.
+    // Side assignment is independent for each trial. No forced balance.
     const side=()=>randomBelow(2) ? 'A':'B';
     return ids.map(id => ({id, edited:side(), ...(matching?{match:side()}:{})}));
   }
@@ -86,6 +90,16 @@
       $('prompt').textContent=t('View X, then return to A and B. Pick the exact copy of X. You can switch as often as you like.',
         'Bekijk X en ga terug naar A en B. Kies de exacte kopie van X. Je mag zo vaak wisselen als je wilt.');
       $('answerLabel').textContent=t('Matches X','Gelijk aan X');
+    }
+    if(isShared) {
+      $('missing').textContent=t('Check the six PNG files in research/shared and try again.',
+        'Controleer de zes PNG-bestanden in research/shared en probeer het opnieuw.');
+      $('otherSet').href='index.html?task=match'+t('','&lang=nl');
+      $('itemLabel').textContent=t('Pair','Paar');
+      $('help').textContent=t('Four pairs show one instrument. Each mark size uses the same preview twice. If unsure, choose a side and select “Guess”.',
+        'Je ziet vier paren van één instrument. Per formaat zie je twee keer dezelfde voorvertoning. Kies bij twijfel een kant en selecteer ‘Gegokt’.');
+      $('limits').textContent=t('One instrument appears in all four pairs. Each mark size repeats its shared preview. The four comparisons are dependent. One session cannot establish invisibility.',
+        'Alle vier de paren tonen één instrument. Per formaat komt dezelfde voorvertoning twee keer terug. De vergelijkingen zijn onderling afhankelijk. Deze test bewijst geen onzichtbaarheid.');
     }
     for (const link of all('[data-set]')) {
       if(link.hidden)continue;
@@ -123,7 +137,7 @@
     // Choose a series before the first answer. A different series starts
     // a separate session, never a mixture of two tests in the same score.
     $('sets').hidden = n>0;
-    $('taskLink').hidden = n>0;
+    $('taskLink').hidden = isShared || n>0;
     $('activeSet').hidden = n===0;
     $('step').textContent = t('Pair ','Paar ') + (n+1) + t(' of ',' van ') + trials.length;
     all('#segments i').forEach((el,i) => {el.className = i<n?'done':i===n?'current':'';});
@@ -296,18 +310,22 @@
       format:matching?'brixxs-imageguard-visibility-v2':'brixxs-imageguard-visibility-v1',
       ...(matching?{task:'match'}:{}),
       set,
-      protocol:matching?
+      protocol:isShared?
+        'ABX. One instrument. Four shuffled pairs with independently randomized preview and X sides. Each mark size reuses one shared preview for two variants. No feedback between trials.':
+        matching?
         'ABX. Four shuffled unique objects. Edited side and X match side drawn independently and fairly per object. Both X panels show the identical sample at the same scale. View X at least once, then choose the pixel-identical side A or B. Repeat views allowed. No feedback between trials.':
         'Four unique objects, one forced A/B response per object, independently randomized sides and shuffled order. No feedback between trials.',
-      assets:folder+'{object}-{clean,'+treatment+'}.png',
+      assets:folder+(isShared?'{fine,large}-{A,B,shared}-640.png':'{object}-{clean,'+treatment+'}.png'),
       sourcePixels:[sourceWidth,sourceWidth],
       views:{fit:'Fit to panel',native:'One source pixel per device pixel using browser devicePixelRatio. Panning is synchronized.'},
       score:{
-        viewers:1,objects:answers.length,correct,
+        viewers:1,objects:isShared?1:answers.length,...(isShared?{pairs:answers.length}:{}),correct,
         guesses:answers.filter(row=>row.confidence==='guess').length,
         expectedCorrectUnderGuessing:2,
         chanceOfAtLeastThisManyCorrectUnderGuessing:probabilities[correct]/16,
-        interpretation:'One point per correct object. Confidence is self-reported, not a weight. The exact chance tail assumes independent fair guesses. Repeated views do not add observations. This session cannot demonstrate invisibility or generalize to other viewers or images.'
+        interpretation:isShared?
+          'One point per correct pair. The four comparisons share one instrument and repeated previews. They are dependent. The chance calculation assumes independent fair guesses. This session cannot establish invisibility.':
+          'One point per correct object. Confidence is self-reported, not a weight. The exact chance tail assumes independent fair guesses. Repeated views do not add observations. This session cannot demonstrate invisibility or generalize to other viewers or images.'
       },
       answers
     };
@@ -315,7 +333,9 @@
   function renderResult() {
     const s=report().score;
     $('summary').textContent=t(s.correct+' of 4 correct',s.correct+' van de 4 goed');
-    $('interpretation').textContent=t(
+    $('interpretation').textContent=isShared?t(
+      'You marked '+s.guesses+' guesses. Each pair counts once. The numbers 1 and 2 identify the source versions of the same instrument.',
+      'Je gaf '+s.guesses+' keer aan dat je gokte. Elk paar telt één keer. De cijfers 1 en 2 geven de bronversies van hetzelfde instrument aan.'):t(
       'You marked '+s.guesses+' of your four choices as guesses. Each object counts once, regardless of confidence or viewing mode.',
       'Je gaf bij '+s.guesses+' van de vier keuzes aan dat je gokte. Elk object telt één keer, ongeacht je zekerheid of weergavestand.');
     const chance=pct(s.chanceOfAtLeastThisManyCorrectUnderGuessing);
@@ -348,7 +368,12 @@
   displayLanguage();
   (async()=>{
     // Deliberately request every asset in a fixed order unrelated to assignment.
-    await Promise.all(Object.keys(specimens).map(async id=>{
+    if(isShared) await Promise.all(['fine','large'].map(async size=>{
+      const [a,b,shared]=await Promise.all(['A','B','shared'].map(v=>loadImage(size+'-'+v,'640')));
+      samples[size+'-A']={clean:a,shared};
+      samples[size+'-B']={clean:b,shared};
+    }));
+    else await Promise.all(Object.keys(specimens).map(async id=>{
       const [clean,edited]=await Promise.all([loadImage(id,'clean'),loadImage(id,treatment)]);
       samples[id]={clean,[set]:edited};
     }));

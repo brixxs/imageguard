@@ -1,8 +1,37 @@
 # Brixxs ImageGuard
 
-**Kan een beeldgenerator aan één screenshot zien hoe je ontwerp precies in elkaar zit?** Begin met de [blindtest met vier foto’s](https://brixxs.github.io/imageguard/perception/?lang=nl&set=contour&task=match). Bekijk daarna de uitvergrotingen.
+**Acht kleine gravures. 256 mogelijke ontwerpen. Eén openbare afbeelding.** Als je bij elke keuze exact hetzelfde bestand publiceert, kan iemand uit een screenshot daarvan niet afleiden welke uitvoering je hebt gekozen.
 
-[**Open de contoureditor**](https://brixxs.github.io/imageguard/contour/?lang=nl) · [**Vergelijk 16 details**](https://brixxs.github.io/imageguard/research/contour/?lang=nl) · [**Download de offlineversie**](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip)
+[**Probeer de editor**](https://brixxs.github.io/imageguard/shared/?lang=nl) · [**Download de offlineversie**](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip) · [**Bekijk de SDK**](../sdk/README.md) · [**Vergelijk de AI-foto’s**](https://brixxs.github.io/imageguard/research/shared/?lang=nl&size=fine&knob=2&zoom=mark)
+
+[**Zie je het verschil? Doe de blindtest.**](https://brixxs.github.io/imageguard/perception/?set=shared&task=match&lang=nl) Vergelijk vier keer twee afbeeldingen met een referentie. Je antwoorden blijven lokaal. De vier rondes gebruiken hetzelfde instrument.
+
+## 0.6 · Welke uitvoering houd je privé?
+
+Neem een bedieningspaneel waarvan je nog verschillende uitvoeringen overweegt. Je wilt het apparaat alvast laten zien en de definitieve gravure geheimhouden. Open de [lokale editor](https://brixxs.github.io/imageguard/shared/?lang=nl), laad twee precies uitgelijnde varianten en kies hoeveel elk kleurkanaal maximaal mag afwijken. Vergelijk de drie uitvergrotingen. Exporteer één openbare PNG en gebruik altijd datzelfde bestand. Houd beide bronbestanden privé.
+
+Probeer ook **Hoog contrast**. Bij een limiet van 12 weigert de editor de export. De grote wijzers zouden minstens 113 niveaus verandering vereisen, de fijne 110. Bij de afzonderlijk gemaakte voorbeelden met laag contrast volstaan 12 en 11 niveaus. Die grens geldt vanaf het voorbeeld met laag contrast. We hebben de originele heldere wijzers niet onzichtbaar kunnen laten verdwijnen.
+
+**Wat blijft kopieerbaar?** Het hele zichtbare product. De keuze blijft alleen verborgen als de verzameling varianten, het openbare bestand en de context voor iedere keuze gelijk blijven. Een eerdere publicatie, een bestandsnaam of een andere foto kan de uitvoering verraden. We hebben nog geen proef met menselijke waarnemers uitgevoerd.
+
+| Proef | Uitkomst |
+|---|---|
+| [Alle 256 standen per formaat](../research/shared/FAMILY.md) | Voor elk van beide formaten was er één identiek openbaar beeld voor alle combinaties. Op 320, 640 en 960 pixels waren de zes paren screenshots bij omgekeerde invoervolgorde byte voor byte gelijk. |
+| [Nano Banana 3 met twee producten](../research/nanocontour/README.md) | Alle acht kenmerken van de koffer en de espressomachine bleven herkenbaar in de gewone en de bewerkte kopie. |
+| [Wijzers met hoog contrast](https://brixxs.github.io/imageguard/research/twins/?lang=nl&service=gemini&view=copy&scale=fine&zoom=mark) | Alle acht richtingen bleven juist in alle ontvangen beelden. Voor Nano Banana is de vergelijking met bewerking nog onvolledig. [Meetverslag](../research/twins/REPORT.md) |
+| [Zes OpenAI-foto’s met laag contrast](https://brixxs.github.io/imageguard/research/shared/?lang=nl&size=fine&knob=2&zoom=mark) | Beide AI-beoordelaars konden bij de twee gedeelde voorbeelden geen richting aanwijzen. Dat gebeurde ook bij een onbewerkte controle. Het apparaat bleef zes keer herkenbaar. |
+
+### Voor developers
+
+De [JavaScript-bibliotheek](../sdk/README.md) werkt lokaal in Node, browsers en Web Workers. TypeScript-definities zijn inbegrepen. Installeren kan rechtstreeks vanaf de GitHub-release.
+
+```sh
+npm install --ignore-scripts https://github.com/brixxs/imageguard/releases/download/v0.6.0/brixxs-imageguard-0.6.0.tgz
+```
+
+[Download het testpakket](https://github.com/brixxs/imageguard/releases/download/v0.6.0/Brixxs-ImageGuard-Screenshot-Kit.zip) met veertien screenshots, de oorspronkelijke opdracht, een leeg meetformulier en de lokale Python-meting voor de contrastrijke wijzers. [Handleiding](KIT.md)
+
+Werk je met één foto? Open de [contoureditor](https://brixxs.github.io/imageguard/contour/?lang=nl) of [laat een specifiek detail weg](https://brixxs.github.io/imageguard/prevent/?lang=nl).
 
 ## 0.5 · Herken je de zool nog?
 

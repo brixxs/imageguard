@@ -1,0 +1,140 @@
+[
+  {
+    "service": "gemini",
+    "scale": "fine",
+    "clean": {
+      "A": "G01",
+      "B": null,
+      "readers": null,
+      "measured": null
+    },
+    "medium": {
+      "A": null,
+      "B": null,
+      "readers": null,
+      "measured": null
+    },
+    "readers": null,
+    "measured": null
+  },
+  {
+    "service": "gemini",
+    "scale": "large",
+    "clean": {
+      "A": null,
+      "B": null,
+      "readers": null,
+      "measured": null
+    },
+    "medium": {
+      "A": null,
+      "B": null,
+      "readers": null,
+      "measured": null
+    },
+    "readers": null,
+    "measured": null
+  },
+  {
+    "service": "openai",
+    "scale": "fine",
+    "clean": {
+      "A": "O01",
+      "B": "O03",
+      "readers": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "measured": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    },
+    "medium": {
+      "A": "O04",
+      "B": null,
+      "readers": null,
+      "measured": null
+    },
+    "readers": null,
+    "measured": null
+  },
+  {
+    "service": "openai",
+    "scale": "large",
+    "clean": {
+      "A": "O07",
+      "B": "O05",
+      "readers": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "measured": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    },
+    "medium": {
+      "A": "O06",
+      "B": "O08",
+      "readers": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "measured": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    },
+    "readers": {
+      "preserved": 8,
+      "lost": 0,
+      "reverse": 0,
+      "neither": 0,
+      "unresolved": 0
+    },
+    "measured": {
+      "preserved": 8,
+      "lost": 0,
+      "reverse": 0,
+      "neither": 0,
+      "unresolved": 0
+    }
+  }
+]

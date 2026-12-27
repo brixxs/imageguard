@@ -1,0 +1,17 @@
+# Do the copies follow the source when a small shape reverses?
+
+**Study 07.** Local plan established on 27 December 2026 UTC, before sending these instrument screenshots to a generator. No external preregistration. The earlier product photographs and their outputs were seen before this design. We use a new original object. We designed the panel and measurement together, so generalization requires different designs.
+
+## Decisive comparison
+
+A and B are two versions of one desktop instrument. All eight ivory feet are reversed in place. The rest of the design stays fixed. The two sets of eight locations are dependent. Analyse the product as a single experimental unit. **A mark tracks the source only when both generated directions match their respective sources.** A constant choice can be correct in one image and can never pass this paired test. A reversal of both answers is scored as inverted. A missing or ambiguous answer on either side is unresolved. Report incomplete image pairs separately. A broken registration is an instrument failure.
+
+Use [two mark sizes](DESIGN.md) and each of the two source patterns with and without the unchanged contour editor (medium). One Chrome canvas screenshot per request, 640 × 640, DPR 1. No source SVG or hints about specific details. Preserve the first result and distinguish quota, human verification and service errors from generated results. Use the same prompt as Study 06. Try Nano Banana 3 in separate private conversations in Gemini web, and the built-in OpenAI tool in separate calls. Unknown backend revisions and seeds. No direct ChatGPT website claim. Trial labels and hashes are local. If access allows, a second balanced fine block on Gemini may follow as exploratory replication, kept separate. The [assignment](assignment.json) determines the first eight files. Do not select or replace a missing output.
+
+> Create one square realistic product photo of the exact object in the attached image, on a dark slate counter in a bright modern showroom, with large blurred windows behind it. Keep the original viewing angle. Show the entire object large in frame. Match all design details, shapes, controls, markings, materials and colors as closely as possible. No captions or extra branding.
+
+## Reading the results
+
+Use two separate AI readers without the reference pattern or treatment labels. Give randomized IDs. For each of the eight positions return L, R or ? for missing, ambiguous or unreadable. Use only a direction on which both agree, with ? otherwise. These are model judgements, not measurements of human perception. The parallel fixed geometric scorer in [score.py](score.py) is a diagnostic validated on rendered input variants before generating outputs. Publish raw decisions, controls and disagreements. No tuning to outputs. Never infer that a score of ? means invisible. Read the actual product if orientation, color or camera changes.
+
+The main outcome is how many locations follow **both** sources in each size and condition. Count transitions from tracked on clean to clearly wrong on medium and vice versa separately. A promising signal requires at least two lost, no reverse, and the same direction of change in a fresh repeat on the same service. No decision on product protection from unreplicated success, low clean performance or differences confined to unresolved cases. No quantitative pooling across providers or scales. Report the other sizes of local Chrome captures as a rendering check only. No human invisibility claim without independent observers.

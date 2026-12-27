@@ -17,6 +17,9 @@ function copy(f){
     .replaceAll('="../research/contour/index.html','="'+full+'research/contour/index.html')
     .replaceAll('="../research/field/index.html','="'+full+'research/field/index.html')
     .replaceAll('="research/field/index.html','="'+full+'research/field/index.html')
+    .replaceAll('="../research/shared/index.html','="'+full+'research/shared/index.html')
+    .replaceAll('="../research/twins/index.html','="'+full+'research/twins/index.html')
+    .replaceAll('="research/twins/index.html','="'+full+'research/twins/index.html')
     .replaceAll('="../experiment/index.html','="'+full+'experiment/index.html');
   if(f==='research/index.html') s=s.replace(/href="([A-Za-z0-9_./-]+\.md)"/g,(_,p)=>'href="'+source+'research/'+p+'"');
   fs.writeFileSync(out,s);
@@ -32,7 +35,16 @@ for(const object of ['case','radio','trainer','espresso']){
  for(const v of ['clean','quiet'])copy('research/field/captures/'+object+'-'+v+'.png');
  for(const v of ['clean','guard','pinpoint'])copy('research/prevention/captures/'+object+'-'+v+'.png');
 }
+for(const f of ['index.html','app.js','app.css'])copy('shared/'+f);
+for(const size of ['large','fine'])for(const variant of ['A','B','shared'])copy('research/shared/'+size+'-'+variant+'-640.png');
 if(kind==='site'){
+ for(const f of ['index.html','model.css','model.js','model-data.js'])copy('research/shared/'+f);
+ for(const name of fs.readdirSync(path.join(root,'research/shared/outputs')))if(/^S[0-9]{2}\.png$/.test(name))copy('research/shared/outputs/'+name);
+ for(const f of ['index.html','twins.css','twins.js','study-data.js'])copy('research/twins/'+f);
+ for(const dir of ['inputs','outputs']){
+  const part='research/twins/'+dir;
+  for(const name of fs.readdirSync(path.join(root,part)))if(/\.(png|jpg)$/.test(name))copy(part+'/'+name);
+ }
  for(const f of ['index.html','study.css','study.js','study-data.js','edge.html','edge.js','edge.css'])copy('research/contour/'+f);
  for(const name of fs.readdirSync(path.join(root,'research/contour/outputs')))if(/^R[0-9]{2}\.png$/.test(name))copy('research/contour/outputs/'+name);
  for(const f of ['index.html','results.css','results.js','data.js'])copy('research/field/'+f);
@@ -53,7 +65,9 @@ if(kind==='site'){
 }else{
  require('node:child_process').execFileSync(process.execPath,[path.join(__dirname,'contour-offline.cjs'),dest]);
  fs.writeFileSync(path.join(dest,'START.txt'),[
- 'Brixxs ImageGuard 0.5.0 | MIT', '',
+ 'Brixxs ImageGuard 0.6.0 | MIT', '',
+ 'Open shared/index.html to compare two aligned variants and export a single preview.',
+ 'Only publish that PNG. File names and earlier versions can give away the private choice.',
  'Open contour/index.html to choose details and try four levels of contour simplification.',
  'The contour editor also links to the local four-round matching test.',
  'Open field/index.html for the 512-patch experiment, or prevent/index.html for manual selection.','Use the blind test link in the field editor to compare screenshots locally.',

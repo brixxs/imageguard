@@ -1,14 +1,61 @@
 # Brixxs ImageGuard
 
-**How much of a design can an image generator recover from one screenshot?** Start with the [blind test](https://brixxs.github.io/imageguard/perception/?set=contour&task=match), then inspect the copies at the exact places we changed.
+**Eight tiny engravings. 256 possible designs. One public picture.** If the same file goes out for every design, a screenshot of that file cannot tell someone which version you chose.
 
-[**Edit your own photo**](https://brixxs.github.io/imageguard/contour/) · [**Compare 16 details**](https://brixxs.github.io/imageguard/research/contour/) · [**Download the offline app**](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip) · [Nederlands](docs/README.nl.md)
+[**Try it in your browser**](https://brixxs.github.io/imageguard/shared/) · [**Download the offline app**](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip) · [**Use the SDK**](sdk/README.md) · [**Inspect the AI copies**](https://brixxs.github.io/imageguard/research/shared/?size=fine&knob=2&zoom=mark) · [Nederlands](docs/README.nl.md)
+
+[![ImageGuard compares two versions of an instrument with a common public preview. The enlarged knob shows the left foot, shared mark and right foot.](docs/shared.png)](https://brixxs.github.io/imageguard/shared/)
+
+**Before zooming in**, [try four blinded comparisons](https://brixxs.github.io/imageguard/perception/?set=shared&task=match). Can you match the reference to the original or the shared image? Your answers stay local. The four rounds reuse a single instrument.
+
+## What can a screenshot reveal?
+
+Imagine a product launch with several versions of a control panel. You want to show the instrument while keeping the exact engraving private. Load two aligned designs in the [local editor](https://brixxs.github.io/imageguard/shared/). Choose the most you will let any red, green or blue value change. Inspect both originals and the public result under the magnifier. Save **one PNG** and use that same file everywhere, regardless of which version you choose.
+
+Try **High contrast** at the default limit of 12. The export disappears. Those two designs require at least 113 levels per channel for the large marks, or 110 for the fine ones. With the separately constructed faint engraving examples, the minimum is 12 or 11. The editor computes the exact minimum and refuses an impossible request.
+
+**The visible product is still copyable.** This only keeps a selection private when the set, published file and surrounding information are the same for every possible choice. Someone may infer or guess the choice from elsewhere. A small pixel difference can be visible. No human invisibility claim.
+
+## Install in a JavaScript project
+
+The [MIT-licensed library](sdk/README.md) runs in Node, browsers and Web Workers. It has TypeScript declarations and zero runtime dependencies. The release tarball installs directly from GitHub.
+
+```sh
+npm install --ignore-scripts https://github.com/brixxs/imageguard/releases/download/v0.6.0/brixxs-imageguard-0.6.0.tgz
+```
+
+```js
+import { sharedPreview } from '@brixxs/imageguard';
+
+// Use the same fixed set of opaque, aligned ImageData frames for every choice.
+const result = sharedPreview([designA, designB], { cap: 12 });
+if (!result.ok) throw new RangeError('Required RGB cap is ' + result.report.requiredCap);
+const preview = new ImageData(result.data, result.width, result.height);
+canvas.getContext('2d').putImageData(preview, 0, 0);
+```
+
+[Runnable example](sdk/README.md#one-preview-for-several-designs) · [Proof of the bound](research/shared/README.md#why-this-bound-is-exact) · [Test all 256 designs](research/shared/FAMILY.md) · [Contribute a replication](CONTRIBUTING.md)
+
+### Test your generator
+
+[Download the screenshot kit](https://github.com/brixxs/imageguard/releases/download/v0.6.0/Brixxs-ImageGuard-Screenshot-Kit.zip) for 14 neutral screenshots, the exact prompt, an empty recording sheet and a local Python reader for the high-contrast controls. [Run a replication](docs/KIT.md) without downloading the complete study archive.
+
+## 0.6 · What survived the screenshot?
+
+| Test | Result | Inspect |
+|---|---|---|
+| Eight independently reversible, low-contrast pointer feet | Each of two families has 256 distinct private patterns and one shared raster. Reversing the input order produced identical PNGs at 320, 640 and 960 px. | [Proof and a failing control](research/shared/FAMILY.md) |
+| Nano Banana 3, suitcase and espresso machine | Two blinded AI readers saw all eight selected features in both fresh pairs, with and without contour edits. | [Original photos, outputs and scores](research/nanocontour/README.md) |
+| Nano Banana 3 and the OpenAI tool, strong contrast | All eight directions survived in every retrieved output. The Nano Banana instrument comparison is incomplete. | [Magnify a Nano Banana dial](https://brixxs.github.io/imageguard/research/twins/?service=gemini&view=copy&scale=fine&zoom=mark) · [Missing cases](research/twins/REPORT.md) |
+| OpenAI tool, six faint engraving trials | Neither reader could assign a direction to any shared-preview mark. The same happened once on an unmodified control. All six products remained recognizable. | [Compare the six outputs](https://brixxs.github.io/imageguard/research/shared/?size=fine&knob=2&zoom=mark) · [Protocol and decisions](research/shared/MODEL.md) |
+
+The two synthetic engraving families test a narrow publication strategy. The other editors work from a **single image**. Try the [contour editor](https://brixxs.github.io/imageguard/contour/) or [omit a specific detail](https://brixxs.github.io/imageguard/prevent/). Keep the original private.
 
 ## 0.5 · Does the shoe still fit?
 
 Look at the [step in the green tread](https://brixxs.github.io/imageguard/research/contour/?object=trainer&detail=sole). Choose the new trial, repeat or two unedited controls. The first two comparisons suggested a drop in edge similarity. Two generations of the original differed just as much. We set up [six more randomized pairs](research/contour/SOLE.md) to check that observation. The average decline was 0.0189 on a 0–1 scale (one-sided paired randomization p = 0.281). The result fell short of both planned criteria.
 
-The new editor reduces fine deviations from the local direction of a contour. Pick the details that matter, control the maximum change and export a PNG. It runs locally. In the [primary experiment](research/contour/REPORT.md), two blinded AI reviewers still saw **all 16 features** in the OpenAI copies. No human invisibility claim. Gemini required verification, so the Nano Banana comparisons shown here are historical. The built-in OpenAI tool and the ChatGPT website are separate test surfaces.
+The new editor reduces fine deviations from the local direction of a contour. Pick the details that matter, control the maximum change and export a PNG. It runs locally. In the [primary experiment](research/contour/REPORT.md), two blinded AI reviewers still saw **all 16 features** in the OpenAI copies. No human invisibility claim. The 0.5 gallery uses historical Gemini results. [Fresh comparisons](research/nanocontour/README.md) are in 0.6. The built-in OpenAI tool and the ChatGPT website are separate test surfaces.
 
 [**Try the one-pixel experiment →**](https://brixxs.github.io/imageguard/research/contour/edge.html) A small shift of an actual brightness boundary can vanish completely from the published pixels. We found [1,718 independent examples](research/contour/AMBIGUITY.md) on four real input rasters. The visible designs remained easy to infer.
 
@@ -144,7 +191,7 @@ The browser uses alternating blocks to search for alignment and choose an editio
 
 ## Run offline or contribute
 
-For normal use, [download the ZIP](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip), extract the folder and open `contour/index.html`. The blind tests, editor, Studio and Trace lab work offline. The research galleries link to the web. Studio and Trace lab resize the longest side to 2048 pixels when necessary.
+For normal use, [download the ZIP](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip), extract the folder and open `shared/index.html`. The blind tests, editor, Studio and Trace lab work offline. The research galleries link to the web. Studio and Trace lab resize the longest side to 2048 pixels when necessary.
 
 For development, install Node.js 22 or later and Google Chrome. The browser code has no build step.
 
@@ -167,4 +214,4 @@ node tools/identify-copy.cjs --key .private/key.json \
 
 Can you repeat this with another image service, hand-drawn illustration or a new camera angle? [Share a replication](https://github.com/brixxs/imageguard/issues/new/choose) with clean controls, misses and false matches. [Contributing guide](CONTRIBUTING.md) · [Watch releases](https://github.com/brixxs/imageguard/releases)
 
-Built by [Brixxs](https://github.com/brixxs). [MIT license](LICENSE). Research prototype v0.5.0. [Image credits and prior work](docs/PRIOR_ART.md)
+Built by [Brixxs](https://github.com/brixxs). [MIT license](LICENSE). Research prototype v0.6.0. [Image credits and prior work](docs/PRIOR_ART.md)

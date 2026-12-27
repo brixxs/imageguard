@@ -1,0 +1,67 @@
+main{max-width:1070px}
+.desk{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(344px,1fr);gap:18px;margin:26px 0}
+#controls,#inspect{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+#controls{grid-area:1/2;padding:18px}
+#inspect{grid-area:1/1;display:flex;flex-direction:column}
+.row,.cropbar,.file{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#source,#export{width:100%}
+.switch button{white-space:nowrap;min-height:34px}
+#source button[aria-pressed=true],#tabs button[aria-pressed=true]{color:white;background:var(--green)}
+#source{margin-bottom:15px}
+#demos .row{margin:8px 0}
+#demos .switch{width:55%}
+.row strong,.row label{font-weight:550;font-size:15px}
+.divider{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
+#cap{border:1px solid var(--line);color:var(--green);font:650 17px/1.1 ui-monospace,monospace;text-align:center;padding:6px;border-radius:7px;width:78px;background:var(--paper)}
+#range{accent-color:var(--green);width:100%;margin:7px 0;cursor:pointer}
+.note{font-size:14px;color:var(--muted)}
+dl{margin:16px 0;gap:6px}
+dl>div{border:0;padding:0}
+#status{padding:10px 12px;border-radius:8px;font-size:14px;margin:10px 0;background:#e8ebe1}
+[data-state=ready] #status{background:#e5efdc;color:#224329}
+[data-state=refused] #status,[data-state=error] #status{background:#fbe4d9;color:#803115}
+#export{display:block;color:white;background:var(--green);min-height:48px}
+#export:enabled:hover{background:#225645}
+.local{text-align:center;margin-top:8px;font-size:13px}
+#tabs{margin:9px auto;width:min(94%,390px)}
+#stage{min-height:330px;flex:1;display:grid;place-items:center;position:relative;background:#eae7df}
+#surfaceWrap,#notice{position:absolute}
+#notice{max-width:32ch;text-align:center;color:var(--muted);padding:16px}
+#hero{display:block;width:100%;height:100%;cursor:crosshair;touch-action:manipulation}
+#hero:focus-visible{outline:2px solid #aa502a;outline-offset:-2px}
+#ring{position:absolute;box-shadow:0 0 0 1.5px #fff,0 0 0 3px #ab481b;pointer-events:none;border-radius:5px}
+.cropbar{padding:8px 14px}
+#coords{font:12px ui-monospace,monospace;color:var(--muted)}
+.cropbar button{font-size:14px;padding:4px 11px;min-height:29px}
+.crops{display:grid;grid-template-columns:repeat(3,1fr);margin:0 12px;gap:8px}
+.crops figure{height:auto;aspect-ratio:1.35}
+.crops canvas{display:block;width:100%;height:100%;position:absolute}
+.crops figcaption{font-size:12px;left:6px;top:6px}
+.crops figure:nth-child(2){box-shadow:0 0 0 2px var(--green)}
+.crops figure:nth-child(2) figcaption{background:var(--green);color:white}
+.crops figure.blank{background:repeating-linear-gradient(-45deg,#ebece5,#ebece5 8px,#f2f2eb 8px,#f2f2eb 16px)}
+#guide{margin:10px;text-align:center}
+#limits{display:grid;grid-template-columns:1fr 1fr;gap:10px 30px;margin:30px 0;color:var(--muted);font-size:15px}
+#limits h2{color:var(--green);grid-column:1/-1}
+.file{justify-content:flex-start;position:relative;margin:10px 0}
+.file input{position:absolute;width:1px;height:1px;opacity:0}
+.file label{cursor:pointer;border:1px solid var(--line);padding:8px 12px;border-radius:8px;font-size:14px;font-weight:600;white-space:nowrap}
+.file input:focus-visible+label{outline:3px solid #aa502a}
+.file span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted);font-size:14px}
+#clear{font-size:14px;min-height:28px;padding:4px 0;margin-top:4px;border:0;text-decoration:underline}
+@media(max-width:900px){#coords{display:none}.desk{gap:10px}#controls{padding:14px}.switch button{font-size:14px;padding-inline:8px}}
+@media(max-width:736px){
+ .desk{grid-template-columns:minmax(0,1fr);margin-top:16px;gap:14px}
+ #controls,#inspect{grid-area:auto}
+ #inspect{grid-row:1}
+ #stage{min-height:0;height:min(78vw,380px);flex:none}
+ .cropbar{padding:6px 9px}
+ .cropbar button{font-size:13px;padding:4px 8px}
+ .crops{margin:0 7px;gap:5px}
+ .crops figure{aspect-ratio:1}
+ .crops figcaption{padding:1px 4px;top:3px;left:3px;font-size:10px}
+ #guide{font-size:12px;margin:8px}
+ #limits{grid-template-columns:1fr}
+ .switch button{font-size:13px;padding-inline:6px}
+ #tabs{margin:6px auto}
+}

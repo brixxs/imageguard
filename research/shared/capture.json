@@ -1,0 +1,107 @@
+{
+  "chrome": "159.0.8154.113",
+  "deviceScaleFactor": 1,
+  "sdkSHA256": "4fa5b261458b77b076a2d56445470400f431a486f56e844665da2f3db2af9cb0",
+  "rows": [
+    {
+      "size": "large",
+      "high": {
+        "cap": 12,
+        "requiredCap": 113,
+        "maxSpread": 226,
+        "differingPixels": 1472
+      },
+      "low": {
+        "cap": 12,
+        "requiredCap": 12,
+        "maxSpread": 23,
+        "differingPixels": 1456
+      },
+      "fromA": {
+        "maximum": 12,
+        "changed": 1448,
+        "rgbRMSE": 0.4774845929015232
+      },
+      "fromB": {
+        "maximum": 12,
+        "changed": 1448,
+        "rgbRMSE": 0.47751527026193974
+      },
+      "controlDirections": {
+        "320": "LRRLLRLR",
+        "640": "LRRLLRLR",
+        "960": "LRRLLRLR"
+      },
+      "screens": {
+        "320": {
+          "A": "a5e4c9d4ed95e13561bc488f085ad25adfeabee8e0a751540f8f3a6eefd8ea1a",
+          "B": "90e1da5dbeb683d3170b2607e6e207068f0cee0880913ae6cd4c81129f82fa0f",
+          "shared": "14ea41311b2e8a4848acc537da083f6c236dffa3b27b901a5b1c11790eec2680",
+          "reverse": "14ea41311b2e8a4848acc537da083f6c236dffa3b27b901a5b1c11790eec2680"
+        },
+        "640": {
+          "A": "57f1e0f6a1182c7809623f389a353bffe9505744c6d1fe269338a0a58721aac2",
+          "B": "0abc9079fa4a041dd1d273186298b55a74f143e871ad198aa400eb73b1b88aa5",
+          "shared": "6de64757b70f376f8c183bfb88869655a65cde25bc501305b65ae74686afcb1f",
+          "reverse": "6de64757b70f376f8c183bfb88869655a65cde25bc501305b65ae74686afcb1f"
+        },
+        "960": {
+          "A": "6de6e990fcc06928c15790f5f6b7e18616f58d10013798266bf2d0bc95ccbfcd",
+          "B": "38b01096e0a0904a3f8ae7479c519ce45251f548ae70f3b51a40ba964fdb0a99",
+          "shared": "dcd400f378f2f384fdfec95c9b4327f32753dc35d0386684aac99848742c25f8",
+          "reverse": "dcd400f378f2f384fdfec95c9b4327f32753dc35d0386684aac99848742c25f8"
+        }
+      }
+    },
+    {
+      "size": "fine",
+      "high": {
+        "cap": 12,
+        "requiredCap": 110,
+        "maxSpread": 220,
+        "differingPixels": 384
+      },
+      "low": {
+        "cap": 12,
+        "requiredCap": 11,
+        "maxSpread": 22,
+        "differingPixels": 368
+      },
+      "fromA": {
+        "maximum": 11,
+        "changed": 360,
+        "rgbRMSE": 0.22198684094351928
+      },
+      "fromB": {
+        "maximum": 11,
+        "changed": 360,
+        "rgbRMSE": 0.22205281900278442
+      },
+      "controlDirections": {
+        "320": "LRRLLRLR",
+        "640": "LRRLLRLR",
+        "960": "LRRLLRLR"
+      },
+      "screens": {
+        "320": {
+          "A": "49882bf68ec80fb4019fbda11ae701b13edf450168755fc9f0103adf211868ee",
+          "B": "84d6fcc8c958722a9db8e3da12dfc9c7d274ff60d1cdae1a9bfc5535505c1b96",
+          "shared": "d3bf06889bd6df195db94b43107a507ecd8b69b466f77381d74ef987b4e6d536",
+          "reverse": "d3bf06889bd6df195db94b43107a507ecd8b69b466f77381d74ef987b4e6d536"
+        },
+        "640": {
+          "A": "59b7fc9e5feef81eeb75e1a615526f9dfc7a74446f4426282f47fa2a3aa7ad46",
+          "B": "cceb5b2977fe22d4de9e783224b24a9ee017b3bdb82210b75701cfe76ef72bb7",
+          "shared": "4a2f841d989a6475ffbe3ae02c95fba4d7eb204c04e068d737da96511fc831a1",
+          "reverse": "4a2f841d989a6475ffbe3ae02c95fba4d7eb204c04e068d737da96511fc831a1"
+        },
+        "960": {
+          "A": "337166b7273dc7c78107d9b6f04d7c48a87822e5db9fce3dc0666a4dbdadcf3d",
+          "B": "a311defddb7d10a0912567c09e786ce2b88497d1e920cbe175470f12b18d6016",
+          "shared": "2a8fcea8c7314377482b9a8ec01d3eae93a2e87208aa7cb309c61274acc8c6aa",
+          "reverse": "2a8fcea8c7314377482b9a8ec01d3eae93a2e87208aa7cb309c61274acc8c6aa"
+        }
+      }
+    }
+  ]
+}

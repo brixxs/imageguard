@@ -1,0 +1,109 @@
+{
+  "side": 640,
+  "cap": 12,
+  "sdkSHA256": "4fa5b261458b77b076a2d56445470400f431a486f56e844665da2f3db2af9cb0",
+  "captureSHA256": "eb7bbcdc11aae168fc286502046fbed10553ba674e85f3b079ea6e33e702ed07",
+  "templatesSHA256": "7a1398371d5f7f26ba445cfb57137147846b39b5f5feb5da903ec8c11690d3df",
+  "rows": [
+    {
+      "size": "large",
+      "patterns": 256,
+      "orderedPairs": 256,
+      "distinctPreviews": 1,
+      "jointCheckPixels": 1456,
+      "previewRGBA_SHA256": "d202371b6b3383f429b55d949dae84785863ce992b4f11f8ea5e01b362aebdaa",
+      "spreadsRGB": {
+        "0": 1224432,
+        "1": 71,
+        "2": 137,
+        "3": 48,
+        "4": 48,
+        "5": 32,
+        "6": 36,
+        "7": 70,
+        "8": 264,
+        "9": 341,
+        "10": 354,
+        "11": 227,
+        "12": 191,
+        "13": 5,
+        "14": 16,
+        "15": 24,
+        "16": 166,
+        "17": 663,
+        "18": 23,
+        "19": 85,
+        "20": 760,
+        "21": 11,
+        "22": 771,
+        "23": 25
+      },
+      "maxSpreadPerKnob": [
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23
+      ],
+      "requiredCap": 12,
+      "maximumChangeHistogram": {
+        "11": 1,
+        "12": 255
+      },
+      "changedPixelHistogram": {
+        "1448": 256
+      },
+      "originalRequiredCap": 113,
+      "incompleteComplementChangedPreview": true
+    },
+    {
+      "size": "fine",
+      "patterns": 256,
+      "orderedPairs": 256,
+      "distinctPreviews": 1,
+      "jointCheckPixels": 368,
+      "previewRGBA_SHA256": "3f03b323ef8f8c81baaed80ce6c26cd72617abb54375f1dca491855d0485fe48",
+      "spreadsRGB": {
+        "0": 1227696,
+        "1": 48,
+        "2": 163,
+        "3": 173,
+        "4": 16,
+        "5": 26,
+        "6": 6,
+        "12": 32,
+        "14": 26,
+        "15": 6,
+        "16": 117,
+        "17": 107,
+        "18": 8,
+        "19": 25,
+        "20": 164,
+        "21": 27,
+        "22": 160
+      },
+      "maxSpreadPerKnob": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22
+      ],
+      "requiredCap": 11,
+      "maximumChangeHistogram": {
+        "11": 256
+      },
+      "changedPixelHistogram": {
+        "360": 256
+      },
+      "originalRequiredCap": 110,
+      "incompleteComplementChangedPreview": true
+    }
+  ]
+}

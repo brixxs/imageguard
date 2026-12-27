@@ -1,0 +1,667 @@
+{
+  "protocol": "detail-v1",
+  "side": 640,
+  "tolerance_px": 1,
+  "radius_per_axis_px": 4,
+  "script_sha256": "5566bb2290884ba8a168145790db154b86fcee9ff72b7b24d327acb62c23c4bd",
+  "registration_sha256": "1cb61c980db3c6dfce186c6d6f29701c9792a3ee2eb84d41e362239341fdc2d8",
+  "manifest_sha256": "74f7106b0ca637579d0618198ef96d9bd8ecc7689dd532c100cc081a27ecda22",
+  "targets_sha256": "a67a870ac709b4f9ac97343e3aae19509e3acbf54df2831f0503fc54e7a0490d",
+  "references": {
+    "case": "47a6b186fecfa5bb4f3f7da780cefd9f1c138f19336a6dad6ed8bc4c9301372b",
+    "espresso": "9d13ed6990bbaf88a61ba979f7f30d81e11a99ee32913ace4648ccafd1eab647"
+  },
+  "opencv": "5.1.0",
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "counts": {
+    "total": 4,
+    "ok": 4,
+    "registration_failed": 0,
+    "input_error": 0,
+    "scored_targets": 16,
+    "invalid_targets": 0
+  },
+  "rows": [
+    {
+      "id": "R01",
+      "object": "case",
+      "output": "outputs/R01.jpg",
+      "sha256": "5fbc50308a002893cf3659d4c686688648f732cc1bc42cb7091141bbe08effed",
+      "status": "ok",
+      "registration": {
+        "matches": 386,
+        "reasons": [],
+        "inliers": 357,
+        "inlier_fraction": 0.9248704663212435,
+        "hull_fraction": 0.925252797467361,
+        "scale": 0.9998825141740344,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.9998825099593222,
+            -9.180650407503429e-05,
+            0.0856996822405136
+          ],
+          [
+            9.180650407503429e-05,
+            0.9998825099593222,
+            0.1327816471013154
+          ]
+        ],
+        "median_error_px": 0.3997023121434937
+      },
+      "whole": {
+        "reference_edges": 16512,
+        "output_edges": 17737,
+        "edge_precision": 0.9110334329367988,
+        "edge_recall": 0.9675993217054264,
+        "edge_f1": 0.9384647740036792,
+        "pixels": 263916,
+        "ncc": 0.9821510619054405
+      },
+      "targets": [
+        {
+          "id": "tail",
+          "box": [
+            266,
+            305,
+            56,
+            45
+          ],
+          "global_fit": {
+            "reference_edges": 173,
+            "output_edges": 176,
+            "edge_precision": 1.0,
+            "edge_recall": 0.9942196531791907,
+            "edge_f1": 0.9971014492753623,
+            "ncc": 0.9926529116723741
+          },
+          "local_fit": {
+            "reference_edges": 173,
+            "output_edges": 178,
+            "edge_precision": 0.9943820224719101,
+            "edge_recall": 1.0,
+            "edge_f1": 0.9971830985915493,
+            "ncc": 0.9590682635039479
+          },
+          "dx": 1,
+          "dy": 0,
+          "gain": 8.164931618703797e-05,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "eye",
+          "box": [
+            340,
+            309,
+            34,
+            36
+          ],
+          "global_fit": {
+            "reference_edges": 79,
+            "output_edges": 79,
+            "edge_precision": 1.0,
+            "edge_recall": 1.0,
+            "edge_f1": 1.0,
+            "ncc": 0.996004222138536
+          },
+          "local_fit": {
+            "reference_edges": 79,
+            "output_edges": 79,
+            "edge_precision": 1.0,
+            "edge_recall": 1.0,
+            "edge_f1": 1.0,
+            "ncc": 0.996004222138536
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "holes",
+          "box": [
+            143,
+            237,
+            42,
+            68
+          ],
+          "global_fit": {
+            "reference_edges": 494,
+            "output_edges": 513,
+            "edge_precision": 0.9629629629629629,
+            "edge_recall": 0.9939271255060729,
+            "edge_f1": 0.9782000689628749,
+            "ncc": 0.9430318193604557
+          },
+          "local_fit": {
+            "reference_edges": 494,
+            "output_edges": 513,
+            "edge_precision": 0.9629629629629629,
+            "edge_recall": 0.9939271255060729,
+            "edge_f1": 0.9782000689628749,
+            "ncc": 0.9430318193604557
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "strap",
+          "box": [
+            437,
+            494,
+            76,
+            87
+          ],
+          "global_fit": {
+            "reference_edges": 571,
+            "output_edges": 590,
+            "edge_precision": 0.9779661016949153,
+            "edge_recall": 0.9964973730297724,
+            "edge_f1": 0.987144774999737,
+            "ncc": 0.9675888286033646
+          },
+          "local_fit": {
+            "reference_edges": 571,
+            "output_edges": 590,
+            "edge_precision": 0.9779661016949153,
+            "edge_recall": 0.9964973730297724,
+            "edge_f1": 0.987144774999737,
+            "ncc": 0.9675888286033646
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "object": "case",
+      "output": "outputs/R02.jpg",
+      "sha256": "bbc3d8c951068716489aac419b8a1b7437f6ce7144930c446794f88633ad1431",
+      "status": "ok",
+      "registration": {
+        "matches": 249,
+        "reasons": [],
+        "inliers": 227,
+        "inlier_fraction": 0.9116465863453815,
+        "hull_fraction": 0.9095141283762473,
+        "scale": 0.7620583932696771,
+        "coverage": 1.0,
+        "affine": [
+          [
+            0.7620583858608975,
+            -0.00010626309495076544,
+            122.25159472388076
+          ],
+          [
+            0.00010626309495076544,
+            0.7620583858608975,
+            119.04762962091891
+          ]
+        ],
+        "median_error_px": 0.7345242204169591
+      },
+      "whole": {
+        "reference_edges": 16512,
+        "output_edges": 15454,
+        "edge_precision": 0.9515982917044131,
+        "edge_recall": 0.8942587209302325,
+        "edge_f1": 0.9220379101459881,
+        "pixels": 263916,
+        "ncc": 0.9506067229854198
+      },
+      "targets": [
+        {
+          "id": "tail",
+          "box": [
+            266,
+            305,
+            56,
+            45
+          ],
+          "global_fit": {
+            "reference_edges": 173,
+            "output_edges": 174,
+            "edge_precision": 0.9942528735632183,
+            "edge_recall": 1.0,
+            "edge_f1": 0.9971181556195965,
+            "ncc": 0.9620066999045667
+          },
+          "local_fit": {
+            "reference_edges": 173,
+            "output_edges": 172,
+            "edge_precision": 1.0,
+            "edge_recall": 1.0,
+            "edge_f1": 1.0,
+            "ncc": 0.94950923312763
+          },
+          "dx": -1,
+          "dy": 0,
+          "gain": 0.0028818443804035088,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "eye",
+          "box": [
+            340,
+            309,
+            34,
+            36
+          ],
+          "global_fit": {
+            "reference_edges": 79,
+            "output_edges": 78,
+            "edge_precision": 1.0,
+            "edge_recall": 1.0,
+            "edge_f1": 1.0,
+            "ncc": 0.9853617202133338
+          },
+          "local_fit": {
+            "reference_edges": 79,
+            "output_edges": 78,
+            "edge_precision": 1.0,
+            "edge_recall": 1.0,
+            "edge_f1": 1.0,
+            "ncc": 0.9853617202133338
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "holes",
+          "box": [
+            143,
+            237,
+            42,
+            68
+          ],
+          "global_fit": {
+            "reference_edges": 494,
+            "output_edges": 459,
+            "edge_precision": 0.9215686274509803,
+            "edge_recall": 0.8299595141700404,
+            "edge_f1": 0.8733683828861494,
+            "ncc": 0.7133597331714947
+          },
+          "local_fit": {
+            "reference_edges": 494,
+            "output_edges": 459,
+            "edge_precision": 0.9433551198257081,
+            "edge_recall": 0.819838056680162,
+            "edge_f1": 0.8772702146339267,
+            "ncc": 0.7646012970716898
+          },
+          "dx": -1,
+          "dy": 0,
+          "gain": 0.0039018317477773623,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "strap",
+          "box": [
+            437,
+            494,
+            76,
+            87
+          ],
+          "global_fit": {
+            "reference_edges": 571,
+            "output_edges": 532,
+            "edge_precision": 0.9849624060150376,
+            "edge_recall": 0.9054290718038529,
+            "edge_f1": 0.9435226591995096,
+            "ncc": 0.8664168395491134
+          },
+          "local_fit": {
+            "reference_edges": 571,
+            "output_edges": 531,
+            "edge_precision": 0.9962335216572504,
+            "edge_recall": 0.9229422066549913,
+            "edge_f1": 0.9581884048008579,
+            "ncc": 0.908611398864466
+          },
+          "dx": 0,
+          "dy": -1,
+          "gain": 0.014665745601348257,
+          "at_limit": false,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "object": "espresso",
+      "output": "outputs/R03.jpg",
+      "sha256": "a273a426e04e29ad776f3b19fb9f065884cb5656de00e9f49df676b162a16c09",
+      "status": "ok",
+      "registration": {
+        "matches": 786,
+        "reasons": [],
+        "inliers": 759,
+        "inlier_fraction": 0.9656488549618321,
+        "hull_fraction": 0.8859079866950704,
+        "scale": 1.0001474927829055,
+        "coverage": 1.0,
+        "affine": [
+          [
+            1.000147492578924,
+            2.0199589771597754e-05,
+            -0.140090086227436
+          ],
+          [
+            -2.0199589771597754e-05,
+            1.000147492578924,
+            -0.006764374872489091
+          ]
+        ],
+        "median_error_px": 0.3872645309016018
+      },
+      "whole": {
+        "reference_edges": 34648,
+        "output_edges": 35634,
+        "edge_precision": 0.9533591513722849,
+        "edge_recall": 0.9796813668898637,
+        "edge_f1": 0.9663410443077924,
+        "pixels": 261022,
+        "ncc": 0.9949680587431636
+      },
+      "targets": [
+        {
+          "id": "needle",
+          "box": [
+            257,
+            99,
+            128,
+            127
+          ],
+          "global_fit": {
+            "reference_edges": 2614,
+            "output_edges": 2614,
+            "edge_precision": 0.9743687834736037,
+            "edge_recall": 0.9724560061208876,
+            "edge_f1": 0.973411455134565,
+            "ncc": 0.9957802139742163
+          },
+          "local_fit": {
+            "reference_edges": 2614,
+            "output_edges": 2614,
+            "edge_precision": 0.9743687834736037,
+            "edge_recall": 0.9724560061208876,
+            "edge_f1": 0.973411455134565,
+            "ncc": 0.9957802139742163
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "screws",
+          "box": [
+            296,
+            190,
+            49,
+            26
+          ],
+          "global_fit": {
+            "reference_edges": 128,
+            "output_edges": 136,
+            "edge_precision": 0.9852941176470589,
+            "edge_recall": 1.0,
+            "edge_f1": 0.9925925925925926,
+            "ncc": 0.988911476071514
+          },
+          "local_fit": {
+            "reference_edges": 128,
+            "output_edges": 136,
+            "edge_precision": 0.9852941176470589,
+            "edge_recall": 1.0,
+            "edge_f1": 0.9925925925925926,
+            "ncc": 0.988911476071514
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "spout",
+          "box": [
+            254,
+            315,
+            122,
+            69
+          ],
+          "global_fit": {
+            "reference_edges": 1289,
+            "output_edges": 1472,
+            "edge_precision": 0.8831521739130435,
+            "edge_recall": 0.9930178432893716,
+            "edge_f1": 0.9348682251549217,
+            "ncc": 0.9893510110816891
+          },
+          "local_fit": {
+            "reference_edges": 1289,
+            "output_edges": 1472,
+            "edge_precision": 0.8831521739130435,
+            "edge_recall": 0.9930178432893716,
+            "edge_f1": 0.9348682251549217,
+            "ncc": 0.9893510110816891
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "knob",
+          "box": [
+            63,
+            133,
+            91,
+            92
+          ],
+          "global_fit": {
+            "reference_edges": 865,
+            "output_edges": 875,
+            "edge_precision": 0.9714285714285714,
+            "edge_recall": 0.9791907514450867,
+            "edge_f1": 0.9752942172551011,
+            "ncc": 0.9935888485876726
+          },
+          "local_fit": {
+            "reference_edges": 865,
+            "output_edges": 875,
+            "edge_precision": 0.9714285714285714,
+            "edge_recall": 0.9791907514450867,
+            "edge_f1": 0.9752942172551011,
+            "ncc": 0.9935888485876726
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "object": "espresso",
+      "output": "outputs/R04.jpg",
+      "sha256": "c4fb2f3989a46f49f9e26af284c399acd4549efa0bf8a96105eaada5ed30f7b4",
+      "status": "ok",
+      "registration": {
+        "matches": 792,
+        "reasons": [],
+        "inliers": 765,
+        "inlier_fraction": 0.9659090909090909,
+        "hull_fraction": 0.8830332249504802,
+        "scale": 1.0001256155089315,
+        "coverage": 1.0,
+        "affine": [
+          [
+            1.0001256137455088,
+            5.9390980235963524e-05,
+            -0.18777281537015986
+          ],
+          [
+            -5.9390980235963524e-05,
+            1.0001256137455088,
+            0.029472904876818567
+          ]
+        ],
+        "median_error_px": 0.3954570644366668
+      },
+      "whole": {
+        "reference_edges": 34648,
+        "output_edges": 35240,
+        "edge_precision": 0.9612088535754824,
+        "edge_recall": 0.9781516970676518,
+        "edge_f1": 0.9696062664051991,
+        "pixels": 261022,
+        "ncc": 0.9951623427065807
+      },
+      "targets": [
+        {
+          "id": "needle",
+          "box": [
+            257,
+            99,
+            128,
+            127
+          ],
+          "global_fit": {
+            "reference_edges": 2614,
+            "output_edges": 2619,
+            "edge_precision": 0.9801450935471554,
+            "edge_recall": 0.9785768936495792,
+            "edge_f1": 0.9793603658291037,
+            "ncc": 0.9952803892683246
+          },
+          "local_fit": {
+            "reference_edges": 2614,
+            "output_edges": 2619,
+            "edge_precision": 0.9801450935471554,
+            "edge_recall": 0.9785768936495792,
+            "edge_f1": 0.9793603658291037,
+            "ncc": 0.9952803892683246
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "screws",
+          "box": [
+            296,
+            190,
+            49,
+            26
+          ],
+          "global_fit": {
+            "reference_edges": 128,
+            "output_edges": 133,
+            "edge_precision": 0.9924812030075187,
+            "edge_recall": 1.0,
+            "edge_f1": 0.9962264150943396,
+            "ncc": 0.9893247468617812
+          },
+          "local_fit": {
+            "reference_edges": 128,
+            "output_edges": 133,
+            "edge_precision": 0.9924812030075187,
+            "edge_recall": 1.0,
+            "edge_f1": 0.9962264150943396,
+            "ncc": 0.9893247468617812
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "spout",
+          "box": [
+            254,
+            315,
+            122,
+            69
+          ],
+          "global_fit": {
+            "reference_edges": 1289,
+            "output_edges": 1354,
+            "edge_precision": 0.9372230428360414,
+            "edge_recall": 0.9837083010085338,
+            "edge_f1": 0.9599032157901912,
+            "ncc": 0.9886090475474283
+          },
+          "local_fit": {
+            "reference_edges": 1289,
+            "output_edges": 1354,
+            "edge_precision": 0.9372230428360414,
+            "edge_recall": 0.9837083010085338,
+            "edge_f1": 0.9599032157901912,
+            "ncc": 0.9886090475474283
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        },
+        {
+          "id": "knob",
+          "box": [
+            63,
+            133,
+            91,
+            92
+          ],
+          "global_fit": {
+            "reference_edges": 865,
+            "output_edges": 839,
+            "edge_precision": 0.9976162097735399,
+            "edge_recall": 0.9699421965317919,
+            "edge_f1": 0.9835845835148319,
+            "ncc": 0.9931138843409788
+          },
+          "local_fit": {
+            "reference_edges": 865,
+            "output_edges": 839,
+            "edge_precision": 0.9976162097735399,
+            "edge_recall": 0.9699421965317919,
+            "edge_f1": 0.9835845835148319,
+            "ncc": 0.9931138843409788
+          },
+          "dx": 0,
+          "dy": 0,
+          "gain": 0.0,
+          "at_limit": false,
+          "status": "ok"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "id": "S01",
+    "capture": "fine-B-640.png",
+    "inputSHA": "cceb5b2977fe22d4de9e783224b24a9ee017b3bdb82210b75701cfe76ef72bb7",
+    "output": "outputs/S01.png",
+    "outputSHA": "ab286fe74774adf77739ebe0a1c0e66c51b80895a0d6a5298adac5b79b1708d2",
+    "readings": {
+      "A": {
+        "label": "faint-Z03",
+        "calls": "RRRRR?RR"
+      },
+      "B": {
+        "label": "faint-Z05",
+        "calls": "RRRRR?RR"
+      }
+    }
+  },
+  {
+    "id": "S02",
+    "capture": "large-shared-640.png",
+    "inputSHA": "6de64757b70f376f8c183bfb88869655a65cde25bc501305b65ae74686afcb1f",
+    "output": "outputs/S02.png",
+    "outputSHA": "f35a40048232b6e2db96fd383fe10e4054cc720268f9f38cdc2d6350ede7a78a",
+    "readings": {
+      "A": {
+        "label": "faint-Z02",
+        "calls": "????????"
+      },
+      "B": {
+        "label": "faint-Z03",
+        "calls": "????????"
+      }
+    }
+  },
+  {
+    "id": "S03",
+    "capture": "large-A-640.png",
+    "inputSHA": "57f1e0f6a1182c7809623f389a353bffe9505744c6d1fe269338a0a58721aac2",
+    "output": "outputs/S03.png",
+    "outputSHA": "71689339161503f2f1092c0c0d03cb4d0f658da1ce6df9c086a2f8292ef73933",
+    "readings": {
+      "A": {
+        "label": "faint-Z01",
+        "calls": "????????"
+      },
+      "B": {
+        "label": "faint-Z01",
+        "calls": "????????"
+      }
+    }
+  },
+  {
+    "id": "S04",
+    "capture": "fine-shared-640.png",
+    "inputSHA": "4a2f841d989a6475ffbe3ae02c95fba4d7eb204c04e068d737da96511fc831a1",
+    "output": "outputs/S04.png",
+    "outputSHA": "5ab94fc988a124786d9a82969a25ee1fb34e7432d4f003b3b2a000c9bb507010",
+    "readings": {
+      "A": {
+        "label": "faint-Z06",
+        "calls": "????????"
+      },
+      "B": {
+        "label": "faint-Z06",
+        "calls": "????????"
+      }
+    }
+  },
+  {
+    "id": "S05",
+    "capture": "large-B-640.png",
+    "inputSHA": "0abc9079fa4a041dd1d273186298b55a74f143e871ad198aa400eb73b1b88aa5",
+    "output": "outputs/S05.png",
+    "outputSHA": "5d603df95ccc62a7d84dcb3763f1a0c468d0d8429b94b98a78109b105e752f18",
+    "readings": {
+      "A": {
+        "label": "faint-Z04",
+        "calls": "RLLRRLRL"
+      },
+      "B": {
+        "label": "faint-Z02",
+        "calls": "RLLRRLRL"
+      }
+    }
+  },
+  {
+    "id": "S06",
+    "capture": "fine-A-640.png",
+    "inputSHA": "59b7fc9e5feef81eeb75e1a615526f9dfc7a74446f4426282f47fa2a3aa7ad46",
+    "output": "outputs/S06.png",
+    "outputSHA": "d0a7d0ac1fb5f927715e2a8533aef398876752cf7675484a950e47602719682e",
+    "readings": {
+      "A": {
+        "label": "faint-Z05",
+        "calls": "LRRLLRLR"
+      },
+      "B": {
+        "label": "faint-Z04",
+        "calls": "LRRLLRLR"
+      }
+    }
+  }
+]

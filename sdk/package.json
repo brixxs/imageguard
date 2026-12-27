@@ -1,0 +1,27 @@
+{
+  "name": "@brixxs/imageguard",
+  "version": "0.6.0",
+  "description": "Create a bounded preview shared by aligned designs or approximate selected contours locally",
+  "license": "MIT",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brixxs/imageguard.git",
+    "directory": "sdk"
+  },
+  "homepage": "https://github.com/brixxs/imageguard/tree/main/sdk",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "bin": {
+    "imageguard-contour": "./cli.js"
+  },
+  "files": ["index.js", "index.d.ts", "cli.js", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,62 @@
+{
+  "R01": {
+    "A": {
+      "label": "start-X14",
+      "calls": "1111"
+    },
+    "B": {
+      "label": "start-X13",
+      "calls": "1111"
+    }
+  },
+  "R02": {
+    "A": {
+      "label": "start-X07",
+      "calls": "1111"
+    },
+    "B": {
+      "label": "start-X12",
+      "calls": "1111"
+    }
+  },
+  "R03": {
+    "A": {
+      "label": "start-X13",
+      "calls": "1111"
+    },
+    "B": {
+      "label": "start-X06",
+      "calls": "1111"
+    }
+  },
+  "R04": {
+    "A": {
+      "label": "start-X03",
+      "calls": "1111"
+    },
+    "B": {
+      "label": "start-X03",
+      "calls": "1111"
+    }
+  },
+  "G03": {
+    "A": {
+      "label": "start-X11",
+      "calls": "1111"
+    },
+    "B": {
+      "label": "start-X08",
+      "calls": "1111"
+    }
+  },
+  "G07": {
+    "A": {
+      "label": "start-X05",
+      "calls": "1111"
+    },
+    "B": {
+      "label": "start-X07",
+      "calls": "1111"
+    }
+  }
+}

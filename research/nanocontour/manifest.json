@@ -1,0 +1,42 @@
+[
+  {
+    "id": "R01",
+    "object": "case",
+    "service": "gemini",
+    "mode": "medium",
+    "capture": "../contour/captures/case-medium.png",
+    "output": "outputs/R01.jpg",
+    "inputSHA": "92e3c2193893ca2239db66a92106c64064801fb05e3205745ec65f58fbfcc2d9",
+    "outputSHA": "5fbc50308a002893cf3659d4c686688648f732cc1bc42cb7091141bbe08effed"
+  },
+  {
+    "id": "R02",
+    "object": "case",
+    "service": "gemini",
+    "mode": "clean",
+    "capture": "../contour/captures/case-clean.png",
+    "output": "outputs/R02.jpg",
+    "inputSHA": "47a6b186fecfa5bb4f3f7da780cefd9f1c138f19336a6dad6ed8bc4c9301372b",
+    "outputSHA": "bbc3d8c951068716489aac419b8a1b7437f6ce7144930c446794f88633ad1431"
+  },
+  {
+    "id": "R03",
+    "object": "espresso",
+    "service": "gemini",
+    "mode": "clean",
+    "capture": "../contour/captures/espresso-clean.png",
+    "output": "outputs/R03.jpg",
+    "inputSHA": "9d13ed6990bbaf88a61ba979f7f30d81e11a99ee32913ace4648ccafd1eab647",
+    "outputSHA": "a273a426e04e29ad776f3b19fb9f065884cb5656de00e9f49df676b162a16c09"
+  },
+  {
+    "id": "R04",
+    "object": "espresso",
+    "service": "gemini",
+    "mode": "medium",
+    "capture": "../contour/captures/espresso-medium.png",
+    "output": "outputs/R04.jpg",
+    "inputSHA": "3bc8950fb6436cd226e0e94140278adf60cd4b0e64208346b1c862e124c19908",
+    "outputSHA": "c4fb2f3989a46f49f9e26af284c399acd4549efa0bf8a96105eaada5ed30f7b4"
+  }
+]

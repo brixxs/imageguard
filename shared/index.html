@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title data-nl="Gedeeld voorbeeld · Brixxs ImageGuard">Shared preview · Brixxs ImageGuard</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../field/editor.css">
+  <link rel="stylesheet" href="app.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" data-local href="../index.html">Brixxs ImageGuard</a>
+    <nav>
+      <a data-local href="../research/twins/index.html" data-nl="Galerij">Gallery</a>
+      <a href="https://github.com/brixxs/imageguard/tree/main/research/shared" data-nl="Onderbouwing ↗">Evidence ↗</a>
+      <a href="https://github.com/brixxs/imageguard/tree/main/sdk#one-preview-for-several-designs">SDK ↗</a>
+    </nav>
+    <div class="languages"><button data-lang="en">EN</button><button data-lang="nl">NL</button></div>
+  </header>
+  <main>
+    <div class="eyebrow"><span class="dots"></span><span data-nl="Gedeeld voorbeeld · lokaal in je browser">Shared preview · Local to your browser</span></div>
+    <h1 data-nl="Twee ontwerpen, één beeld">Two designs, one image</h1>
+    <p class="lead" data-nl="Publiceer hetzelfde beeld voor beide versies. Houd je uiteindelijke keuze privé.">Publish the same image for both versions. Keep your final choice private.</p>
+    <noscript>Enable JavaScript to process both images locally.</noscript>
+    <div class="desk">
+      <section id="controls">
+        <div class="switch" id="source"><button data-mode="demo" data-nl="Voorbeelden">Samples</button><button data-mode="files" data-nl="Mijn beelden">My images</button></div>
+        <div id="demos">
+          <div class="row"><strong data-nl="Contrast">Contrast</strong><div class="switch"><button data-level="low" data-nl="Laag">Low</button><button data-level="high" data-nl="Hoog">High</button></div></div>
+          <div class="row"><strong data-nl="Wijzers">Pointers</strong><div class="switch"><button data-size="large" data-nl="Groot">Large</button><button data-size="fine" data-nl="Fijn">Fine</button></div></div>
+          <p class="note" id="specimen"></p>
+        </div>
+        <div id="files" hidden>
+          <div class="file"><input type="file" id="fileA" accept="image/png,image/jpeg,image/webp"><label for="fileA" data-nl="Kies A">Choose A</label><span id="nameA"></span></div>
+          <div class="file"><input type="file" id="fileB" accept="image/png,image/jpeg,image/webp"><label for="fileB" data-nl="Kies B">Choose B</label><span id="nameB"></span></div>
+          <p class="note" data-nl="Gebruik twee uitgelijnde beelden van hetzelfde formaat, zonder transparantie. PNG, JPEG of WebP tot 4.194.304 pixels.">Use aligned images of equal dimensions with no transparency. PNG, JPEG or WebP up to 4,194,304 pixels.</p>
+          <button id="clear" data-nl="Beide wissen">Clear both</button>
+        </div>
+        <div class="row divider">
+          <label for="cap" data-nl="RGB-limiet">RGB cap</label>
+          <input id="cap" type="number" value="12" min="0" max="255" step="1" required>
+        </div>
+        <input id="range" type="range" min="0" max="255" value="12" aria-label="RGB">
+        <p class="note" data-nl="Maximaal verschil per kleurkanaal ten opzichte van beide bronnen, van 0 tot 255. Een hogere limiet verandert alleen wat je toestaat.">Maximum change in any color channel from either source, from 0 to 255. Raising the cap only changes what you allow.</p>
+        <dl>
+          <div><dt data-nl="Afwijkende pixels">Differing pixels</dt><dd id="pixels">—</dd></div>
+          <div><dt data-nl="Grootste kanaalverschil">Largest channel gap</dt><dd id="spread">—</dd></div>
+          <div><dt data-nl="Minimale limiet">Minimum cap</dt><dd id="minimum">—</dd></div>
+        </dl>
+        <p id="status" role="status"></p>
+        <button id="export" disabled data-nl="Openbare PNG downloaden ↓">Download public PNG ↓</button>
+        <p class="note local" data-nl="Geen uploads. Deel alleen de gedownloade PNG.">No uploads. Share only the downloaded PNG.</p>
+      </section>
+      <section id="inspect">
+        <div id="tabs" class="switch">
+          <button data-tab="A" data-nl="Bron A">Source A</button>
+          <button data-tab="P" data-nl="Openbaar">Public</button>
+          <button data-tab="B" data-nl="Bron B">Source B</button>
+        </div>
+        <div id="stage">
+          <div id="surfaceWrap" hidden><canvas tabindex="0" id="hero"></canvas><i id="ring"></i></div>
+          <p id="notice"></p>
+        </div>
+        <div class="row cropbar">
+          <button id="jump" data-nl="Grootste verschil ↗">Largest gap ↗</button>
+          <span id="coords"></span>
+          <div class="switch"><button data-zoom="1">1×</button><button data-zoom="2">2×</button><button data-zoom="4">4×</button></div>
+        </div>
+        <div class="crops">
+          <figure><canvas id="cropA"></canvas><figcaption data-nl="Bron A">Source A</figcaption></figure>
+          <figure><canvas id="cropP"></canvas><figcaption data-nl="Openbaar">Public</figcaption></figure>
+          <figure><canvas id="cropB"></canvas><figcaption data-nl="Bron B">Source B</figcaption></figure>
+        </div>
+        <p class="note" id="guide" data-nl="Tik op het beeld of gebruik de pijltjestoetsen om een detail te vergelijken.">Tap the image or use the arrow keys to inspect a detail.</p>
+      </section>
+    </div>
+    <section id="limits">
+      <h2 data-nl="Wat blijft privé?">What stays private?</h2>
+      <p data-nl="Gebruik altijd hetzelfde paar, ongeacht je keuze. Elk kanaal krijgt het midden van de twee waarden, naar beneden afgerond. Publiceer steeds exact hetzelfde bestand. Houd bronnen, bestandsnamen en meetgegevens privé.">Use the same pair regardless of your choice. Each channel takes the midpoint of the two values, rounded down. Publish the exact same file each time. Keep sources, filenames and measurements private.</p>
+      <p data-nl="Iedereen kan de zichtbare vorm kopiëren en je keuze raden. Sporen van beide ontwerpen kunnen zichtbaar blijven. De limiet geldt vóór schalen of compressie en garandeert geen onzichtbaarheid voor mensen of bescherming tegen AI.">Anyone can copy the visible design and guess your choice. Traces of both alternatives may be visible. The cap applies before resizing or compression. It cannot guarantee invisibility to people or prevent AI copying.</p>
+    </section>
+  </main>
+  <footer>
+    <a href="https://github.com/brixxs/imageguard/tree/main/shared" data-nl="Bekijk de broncode ↗">Explore the source ↗</a>
+    <a data-local href="../perception/index.html?set=shared&amp;task=match" data-nl="Zie jij verschil? Doe de blindtest">Can you tell? Try the blind test</a>
+    <a data-local href="../research/shared/index.html" data-nl="Bekijk de zes AI-kopieën →">Inspect the six AI copies →</a>
+  </footer>
+</body>
+</html>
