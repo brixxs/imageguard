@@ -24,6 +24,7 @@ const arrows=chars=>Array.from(chars,c=>glyphs[c]).join('');
       await p.setViewportSize({width,height:920});
       await p.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
       assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Unexpected overflow at '+width);
+      assert(await p.locator('#readers button').evaluateAll(nodes=>nodes.every(b=>b.scrollWidth<=b.clientWidth)),'Clipped reader label at '+width);
       if(out)await p.screenshot({path:path.join(out,'ends-gallery-'+label+'.png'),fullPage:true});
     };
     const btn=(key,value)=>p.locator('[data-'+key+'="'+value+'"]');
