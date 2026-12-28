@@ -10,6 +10,10 @@ h2{font-size:clamp(20px,2.2vw,25px);line-height:1.2;color:var(--green)}
 #services button{display:flex;align-items:center;justify-content:center;gap:9px;white-space:nowrap;min-width:0}
 #services small{font-size:12px;background:#53624518;border-radius:4px;padding:3px 4px;font-weight:600}
 #services [aria-pressed=true] small{background:#ffffff26}
+#methods{gap:6px 16px;flex-wrap:wrap}
+#readers [aria-pressed=true]{color:white;background:var(--green)}
+#readers button{white-space:nowrap;min-width:0}
+#readerNote{flex:1 1 415px;margin:0;font-size:14px}
 #scope{font-size:14px;min-height:1.5em}
 #tools{margin-top:12px;position:sticky;top:0;z-index:2;background:#f8f7f1;border-top:1px solid var(--line);padding:11px 0 8px}
 #tools strong{font-size:14px;color:var(--muted);font-weight:550}

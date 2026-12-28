@@ -54,7 +54,7 @@ After observing alignment failures, we added two separate AI readers of the same
 | Nano Banana 3 in Gemini | 4/32 | 0/16 | 16/16 | 0/16 |
 | Built-in OpenAI | 22/32 | 7/16 | 16/16 | 0/16 |
 
-The seven tracked positions were all on the OpenAI rack. On the OpenAI console the readers found four directions in A and three in B, at different positions. Both services reproduced all high-contrast controls according to the visual readers. This control uses a different contrast from the main comparison. A zero on the shared image means no definite direction was read. **It cannot count as 16 prevented copies.** No direction was read incorrectly on the originals, but many could not be read at all. [Blind ratings](readings.json) · [Combined data](results.json) · [Inspect the rack](https://brixxs.github.io/imageguard/research/ends/?service=openai&object=rack)
+The seven tracked positions were all on the OpenAI rack. On the OpenAI console the readers found four directions in A and three in B, at different positions. Both services reproduced all high-contrast controls according to the visual readers. This control uses a different contrast from the main comparison. A zero on the shared image means no definite direction was read. **It cannot count as 16 prevented copies.** No direction was read incorrectly on the originals, but many could not be read at all. [Blind ratings](readings.json) · [Combined data](results.json) · [Inspect the rack](https://brixxs.github.io/imageguard/research/ends/?service=openai&object=rack&reader=visual)
 
 Each service produced one image per condition per instrument. Eight marks in a single photo share lighting, placement and the same generation. These counts describe the samples and do not estimate a general success rate.
 

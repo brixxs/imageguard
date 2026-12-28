@@ -95,6 +95,18 @@ const arrows=chars=>Array.from(chars,c=>glyphs[c]).join('');
               'Pointer '+(i+1)+' is off center in '+ids[Math.floor(j/2)]);
           }
         }
+        const before=await p.locator('.frame img').evaluateAll(imgs=>imgs.map(im=>im.style.transform));
+        await act('reader','visual');
+        assert.equal(new URL(p.url()).searchParams.get('reader'),'visual');
+        assert.equal(await p.locator('#tracked').textContent(),(object==='rack'&&service==='openai'?'7':'0')+' / 8');
+        assert.match(await p.locator('#brightNote').textContent(),/8 van de 8/);
+        for(const row of current){
+          assert.equal(await p.locator('.pair[data-id="'+row.id+'"] .sequence').last().textContent(),arrows(row.consensus));
+        }
+        assert.deepEqual(await p.locator('.frame img').evaluateAll(imgs=>imgs.map(im=>im.style.transform)),before);
+        assert.equal(await p.locator('.highlight').count(),2*current.length);
+        await act('reader','geometry');
+        assert.deepEqual(await p.locator('#analysis dd').allTextContents(),expected);
         await act('zoom',1);
       }
     }
@@ -123,6 +135,13 @@ const arrows=chars=>Array.from(chars,c=>glyphs[c]).join('');
     await screen('en',1366);await screen('tablet',768);await screen('mobile-en',320);
     await act('lang','nl');await loaded();await btn('point',3).tap();
     await screen('mobile-nl',390);
+    url.search='?lang=nl&object=rack&service=openai&reader=visual';
+    await p.goto(url.href);await loaded();
+    assert.equal(await p.locator('#tracked').textContent(),'7 / 8');
+    assert.equal(await btn('reader','visual').getAttribute('aria-pressed'),'true');
+    await screen('readers-mobile-nl',320);await screen('readers-nl',1366);
+    await act('lang','en');await loaded();
+    assert.match(await p.locator('#readerNote').textContent(),/No human ratings/);
     assert.deepEqual(errors,[]);
     console.log('PASS Study 09 gallery • '+seen.size+' image pairs, eight pointers, A/B readings, zoom, NL/EN, mobile and desktop');
   }finally{await browser.close();}
