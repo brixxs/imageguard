@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title data-nl="Kleine streepjes in AI-foto’s · ImageGuard 09">Tiny strokes in AI photos · ImageGuard 09</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../field/editor.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="study-data.js"></script>
+  <script defer src="study.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" data-local href="../../index.html">
+      <svg viewBox="0 0 40 44" width="32" height="36" aria-hidden="true">
+        <path fill="#133f34" d="M20 1 38 7v12c0 11-7 18-18 24C9 37 2 30 2 19V7z"/>
+        <path fill="#b9dda0" d="M8 13 20 9l12 4v6l-12-4-12 4z"/>
+        <path fill="#f3f5e9" d="m8 22 12-4 12 4-2 5-10-3-10 3z"/>
+        <path fill="#b9dda0" d="m13 30 7-2 7 2-7 6z"/>
+      </svg>Brixxs ImageGuard
+    </a>
+    <nav>
+      <a id="editor" href="../../ends/index.html" data-nl="Bewerken">Editor</a>
+      <a href="https://github.com/brixxs/imageguard/blob/main/research/ends/METRIC.md" data-nl="Meetmethode ↗">Method ↗</a>
+      <a href="https://github.com/brixxs/imageguard/blob/main/research/ends/REPORT.md" data-nl="Rapport ↗">Report ↗</a>
+    </nav>
+    <div class="languages" role="group" aria-label="English / Nederlands">
+      <button data-lang="en" lang="en" aria-label="English">EN</button>
+      <button data-lang="nl" lang="nl" aria-label="Nederlands">NL</button>
+    </div>
+  </header>
+  <main>
+    <div class="eyebrow"><span class="dots"></span><span data-nl="Studie 09 · Verkennend onderzoek">Study 09 · Exploratory research</span></div>
+    <h1 data-nl="Welke kant wijst het streepje op?">Which way does the stroke point?</h1>
+    <p class="lead" data-nl="Elk van de acht wijzers eindigt in een klein dwarsstreepje. In patroon B wijst dat de andere kant op dan in A. Neemt de AI die verandering over?">Each of the eight pointers ends in a tiny stroke. In pattern B it points the opposite way to A. Does the AI follow the reversal?</p>
+    <noscript>Enable JavaScript to compare photos. Schakel JavaScript in om de foto’s te vergelijken.</noscript>
+    <div class="bar" id="options">
+      <div id="objects" class="switch" role="group">
+        <button data-object="rack">Rack</button>
+        <button data-object="console" data-nl="Mengpaneel">Console</button>
+      </div>
+      <div id="services" class="switch" role="group">
+        <button data-service="openai"><span data-nl="OpenAI-beeldtool">OpenAI image tool</span><small></small></button>
+        <button data-service="gemini"><span>Nano Banana 3</span><small></small></button>
+      </div>
+    </div>
+    <p id="scope" class="note" role="status"></p>
+    <div id="tools" class="bar">
+      <div class="row">
+        <strong id="pick" data-nl="Kies een wijzer">Pick a pointer</strong>
+        <div id="pointers" class="switch" role="group" aria-labelledby="pick">
+          <button data-point="1">1</button><button data-point="2">2</button><button data-point="3">3</button><button data-point="4">4</button>
+          <button data-point="5">5</button><button data-point="6">6</button><button data-point="7">7</button><button data-point="8">8</button>
+        </div>
+      </div>
+      <div class="row">
+        <strong id="zoomLabel" data-nl="Vergroting">Zoom</strong>
+        <div id="zoom" class="switch" role="group" aria-labelledby="zoomLabel">
+          <button data-zoom="1" data-nl="Geheel">Full</button><button data-zoom="4">4×</button><button data-zoom="8">8×</button><button data-zoom="12">12×</button>
+        </div>
+      </div>
+    </div>
+    <p id="hint" class="note" data-nl="Kies bovenaan 1–4 of onderaan 5–8, van links naar rechts. Tik op een screenshot om alle beelden te centreren. Tik op een AI-foto om alleen die uitsnede te verschuiven.">Pointers run left to right, 1–4 above and 5–8 below. Tap a screenshot to center every image. Tap a generated photo to adjust that crop alone.</p>
+    <p id="error" role="alert" hidden data-nl="Een bestand kon niet worden geladen. Ontbrekende beelden tellen niet als verlies.">An image failed to load. Missing files never count as losses.</p>
+    <div id="pairs"></div>
+    <p class="note" id="legend" data-nl="De pijlen onder de screenshots tonen de bronrichting. Onder de AI-foto’s zie je de automatische metingen. Een dubbele pijl geeft een symmetrische bron aan. Een oranje pijl wijst de andere kant op dan de bron. Bij een vraagteken geeft de meting geen uitsluitsel.">Arrows below screenshots show the source directions. Arrows below generated photos show automatic readings. A double arrow marks a symmetric source. An orange arrow points the opposite way to the source. A question mark means the reading was inconclusive.</p>
+    <section id="analysis">
+      <h2 id="summary"></h2>
+      <dl>
+        <div><dt data-nl="Zowel A als B juist">Both A and B correct</dt><dd id="tracked"></dd></div>
+        <div><dt data-nl="Beide meetbaar, minstens één fout">Both readable, at least one wrong</dt><dd id="wrong"></dd></div>
+        <div><dt data-nl="Onbeslist bij A of B">Unclear in A or B</dt><dd id="unknown"></dd></div>
+      </dl>
+      <p class="note" id="pairNote" data-nl="Een wijzer telt als juist als de meting bij A én B de juiste richting vindt. Bij een vraagteken in een van beide beelden blijft de vergelijking onbeslist. Zonder beide foto’s berekenen we geen totaalscore.">A pointer counts as correct only when the reader gets its direction right in both A and B. One question mark leaves the comparison unresolved. Both photos are required for an overall score.</p>
+    </section>
+    <section class="about">
+      <div>
+        <h2 data-nl="Waarom één gedeeld beeld?">Why one shared image?</h2>
+        <p data-nl="We bewerken A en B apart met een limiet van 12 per kleurkanaal. Bij contrast 24 geven beide dezelfde pixels. Daarom gebruiken we één screenshot. Deze versie heeft geen unieke bronrichting.">We edit A and B separately with a limit of 12 per color channel. At contrast 24 both edits produce identical pixels. That gives us one screenshot with no unique source direction.</p>
+        <p id="sharedNote"></p>
+      </div>
+      <div>
+        <h2 data-nl="Wat meet de controle?">What does the control test?</h2>
+        <p data-nl="Voor de controle verhogen we het contrast van patroon A van 24 naar 96 en laten we de afbeelding onbewerkt. Zo kunnen we controleren of de meting een sterker streepje herkent.">The control raises the contrast of pattern A from 24 to 96 and leaves the image unedited. It checks whether the reader can identify a stronger stroke.</p>
+        <p id="brightNote"></p>
+      </div>
+    </section>
+    <p class="limit" data-nl="Deze proef met twee getekende instrumenten zegt niet of mensen de bewerking zien. Een onduidelijke meting bewijst geen bescherming. Het zichtbare ontwerp blijft kopieerbaar.">This test on two illustrated instruments does not establish whether people see the edit. An unclear reading cannot prove protection. The visible design can still be copied.</p>
+  </main>
+  <footer>
+    <a data-local href="match.html" data-nl="Doe de blinde vergelijking →">Try the blind comparison →</a>
+    <a href="https://github.com/brixxs/imageguard/tree/main/research/ends" data-nl="Gegevens en methode ↗">Data and methods ↗</a>
+    <a href="../../ends/index.html" id="try" data-nl="Vergelijk de patronen in de editor →">Compare the patterns in the editor →</a>
+  </footer>
+</body>
+</html>

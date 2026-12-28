@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title data-nl="Blinde vergelijking · ImageGuard 09">Blind comparison · ImageGuard 09</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../field/editor.css">
+  <link rel="stylesheet" href="match.css">
+  <script defer src="match.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" data-local href="../../index.html">
+      <svg viewBox="0 0 40 44" width="32" height="36" aria-hidden="true">
+        <path fill="#133f34" d="M20 1 38 7v12c0 11-7 18-18 24C9 37 2 30 2 19V7z"/>
+        <path fill="#b9dda0" d="M8 13 20 9l12 4v6l-12-4-12 4z"/>
+        <path fill="#f3f5e9" d="m8 22 12-4 12 4-2 5-10-3-10 3z"/>
+        <path fill="#b9dda0" d="m13 30 7-2 7 2-7 6z"/>
+      </svg>Brixxs ImageGuard
+    </a>
+    <nav>
+      <a data-local href="../../ends/index.html" data-nl="Bewerken">Editor</a>
+      <a data-local href="index.html" data-nl="Onderzoeksresultaten">Study results</a>
+    </nav>
+    <div class="languages" role="group" aria-label="English / Nederlands">
+      <button data-lang="en" lang="en" aria-label="English">EN</button>
+      <button data-lang="nl" lang="nl" aria-label="Nederlands">NL</button>
+    </div>
+  </header>
+  <main>
+    <div class="eyebrow"><span class="dots"></span><span data-nl="Studie 09 · Blinde vergelijking">Study 09 · Blind comparison</span></div>
+    <noscript>Enable JavaScript for the comparison. Schakel JavaScript in voor de vergelijking.</noscript>
+    <p id="loading" role="status" hidden data-nl="Zes screenshots laden…">Loading six screenshots…</p>
+    <p id="error" role="alert" hidden data-nl="Er ontbreekt een screenshot of het formaat klopt niet. Laad de pagina opnieuw met alle zes originele bestanden.">A screenshot is missing or has the wrong dimensions. Reload with all six original files.</p>
+    <section id="task" hidden>
+      <div class="heading">
+        <h1 id="question" tabindex="-1" data-nl="Welke is precies gelijk aan het voorbeeld?">Which one matches the reference exactly?</h1>
+        <span id="progress" role="status"></span>
+      </div>
+      <p class="lead" data-nl="Kies links of rechts, ook als je moet gokken. Bevestig je keuze om verder te gaan. Na vier rondes zie je de uitslag.">Pick left or right, even if you have to guess. Confirm to move on. You’ll see the answers after four rounds.</p>
+      <div id="pictures" role="group" aria-labelledby="question">
+        <div class="reference">
+          <span id="example" data-nl="Voorbeeld">Reference</span>
+          <canvas width="640" height="640" role="img" aria-labelledby="example" id="reference"></canvas>
+        </div>
+        <button data-side="left" aria-pressed="false">
+          <span data-nl="Links">Left</span>
+          <canvas width="640" height="640" id="left" aria-hidden="true"></canvas>
+        </button>
+        <button data-side="right" aria-pressed="false">
+          <span data-nl="Rechts">Right</span>
+          <canvas width="640" height="640" id="right" aria-hidden="true"></canvas>
+        </button>
+      </div>
+      <div class="actions">
+        <div>
+          <p id="dimensions"></p>
+          <p id="downscaled" data-nl="De browser verkleint de beelden. Daardoor kunnen details wegvallen. Een breder venster kan helpen.">The browser scales the images down. Small details can disappear. A wider window can help.</p>
+        </div>
+        <button class="primary" id="confirm" disabled></button>
+      </div>
+    </section>
+    <section id="results" hidden>
+      <h1 id="score" tabindex="-1"></h1>
+      <p id="settings"></p>
+      <p class="lead" data-nl="Je vergeleek het origineel met een bewerkte versie van hetzelfde instrument. Het voorbeeld was steeds het origineel.">You compared the original with an edited version of the same instrument. The reference always showed the original.</p>
+      <table>
+        <thead><tr>
+          <th data-nl="Ronde">Round</th>
+          <th data-nl="Voorbeeld">Reference</th>
+          <th data-nl="Jouw keuze">Your choice</th>
+          <th data-nl="Juist">Correct side</th>
+          <th data-nl="Resultaat">Result</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+      <div class="actions">
+        <button class="primary" id="download" data-nl="Download JSON">Download JSON</button>
+        <button id="restart" data-nl="Opnieuw spelen">Try again</button>
+      </div>
+      <p class="note" data-nl="Bij opnieuw spelen vervallen je vorige antwoorden. Door oefening kan je score veranderen.">Restarting clears these answers. Practice may change your score.</p>
+      <a id="alternate"></a>
+    </section>
+    <section class="about">
+      <div>
+        <h2 data-nl="Wat zegt mijn score?">What does my score mean?</h2>
+        <p data-nl="Je beoordeelt twee instrumenten elk twee keer. Deze vier vergelijkingen zijn dus niet onafhankelijk. Wie gokt heeft per ronde 50% kans. Je score bewijst geen onzichtbaarheid of bescherming tegen kopiëren.">Each of two instruments appears twice. These four comparisons are not independent. Guessing gives a 50% chance per round. Your score cannot establish invisibility or protection against copying.</p>
+      </div>
+      <div>
+        <h2 data-nl="Wat wordt bewaard?">What gets saved?</h2>
+        <p data-nl="Je antwoorden blijven in dit tabblad. Geen telemetrie. Je kunt na afloop zelf een JSON-bestand opslaan met de volgorde, je keuzes en de weergave-instellingen.">Your responses stay in this tab. There’s no telemetry. After the last round you can save a local JSON file with the trial order, answers and display settings.</p>
+      </div>
+    </section>
+    <details>
+      <summary data-nl="Hoe werkt de test?">How does the test work?</summary>
+      <p data-nl="De browser laadt vooraf zes screenshots van 640 × 640 pixels. Je ziet elk van de vier originelen één keer als voorbeeld. De andere optie is de gedeelde bewerking voor dat instrument. De volgorde wordt geschud. De browser kiest per ronde onafhankelijk aan welke kant het origineel staat.">The browser preloads six 640 × 640 screenshots. Each of four originals serves as the reference once. The other option is the shared edit for that instrument. The order is shuffled. Each round assigns the original to the left or right independently.</p>
+      <p><span id="method"></span> <span data-nl="Tijdens de test verbergen we de bestandsnamen. Voor een eerste indruk doe je de proef één keer, zonder hulpmiddelen.">File names stay hidden during the task. For a first impression, try one session without aids.</span></p>
+      <p data-nl="Alle drie de beelden staan op dezelfde schaal, tot 640 CSS-pixels per zijde. De export vermeldt de schaal, het venster, de pixelverhouding en eventuele wijzigingen tijdens de ronde. Schermkwaliteit, kijkafstand en eerdere ervaring worden niet gemeten.">All three images use the same scale, up to 640 CSS pixels per side. The export records the scale, viewport, pixel ratio and display changes within each round. Screen quality, viewing distance and prior exposure are unmeasured.</p>
+    </details>
+  </main>
+</body>
+</html>

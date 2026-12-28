@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title data-nl="Lijnuiteinden · Brixxs ImageGuard">Stroke ends · Brixxs ImageGuard</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../field/editor.css">
+  <link rel="stylesheet" href="../auto/app.css">
+  <link rel="stylesheet" href="app.css">
+  <script defer src="../src/ends.js"></script>
+  <script defer src="../research/ends/fixture.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" data-local href="../index.html">
+      <svg viewBox="0 0 40 44" width="32" height="36" aria-hidden="true">
+        <path fill="#133f34" d="M20 1 38 7v12c0 11-7 18-18 24C9 37 2 30 2 19V7z"/>
+        <path fill="#b9dda0" d="M8 13 20 9l12 4v6l-12-4-12 4z"/>
+        <path fill="#f3f5e9" d="m8 22 12-4 12 4-2 5-10-3-10 3z"/>
+        <path fill="#b9dda0" d="m13 30 7-2 7 2-7 6z"/>
+      </svg>Brixxs ImageGuard
+    </a>
+    <nav>
+      <a data-local href="../auto/index.html" data-nl="Contouren">Contours</a>
+      <a id="gallery" data-local href="../research/ends/index.html" data-nl="Resultaten">Results</a>
+      <a href="https://github.com/brixxs/imageguard/blob/main/research/ends/REPORT.md" data-nl="Onderzoek ↗">Study ↗</a>
+      <a href="https://github.com/brixxs/imageguard/tree/main/sdk">SDK ↗</a>
+    </nav>
+    <div class="languages" role="group" aria-label="English / Nederlands">
+      <button lang="en" data-lang="en" aria-label="English">EN</button>
+      <button lang="nl" data-lang="nl" aria-label="Nederlands">NL</button>
+    </div>
+  </header>
+  <main>
+    <div class="eyebrow">
+      <svg aria-hidden="true" width="25" height="19" viewBox="0 0 25 19" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.5">
+        <path d="M9 2v14H2M16 2v14h7"/>
+      </svg>
+      <span data-nl="Contourlab · Lokaal in je browser">Contour lab · Local to your browser</span>
+    </div>
+    <h1 data-nl="Wat verraadt een klein streepje?">What can a tiny stroke reveal?</h1>
+    <p class="lead" data-nl="In deze proef staan acht wijzers. Draai hun kleine dwarsstreepjes om en vergelijk de pixels na bewerking.">Eight pointers, each with a faint stroke at the tip. Reverse all eight and compare the edited pixels.</p>
+    <noscript>Enable JavaScript to edit images locally. Schakel JavaScript in om lokaal foto's te bewerken.</noscript>
+    <div class="desk">
+      <section id="source" class="card">
+        <div class="bar">
+          <h2 data-nl="Afbeelding">Image</h2>
+          <button id="open">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="8" cy="9" r="1.5"/><path d="m4 18 5-5 3 3 4-5 5 6"/></svg>
+            <span data-nl="Eigen foto openen">Open your photo</span>
+          </button>
+          <input type="file" id="file" accept="image/png,image/jpeg,image/webp" hidden>
+        </div>
+        <div class="bar" id="local" hidden>
+          <span id="filename" dir="auto"></span><button id="clear" data-nl="Wissen">Clear</button>
+        </div>
+        <div id="examples" role="group">
+          <button data-example="rack">
+            <svg viewBox="0 0 32 24" aria-hidden="true"><rect x="1" y="2" width="30" height="20" rx="3"/><path d="M6 7h20M6 11v6M13 11v6M19 11v6M26 11v6"/></svg>
+            <span data-nl="Rack">Rack</span>
+          </button>
+          <button data-example="console">
+            <svg viewBox="0 0 32 24" aria-hidden="true"><rect x="1" y="2" width="30" height="20" rx="3"/><path d="M6 7h7M6 12h7M6 17h7M19 7h7M19 12h7M19 17h7"/></svg>
+            <span data-nl="Mengpaneel">Console</span>
+          </button>
+        </div>
+        <div id="settings">
+          <div class="bar setting">
+            <strong id="patternLabel" data-nl="Patroon">Pattern</strong>
+            <div class="switch" id="pattern" role="group" aria-labelledby="patternLabel">
+              <button data-pattern="A">A</button>
+              <button data-pattern="B">B</button>
+            </div>
+          </div>
+          <div class="bar setting">
+            <strong id="contrastLabel" data-nl="Contrast">Contrast</strong>
+            <div class="switch" id="contrast" role="group" aria-labelledby="contrastLabel">
+              <button data-contrast="0">0</button>
+              <button data-contrast="5">5</button>
+              <button data-contrast="12">12</button>
+              <button data-contrast="24">24</button>
+              <button data-contrast="48">48</button>
+              <button data-contrast="96">96</button>
+            </div>
+          </div>
+        </div>
+        <p id="error" role="alert" hidden></p>
+      </section>
+      <section id="inspect" class="card">
+        <div class="switch" id="views" role="group">
+          <button data-view="sites"><i aria-hidden="true"></i><span data-nl="Selectie">Selection</span></button>
+          <button data-view="original" data-nl="Origineel">Original</button>
+          <button data-view="edited" data-nl="Bewerkt">Edited</button>
+          <button data-view="diff" data-nl="Verschil">Difference</button>
+        </div>
+        <div id="stage">
+          <div id="board" tabindex="0" role="group" hidden>
+            <div id="image"></div>
+            <canvas id="marks" aria-hidden="true"></canvas>
+            <span id="marker" aria-hidden="true"></span>
+          </div>
+          <p id="pending" role="status"></p>
+        </div>
+        <div class="bar bottom">
+          <span id="size"></span>
+          <span id="hint"></span>
+          <div class="switch" id="scale" role="group">
+            <button data-scale="fit" data-nl="Passend">Fit</button>
+            <button data-scale="actual">100%</button>
+          </div>
+        </div>
+        <div id="loupe">
+          <div class="bar">
+            <h2 data-nl="Loep">Loupe</h2>
+            <span id="coords"></span>
+            <div id="zoom" class="switch" role="group">
+              <button data-zoom="3">3×</button>
+              <button data-zoom="6">6×</button>
+              <button data-zoom="12">12×</button>
+            </div>
+          </div>
+          <div class="loupes">
+            <figure><canvas id="before"></canvas><figcaption data-nl="Origineel">Original</figcaption></figure>
+            <figure><canvas id="after"></canvas><figcaption data-nl="Bewerkt">Edited</figcaption></figure>
+            <figure><canvas id="change"></canvas><figcaption data-nl="Verschil ×12">Difference ×12</figcaption></figure>
+          </div>
+          <div class="bar browse">
+            <button id="previous" data-nl="← Vorige lijn">← Previous stroke</button>
+            <span id="position"></span>
+            <button id="next" data-nl="Volgende lijn →">Next stroke →</button>
+          </div>
+        </div>
+      </section>
+      <section id="controls" class="card">
+        <div class="bar setting">
+          <h2 id="capLabel" data-nl="RGB-limiet">RGB limit</h2>
+          <div id="cap" class="switch" role="group" aria-labelledby="capLabel">
+            <button data-cap="3">3</button>
+            <button data-cap="5">5</button>
+            <button data-cap="12">12</button>
+            <button data-cap="24">24</button>
+          </div>
+        </div>
+        <p class="note" data-nl="Maximale verandering per kleurkanaal op een schaal van 0 tot 255. Ook kleine verschillen kunnen zichtbaar zijn.">Maximum change per channel on a scale from 0 to 255. Even small differences may be visible.</p>
+        <section id="pair" role="status" hidden>
+          <h3 data-nl="Verschillende pixels tussen A en B">Pixels that differ between A and B</h3>
+          <div class="compare">
+            <div><span data-nl="Vóór bewerking">Before editing</span><strong id="inputDiff"></strong></div>
+            <svg aria-hidden="true" viewBox="0 0 32 20"><path d="M2 10h26m-8-8 8 8-8 8"/></svg>
+            <div><span data-nl="Na bewerking">After editing</span><strong id="outputDiff"></strong></div>
+          </div>
+          <p id="result"></p>
+        </section>
+        <p id="own" class="note" hidden data-nl="Bij één eigen afbeelding kunnen we de uitkomst alleen met het origineel vergelijken. Controleer alle bewerkte gebieden in de loep.">For a single personal image we can only compare the edit with its original. Review all changes in the loupe.</p>
+        <dl aria-live="polite">
+          <div><dt data-nl="Gevonden lijnen">Detected strokes</dt><dd id="selected">—</dd></div>
+          <div><dt data-nl="Gewijzigde pixels">Edited pixels</dt><dd id="changed">—</dd></div>
+          <div><dt data-nl="Grootste verschil per kanaal">Max change per channel</dt><dd id="maxDelta">—</dd></div>
+        </dl>
+        <p id="status" role="status" hidden></p>
+        <button id="save" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+          <span data-nl="Bewerkte PNG downloaden">Download edited PNG</span>
+        </button>
+        <p class="caption" data-nl="Op ware grootte, zonder markeringen.">Full size, without markers.</p>
+      </section>
+    </div>
+    <section class="about">
+      <div>
+        <h2 data-nl="Waar moet ik op letten?">What should I look for?</h2>
+        <p data-nl="Kies A en B om te zien naar welke kant de streepjes wijzen. Het contrast bepaalt hoe sterk ze afsteken tegen de achtergrond. Bij nul ontbreken ze. Kies een lijn of tik in de afbeelding om in te zoomen.">Switch A and B to see which way the strokes point. Contrast sets how much they stand out from the background. At zero they disappear. Choose a stroke or tap the image to inspect it.</p>
+        <p data-nl="De loep toont het origineel, de bewerking en het grootste absolute verschil per pixel, 12 keer versterkt. Zwart betekent geen verandering.">The loupe shows the original, the edit and the largest absolute channel difference at each pixel amplified 12 times. Black means no change.</p>
+        <div class="more"><a data-local href="../research/ends/match.html" data-nl="Doe de blinde vergelijking →">Try the blind comparison →</a></div>
+      </div>
+      <div>
+        <h2 data-nl="Wat bewijst een gelijke uitkomst?">What does an exact match prove?</h2>
+        <p data-nl="ImageGuard zoekt rechte verticale en horizontale lijnen en bewerkt subtiele details bij de uiteinden. Het verwerkt ieder patroon apart. Daarna vergelijken we alle pixels van beide uitkomsten.">ImageGuard finds straight vertical and horizontal lines and edits faint details near their ends. It processes each pattern separately. We then compare every pixel in the two results.</p>
+        <p data-nl="Als alle pixels gelijk zijn, kun je daaruit niet afleiden of het origineel A of B was. Dat geldt alleen voor dit paar. Een ander detail kan de keuze verraden. Het zichtbare ontwerp blijft kopieerbaar.">Identical pixels alone cannot reveal which of these two patterns you chose. This applies only to this pair. Other clues can give away the choice. The visible design can still be copied.</p>
+        <p data-nl="Verschilt een kleurkanaal tussen A en B met 24 niveaus? Dan moet de limiet minstens 12 zijn om elkaar halverwege te kunnen bereiken.">If a channel differs by 24 levels between A and B, each input needs a limit of at least 12 to meet halfway.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <strong data-nl="Geen uploads">No uploads</strong>
+    <span data-nl="PNG, JPEG of WebP zonder transparantie · maximaal 4.194.304 pixels en 4096 px per zijde">Opaque PNG, JPEG or WebP · Up to 4,194,304 pixels and 4096 px per side</span>
+    <a href="https://github.com/brixxs/imageguard/tree/main/ends" data-nl="Broncode ↗">Source code ↗</a>
+  </footer>
+</body>
+</html>

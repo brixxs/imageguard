@@ -1,0 +1,12 @@
+#scope{border-left:3px solid var(--accent);padding-left:12px}
+#other{text-decoration:underline;text-underline-offset:3px;color:var(--green);font-size:15px}
+#focus{margin:0 0 12px}
+tbody button[aria-pressed=true]{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+@media(min-width:876px){
+  .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .heading,.scores{grid-column:span 2;margin:0;padding:2px}
+  .heading h2{font-size:19px}
+  .scores b{display:inline;margin-left:4px}
+  .file{padding-top:0}
+  figure{margin:0}
+}
