@@ -32,6 +32,7 @@ for (const f of ['LICENSE','index.html','studio.js','style.css','src/preview.js'
 for (const f of ['src/field.js','field/index.html','field/editor.css','field/editor.js','field/proof.html','field/proof.js','field/proof.css','src/prevent.js','prevent/index.html','prevent/prevent.css','prevent/prevent.js',
   'perception/index.html','perception/perception.css','perception/perception.js']) copy(f);
 for(const f of ['src/contour.js','contour/index.html','contour/editor.js','contour/editor.css','research/contour/targets.js'])copy(f);
+for(const f of ['halo/index.html','halo/app.js','halo/app.css','src/halo.js','src/halo-consensus.js','src/halo-bridge.js'])copy(f);
 for(const f of ['auto/index.html','auto/app.css','auto/app.js','src/auto.js','src/spread.js'])copy(f);
 for(const f of ['ends/index.html','ends/app.js','ends/app.css','src/ends.js','research/ends/fixture.js',
   'research/ends/match.html','research/ends/match.js','research/ends/match.css'])copy(f);
@@ -87,7 +88,10 @@ if(kind==='site'){
  require('node:child_process').execFileSync(process.execPath,[path.join(__dirname,'contour-offline.cjs'),dest]);
  require('node:child_process').execFileSync(process.execPath,[path.join(__dirname,'auto-offline.cjs'),dest]);
  fs.writeFileSync(path.join(dest,'START.txt'),[
- 'Brixxs ImageGuard 0.8.0 | MIT', '',
+ 'Brixxs ImageGuard 0.9.0 | MIT', '',
+ 'Start with halo/index.html. Compare a tight selection and a JPEG-aware repair.',
+ 'Try the four-arrow challenge, then choose a local image. Check the result before sharing.',
+ 'The image history and selected area matter. Unknown transformations may leave traces.', '',
  'Open ends/index.html for straight strokes with faint side marks in original artwork.',
  'Check which marks change. This tool left all four sample photographs unchanged.',
  'Open research/ends/match.html to compare real screenshots in a blind test.', '',

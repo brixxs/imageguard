@@ -420,3 +420,360 @@ const { IGEnds } = ((window) => {
 export function reflectEnds(frame, options) {
   return IGEnds.apply(frame, options);
 }
+// BEGIN Halo SDK extension
+// src/halo.js SHA-256 62c07ad93d5c9c636eea0002b2465c8ad4308c6bab70dc4f4117157aa245f404
+// src/halo-family.js SHA-256 3d4e93a3362fca611309be7838da4e6ff24e08a0771a8cb1099653b347ef35bd
+// src/halo-consensus.js SHA-256 11366fb5c12c5acc902baa067f4487019e1f1d69de3aa2c3ae8994696aec9451
+// src/halo-bridge.js SHA-256 0172210339a2a3213a97144026ac9f4d8bcd2b8b8427558a042befd11a2d54b6
+// All methods use the same projection and repair functions.
+const { IGHalo, IGHaloFamily, IGConsensus, IGBridge } = ((window) => {
+/* ImageGuard · propagate a fixed private region through a declared raster
+   pipeline, then fill its entire union from the remaining pixels alone. */
+(function(root) {
+  'use strict';
+  function dimensions(width, height) {
+    if (![width,height].every(x => Number.isInteger(x) && x >= 1 && x <= 16384) ||
+        width * height > 16777216) throw RangeError('Invalid raster size');
+  }
+  function box(x, y, right, bottom) {
+    return {x, y, width:right-x, height:bottom-y};
+  }
+
+  // Return conservative half-open output intervals. For bilinear sampling,
+  // an affected source cell can reach half a cell beyond either boundary.
+  function axis(a, length, from, to, op) {
+    const b = a + length;
+    let lo, hi;
+    if (op.type === 'resize') {
+      if (from === to) return [a,b];
+      lo = Math.floor((a-.5)*to/from);
+      hi = Math.ceil((b+.5)*to/from);
+    } else if (op.type === 'jpeg' && op.grid === 'aligned') {
+      lo = Math.floor(a/16)*16 - 1;
+      hi = Math.ceil(b/16)*16 + 1;
+    } else if (op.type === 'jpeg' && op.grid === 'unknown') {
+      // The union over all 16 possible origins per axis, including chroma.
+      lo = a - 16;
+      hi = b + 16;
+    } else {
+      throw RangeError('Specify a bilinear resize or JPEG with aligned or unknown grid');
+    }
+    return [Math.max(0,lo), Math.min(to,hi)];
+  }
+
+  function plan(width, height, {boxes, sourceWidth=width, sourceHeight=height, steps}) {
+    dimensions(width,height);
+    if (width*height > 4194304 || width>4096 || height>4096)
+      throw RangeError('Maximum output size is 4096 per side and 4,194,304 pixels');
+    let w=sourceWidth, h=sourceHeight;
+    dimensions(w,h);
+    if (!Array.isArray(boxes) || !boxes.length || boxes.length>128)
+      throw RangeError('Select 1 to 128 fixed regions');
+    if (!Array.isArray(steps) || steps.length>16)
+      throw RangeError('Supply up to 16 processing steps, or [] for native data');
+    let regions = Array.from(boxes, ({x,y,width:dx,height:dy}) => {
+      if (![x,y,dx,dy].every(Number.isInteger) || x<0 || y<0 ||
+          dx<1 || dy<1 || x+dx>w || y+dy>h) throw RangeError('Invalid source box');
+      return {x,y,width:dx,height:dy};
+    });
+    for (const step of steps) {
+      const u = step.type==='resize' ? step.width : w;
+      const v = step.type==='resize' ? step.height : h;
+      dimensions(u,v);
+      regions = regions.map(r => {
+        const [x,x1] = axis(r.x,r.width,w,u,step);
+        const [y,y1] = axis(r.y,r.height,h,v,step);
+        return box(x,y,x1,y1);
+      });
+      w=u; h=v;
+    }
+    if (w!==width || h!==height) throw RangeError('Pipeline does not end at decoded size');
+    return regions;
+  }
+
+  // Breadth-first distance layers seed a harmonic extension. Only neighbours
+  // on earlier layers can contribute to a seed. Smoothing then operates on
+  // that fully seeded image. No hidden RGB enters either calculation.
+  function repair(w,h,data,mask,count) {
+    const queue = new Uint32Array(count);
+    let tail=0;
+    for (let p=0; p<mask.length; p++) {
+      if (mask[p] && ((p%w && !mask[p-1]) || (p%w<w-1 && !mask[p+1]) ||
+          (p>=w && !mask[p-w]) || (p<mask.length-w && !mask[p+w]))) {
+        queue[tail++]=p; mask[p]=2;
+      }
+    }
+    let head=0;
+    while (head<tail) {
+      const stop=tail;
+      for (let i=head; i<stop; i++) {
+        const p=queue[i], k=p*4;
+        let r=0, g=0, b=0, n=0;
+        function take(q) {
+          if (mask[q]===1) {
+            queue[tail++]=q; mask[q]=2;
+          } else if (!mask[q]) {
+            r+=data[q*4]; g+=data[q*4+1]; b+=data[q*4+2]; n++;
+          }
+        }
+        if (p%w) take(p-1);
+        if (p%w<w-1) take(p+1);
+        if (p>=w) take(p-w);
+        if (p<mask.length-w) take(p+w);
+        data[k]=r/n; data[k+1]=g/n; data[k+2]=b/n;
+      }
+      while (head<stop) mask[queue[head++]]=0;
+    }
+    if (tail!==count) throw RangeError('Leave some surrounding pixels available');
+    // Alternate sweep direction. A fixed iteration count avoids any
+    // dependence on the original detail and bounds the cost of large areas.
+    for (let pass=0;pass<16;pass++) {
+      for (let i=0;i<tail;i++) {
+        const p=queue[pass%2 ? tail-1-i : i], k=p*4;
+        const l=p%w?k-4:k, r=p%w<w-1?k+4:k;
+        const u=p>=w?k-w*4:k, d=p<mask.length-w?k+w*4:k;
+        for (let c=0;c<3;c++)
+          data[k+c]=(data[l+c]+data[r+c]+data[u+c]+data[d+c])/4;
+      }
+    }
+    return queue;
+  }
+
+  function apply({width,height,data}, options) {
+    const boxes = plan(width,height,options);
+    if (!ArrayBuffer.isView(data) || !(data instanceof Uint8ClampedArray || data instanceof Uint8Array) ||
+        !(data.buffer instanceof ArrayBuffer) || data.byteLength !== width*height*4)
+      throw TypeError('Expected unshared RGBA bytes');
+    const out = new Uint8ClampedArray(data);
+    for (let i=3;i<out.length;i+=4)
+      if (out[i]!==255) throw RangeError('Flatten transparency before processing');
+    const mask = new Uint8Array(width*height);
+    for (const r of boxes)
+      for (let y=r.y;y<r.y+r.height;y++)
+        mask.fill(1,y*width+r.x,y*width+r.x+r.width);
+    let excluded=0;
+    for (let p=0;p<mask.length;p++) if (mask[p]) {
+      out[4*p]=out[4*p+1]=out[4*p+2]=0;
+      excluded++;
+    }
+    const queue=repair(width,height,out,mask,excluded);
+    // Private diagnostic only. Never embed it in the public artifact.
+    let changed=0;
+    for (const p of queue) {
+      const k=p*4;
+      if (data[k]!==out[k] || data[k+1]!==out[k+1] || data[k+2]!==out[k+2]) changed++;
+    }
+    return {width,height,data:out,boxes,report:{excluded,changed}};
+  }
+  root.IGHalo=Object.freeze({plan,apply});
+})(window);
+
+/* ImageGuard optional family audit. A probe returns a decoded frame after
+   one aligned JPEG. Only the final PNG pixels are for publication. */
+(function(root) {
+  'use strict';
+  function intersects(a,b) {
+    return a.x < b.x+b.width && b.x < a.x+a.width &&
+           a.y < b.y+b.height && b.y < a.y+a.height;
+  }
+
+  function schedule(width,height,boxes,levels) {
+    if (!Number.isInteger(levels) || levels<2 || levels>16) throw RangeError('Choose 2 to 16 states per mark');
+    const regions=root.IGHalo.plan(width,height,{boxes,steps:[{type:'jpeg',grid:'aligned'}]});
+    const colors=[];
+    for (let i=0;i<regions.length;i++) {
+      const used=new Set();
+      for (let j=0;j<i;j++) if (intersects(regions[i],regions[j])) used.add(colors[j]);
+      let c=0;
+      while (used.has(c)) c++;
+      colors.push(c);
+    }
+    const probes=levels**(Math.max(...colors)+1);
+    if (probes>4096) throw RangeError('Too many overlapping choices to audit');
+    const rows=Array.from({length:probes},(_,k)=>colors.map(c=>Math.floor(k/levels**c)%levels));
+    return {regions,colors,rows};
+  }
+
+  // A full final comparison is mandatory even if the caller's locality
+  // assumption turns out to be wrong. No automatic growth on mismatch.
+  async function compile({width,height,boxes,levels}, render) {
+    const {regions,colors,rows}=schedule(width,height,boxes,levels);
+    const n=width*height, area=new Uint8Array(n), core=new Uint8Array(n);
+    function paint(mask,b) {
+      for (let y=b.y; y<b.y+b.height; y++) mask.fill(1,y*width+b.x,y*width+b.x+b.width);
+    }
+    for (const b of boxes) paint(core,b);
+    for (const b of regions) paint(area,b);
+    const mask=core.slice();
+    function pixels(frame) {
+      const x=frame.data;
+      if (frame.width!==width || frame.height!==height || !ArrayBuffer.isView(x) ||
+          !(x instanceof Uint8Array || x instanceof Uint8ClampedArray) ||
+          !(x.buffer instanceof ArrayBuffer) || x.byteLength!==4*n)
+        throw TypeError('Expected aligned unshared 8-bit frames');
+      for (let k=3;k<x.length;k+=4) if (x[k]!==255) throw RangeError('Expected opaque frames');
+      return x;
+    }
+    const reference=new Uint8ClampedArray(pixels(await render(rows[0])));
+    function differs(d,k) {
+      return reference[k]!==d[k] || reference[k+1]!==d[k+1] || reference[k+2]!==d[k+2];
+    }
+    for (const row of rows.slice(1)) {
+      const d=pixels(await render(row));
+      for (let i=0;i<n;i++) if (!mask[i] && differs(d,4*i)) {
+        if (!area[i]) throw RangeError('Probe changed pixels outside the predicted footprint');
+        mask[i]=1;
+      }
+    }
+    const base=root.IGHalo.apply({width,height,data:reference},{boxes:regions,steps:[]});
+    const output=base.data;
+    let excluded=0;
+    for (let i=0;i<n;i++) {
+      if (mask[i]) excluded++;
+      else for (let c=4*i;c<4*i+3;c++) output[c]=reference[c];
+    }
+    return {
+      report:{probes:rows.length, colors, excluded, conservative:base.report.excluded},
+      // Expose an independent mask for private inspection only.
+      mask:mask.slice(),
+      check(frame) {
+        const d=pixels(frame);
+        for (let i=0;i<n;i++) if (!mask[i] && differs(d,4*i)) return {ok:false};
+        return {ok:true,width,height,data:output.slice()};
+      }
+    };
+  }
+  root.IGHaloFamily=Object.freeze({schedule,compile});
+})(window);
+
+/* A fixed set of alternative designs is required. Withhold their common
+   core selection. On the outer fringe, minimize the worst channel error
+   over the supplied designs. A mismatch beyond the planned region vetoes
+   publication. The declared pipeline must return to the source geometry. */
+(function(root) {
+  'use strict';
+  function apply(frames, options) {
+    if (!Array.isArray(frames) || frames.length<2 || frames.length>16)
+      throw RangeError('Provide two to sixteen variants');
+    const {width,height}=frames[0], {boxes}=options;
+    const support=root.IGHalo.plan(width,height,options);
+    root.IGHalo.plan(width,height,{boxes,steps:[]});
+    if ((options.sourceWidth??width)!==width || (options.sourceHeight??height)!==height)
+      throw RangeError('Use the same source and final geometry');
+    for (const f of frames) {
+      const d=f.data;
+      if (f.width!==width || f.height!==height || !ArrayBuffer.isView(d) ||
+          !(d instanceof Uint8Array || d instanceof Uint8ClampedArray) ||
+          !(d.buffer instanceof ArrayBuffer) || d.byteLength!==4*width*height)
+        throw TypeError('Expected aligned unshared 8-bit frames');
+    }
+    const mask=new Uint8Array(width*height);
+    function fill(boxes,value) {
+      for (const b of boxes) for (let y=b.y;y<b.y+b.height;y++)
+        mask.fill(value,y*width+b.x,y*width+b.x+b.width);
+    }
+    fill(support,1); fill(boxes,2);
+    const data=new Uint8ClampedArray(4*width*height);
+    let fringeCap=0, outside=0, varying=0;
+    for (let p=0;p<mask.length;p++) {
+      const k=4*p;
+      for (const f of frames) if (f.data[k+3]!==255) throw RangeError('Flatten transparency first');
+      data[k+3]=255;
+      if (mask[p]===2) continue;
+      let spread=0;
+      for (let j=k;j<k+3;j++) {
+        let lo=255,hi=0;
+        for (const f of frames) {
+          lo=Math.min(lo,f.data[j]); hi=Math.max(hi,f.data[j]);
+        }
+        data[j]=(lo+hi)>>1;
+        spread=Math.max(spread,hi-lo);
+      }
+      if (!spread) continue;
+      if (!mask[p]) outside++;
+      else {varying++; fringeCap=Math.max(fringeCap,Math.ceil(spread/2));}
+    }
+    if (outside) return {ok:false, report:{outside}};
+    const edited=root.IGHalo.apply({width,height,data},{boxes,steps:[]});
+    let changed=0;
+    for (let k=0;k<data.length;k+=4)
+      if (edited.data[k]!==frames[0].data[k] || edited.data[k+1]!==frames[0].data[k+1] ||
+          edited.data[k+2]!==frames[0].data[k+2]) changed++;
+    return {ok:true,width,height,data:edited.data,
+      report:{excluded:edited.report.excluded,changed,fringeCap,varying,outside}};
+  }
+  root.IGConsensus=Object.freeze({apply});
+})(window);
+
+/* Experimental fill for narrow marks. Read only the common preview outside
+   every private rectangle. Leave ambiguous geometry to the standard fill. */
+(function(root) {
+  'use strict';
+  function apply(frames, options) {
+    const preview=root.IGConsensus.apply(frames,options);
+    if(!preview.ok)return preview;
+    const {width,height,data}=preview, {boxes}=options;
+    const occupancy=new Uint8Array(width*height);
+    for(const {x,y,width:w,height:h} of boxes)
+      for(let v=y;v<y+h;v++)for(let u=x;u<x+w;u++)occupancy[v*width+u]++;
+
+    let bridged=0;
+    box: for(const {x,y,width:w,height:h} of boxes) {
+      if(w===h)continue;
+      const horizontal=w>h;
+      const thickness=horizontal?h:w, length=horizontal?w:h;
+      const along=horizontal?1:width, across=horizontal?width:1;
+      if(horizontal?(y===0||y+h===height):(x===0||x+w===width))continue;
+      const origin=y*width+x;
+      // Reject the whole rectangle before modifying any pixels. Anchors are
+      // never in a core, so no fill can depend on box iteration order.
+      for(let i=0;i<length;i++) {
+        const p=origin+i*along;
+        if(occupancy[p-across]||occupancy[p+thickness*across])continue box;
+        for(let j=0;j<thickness;j++)if(occupancy[p+j*across]!==1)continue box;
+      }
+      const span=thickness+1;
+      for(let i=0;i<length;i++) {
+        const lo=4*(origin+i*along-across), hi=lo+4*span*across;
+        for(let j=1;j<span;j++)for(let channel=0;channel<3;channel++)
+          data[lo+4*j*across+channel]=Math.round(
+            ((span-j)*data[lo+channel]+j*data[hi+channel])/span);
+      }
+      bridged++;
+    }
+    const first=frames[0].data;
+    let changed=0;
+    for(let i=0;i<data.length;i+=4)
+      if(first[i]!==data[i]||first[i+1]!==data[i+1]||first[i+2]!==data[i+2])changed++;
+    return {...preview,report:{...preview.report,changed,bridged}};
+  }
+  root.IGBridge=Object.freeze({apply});
+})(window);
+
+  return window;
+})(Object.create(null));
+
+/** Project source regions through the declared steps to decoded coordinates. */
+export function planHalo(width, height, options) {
+  return IGHalo.plan(width, height, options);
+}
+
+/** Replace the union of projected regions using only the surrounding pixels. */
+export function withholdHalo(frame, options) {
+  return IGHalo.apply(frame, options);
+}
+
+/** Probe aligned JPEG variants and return a checker for each actual candidate. */
+export function compileHaloFamily(options, render) {
+  return IGHaloFamily.compile(options, render);
+}
+
+/** Withhold the core, balance the fringe and refuse any differences beyond it. */
+export function consensusHalo(frames, options) {
+  return IGConsensus.apply(frames, options);
+}
+
+/** Interpolate eligible narrow cores across their shorter axis after consensus. */
+export function bridgeHalo(frames, options) {
+  return IGBridge.apply(frames, options);
+}

@@ -1,0 +1,814 @@
+{
+  "environment": {
+    "Pillow": "13.0.0",
+    "numpy": "2.3.5",
+    "libjpeg_turbo": "3.2.0"
+  },
+  "products": [
+    "case",
+    "espresso",
+    "radio",
+    "trainer"
+  ],
+  "seed": 10373,
+  "ridge": 0.01,
+  "quartets": 768,
+  "open": {
+    "direct": {
+      "identical_quartets": 0,
+      "direct_training": {
+        "correct": 3072,
+        "predictions": 3072,
+        "correct_by_product": [
+          768,
+          768,
+          768,
+          768
+        ],
+        "confusion_true_by_read_URDL": [
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            768,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            768,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            768
+          ]
+        ]
+      }
+    },
+    "jpeg70": {
+      "identical_quartets": 0,
+      "direct_training": {
+        "correct": 3072,
+        "predictions": 3072,
+        "correct_by_product": [
+          768,
+          768,
+          768,
+          768
+        ],
+        "confusion_true_by_read_URDL": [
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            768,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            768,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            768
+          ]
+        ]
+      },
+      "matched_training": {
+        "correct": 3072,
+        "predictions": 3072,
+        "correct_by_product": [
+          768,
+          768,
+          768,
+          768
+        ],
+        "confusion_true_by_read_URDL": [
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            768,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            768,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            768
+          ]
+        ]
+      }
+    },
+    "half": {
+      "identical_quartets": 0,
+      "direct_training": {
+        "correct": 3072,
+        "predictions": 3072,
+        "correct_by_product": [
+          768,
+          768,
+          768,
+          768
+        ],
+        "confusion_true_by_read_URDL": [
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            768,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            768,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            768
+          ]
+        ]
+      },
+      "matched_training": {
+        "correct": 3072,
+        "predictions": 3072,
+        "correct_by_product": [
+          768,
+          768,
+          768,
+          768
+        ],
+        "confusion_true_by_read_URDL": [
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            768,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            768,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            768
+          ]
+        ]
+      }
+    },
+    "half_jpeg70": {
+      "identical_quartets": 0,
+      "direct_training": {
+        "correct": 3072,
+        "predictions": 3072,
+        "correct_by_product": [
+          768,
+          768,
+          768,
+          768
+        ],
+        "confusion_true_by_read_URDL": [
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            768,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            768,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            768
+          ]
+        ]
+      },
+      "matched_training": {
+        "correct": 3072,
+        "predictions": 3072,
+        "correct_by_product": [
+          768,
+          768,
+          768,
+          768
+        ],
+        "confusion_true_by_read_URDL": [
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            768,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            768,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            768
+          ]
+        ]
+      }
+    }
+  },
+  "tight": {
+    "direct": {
+      "identical_quartets": 0,
+      "direct_training": {
+        "correct": 2898,
+        "predictions": 3072,
+        "correct_by_product": [
+          731,
+          688,
+          724,
+          755
+        ],
+        "confusion_true_by_read_URDL": [
+          [
+            732,
+            12,
+            20,
+            4
+          ],
+          [
+            8,
+            716,
+            9,
+            35
+          ],
+          [
+            12,
+            16,
+            732,
+            8
+          ],
+          [
+            7,
+            35,
+            8,
+            718
+          ]
+        ]
+      }
+    },
+    "jpeg70": {
+      "identical_quartets": 0,
+      "direct_training": {
+        "correct": 2140,
+        "predictions": 3072,
+        "correct_by_product": [
+          546,
+          443,
+          545,
+          606
+        ],
+        "confusion_true_by_read_URDL": [
+          [
+            521,
+            35,
+            158,
+            54
+          ],
+          [
+            29,
+            542,
+            41,
+            156
+          ],
+          [
+            140,
+            43,
+            552,
+            33
+          ],
+          [
+            47,
+            166,
+            30,
+            525
+          ]
+        ]
+      },
+      "matched_training": {
+        "correct": 2233,
+        "predictions": 3072,
+        "correct_by_product": [
+          591,
+          441,
+          554,
+          647
+        ],
+        "confusion_true_by_read_URDL": [
+          [
+            564,
+            36,
+            135,
+            33
+          ],
+          [
+            35,
+            559,
+            42,
+            132
+          ],
+          [
+            124,
+            48,
+            567,
+            29
+          ],
+          [
+            51,
+            143,
+            31,
+            543
+          ]
+        ]
+      }
+    },
+    "half": {
+      "identical_quartets": 0,
+      "direct_training": {
+        "correct": 2628,
+        "predictions": 3072,
+        "correct_by_product": [
+          706,
+          552,
+          651,
+          719
+        ],
+        "confusion_true_by_read_URDL": [
+          [
+            647,
+            26,
+            70,
+            25
+          ],
+          [
+            15,
+            663,
+            25,
+            65
+          ],
+          [
+            57,
+            28,
+            667,
+            16
+          ],
+          [
+            22,
+            79,
+            16,
+            651
+          ]
+        ]
+      },
+      "matched_training": {
+        "correct": 2570,
+        "predictions": 3072,
+        "correct_by_product": [
+          687,
+          535,
+          637,
+          711
+        ],
+        "confusion_true_by_read_URDL": [
+          [
+            635,
+            30,
+            81,
+            22
+          ],
+          [
+            16,
+            654,
+            26,
+            72
+          ],
+          [
+            81,
+            33,
+            644,
+            10
+          ],
+          [
+            25,
+            90,
+            16,
+            637
+          ]
+        ]
+      }
+    },
+    "half_jpeg70": {
+      "identical_quartets": 0,
+      "direct_training": {
+        "correct": 1062,
+        "predictions": 3072,
+        "correct_by_product": [
+          262,
+          245,
+          258,
+          297
+        ],
+        "confusion_true_by_read_URDL": [
+          [
+            234,
+            181,
+            130,
+            223
+          ],
+          [
+            129,
+            301,
+            109,
+            229
+          ],
+          [
+            162,
+            191,
+            193,
+            222
+          ],
+          [
+            132,
+            196,
+            106,
+            334
+          ]
+        ]
+      },
+      "matched_training": {
+        "correct": 1209,
+        "predictions": 3072,
+        "correct_by_product": [
+          325,
+          252,
+          288,
+          344
+        ],
+        "confusion_true_by_read_URDL": [
+          [
+            272,
+            161,
+            157,
+            178
+          ],
+          [
+            128,
+            333,
+            101,
+            206
+          ],
+          [
+            182,
+            155,
+            269,
+            162
+          ],
+          [
+            140,
+            178,
+            115,
+            335
+          ]
+        ]
+      }
+    }
+  },
+  "aligned": {
+    "direct": {
+      "identical_quartets": 768,
+      "direct_training": {
+        "correct": 768,
+        "predictions": 3072,
+        "correct_by_product": [
+          192,
+          192,
+          192,
+          192
+        ],
+        "confusion_true_by_read_URDL": [
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            768,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "jpeg70": {
+      "identical_quartets": 768,
+      "direct_training": {
+        "correct": 768,
+        "predictions": 3072,
+        "correct_by_product": [
+          192,
+          192,
+          192,
+          192
+        ],
+        "confusion_true_by_read_URDL": [
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            768,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "matched_training": {
+        "correct": 768,
+        "predictions": 3072,
+        "correct_by_product": [
+          192,
+          192,
+          192,
+          192
+        ],
+        "confusion_true_by_read_URDL": [
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            768,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "half": {
+      "identical_quartets": 768,
+      "direct_training": {
+        "correct": 768,
+        "predictions": 3072,
+        "correct_by_product": [
+          192,
+          192,
+          192,
+          192
+        ],
+        "confusion_true_by_read_URDL": [
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            768,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "matched_training": {
+        "correct": 768,
+        "predictions": 3072,
+        "correct_by_product": [
+          192,
+          192,
+          192,
+          192
+        ],
+        "confusion_true_by_read_URDL": [
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            768,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "half_jpeg70": {
+      "identical_quartets": 768,
+      "direct_training": {
+        "correct": 768,
+        "predictions": 3072,
+        "correct_by_product": [
+          192,
+          192,
+          192,
+          192
+        ],
+        "confusion_true_by_read_URDL": [
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            768,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "matched_training": {
+        "correct": 768,
+        "predictions": 3072,
+        "correct_by_product": [
+          192,
+          192,
+          192,
+          192
+        ],
+        "confusion_true_by_read_URDL": [
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            768,
+            0,
+            0,
+            0
+          ],
+          [
+            768,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -26,6 +26,10 @@ const selection = section('    const out=src.slice()', '    for(let p=0;p<src.le
 const auto = read('../src/auto.js');
 const spread = read('../src/spread.js');
 const ends = read('../src/ends.js');
+const halo = read('../src/halo.js');
+const haloFamily = read('../src/halo-family.js');
+const haloConsensus = read('../src/halo-consensus.js');
+const haloBridge = read('../src/halo-bridge.js');
 const hash = text => createHash('sha256').update(text).digest('hex');
 const autoLock = read('../research/auto/frozen.sha256').split('\n')
   .find(line => line.endsWith('  ../../src/auto.js'));
@@ -162,6 +166,44 @@ ${ends}
 /** Reflect pairs of pixels near the ends of straight strokes in a single frame. */
 export function reflectEnds(frame, options) {
   return IGEnds.apply(frame, options);
+}
+// BEGIN Halo SDK extension
+// src/halo.js SHA-256 ${hash(halo)}
+// src/halo-family.js SHA-256 ${hash(haloFamily)}
+// src/halo-consensus.js SHA-256 ${hash(haloConsensus)}
+// src/halo-bridge.js SHA-256 ${hash(haloBridge)}
+// All methods use the same projection and repair functions.
+const { IGHalo, IGHaloFamily, IGConsensus, IGBridge } = ((window) => {
+${halo}
+${haloFamily}
+${haloConsensus}
+${haloBridge}
+  return window;
+})(Object.create(null));
+
+/** Project source regions through the declared steps to decoded coordinates. */
+export function planHalo(width, height, options) {
+  return IGHalo.plan(width, height, options);
+}
+
+/** Replace the union of projected regions using only the surrounding pixels. */
+export function withholdHalo(frame, options) {
+  return IGHalo.apply(frame, options);
+}
+
+/** Probe aligned JPEG variants and return a checker for each actual candidate. */
+export function compileHaloFamily(options, render) {
+  return IGHaloFamily.compile(options, render);
+}
+
+/** Withhold the core, balance the fringe and refuse any differences beyond it. */
+export function consensusHalo(frames, options) {
+  return IGConsensus.apply(frames, options);
+}
+
+/** Interpolate eligible narrow cores across their shorter axis after consensus. */
+export function bridgeHalo(frames, options) {
+  return IGBridge.apply(frames, options);
 }
 `;
 if (process.argv.includes('--check')) {

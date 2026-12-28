@@ -1,0 +1,1393 @@
+{
+  "protocol": "halo-bridge-1",
+  "chrome": "159.0.8154.113",
+  "sha256": {
+    "plan": "00c8e27fcc74e824c3eb335e61b9344ec7874475e3169b5ef3eaafbad388d8d1",
+    "bridge": "0172210339a2a3213a97144026ac9f4d8bcd2b8b8427558a042befd11a2d54b6",
+    "script": "a9a24fef4a3bce2d2c452fb2200e19050fd0ca0d12a61be259eede355a5b12aa",
+    "first": "0b5fa3f92330aa2530206e8ca6c41938923d89cd4c2c5539d38de1cb674c6bbc"
+  },
+  "unit": {
+    "gradientPositions": 37,
+    "fallbackChecks": 9,
+    "step": {
+      "rows": [
+        51,
+        102,
+        153,
+        204
+      ],
+      "changed": 48
+    }
+  },
+  "native": {
+    "pairs": 2,
+    "equal": 2,
+    "excluded": 896,
+    "fullMAE": 0,
+    "armMAE": 0,
+    "shaftMAE": 0,
+    "peak": 0,
+    "valid": 16,
+    "pass50": 16,
+    "pass90": 16
+  },
+  "converted": {
+    "pairs": 22,
+    "equal": 22,
+    "excluded": 896,
+    "fullMAE": 0.01474417021780303,
+    "armMAE": 3.23337729978355,
+    "shaftMAE": 0.4659090909090909,
+    "peak": 47,
+    "valid": 176,
+    "pass50": 176,
+    "pass90": 176
+  },
+  "rows": [
+    {
+      "object": "rack",
+      "side": 640,
+      "quality": null,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "ab06849bed0348b283c313dcb3091dc5007c4de5977235cfe4709e33cb468eec",
+          "ab06849bed0348b283c313dcb3091dc5007c4de5977235cfe4709e33cb468eec"
+        ],
+        "scores": [
+          {
+            "count": 0,
+            "maxDelta": 0,
+            "total": 0,
+            "arm": 0,
+            "shaft": 0,
+            "weakest": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 448,
+            "fringeCap": 0,
+            "varying": 0,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 448,
+            "fringeCap": 0,
+            "varying": 0,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 640,
+      "quality": 0.98,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "b0aa8b258e52d694b60eabf3593ba6f38bdc54790f00a63962ca73aa2f25214e",
+          "b0aa8b258e52d694b60eabf3593ba6f38bdc54790f00a63962ca73aa2f25214e"
+        ],
+        "scores": [
+          {
+            "count": 782,
+            "maxDelta": 12,
+            "total": 2880,
+            "arm": 1710,
+            "shaft": 285,
+            "weakest": [
+              0.999618661889926,
+              0.9999328034119216,
+              0.9999327975773824,
+              0.9997482926446112,
+              0.9996955110478345,
+              0.9995914107036121,
+              0.9995492436451084,
+              0.9995432062637841
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 1032,
+            "fringeCap": 2,
+            "varying": 600,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 967,
+            "fringeCap": 2,
+            "varying": 600,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 640,
+      "quality": 0.9,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "7df6106c8e8208dcef9225ee1dcbcaedc92ef2f0bbfd83da0af9230c8579caba",
+          "7df6106c8e8208dcef9225ee1dcbcaedc92ef2f0bbfd83da0af9230c8579caba"
+        ],
+        "scores": [
+          {
+            "count": 1602,
+            "maxDelta": 18,
+            "total": 9442,
+            "arm": 4220,
+            "shaft": 1052,
+            "weakest": [
+              0.998619561145129,
+              0.9988862564040257,
+              0.9988861595496035,
+              0.9986193627691129,
+              0.9993978067299119,
+              0.9991946592944883,
+              0.9994285676909437,
+              0.9991293483452259
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 1757,
+            "fringeCap": 5,
+            "varying": 1282,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 1716,
+            "fringeCap": 5,
+            "varying": 1282,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 640,
+      "quality": 0.75,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "66206717f022f05281004a5b29aa57005cef765a25d11d1b420dc1559fca53ec",
+          "66206717f022f05281004a5b29aa57005cef765a25d11d1b420dc1559fca53ec"
+        ],
+        "scores": [
+          {
+            "count": 1856,
+            "maxDelta": 45,
+            "total": 16414,
+            "arm": 7424,
+            "shaft": 1766,
+            "weakest": [
+              1,
+              0.9964473167955502,
+              0.9964479531695853,
+              1,
+              0.9969158416484083,
+              0.9981048436976445,
+              0.9979280930653539,
+              0.9969155159342393
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 2029,
+            "fringeCap": 17,
+            "varying": 1404,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 1919,
+            "fringeCap": 17,
+            "varying": 1404,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 512,
+      "quality": null,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "9d700790b62fa21cfaaa17aca90035849e495b0493e3459f8cf334d596024cc6",
+          "9d700790b62fa21cfaaa17aca90035849e495b0493e3459f8cf334d596024cc6"
+        ],
+        "scores": [
+          {
+            "count": 1140,
+            "maxDelta": 33,
+            "total": 9179,
+            "arm": 6194,
+            "shaft": 360,
+            "weakest": [
+              1,
+              0.9997458986560264,
+              0.9998798015584165,
+              1,
+              0.9961295805151487,
+              0.9960509820309236,
+              0.9947629464817945,
+              0.9961385820015016
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 1330,
+            "fringeCap": 4,
+            "varying": 630,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 1336,
+            "fringeCap": 4,
+            "varying": 630,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 512,
+      "quality": 0.98,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "02646417e557546d17329a0ff6dd546599ea7927bfd16cbb02842ee97092e101",
+          "02646417e557546d17329a0ff6dd546599ea7927bfd16cbb02842ee97092e101"
+        ],
+        "scores": [
+          {
+            "count": 2212,
+            "maxDelta": 31,
+            "total": 12003,
+            "arm": 7092,
+            "shaft": 451,
+            "weakest": [
+              0.9995311659420504,
+              0.9991376201136004,
+              0.9993248433556289,
+              0.999430133749266,
+              0.9946051561633042,
+              0.995128277652908,
+              0.9934796343214648,
+              0.9945292830249693
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 2095,
+            "fringeCap": 5,
+            "varying": 1785,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 2105,
+            "fringeCap": 5,
+            "varying": 1785,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 512,
+      "quality": 0.9,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "d312d6a360476891c7ead73f976241b3335c5017a250f4dca97ce8f0466e1009",
+          "d312d6a360476891c7ead73f976241b3335c5017a250f4dca97ce8f0466e1009"
+        ],
+        "scores": [
+          {
+            "count": 2648,
+            "maxDelta": 34,
+            "total": 15425,
+            "arm": 8321,
+            "shaft": 640,
+            "weakest": [
+              0.9993803137197822,
+              0.9992896448089635,
+              0.9992927570831348,
+              0.9992273222318566,
+              0.9946470314241752,
+              0.989317103244584,
+              0.9883730143151328,
+              0.9948375310984503
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 2591,
+            "fringeCap": 5,
+            "varying": 2291,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 2557,
+            "fringeCap": 5,
+            "varying": 2291,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 512,
+      "quality": 0.75,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "ad66d2dec8712ba3667ef34e798cfdddd8c3220578fee0ca005f26672debdd18",
+          "ad66d2dec8712ba3667ef34e798cfdddd8c3220578fee0ca005f26672debdd18"
+        ],
+        "scores": [
+          {
+            "count": 2924,
+            "maxDelta": 44,
+            "total": 20040,
+            "arm": 10445,
+            "shaft": 886,
+            "weakest": [
+              0.999663935785884,
+              0.9994335521667471,
+              0.9996371497002293,
+              0.9996001202516078,
+              0.9962119704339732,
+              0.9894140540978988,
+              0.9844377860014101,
+              0.9956734814462954
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 2762,
+            "fringeCap": 8,
+            "varying": 2456,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 2821,
+            "fringeCap": 8,
+            "varying": 2456,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 320,
+      "quality": null,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "2a663086da8a8a302245adca7cfec15032e8327a9486fcdf052b92814ff06dda",
+          "2a663086da8a8a302245adca7cfec15032e8327a9486fcdf052b92814ff06dda"
+        ],
+        "scores": [
+          {
+            "count": 1872,
+            "maxDelta": 37,
+            "total": 17864,
+            "arm": 11248,
+            "shaft": 880,
+            "weakest": [
+              0.9962794083837841,
+              0.9962794083837841,
+              0.9962794083837841,
+              0.9962794083837841,
+              0.9922714384244004,
+              0.9922714384244004,
+              0.9922714384244004,
+              0.9922714384244004
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 1928,
+            "fringeCap": 5,
+            "varying": 1088,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 1928,
+            "fringeCap": 5,
+            "varying": 1088,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 320,
+      "quality": 0.98,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "621a805cdd1b8cf996f58f1d6d215c8a95a139dec3039daaf9c2583c78efd291",
+          "621a805cdd1b8cf996f58f1d6d215c8a95a139dec3039daaf9c2583c78efd291"
+        ],
+        "scores": [
+          {
+            "count": 3885,
+            "maxDelta": 34,
+            "total": 22364,
+            "arm": 11460,
+            "shaft": 1111,
+            "weakest": [
+              0.9961678378432443,
+              0.9955951166107838,
+              0.9955981125254486,
+              0.9962147429318797,
+              0.9927169208966369,
+              0.9941741388976822,
+              0.9936486784046487,
+              0.9929112684055452
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 3212,
+            "fringeCap": 5,
+            "varying": 3597,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 3227,
+            "fringeCap": 5,
+            "varying": 3597,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 320,
+      "quality": 0.9,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "27457a2dc8fcb2539a1cebbe71f8094ae822a4d5996dd67ea31017b9e66d2458",
+          "27457a2dc8fcb2539a1cebbe71f8094ae822a4d5996dd67ea31017b9e66d2458"
+        ],
+        "scores": [
+          {
+            "count": 4731,
+            "maxDelta": 35,
+            "total": 28285,
+            "arm": 12221,
+            "shaft": 1504,
+            "weakest": [
+              0.9968161810220317,
+              0.9953970179313186,
+              0.99551212850609,
+              0.9970250820972119,
+              0.9867778738066402,
+              0.9954252852596258,
+              0.996064648902502,
+              0.9871588977982461
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 4412,
+            "fringeCap": 6,
+            "varying": 4996,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 4406,
+            "fringeCap": 6,
+            "varying": 4996,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 320,
+      "quality": 0.75,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "42592f30b8779c2d3b985c82b5f8e56643ce318c3a0dcf5e1b1ca2b6842b86f1",
+          "42592f30b8779c2d3b985c82b5f8e56643ce318c3a0dcf5e1b1ca2b6842b86f1"
+        ],
+        "scores": [
+          {
+            "count": 5445,
+            "maxDelta": 47,
+            "total": 37514,
+            "arm": 14119,
+            "shaft": 2319,
+            "weakest": [
+              0.9976508113986383,
+              0.9973030277653006,
+              0.9967863289519777,
+              0.9975390826236252,
+              0.9966955346840224,
+              1,
+              1,
+              0.995375042766321
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 5250,
+            "fringeCap": 9,
+            "varying": 5416,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 5205,
+            "fringeCap": 9,
+            "varying": 5416,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 640,
+      "quality": null,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "34bcecb30a251c414605f6a36bd9e29aca3df3299280a95636b97aa446f837b6",
+          "34bcecb30a251c414605f6a36bd9e29aca3df3299280a95636b97aa446f837b6"
+        ],
+        "scores": [
+          {
+            "count": 0,
+            "maxDelta": 0,
+            "total": 0,
+            "arm": 0,
+            "shaft": 0,
+            "weakest": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 448,
+            "fringeCap": 0,
+            "varying": 0,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 448,
+            "fringeCap": 0,
+            "varying": 0,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 640,
+      "quality": 0.98,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "13f4305d644f5d353ab5be477cebdedc579b0cb38e8f92f24c01a796f4be11f9",
+          "13f4305d644f5d353ab5be477cebdedc579b0cb38e8f92f24c01a796f4be11f9"
+        ],
+        "scores": [
+          {
+            "count": 666,
+            "maxDelta": 8,
+            "total": 2356,
+            "arm": 1432,
+            "shaft": 180,
+            "weakest": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0.9998644486347562,
+              1,
+              0.9998644486347562
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 948,
+            "fringeCap": 1,
+            "varying": 628,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 934,
+            "fringeCap": 1,
+            "varying": 628,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 640,
+      "quality": 0.9,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "5ebce1b7b5c957af50c7747a651c97e2a6b2f63df6916c07d4de427049cb08c3",
+          "5ebce1b7b5c957af50c7747a651c97e2a6b2f63df6916c07d4de427049cb08c3"
+        ],
+        "scores": [
+          {
+            "count": 1426,
+            "maxDelta": 11,
+            "total": 5406,
+            "arm": 2346,
+            "shaft": 564,
+            "weakest": [
+              0.9996563901367862,
+              0.999656313098767,
+              0.9996563901367862,
+              0.999656313098767,
+              0.9964073825081763,
+              0.9964094124687427,
+              0.9964073825081763,
+              0.9964094124687427
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 1615,
+            "fringeCap": 4,
+            "varying": 1244,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 1631,
+            "fringeCap": 4,
+            "varying": 1244,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 640,
+      "quality": 0.75,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "245eded6268248b5325bdbe4e89d59ad2b3dfddb797f071e6a39d904198671b9",
+          "245eded6268248b5325bdbe4e89d59ad2b3dfddb797f071e6a39d904198671b9"
+        ],
+        "scores": [
+          {
+            "count": 2028,
+            "maxDelta": 9,
+            "total": 8850,
+            "arm": 3054,
+            "shaft": 1272,
+            "weakest": [
+              0.9981049689399462,
+              0.9985750907125349,
+              0.9981049689399462,
+              0.9985750907125349,
+              0.9962274539802303,
+              0.9962261217772608,
+              0.9962274539802303,
+              0.9962261217772608
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 2052,
+            "fringeCap": 6,
+            "varying": 1432,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 2048,
+            "fringeCap": 6,
+            "varying": 1432,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 512,
+      "quality": null,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "1f1290c90b67f38a825b458d6d75065df7749914516c81e4409ca5851a723ee6",
+          "1f1290c90b67f38a825b458d6d75065df7749914516c81e4409ca5851a723ee6"
+        ],
+        "scores": [
+          {
+            "count": 1576,
+            "maxDelta": 21,
+            "total": 17544,
+            "arm": 11016,
+            "shaft": 488,
+            "weakest": [
+              0.9946891789178268,
+              0.9946891789178268,
+              0.9946891789178268,
+              0.9946891789178268,
+              0.9909451876518954,
+              0.9909451876518954,
+              0.9909451876518954,
+              0.9909451876518954
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 1536,
+            "fringeCap": 4,
+            "varying": 680,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 1536,
+            "fringeCap": 4,
+            "varying": 680,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 512,
+      "quality": 0.98,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "706578519655cdb05f7343014cc8bf573ce466b8e2ca23dfb49ee46c3f5f1dc1",
+          "706578519655cdb05f7343014cc8bf573ce466b8e2ca23dfb49ee46c3f5f1dc1"
+        ],
+        "scores": [
+          {
+            "count": 3229,
+            "maxDelta": 21,
+            "total": 21469,
+            "arm": 11110,
+            "shaft": 772,
+            "weakest": [
+              0.9951704635461389,
+              0.9951704635461389,
+              0.9951704635461389,
+              0.9951704635461389,
+              0.9923364925729706,
+              0.9923364925729706,
+              0.9923364925729706,
+              0.9923364925729706
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 2510,
+            "fringeCap": 5,
+            "varying": 2566,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 2496,
+            "fringeCap": 5,
+            "varying": 2566,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 512,
+      "quality": 0.9,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "f0460518838de3c16292658f61b217efd31988436e1a35d22c0c23404966efc7",
+          "f0460518838de3c16292658f61b217efd31988436e1a35d22c0c23404966efc7"
+        ],
+        "scores": [
+          {
+            "count": 4486,
+            "maxDelta": 21,
+            "total": 26176,
+            "arm": 11216,
+            "shaft": 1180,
+            "weakest": [
+              0.9951555752632778,
+              0.9951555752632778,
+              0.9951555752632778,
+              0.9951555752632778,
+              0.9830576787205344,
+              0.9830576787205344,
+              0.9830576787205344,
+              0.9830576787205344
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 3859,
+            "fringeCap": 5,
+            "varying": 4533,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 3878,
+            "fringeCap": 5,
+            "varying": 4533,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 512,
+      "quality": 0.75,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "fa4674cb784b1f78617644692cab240d17113ac1269d15fc959eee72974bec60",
+          "fa4674cb784b1f78617644692cab240d17113ac1269d15fc959eee72974bec60"
+        ],
+        "scores": [
+          {
+            "count": 4158,
+            "maxDelta": 21,
+            "total": 30483,
+            "arm": 11692,
+            "shaft": 1988,
+            "weakest": [
+              0.988917627850209,
+              0.988917627850209,
+              0.988917627850209,
+              0.988917627850209,
+              0.9888390240431919,
+              0.9888390240431919,
+              0.9888390240431919,
+              0.9888390240431919
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 4132,
+            "fringeCap": 6,
+            "varying": 4428,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 4139,
+            "fringeCap": 6,
+            "varying": 4428,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 320,
+      "quality": null,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "36edaea52608501789952a16deecd6ffd575c58d17e5033387b2b23fce5a9ad9",
+          "36edaea52608501789952a16deecd6ffd575c58d17e5033387b2b23fce5a9ad9"
+        ],
+        "scores": [
+          {
+            "count": 1632,
+            "maxDelta": 34,
+            "total": 16288,
+            "arm": 10288,
+            "shaft": 912,
+            "weakest": [
+              0.9958951892874855,
+              0.9958951892874855,
+              0.9958951892874855,
+              0.9958951892874855,
+              0.9955190760557588,
+              0.9955190760557588,
+              0.9955190760557588,
+              0.9955190760557588
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 1616,
+            "fringeCap": 5,
+            "varying": 736,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 1616,
+            "fringeCap": 5,
+            "varying": 736,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 320,
+      "quality": 0.98,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "fe0d24757cf87b2e0379b0a0d60e99df800c9f9f40cc0ad190140cf3ccb4f097",
+          "fe0d24757cf87b2e0379b0a0d60e99df800c9f9f40cc0ad190140cf3ccb4f097"
+        ],
+        "scores": [
+          {
+            "count": 3393,
+            "maxDelta": 32,
+            "total": 20596,
+            "arm": 10830,
+            "shaft": 1144,
+            "weakest": [
+              0.994761797915938,
+              0.9976755078321509,
+              0.9951372454464833,
+              0.9980828904367346,
+              0.9934275976714184,
+              0.9951411904083499,
+              0.9930856187927471,
+              0.9951965401413687
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 3040,
+            "fringeCap": 5,
+            "varying": 3379,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 2867,
+            "fringeCap": 5,
+            "varying": 3379,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 320,
+      "quality": 0.9,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "8788cf2784788a90c52ebcfe236c74588ca92eb343b03f176472cc844bf22f5d",
+          "8788cf2784788a90c52ebcfe236c74588ca92eb343b03f176472cc844bf22f5d"
+        ],
+        "scores": [
+          {
+            "count": 4390,
+            "maxDelta": 32,
+            "total": 24746,
+            "arm": 11384,
+            "shaft": 1586,
+            "weakest": [
+              0.9889859154466681,
+              0.9831590121709363,
+              0.9898643515115176,
+              0.9825416089050704,
+              0.9941900925116038,
+              0.9916378569423041,
+              0.9948992891562548,
+              0.9914993909787795
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 4302,
+            "fringeCap": 6,
+            "varying": 4875,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 4167,
+            "fringeCap": 6,
+            "varying": 4875,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 320,
+      "quality": 0.75,
+      "bridge": {
+        "different": 0,
+        "png": [
+          "89e80a42cf09d506e4149c499419d24f1635b83843058f0ed1cce3e66617a71b",
+          "89e80a42cf09d506e4149c499419d24f1635b83843058f0ed1cce3e66617a71b"
+        ],
+        "scores": [
+          {
+            "count": 5262,
+            "maxDelta": 33,
+            "total": 33264,
+            "arm": 12387,
+            "shaft": 2276,
+            "weakest": [
+              0.9975493450440216,
+              0.9893339078483446,
+              0.9977170780251816,
+              0.9888077673631054,
+              0.995407723010075,
+              0.991199214001717,
+              0.9936849525843783,
+              0.9927724549871881
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 5081,
+            "fringeCap": 7,
+            "varying": 5454,
+            "outside": 0,
+            "bridged": 16
+          },
+          {
+            "excluded": 896,
+            "changed": 5141,
+            "fringeCap": 7,
+            "varying": 5454,
+            "outside": 0,
+            "bridged": 16
+          }
+        ]
+      },
+      "checks": {
+        "bridgeInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    }
+  ]
+}

@@ -22,7 +22,8 @@ for(const [folder,source,trace] of [['captures','radio','feature_lab/trace-outpu
 }
 for(const f of ['README.md','research/RESULTATEN.md','research/SEAL.md','research/feature_lab/TRACE.md','research/feature_lab/README.md']){
  for(const match of fs.readFileSync(f,'utf8').matchAll(/\]\((?!https?:)([^)]+)\)/g)){
-  const [file,fragment]=match[1].split('#');
+  const [url,fragment]=match[1].split('#');
+  const file=url.split('?')[0];
   const dest=file?path.resolve(path.dirname(f),file):path.resolve(f);
   assert(fs.existsSync(dest),match[1]);
   if(fragment&&dest.endsWith('.md')){

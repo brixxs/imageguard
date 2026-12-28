@@ -1,5 +1,19 @@
 # Brixxs ImageGuard
 
+**ImageGuard is free and open source under MIT.** Work in your browser without an account or image upload. Keep the master private. Anyone can still copy what is visible.
+
+## Can a JPEG give away a detail you erased?
+
+[**Try the four-round challenge**](https://brixxs.github.io/imageguard/halo/?play=1) · [Open the new editor](https://brixxs.github.io/imageguard/halo/) · [Read Study 10](research/halo/README.md) · [Use the SDK](sdk/README.md#withhold-a-detail-after-jpeg-or-resizing) · [Nederlands](docs/README.nl.md)
+
+We removed a small arrow from a JPEG. A trained reader still identified **2,898 of 3,072 directions** from the repaired region and its surroundings. Accounting for the neighboring JPEG blocks brought the score to **768 of 3,072**, exactly one in four. All four alternatives produced identical pixels within each of 768 sets. The reader knew the glyphs and location. Four synthetic photographs, repeated placements and one encoder make this a test of a particular information leak.
+
+[On six new backgrounds](research/halo/holdout/README.md), a ten-way reader identified 67.5% of added digits after a tight repair and 10% after a repair accounting for JPEG. Working from [both designs](research/halo/consensus/BRIDGE.md) can help preserve a nearby line. [Check many arrangements](research/halo/family/README.md) if you can render alternatives.
+
+**[Version 0.9.0](https://github.com/brixxs/imageguard/releases/tag/v0.9.0)** · [Download the single-file editor](https://github.com/brixxs/imageguard/releases/download/v0.9.0/ImageGuard.html) · [Download the research kit](https://github.com/brixxs/imageguard/releases/download/v0.9.0/ImageGuard-Halo-Lab.zip)
+
+Save the HTML file and open it in your browser to work offline. If the photo was cropped, resized or encoded more than once, [guessing its history can fail](research/halo/stress/README.md).
+
 **Eight tiny strokes. 256 possible designs. Can you tell which one we published?**
 
 [**Try the blind test**](https://brixxs.github.io/imageguard/research/ends/match.html?contrast=5) · [**Open the editor**](https://brixxs.github.io/imageguard/ends/) · [**Download the offline app**](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip) · [**JavaScript SDK**](sdk/README.md) · [Nederlands](docs/README.nl.md)
@@ -55,11 +69,11 @@ The radio has a red pointer, a ridged knob and a small brass fastener. Our first
 
 ## Install in a JavaScript project
 
-The [MIT-licensed library](sdk/README.md) runs in Node, browsers and Web Workers. It has TypeScript declarations and zero runtime dependencies. Download the [GitHub release tarball](https://github.com/brixxs/imageguard/releases/download/v0.8.0/brixxs-imageguard-0.8.0.tgz) and install it locally.
+The [MIT-licensed library](sdk/README.md) runs in Node, browsers and Web Workers. It has TypeScript declarations and zero runtime dependencies. Download the [GitHub release tarball](https://github.com/brixxs/imageguard/releases/download/v0.9.0/brixxs-imageguard-0.9.0.tgz) and install it locally.
 
 ```sh
-curl -fsSLO https://github.com/brixxs/imageguard/releases/download/v0.8.0/brixxs-imageguard-0.8.0.tgz
-npm install --offline --ignore-scripts ./brixxs-imageguard-0.8.0.tgz
+curl -fsSLO https://github.com/brixxs/imageguard/releases/download/v0.9.0/brixxs-imageguard-0.9.0.tgz
+npm install --offline --ignore-scripts ./brixxs-imageguard-0.9.0.tgz
 ```
 
 ### Use the automatic renderer
@@ -261,7 +275,7 @@ The browser uses alternating blocks to search for alignment and choose an editio
 
 ## Run offline or contribute
 
-For normal use, [download the ZIP](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip), extract the folder and open `shared/index.html`. The blind tests, editor, Studio and Trace lab work offline. The research galleries link to the web. Studio and Trace lab resize the longest side to 2048 pixels when necessary.
+For normal use, [download the ZIP](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip), extract the folder and open `halo/index.html`. The blind tests, editor, Studio and Trace lab work offline. The research galleries link to the web. Studio and Trace lab resize the longest side to 2048 pixels when necessary.
 
 For development, install Node.js 22 or later and Google Chrome. The browser code has no build step.
 
@@ -284,4 +298,4 @@ node tools/identify-copy.cjs --key .private/key.json \
 
 Can you repeat this with another image service, hand-drawn illustration or a new camera angle? [Share a replication](https://github.com/brixxs/imageguard/issues/new/choose) with clean controls, misses and false matches. [Contributing guide](CONTRIBUTING.md) · [Watch releases](https://github.com/brixxs/imageguard/releases)
 
-Built by [Brixxs](https://github.com/brixxs). [MIT license](LICENSE). Research prototype v0.8.0. [Image credits and prior work](docs/PRIOR_ART.md)
+Built by [Brixxs](https://github.com/brixxs). [MIT license](LICENSE). Research prototype v0.9.0. [Image credits and prior work](docs/PRIOR_ART.md)

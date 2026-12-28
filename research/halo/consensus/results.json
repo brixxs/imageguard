@@ -1,0 +1,4073 @@
+{
+  "protocol": "halo-consensus-1",
+  "chrome": "159.0.8154.113",
+  "sha256": {
+    "plan": "6ec5ed62e0f703a158478cbe3f4657f6e28984cd597efa88cadaf1590f20babb",
+    "script": "c2697bb47f691e2bffe61ea6aea95e491bc3ce85d4d1ada5878623d33e2ac803",
+    "engine": "62c07ad93d5c9c636eea0002b2465c8ad4308c6bab70dc4f4117157aa245f404",
+    "consensus": "11366fb5c12c5acc902baa067f4487019e1f1d69de3aa2c3ae8994696aec9451",
+    "previous": "dcf45a48d76effc0e6823a11f8e23dbedda6f7a2461ccef34b05f60052ea61d3"
+  },
+  "native": {
+    "history8": {
+      "pairs": 2,
+      "equal": 2,
+      "excluded": 1024,
+      "fullMAE": 0.047132161458333335,
+      "armMAE": 4.038690476190476,
+      "shaftMAE": 20.42534722222222,
+      "peak": 203,
+      "valid": 16,
+      "pass50": 0,
+      "pass90": 0
+    },
+    "history16": {
+      "pairs": 2,
+      "equal": 2,
+      "excluded": 896,
+      "fullMAE": 0.031236979166666668,
+      "armMAE": 14.279761904761905,
+      "shaftMAE": 0,
+      "peak": 134,
+      "valid": 16,
+      "pass50": 16,
+      "pass90": 0
+    },
+    "consensus": {
+      "pairs": 2,
+      "equal": 2,
+      "excluded": 896,
+      "fullMAE": 0.031236979166666668,
+      "armMAE": 14.279761904761905,
+      "shaftMAE": 0,
+      "peak": 134,
+      "valid": 16,
+      "pass50": 16,
+      "pass90": 0
+    },
+    "midpoint": {
+      "pairs": 2,
+      "equal": 2,
+      "excluded": 0,
+      "fullMAE": 0.02625,
+      "armMAE": 12,
+      "shaftMAE": 0,
+      "peak": 12,
+      "valid": 16,
+      "pass50": 16,
+      "pass90": 16
+    }
+  },
+  "converted": {
+    "history8": {
+      "pairs": 22,
+      "equal": 22,
+      "excluded": 12518.545454545454,
+      "fullMAE": 0.4762726015033144,
+      "armMAE": 7.5769581980519485,
+      "shaftMAE": 66.87152777777777,
+      "peak": 223,
+      "valid": 176,
+      "pass50": 0,
+      "pass90": 0
+    },
+    "history16": {
+      "pairs": 22,
+      "equal": 22,
+      "excluded": 12518.545454545454,
+      "fullMAE": 0.4762726015033144,
+      "armMAE": 7.5769581980519485,
+      "shaftMAE": 66.87152777777777,
+      "peak": 223,
+      "valid": 176,
+      "pass50": 0,
+      "pass90": 0
+    },
+    "consensus": {
+      "pairs": 22,
+      "equal": 22,
+      "excluded": 896,
+      "fullMAE": 0.03373316909327651,
+      "armMAE": 11.9140625,
+      "shaftMAE": 0.4659090909090909,
+      "peak": 144,
+      "valid": 176,
+      "pass50": 176,
+      "pass90": 2
+    },
+    "midpoint": {
+      "pairs": 22,
+      "equal": 22,
+      "excluded": 0,
+      "fullMAE": 0.030403756806344696,
+      "armMAE": 10.392045454545455,
+      "shaftMAE": 0.4659090909090909,
+      "peak": 23,
+      "valid": 176,
+      "pass50": 176,
+      "pass90": 176
+    }
+  },
+  "rows": [
+    {
+      "object": "rack",
+      "side": 640,
+      "quality": null,
+      "input": [
+        "5d36eac44cc02556911cf3e2593ef53633f050aacb05e9f7fd33b3ab92d43893",
+        "484f7859d72e2ac65a1b99d0e9008125fa1d320ae6361b71de79d07d4d13e959",
+        "ab06849bed0348b283c313dcb3091dc5007c4de5977235cfe4709e33cb468eec"
+      ],
+      "referenceMin": 204.42578125,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "cf1b0f466ac62c9aef7fdf355a4e40d35caac245711a2c4b93ea9c5f9c107b1d",
+          "cf1b0f466ac62c9aef7fdf355a4e40d35caac245711a2c4b93ea9c5f9c107b1d"
+        ],
+        "scores": [
+          {
+            "count": 512,
+            "maxDelta": 203,
+            "total": 61184,
+            "arm": 11528,
+            "shaft": 49656,
+            "weakest": [
+              0.25773233428238396,
+              0.25773233428238396,
+              0.25773233428238396,
+              0.25773233428238396,
+              0.25773233428238396,
+              0.25773233428238396,
+              0.25773233428238396,
+              0.25773233428238396
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 1024,
+            "changed": 768
+          },
+          {
+            "excluded": 1024,
+            "changed": 768
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "d0aa1275477f82bc7899cd11d605a8665b4b36c9dd9050d5635b7d2403b31bc9",
+          "d0aa1275477f82bc7899cd11d605a8665b4b36c9dd9050d5635b7d2403b31bc9"
+        ],
+        "scores": [
+          {
+            "count": 448,
+            "maxDelta": 134,
+            "total": 40400,
+            "arm": 40400,
+            "shaft": 0,
+            "weakest": [
+              0.7424079930445416,
+              0.7424079930445416,
+              0.7424079930445416,
+              0.7424079930445416,
+              0.7424079930445416,
+              0.7424079930445416,
+              0.7424079930445416,
+              0.7424079930445416
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 672
+          },
+          {
+            "excluded": 896,
+            "changed": 672
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "d0aa1275477f82bc7899cd11d605a8665b4b36c9dd9050d5635b7d2403b31bc9",
+          "d0aa1275477f82bc7899cd11d605a8665b4b36c9dd9050d5635b7d2403b31bc9"
+        ],
+        "scores": [
+          {
+            "count": 448,
+            "maxDelta": 134,
+            "total": 40400,
+            "arm": 40400,
+            "shaft": 0,
+            "weakest": [
+              0.7424079930445416,
+              0.7424079930445416,
+              0.7424079930445416,
+              0.7424079930445416,
+              0.7424079930445416,
+              0.7424079930445416,
+              0.7424079930445416,
+              0.7424079930445416
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 672,
+            "fringeCap": 0,
+            "varying": 0,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 672,
+            "fringeCap": 0,
+            "varying": 0,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "c2b352a060ae39e6f1b5be1a0cf206b774f539a91cef719eb943c99365aa0a62",
+          "c2b352a060ae39e6f1b5be1a0cf206b774f539a91cef719eb943c99365aa0a62"
+        ],
+        "scores": [
+          {
+            "count": 896,
+            "maxDelta": 12,
+            "total": 32256,
+            "arm": 32256,
+            "shaft": 0,
+            "weakest": [
+              0.9412989891655361,
+              0.9412989891655361,
+              0.9412989891655361,
+              0.9412989891655361,
+              0.9412989891655361,
+              0.9412989891655361,
+              0.9412989891655361,
+              0.9412989891655361
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 640,
+      "quality": 0.98,
+      "input": [
+        "6774bf08166b19605a72991f5e61e36b1e6d67071f3d517be10fd5eee6627bab",
+        "d3a52d1f419723218a016880b522108ce5ec452d77d331da21aad3bc784b3c47",
+        "11bd82699cddfc4e3e7a3992fb358b26b761beced07344bc2fb059d9fcd96896"
+      ],
+      "referenceMin": 204.7496337890625,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "2e48b7723563868ccfb15f92dd4708d31d02176deb7c521e9e4ea0a1e451a941",
+          "2e48b7723563868ccfb15f92dd4708d31d02176deb7c521e9e4ea0a1e451a941"
+        ],
+        "scores": [
+          {
+            "count": 3933,
+            "maxDelta": 216,
+            "total": 248184,
+            "arm": 20122,
+            "shaft": 139574,
+            "weakest": [
+              0.22676886448695152,
+              0.22483740506995284,
+              0.22645194402335553,
+              0.226556851646779,
+              0.009664885837970224,
+              0.009641398957413339,
+              0.009640120407845301,
+              0.009660635250383333
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 7200,
+            "changed": 4315
+          },
+          {
+            "excluded": 7200,
+            "changed": 4250
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "2e48b7723563868ccfb15f92dd4708d31d02176deb7c521e9e4ea0a1e451a941",
+          "2e48b7723563868ccfb15f92dd4708d31d02176deb7c521e9e4ea0a1e451a941"
+        ],
+        "scores": [
+          {
+            "count": 3933,
+            "maxDelta": 216,
+            "total": 248184,
+            "arm": 20122,
+            "shaft": 139574,
+            "weakest": [
+              0.22676886448695152,
+              0.22483740506995284,
+              0.22645194402335553,
+              0.226556851646779,
+              0.009664885837970224,
+              0.009641398957413339,
+              0.009640120407845301,
+              0.009660635250383333
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 7200,
+            "changed": 4315
+          },
+          {
+            "excluded": 7200,
+            "changed": 4250
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "afd8e09c631f8219c235f151f05779469c98b5d34a8be512845edb0dcbaf1d1e",
+          "afd8e09c631f8219c235f151f05779469c98b5d34a8be512845edb0dcbaf1d1e"
+        ],
+        "scores": [
+          {
+            "count": 873,
+            "maxDelta": 126,
+            "total": 43644,
+            "arm": 42474,
+            "shaft": 285,
+            "weakest": [
+              0.74150630338213,
+              0.7420655993311264,
+              0.741785098546703,
+              0.7423671083347267,
+              0.7429805718564677,
+              0.7413481067803818,
+              0.7402840597567343,
+              0.7434839429408115
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 1055,
+            "fringeCap": 2,
+            "varying": 600,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 1035,
+            "fringeCap": 2,
+            "varying": 600,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "83968d4cd308f90fd2fa63dc3d35d9c07ac3cd9651680cfd81917fe0a798846b",
+          "83968d4cd308f90fd2fa63dc3d35d9c07ac3cd9651680cfd81917fe0a798846b"
+        ],
+        "scores": [
+          {
+            "count": 1264,
+            "maxDelta": 14,
+            "total": 33057,
+            "arm": 31887,
+            "shaft": 285,
+            "weakest": [
+              0.9419747364989354,
+              0.9410858373973394,
+              0.9410807220037978,
+              0.941960925259577,
+              0.9423075891204304,
+              0.9418387707825943,
+              0.941846483565233,
+              0.9427906369726236
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 640,
+      "quality": 0.9,
+      "input": [
+        "dbb61e45742c66d2b055e026c756b1c81db029601a5d8e3dbd60b87435ce92bf",
+        "16d19e790d329b291a2ec813a11b5db4205caee9674fac102bc8fd7256b78613",
+        "323cfae957a2f23be5d2878b2f27d413542293e65b9b72bb461322d035d9f092"
+      ],
+      "referenceMin": 204.0257568359375,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "5f2dce022f5fbdad1ae6a198927d63f5dd539966f1e17eea450bd9f62709fdb1",
+          "5f2dce022f5fbdad1ae6a198927d63f5dd539966f1e17eea450bd9f62709fdb1"
+        ],
+        "scores": [
+          {
+            "count": 5039,
+            "maxDelta": 222,
+            "total": 254548,
+            "arm": 21598,
+            "shaft": 140006,
+            "weakest": [
+              0.22528702737781334,
+              0.2275896325360835,
+              0.22715137985175796,
+              0.22615906722367213,
+              0.008646327901681078,
+              0.009229894437320226,
+              0.00922735335269028,
+              0.009309183767051254
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 7200,
+            "changed": 5560
+          },
+          {
+            "excluded": 7200,
+            "changed": 5286
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "5f2dce022f5fbdad1ae6a198927d63f5dd539966f1e17eea450bd9f62709fdb1",
+          "5f2dce022f5fbdad1ae6a198927d63f5dd539966f1e17eea450bd9f62709fdb1"
+        ],
+        "scores": [
+          {
+            "count": 5039,
+            "maxDelta": 222,
+            "total": 254548,
+            "arm": 21598,
+            "shaft": 140006,
+            "weakest": [
+              0.22528702737781334,
+              0.2275896325360835,
+              0.22715137985175796,
+              0.22615906722367213,
+              0.008646327901681078,
+              0.009229894437320226,
+              0.00922735335269028,
+              0.009309183767051254
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 7200,
+            "changed": 5560
+          },
+          {
+            "excluded": 7200,
+            "changed": 5286
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "f362fddd313a95e5a04c967603c50e83a2c813bc93c403d321e0b7b13066af41",
+          "f362fddd313a95e5a04c967603c50e83a2c813bc93c403d321e0b7b13066af41"
+        ],
+        "scores": [
+          {
+            "count": 1568,
+            "maxDelta": 134,
+            "total": 48367,
+            "arm": 43145,
+            "shaft": 1052,
+            "weakest": [
+              0.7410528265747245,
+              0.740470940821502,
+              0.7400159392355361,
+              0.740443763528018,
+              0.7393021348376848,
+              0.7398029829724566,
+              0.7404163190602109,
+              0.7398264175483354
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 1736,
+            "fringeCap": 5,
+            "varying": 1282,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 1702,
+            "fringeCap": 5,
+            "varying": 1282,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "2ad821feaf0a91d9812f98e28ed98d0ffded7f81b2f384fcd26e8bd098189b80",
+          "2ad821feaf0a91d9812f98e28ed98d0ffded7f81b2f384fcd26e8bd098189b80"
+        ],
+        "scores": [
+          {
+            "count": 1908,
+            "maxDelta": 20,
+            "total": 36974,
+            "arm": 31752,
+            "shaft": 1052,
+            "weakest": [
+              0.9392013166714859,
+              0.9399269336554256,
+              0.9398299814876143,
+              0.9391925795944787,
+              0.9412936016816142,
+              0.9394590775101768,
+              0.9395673169261104,
+              0.9413054534237096
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 640,
+      "quality": 0.75,
+      "input": [
+        "74fc59c1f389bd43e746eb24293930389d12a49c65e7717d06d9006414a1df03",
+        "af62ad4cd52faf8b1210e67d304d9518469fc36de7a0513237a8f1d3a620b76f",
+        "e81c523e0375d7f9b2118fa819ecfbf6d8e24ea6cee56825b455c413fd243ff0"
+      ],
+      "referenceMin": 201.466064453125,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "5ce7c41b8a8b99831047bf61b99b5b368c113ad8473bef5856a38c3b73ee1cd6",
+          "5ce7c41b8a8b99831047bf61b99b5b368c113ad8473bef5856a38c3b73ee1cd6"
+        ],
+        "scores": [
+          {
+            "count": 5414,
+            "maxDelta": 223,
+            "total": 261815,
+            "arm": 23039,
+            "shaft": 139821,
+            "weakest": [
+              0.22597171628554535,
+              0.2270791019934799,
+              0.22813347671286696,
+              0.22567161545921016,
+              0.009296326542481395,
+              0.009676946708637132,
+              0.009348789807082177,
+              0.00943765488575566
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 7200,
+            "changed": 5832
+          },
+          {
+            "excluded": 7200,
+            "changed": 5626
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "5ce7c41b8a8b99831047bf61b99b5b368c113ad8473bef5856a38c3b73ee1cd6",
+          "5ce7c41b8a8b99831047bf61b99b5b368c113ad8473bef5856a38c3b73ee1cd6"
+        ],
+        "scores": [
+          {
+            "count": 5414,
+            "maxDelta": 223,
+            "total": 261815,
+            "arm": 23039,
+            "shaft": 139821,
+            "weakest": [
+              0.22597171628554535,
+              0.2270791019934799,
+              0.22813347671286696,
+              0.22567161545921016,
+              0.009296326542481395,
+              0.009676946708637132,
+              0.009348789807082177,
+              0.00943765488575566
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 7200,
+            "changed": 5832
+          },
+          {
+            "excluded": 7200,
+            "changed": 5626
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "e4709f41b26416513b5318c2734173f5512bdf881a7cd837a0a52ed788c3fe16",
+          "e4709f41b26416513b5318c2734173f5512bdf881a7cd837a0a52ed788c3fe16"
+        ],
+        "scores": [
+          {
+            "count": 1942,
+            "maxDelta": 144,
+            "total": 52369,
+            "arm": 43379,
+            "shaft": 1766,
+            "weakest": [
+              0.7459305208551866,
+              0.7394531770208461,
+              0.7397989860336313,
+              0.746445756095991,
+              0.7517211380715014,
+              0.7425547859902552,
+              0.7423819007045204,
+              0.7511800098157427
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 2049,
+            "fringeCap": 17,
+            "varying": 1404,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 1985,
+            "fringeCap": 17,
+            "varying": 1404,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "613eb136b9a038f2addbeadd556bd73378935c6f74b9bd2691ea62026af411d0",
+          "613eb136b9a038f2addbeadd556bd73378935c6f74b9bd2691ea62026af411d0"
+        ],
+        "scores": [
+          {
+            "count": 2134,
+            "maxDelta": 23,
+            "total": 39974,
+            "arm": 30984,
+            "shaft": 1766,
+            "weakest": [
+              0.9371686247210727,
+              0.9404685194286803,
+              0.9404791829993748,
+              0.9372576787343775,
+              0.9401048797687217,
+              0.948393620841435,
+              0.9484184003582022,
+              0.9400960973333898
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 512,
+      "quality": null,
+      "input": [
+        "9673142a92efb7da53dcd647f2a9e4ad4e69409537d2e286d8286ec66d0d8ba0",
+        "fb93d9fde3ed7eab01f666b135f8eba6a861f55f6b8a7533971310f2a311bd6d",
+        "789c976ac4202bb8ad1c7d34c2620a5103ba1c66d9f272b9a4e25c4454c35973"
+      ],
+      "referenceMin": 156.4853515625,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "a26581282f683e078b53e52d7db40a286f93c0ea3e25820595f52333d18460e3",
+          "a26581282f683e078b53e52d7db40a286f93c0ea3e25820595f52333d18460e3"
+        ],
+        "scores": [
+          {
+            "count": 1152,
+            "maxDelta": 183,
+            "total": 87655,
+            "arm": 14230,
+            "shaft": 60600,
+            "weakest": [
+              0.14865337021400496,
+              0.13628263152487816,
+              0.133949342659688,
+              0.14656862293965525,
+              0.15021768940294336,
+              0.13772759454537328,
+              0.13538774449039276,
+              0.14810911181962047
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 2304,
+            "changed": 1524
+          },
+          {
+            "excluded": 2304,
+            "changed": 1524
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "a26581282f683e078b53e52d7db40a286f93c0ea3e25820595f52333d18460e3",
+          "a26581282f683e078b53e52d7db40a286f93c0ea3e25820595f52333d18460e3"
+        ],
+        "scores": [
+          {
+            "count": 1152,
+            "maxDelta": 183,
+            "total": 87655,
+            "arm": 14230,
+            "shaft": 60600,
+            "weakest": [
+              0.14865337021400496,
+              0.13628263152487816,
+              0.133949342659688,
+              0.14656862293965525,
+              0.15021768940294336,
+              0.13772759454537328,
+              0.13538774449039276,
+              0.14810911181962047
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 2304,
+            "changed": 1524
+          },
+          {
+            "excluded": 2304,
+            "changed": 1524
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "7ae0b95c0d3abad6dc8c1a18d595430813776785c627acc6aa3b54895396b2fd",
+          "7ae0b95c0d3abad6dc8c1a18d595430813776785c627acc6aa3b54895396b2fd"
+        ],
+        "scores": [
+          {
+            "count": 1356,
+            "maxDelta": 104,
+            "total": 34257,
+            "arm": 31272,
+            "shaft": 360,
+            "weakest": [
+              0.8119131720697872,
+              0.7803935473192781,
+              0.7766826448230632,
+              0.8103577859787654,
+              0.7952000706145245,
+              0.767839504659677,
+              0.7654055700071676,
+              0.79490617245297
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 1439,
+            "fringeCap": 4,
+            "varying": 630,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 1443,
+            "fringeCap": 4,
+            "varying": 630,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "2891afd8cbb3de5b7ab1d1f5184eab4ee8479ac2466164857570478583cd83ba",
+          "2891afd8cbb3de5b7ab1d1f5184eab4ee8479ac2466164857570478583cd83ba"
+        ],
+        "scores": [
+          {
+            "count": 1356,
+            "maxDelta": 12,
+            "total": 30004,
+            "arm": 27019,
+            "shaft": 360,
+            "weakest": [
+              0.943558780485936,
+              0.9433264465168308,
+              0.9437739903278388,
+              0.9437368280584213,
+              0.9465667946038734,
+              0.9465251051545559,
+              0.9472121954687852,
+              0.9466344685843952
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 512,
+      "quality": 0.98,
+      "input": [
+        "159f7911e092ce03e8931ddf5a3318201a4e4dd0cb9e7012433db9bfb36ea870",
+        "5e655172dd8a94e2f65f0f11a9039dcca62f615a143e6165190912f20d7c1069",
+        "298c3944ae897b95f1da0031165769bde7d68c3076722d4dc922f9a03c90d9a2"
+      ],
+      "referenceMin": 156.994384765625,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "acf72ab998ec56e0ea77116dddef05abaa62e011ea92d70d3f1abee97fccf210",
+          "acf72ab998ec56e0ea77116dddef05abaa62e011ea92d70d3f1abee97fccf210"
+        ],
+        "scores": [
+          {
+            "count": 11903,
+            "maxDelta": 222,
+            "total": 437009,
+            "arm": 20334,
+            "shaft": 240578,
+            "weakest": [
+              0,
+              0,
+              0,
+              -0.0010499602933797681,
+              0.1697483063906888,
+              0.15397420700465725,
+              0.152963500119131,
+              0.16718544975711988
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 14688,
+            "changed": 12101
+          },
+          {
+            "excluded": 14688,
+            "changed": 11976
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "acf72ab998ec56e0ea77116dddef05abaa62e011ea92d70d3f1abee97fccf210",
+          "acf72ab998ec56e0ea77116dddef05abaa62e011ea92d70d3f1abee97fccf210"
+        ],
+        "scores": [
+          {
+            "count": 11903,
+            "maxDelta": 222,
+            "total": 437009,
+            "arm": 20334,
+            "shaft": 240578,
+            "weakest": [
+              0,
+              0,
+              0,
+              -0.0010499602933797681,
+              0.1697483063906888,
+              0.15397420700465725,
+              0.152963500119131,
+              0.16718544975711988
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 14688,
+            "changed": 12101
+          },
+          {
+            "excluded": 14688,
+            "changed": 11976
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "40f43bb4ab81927112f133dde32f8b5887e7130bb06c285646894f78f557c040",
+          "40f43bb4ab81927112f133dde32f8b5887e7130bb06c285646894f78f557c040"
+        ],
+        "scores": [
+          {
+            "count": 2233,
+            "maxDelta": 98,
+            "total": 37778,
+            "arm": 32867,
+            "shaft": 451,
+            "weakest": [
+              0.8099023583464683,
+              0.7769678732079237,
+              0.7750217101998467,
+              0.8070532358040267,
+              0.7935567608945436,
+              0.766322141110816,
+              0.7633163783314647,
+              0.7930913238551096
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 2105,
+            "fringeCap": 5,
+            "varying": 1785,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 2118,
+            "fringeCap": 5,
+            "varying": 1785,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "99e26a665220665a27f924637d4ff2a665be7437dfcfee7831ee3e0a0472c903",
+          "99e26a665220665a27f924637d4ff2a665be7437dfcfee7831ee3e0a0472c903"
+        ],
+        "scores": [
+          {
+            "count": 2258,
+            "maxDelta": 13,
+            "total": 32144,
+            "arm": 27233,
+            "shaft": 451,
+            "weakest": [
+              0.9417372550483485,
+              0.941048318111301,
+              0.9413577897324852,
+              0.9410651729160496,
+              0.946763680250266,
+              0.9462685514452872,
+              0.946549171771174,
+              0.946568690332861
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 512,
+      "quality": 0.9,
+      "input": [
+        "0e68e7af948adf9de2da797a9b5622576b8ec79dc21498e6fa6c8daea8eac8f9",
+        "806697ece79133558dd8d6f39a76d92d15f5ee4dce6aba782fc6c482895df908",
+        "8fcf35ded6b2ed57c7a86427f1af82753c6ffa3a49ca4e316deac3b91d4568fd"
+      ],
+      "referenceMin": 157.49365234375,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "81e0a95407582b7994b75f32809d430c2a24f47983b07e895d557ca5c8fdce83",
+          "81e0a95407582b7994b75f32809d430c2a24f47983b07e895d557ca5c8fdce83"
+        ],
+        "scores": [
+          {
+            "count": 13985,
+            "maxDelta": 223,
+            "total": 459933,
+            "arm": 22878,
+            "shaft": 241003,
+            "weakest": [
+              0.00033434405155815855,
+              0,
+              -0.0013353041262947466,
+              -0.0024687645950920807,
+              0.1690900214876859,
+              0.15442384618693278,
+              0.15215298026717297,
+              0.16768197300220383
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 14688,
+            "changed": 14104
+          },
+          {
+            "excluded": 14688,
+            "changed": 14003
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "81e0a95407582b7994b75f32809d430c2a24f47983b07e895d557ca5c8fdce83",
+          "81e0a95407582b7994b75f32809d430c2a24f47983b07e895d557ca5c8fdce83"
+        ],
+        "scores": [
+          {
+            "count": 13985,
+            "maxDelta": 223,
+            "total": 459933,
+            "arm": 22878,
+            "shaft": 241003,
+            "weakest": [
+              0.00033434405155815855,
+              0,
+              -0.0013353041262947466,
+              -0.0024687645950920807,
+              0.1690900214876859,
+              0.15442384618693278,
+              0.15215298026717297,
+              0.16768197300220383
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 14688,
+            "changed": 14104
+          },
+          {
+            "excluded": 14688,
+            "changed": 14003
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "c68e44396c688a86e62535cd2968139d40968eea736629f9291e14386e301357",
+          "c68e44396c688a86e62535cd2968139d40968eea736629f9291e14386e301357"
+        ],
+        "scores": [
+          {
+            "count": 2649,
+            "maxDelta": 101,
+            "total": 40512,
+            "arm": 33408,
+            "shaft": 640,
+            "weakest": [
+              0.8104347321978873,
+              0.7767662625578123,
+              0.7730506079556981,
+              0.8090526964861886,
+              0.7937228280716051,
+              0.7617445911652114,
+              0.7610454222625119,
+              0.7920703870565545
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 2594,
+            "fringeCap": 5,
+            "varying": 2291,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 2557,
+            "fringeCap": 5,
+            "varying": 2291,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "0a8e59b7453e841d7a0a4b044dbc2f21c2aa753f0fc7b03e887e0161154fb30e",
+          "0a8e59b7453e841d7a0a4b044dbc2f21c2aa753f0fc7b03e887e0161154fb30e"
+        ],
+        "scores": [
+          {
+            "count": 2674,
+            "maxDelta": 15,
+            "total": 34282,
+            "arm": 27178,
+            "shaft": 640,
+            "weakest": [
+              0.9416492240847985,
+              0.9393978785173062,
+              0.9394574947036707,
+              0.9408923572848016,
+              0.9457395569462116,
+              0.9431194173226088,
+              0.9430949381319305,
+              0.9442587213212793
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 512,
+      "quality": 0.75,
+      "input": [
+        "77d24c8e44f351c9bd098a0fd6ac2be853f9d2283801b57d3e4ded0ef4e5427a",
+        "33ef2ce391a0c114c92f50f436fe4446b355d8a5e929e039c5b9471bb5e56dbc",
+        "370ce27267d4bfd67367955baa257a4e090ab0b864ba0b24a79e138c5803774e"
+      ],
+      "referenceMin": 157.554443359375,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "3c4d95a13752433c456fa450534c9f7cbc0118936aefdafd52b8bd6c73b8e020",
+          "3c4d95a13752433c456fa450534c9f7cbc0118936aefdafd52b8bd6c73b8e020"
+        ],
+        "scores": [
+          {
+            "count": 14224,
+            "maxDelta": 220,
+            "total": 484138,
+            "arm": 25787,
+            "shaft": 241575,
+            "weakest": [
+              -0.005475900009741118,
+              -0.0029076731299157534,
+              -0.0008952833382117092,
+              -0.004854782650466496,
+              0.16879736431356185,
+              0.15371674103214603,
+              0.1528687643876632,
+              0.16592983270589717
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 14688,
+            "changed": 14337
+          },
+          {
+            "excluded": 14688,
+            "changed": 14237
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "3c4d95a13752433c456fa450534c9f7cbc0118936aefdafd52b8bd6c73b8e020",
+          "3c4d95a13752433c456fa450534c9f7cbc0118936aefdafd52b8bd6c73b8e020"
+        ],
+        "scores": [
+          {
+            "count": 14224,
+            "maxDelta": 220,
+            "total": 484138,
+            "arm": 25787,
+            "shaft": 241575,
+            "weakest": [
+              -0.005475900009741118,
+              -0.0029076731299157534,
+              -0.0008952833382117092,
+              -0.004854782650466496,
+              0.16879736431356185,
+              0.15371674103214603,
+              0.1528687643876632,
+              0.16592983270589717
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 14688,
+            "changed": 14337
+          },
+          {
+            "excluded": 14688,
+            "changed": 14237
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "5513e9d1511cdef38db412300c531451438ff106e4b138751446a3ce1ac61146",
+          "5513e9d1511cdef38db412300c531451438ff106e4b138751446a3ce1ac61146"
+        ],
+        "scores": [
+          {
+            "count": 2927,
+            "maxDelta": 97,
+            "total": 44141,
+            "arm": 34546,
+            "shaft": 886,
+            "weakest": [
+              0.8184595735864169,
+              0.7780005192785757,
+              0.7769363275348649,
+              0.8168012979144424,
+              0.7899727716437766,
+              0.7648735183333055,
+              0.7601609334022336,
+              0.7885611907810696
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 2764,
+            "fringeCap": 8,
+            "varying": 2456,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 2821,
+            "fringeCap": 8,
+            "varying": 2456,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "1f7c8d52cb4048977931d30d5c6d1dbc2e8025423703de1d295d3d04bf98dee3",
+          "1f7c8d52cb4048977931d30d5c6d1dbc2e8025423703de1d295d3d04bf98dee3"
+        ],
+        "scores": [
+          {
+            "count": 2938,
+            "maxDelta": 17,
+            "total": 36258,
+            "arm": 26663,
+            "shaft": 886,
+            "weakest": [
+              0.9425274026931872,
+              0.9518433672203247,
+              0.9527160148369418,
+              0.9424011727097064,
+              0.9414209928090396,
+              0.9418623935665954,
+              0.93862365718138,
+              0.9405700881280062
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 320,
+      "quality": null,
+      "input": [
+        "79d956dc5a964ca71a2defe3c91cdcdef2cc005052e39722c5f8ed6e141c3349",
+        "8b9b9e21a86a545e30b90929f38f82410256d9626d8a392daf4de02f50ce1730",
+        "50d9d793d73656032803307a12bda0b1bc78656ae2043b1260a8451990bdd3cb"
+      ],
+      "referenceMin": 111.528076171875,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "02c1ac736451d3900acb9d1dcdbabbf703debcbbe269a4319f6088fa8f906617",
+          "02c1ac736451d3900acb9d1dcdbabbf703debcbbe269a4319f6088fa8f906617"
+        ],
+        "scores": [
+          {
+            "count": 1376,
+            "maxDelta": 157,
+            "total": 79972,
+            "arm": 15440,
+            "shaft": 49112,
+            "weakest": [
+              0.14019540084163862,
+              0.14019540084163862,
+              0.14019540084163862,
+              0.14019540084163862,
+              0.1853819565298291,
+              0.1853819565298291,
+              0.1853819565298291,
+              0.1853819565298291
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 2592,
+            "changed": 1840
+          },
+          {
+            "excluded": 2592,
+            "changed": 1840
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "02c1ac736451d3900acb9d1dcdbabbf703debcbbe269a4319f6088fa8f906617",
+          "02c1ac736451d3900acb9d1dcdbabbf703debcbbe269a4319f6088fa8f906617"
+        ],
+        "scores": [
+          {
+            "count": 1376,
+            "maxDelta": 157,
+            "total": 79972,
+            "arm": 15440,
+            "shaft": 49112,
+            "weakest": [
+              0.14019540084163862,
+              0.14019540084163862,
+              0.14019540084163862,
+              0.14019540084163862,
+              0.1853819565298291,
+              0.1853819565298291,
+              0.1853819565298291,
+              0.1853819565298291
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 2592,
+            "changed": 1840
+          },
+          {
+            "excluded": 2592,
+            "changed": 1840
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "065ed88ff098648381dd81081057706226525e8e81b43f3a40f05b6fd66dbf9d",
+          "065ed88ff098648381dd81081057706226525e8e81b43f3a40f05b6fd66dbf9d"
+        ],
+        "scores": [
+          {
+            "count": 1872,
+            "maxDelta": 34,
+            "total": 27944,
+            "arm": 21328,
+            "shaft": 880,
+            "weakest": [
+              0.8731305439570102,
+              0.8731305439570102,
+              0.8731305439570102,
+              0.8731305439570102,
+              0.8499821592359337,
+              0.8499821592359337,
+              0.8499821592359337,
+              0.8499821592359337
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 1928,
+            "fringeCap": 5,
+            "varying": 1088,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 1928,
+            "fringeCap": 5,
+            "varying": 1088,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "9e9973d75b936bfbfea3549621f5478aee862019c5d83f8e0ea8f9d49ac878e0",
+          "9e9973d75b936bfbfea3549621f5478aee862019c5d83f8e0ea8f9d49ac878e0"
+        ],
+        "scores": [
+          {
+            "count": 1872,
+            "maxDelta": 12,
+            "total": 30112,
+            "arm": 23496,
+            "shaft": 880,
+            "weakest": [
+              0.9440870592950357,
+              0.9440870592950357,
+              0.9440870592950357,
+              0.9440870592950357,
+              0.952153916540249,
+              0.952153916540249,
+              0.952153916540249,
+              0.952153916540249
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 320,
+      "quality": 0.98,
+      "input": [
+        "4e31ed94dd8ae38e5394f775783605a8375f342f8e7b4b28c7810c3350ef1b5e",
+        "b1c1e235e0f50c09ad5986f392c760fda5211d68ea5fbbd3cf1947d5775b28eb",
+        "dd0366debbc2715125d2808b95ac1dd9e179c9a95b55065c012c5db20e435412"
+      ],
+      "referenceMin": 111.3675537109375,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "17863bc945dad5184440cc2e6cc59855d8959815f0e9b7a9705e422d3c03f842",
+          "17863bc945dad5184440cc2e6cc59855d8959815f0e9b7a9705e422d3c03f842"
+        ],
+        "scores": [
+          {
+            "count": 20607,
+            "maxDelta": 177,
+            "total": 779414,
+            "arm": 22006,
+            "shaft": 173409,
+            "weakest": [
+              0.04765760719562288,
+              0.04938069891463743,
+              0.04801601244600064,
+              0.04829291756644855,
+              0.17853208377787,
+              0.18081266152266853,
+              0.17955351144079137,
+              0.1797288512819731
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 21280,
+            "changed": 20621
+          },
+          {
+            "excluded": 21280,
+            "changed": 20612
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "17863bc945dad5184440cc2e6cc59855d8959815f0e9b7a9705e422d3c03f842",
+          "17863bc945dad5184440cc2e6cc59855d8959815f0e9b7a9705e422d3c03f842"
+        ],
+        "scores": [
+          {
+            "count": 20607,
+            "maxDelta": 177,
+            "total": 779414,
+            "arm": 22006,
+            "shaft": 173409,
+            "weakest": [
+              0.04765760719562288,
+              0.04938069891463743,
+              0.04801601244600064,
+              0.04829291756644855,
+              0.17853208377787,
+              0.18081266152266853,
+              0.17955351144079137,
+              0.1797288512819731
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 21280,
+            "changed": 20621
+          },
+          {
+            "excluded": 21280,
+            "changed": 20612
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "05bf1e1e2a2f99dcdee41313fc1d72c70761d8175c8fbc9f74ec1cee59a9e332",
+          "05bf1e1e2a2f99dcdee41313fc1d72c70761d8175c8fbc9f74ec1cee59a9e332"
+        ],
+        "scores": [
+          {
+            "count": 3886,
+            "maxDelta": 33,
+            "total": 32962,
+            "arm": 22058,
+            "shaft": 1111,
+            "weakest": [
+              0.8706965483090611,
+              0.8721575830766655,
+              0.8716912384461184,
+              0.8701066748932439,
+              0.8495557530469322,
+              0.8499553272889719,
+              0.8517607730249682,
+              0.8513527492162907
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 3211,
+            "fringeCap": 5,
+            "varying": 3597,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 3224,
+            "fringeCap": 5,
+            "varying": 3597,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "c3540fc987a895d0fe80e34f66d079023ef83ee769d10ab8b0410709e1c69e39",
+          "c3540fc987a895d0fe80e34f66d079023ef83ee769d10ab8b0410709e1c69e39"
+        ],
+        "scores": [
+          {
+            "count": 3886,
+            "maxDelta": 13,
+            "total": 34262,
+            "arm": 23358,
+            "shaft": 1111,
+            "weakest": [
+              0.944738038413456,
+              0.9438858923162012,
+              0.9444885623934992,
+              0.945410300540681,
+              0.952347479558556,
+              0.9509941996384729,
+              0.9525325962867272,
+              0.9531810594421318
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 320,
+      "quality": 0.9,
+      "input": [
+        "caa45f27424109c2f1e38580fa6922865e1a9c58e373a8af57c9a8a1b508552d",
+        "bed05d97188ee89f48f146d3a4fe507d6786b31277da3e3d48a3fe6e068db4ab",
+        "944942642a112a92375d2b8ebeebbca1ab3ac6b07476f40ffa76971b5fd60abb"
+      ],
+      "referenceMin": 109.323974609375,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "a6e966ac5ade27b2c2553c7a45f96d6329c1989ecc92b58c8bb632348b929a26",
+          "a6e966ac5ade27b2c2553c7a45f96d6329c1989ecc92b58c8bb632348b929a26"
+        ],
+        "scores": [
+          {
+            "count": 21161,
+            "maxDelta": 174,
+            "total": 813104,
+            "arm": 22873,
+            "shaft": 172981,
+            "weakest": [
+              0.05141248987326684,
+              0.049450992487053425,
+              0.04476368789297645,
+              0.05225385701764407,
+              0.18298577849014547,
+              0.17991648171053803,
+              0.18166662497947358,
+              0.17967270335394775
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 21280,
+            "changed": 21162
+          },
+          {
+            "excluded": 21280,
+            "changed": 21165
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "a6e966ac5ade27b2c2553c7a45f96d6329c1989ecc92b58c8bb632348b929a26",
+          "a6e966ac5ade27b2c2553c7a45f96d6329c1989ecc92b58c8bb632348b929a26"
+        ],
+        "scores": [
+          {
+            "count": 21161,
+            "maxDelta": 174,
+            "total": 813104,
+            "arm": 22873,
+            "shaft": 172981,
+            "weakest": [
+              0.05141248987326684,
+              0.049450992487053425,
+              0.04476368789297645,
+              0.05225385701764407,
+              0.18298577849014547,
+              0.17991648171053803,
+              0.18166662497947358,
+              0.17967270335394775
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 21280,
+            "changed": 21162
+          },
+          {
+            "excluded": 21280,
+            "changed": 21165
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "d9b76b82fbc59630f45482b9ecff00753433567b37669d75778c90f3a82b4186",
+          "d9b76b82fbc59630f45482b9ecff00753433567b37669d75778c90f3a82b4186"
+        ],
+        "scores": [
+          {
+            "count": 4733,
+            "maxDelta": 36,
+            "total": 38516,
+            "arm": 22452,
+            "shaft": 1504,
+            "weakest": [
+              0.8642159130626271,
+              0.8590712732096025,
+              0.8598010077520161,
+              0.8646452433401303,
+              0.8671935199036099,
+              0.8426217177986126,
+              0.8412664061760845,
+              0.8670981261919951
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 4413,
+            "fringeCap": 6,
+            "varying": 4996,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 4410,
+            "fringeCap": 6,
+            "varying": 4996,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "718c062e93b99d9c21fc4ad880bf2e88bc92ca81d082920e93bc9ca5eda653f6",
+          "718c062e93b99d9c21fc4ad880bf2e88bc92ca81d082920e93bc9ca5eda653f6"
+        ],
+        "scores": [
+          {
+            "count": 4733,
+            "maxDelta": 16,
+            "total": 39503,
+            "arm": 23439,
+            "shaft": 1504,
+            "weakest": [
+              0.9428862351179954,
+              0.939266484840055,
+              0.940769642150341,
+              0.9440824690574229,
+              0.9635373318767521,
+              0.9355244022529504,
+              0.9355106373029328,
+              0.9631430438169404
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "rack",
+      "side": 320,
+      "quality": 0.75,
+      "input": [
+        "7e9d4dc9c85917a46ed85a89414cb1a720663017d813d85ea7a9be0352a90fee",
+        "082ac73445954bdb48df22e869f56d126c016553fd3f9323734a0faa7588c5d2",
+        "ff29ae99fce9dbefa6a81ebb3173653a7869f3d2ff639298e83906cf6d7509a5"
+      ],
+      "referenceMin": 106.996337890625,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "8adfafc79614060e35111c762f8da6efedb899bb4a1cc21941ec26728d3c147d",
+          "8adfafc79614060e35111c762f8da6efedb899bb4a1cc21941ec26728d3c147d"
+        ],
+        "scores": [
+          {
+            "count": 21196,
+            "maxDelta": 165,
+            "total": 853836,
+            "arm": 25291,
+            "shaft": 173582,
+            "weakest": [
+              0.05413946953134421,
+              0.055092362271723774,
+              0.04987599396858233,
+              0.0491522865623585,
+              0.17651688037345328,
+              0.18570582135979855,
+              0.1893717613181307,
+              0.17921667809316366
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 21280,
+            "changed": 21192
+          },
+          {
+            "excluded": 21280,
+            "changed": 21199
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "8adfafc79614060e35111c762f8da6efedb899bb4a1cc21941ec26728d3c147d",
+          "8adfafc79614060e35111c762f8da6efedb899bb4a1cc21941ec26728d3c147d"
+        ],
+        "scores": [
+          {
+            "count": 21196,
+            "maxDelta": 165,
+            "total": 853836,
+            "arm": 25291,
+            "shaft": 173582,
+            "weakest": [
+              0.05413946953134421,
+              0.055092362271723774,
+              0.04987599396858233,
+              0.0491522865623585,
+              0.17651688037345328,
+              0.18570582135979855,
+              0.1893717613181307,
+              0.17921667809316366
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 21280,
+            "changed": 21192
+          },
+          {
+            "excluded": 21280,
+            "changed": 21199
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "8599f0a2194f62e558ae41405a30ec7b6eeb77bdd1b7be40819427efd3d55913",
+          "8599f0a2194f62e558ae41405a30ec7b6eeb77bdd1b7be40819427efd3d55913"
+        ],
+        "scores": [
+          {
+            "count": 5445,
+            "maxDelta": 35,
+            "total": 44250,
+            "arm": 20855,
+            "shaft": 2319,
+            "weakest": [
+              0.8965224366536121,
+              0.9044361026413411,
+              0.9037530107107119,
+              0.8966456205664839,
+              0.8426614567086419,
+              0.8685311577771954,
+              0.8693300962677151,
+              0.8445230995657931
+            ],
+            "pass50": 8,
+            "pass90": 2
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 5254,
+            "fringeCap": 9,
+            "varying": 5416,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 5211,
+            "fringeCap": 9,
+            "varying": 5416,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "a9214d0f9e255dc3bee8eecacd2d4aa9d3ea04126fa9b16035c514e717bfb7af",
+          "a9214d0f9e255dc3bee8eecacd2d4aa9d3ea04126fa9b16035c514e717bfb7af"
+        ],
+        "scores": [
+          {
+            "count": 5449,
+            "maxDelta": 15,
+            "total": 45645,
+            "arm": 22250,
+            "shaft": 2319,
+            "weakest": [
+              0.9578330371139318,
+              0.9592202926689715,
+              0.9585261117664204,
+              0.958261013566769,
+              0.9105572794387256,
+              0.9493009582625935,
+              0.9495661221611976,
+              0.9110307793745716
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 640,
+      "quality": null,
+      "input": [
+        "df10beb052bf895d6e0dd3d1d4c502f2d593dbcf4b439241d1cd428d16ce4dd9",
+        "3636debad3cac181c9b823a23c1a2bab3f2c5170c9caa5a5efe251eca43e3062",
+        "34bcecb30a251c414605f6a36bd9e29aca3df3299280a95636b97aa446f837b6"
+      ],
+      "referenceMin": 181.55859375,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "968dcace50e8547e0931d29e2ff212d664e2c49c2037be98cc7832252fed718d",
+          "968dcace50e8547e0931d29e2ff212d664e2c49c2037be98cc7832252fed718d"
+        ],
+        "scores": [
+          {
+            "count": 512,
+            "maxDelta": 192,
+            "total": 54648,
+            "arm": 10184,
+            "shaft": 44464,
+            "weakest": [
+              0.258218765463973,
+              0.258218765463973,
+              0.258218765463973,
+              0.258218765463973,
+              0.258218765463973,
+              0.258218765463973,
+              0.258218765463973,
+              0.258218765463973
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 1024,
+            "changed": 768
+          },
+          {
+            "excluded": 1024,
+            "changed": 768
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "2d33bd06e6eef768a55c3546d7200eab5def1bae46e2022d0f51856544c60bec",
+          "2d33bd06e6eef768a55c3546d7200eab5def1bae46e2022d0f51856544c60bec"
+        ],
+        "scores": [
+          {
+            "count": 512,
+            "maxDelta": 127,
+            "total": 36368,
+            "arm": 36368,
+            "shaft": 0,
+            "weakest": [
+              0.7422680135114783,
+              0.7422680135114783,
+              0.7422680135114783,
+              0.7422680135114783,
+              0.7422680135114783,
+              0.7422680135114783,
+              0.7422680135114783,
+              0.7422680135114783
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 704
+          },
+          {
+            "excluded": 896,
+            "changed": 704
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "2d33bd06e6eef768a55c3546d7200eab5def1bae46e2022d0f51856544c60bec",
+          "2d33bd06e6eef768a55c3546d7200eab5def1bae46e2022d0f51856544c60bec"
+        ],
+        "scores": [
+          {
+            "count": 512,
+            "maxDelta": 127,
+            "total": 36368,
+            "arm": 36368,
+            "shaft": 0,
+            "weakest": [
+              0.7422680135114783,
+              0.7422680135114783,
+              0.7422680135114783,
+              0.7422680135114783,
+              0.7422680135114783,
+              0.7422680135114783,
+              0.7422680135114783,
+              0.7422680135114783
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 704,
+            "fringeCap": 0,
+            "varying": 0,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 704,
+            "fringeCap": 0,
+            "varying": 0,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "582df94ff5f8686dbd5f0d0b5256e654a34e9df5141087dace20449aacdf2f5a",
+          "582df94ff5f8686dbd5f0d0b5256e654a34e9df5141087dace20449aacdf2f5a"
+        ],
+        "scores": [
+          {
+            "count": 896,
+            "maxDelta": 12,
+            "total": 32256,
+            "arm": 32256,
+            "shaft": 0,
+            "weakest": [
+              0.9339056348028142,
+              0.9339056348028142,
+              0.9339056348028142,
+              0.9339056348028142,
+              0.9339056348028142,
+              0.9339056348028142,
+              0.9339056348028142,
+              0.9339056348028142
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 640,
+      "quality": 0.98,
+      "input": [
+        "eeaa906da61f3065620f02b2850eb9e7c5beb704a97aa1ac0fcf846c33a7c10f",
+        "d5be531948460ed7225483d452ccfc7639884bed9ecc71b17683a81d38ac7c78",
+        "630090657e89838c4e200252c13d28dcd8f9a23946d0eb855623160bb6d9da12"
+      ],
+      "referenceMin": 181.8507080078125,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "43ce5c946fc922b2d6da221369d7200d5a435bdd9c4f6c20a06a2a7682503e31",
+          "43ce5c946fc922b2d6da221369d7200d5a435bdd9c4f6c20a06a2a7682503e31"
+        ],
+        "scores": [
+          {
+            "count": 3538,
+            "maxDelta": 214,
+            "total": 240772,
+            "arm": 14280,
+            "shaft": 157624,
+            "weakest": [
+              0.10415960898722942,
+              0.00392447927501822,
+              0.10415960898722942,
+              0.00392447927501822,
+              0.10526612339024342,
+              0.003924279128444984,
+              0.10526612339024342,
+              0.003924279128444984
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 7200,
+            "changed": 3938
+          },
+          {
+            "excluded": 7200,
+            "changed": 3922
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "43ce5c946fc922b2d6da221369d7200d5a435bdd9c4f6c20a06a2a7682503e31",
+          "43ce5c946fc922b2d6da221369d7200d5a435bdd9c4f6c20a06a2a7682503e31"
+        ],
+        "scores": [
+          {
+            "count": 3538,
+            "maxDelta": 214,
+            "total": 240772,
+            "arm": 14280,
+            "shaft": 157624,
+            "weakest": [
+              0.10415960898722942,
+              0.00392447927501822,
+              0.10415960898722942,
+              0.00392447927501822,
+              0.10526612339024342,
+              0.003924279128444984,
+              0.10526612339024342,
+              0.003924279128444984
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 7200,
+            "changed": 3938
+          },
+          {
+            "excluded": 7200,
+            "changed": 3922
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "4883422aec2ea0f601b6fcb4f6f158eccee453266b9b0cd317dd1b58968ef12f",
+          "4883422aec2ea0f601b6fcb4f6f158eccee453266b9b0cd317dd1b58968ef12f"
+        ],
+        "scores": [
+          {
+            "count": 874,
+            "maxDelta": 115,
+            "total": 38796,
+            "arm": 37872,
+            "shaft": 180,
+            "weakest": [
+              0.7423862592767256,
+              0.7431412208566478,
+              0.7423862592767256,
+              0.7431412208566478,
+              0.7423577856913359,
+              0.7425544050838473,
+              0.7423577856913359,
+              0.7425544050838473
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 1042,
+            "fringeCap": 1,
+            "varying": 628,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 1048,
+            "fringeCap": 1,
+            "varying": 628,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "ce3150cc5497de5b573494c1dbbb31995c3a388bfbf87e7dd8813eb69a300351",
+          "ce3150cc5497de5b573494c1dbbb31995c3a388bfbf87e7dd8813eb69a300351"
+        ],
+        "scores": [
+          {
+            "count": 1204,
+            "maxDelta": 13,
+            "total": 33564,
+            "arm": 32640,
+            "shaft": 180,
+            "weakest": [
+              0.934570028838936,
+              0.9345454838289711,
+              0.934570028838936,
+              0.9345454838289711,
+              0.9338892201731785,
+              0.933861670502815,
+              0.9338892201731785,
+              0.933861670502815
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 640,
+      "quality": 0.9,
+      "input": [
+        "b91a9e5b95345ebe9a30191e3ae7c7ad7c7da9fa6a71c4fdc84674f74925efba",
+        "9d353191b574f499f3129c077749aef1c4271b268970de6c626864907bbdc4fa",
+        "8297ac9c7d1b12ec031caebabdc4702cd4e40952be7b3bf24b2ea7d2c08ab857"
+      ],
+      "referenceMin": 181.8515625,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "a4fe747f82a7f6bbd34ca17b6d1d7ab4e04621939ae98f1a62b7679ed8e0940a",
+          "a4fe747f82a7f6bbd34ca17b6d1d7ab4e04621939ae98f1a62b7679ed8e0940a"
+        ],
+        "scores": [
+          {
+            "count": 4316,
+            "maxDelta": 218,
+            "total": 245135,
+            "arm": 15372,
+            "shaft": 158180,
+            "weakest": [
+              0.10446243925744109,
+              0.0039249770964700035,
+              0.10446243925744109,
+              0.0039249770964700035,
+              0.10409557797405668,
+              0.003907510665806943,
+              0.10409557797405668,
+              0.003907510665806943
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 7200,
+            "changed": 4706
+          },
+          {
+            "excluded": 7200,
+            "changed": 4740
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "a4fe747f82a7f6bbd34ca17b6d1d7ab4e04621939ae98f1a62b7679ed8e0940a",
+          "a4fe747f82a7f6bbd34ca17b6d1d7ab4e04621939ae98f1a62b7679ed8e0940a"
+        ],
+        "scores": [
+          {
+            "count": 4316,
+            "maxDelta": 218,
+            "total": 245135,
+            "arm": 15372,
+            "shaft": 158180,
+            "weakest": [
+              0.10446243925744109,
+              0.0039249770964700035,
+              0.10446243925744109,
+              0.0039249770964700035,
+              0.10409557797405668,
+              0.003907510665806943,
+              0.10409557797405668,
+              0.003907510665806943
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 7200,
+            "changed": 4706
+          },
+          {
+            "excluded": 7200,
+            "changed": 4740
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "1775a1f6b81de7274aa4dfb84beb5218d01695903bee2a2fe12e134298f19112",
+          "1775a1f6b81de7274aa4dfb84beb5218d01695903bee2a2fe12e134298f19112"
+        ],
+        "scores": [
+          {
+            "count": 1474,
+            "maxDelta": 117,
+            "total": 41888,
+            "arm": 38828,
+            "shaft": 564,
+            "weakest": [
+              0.7444726116649869,
+              0.7438200738953451,
+              0.7444726116649869,
+              0.7438200738953451,
+              0.7414046624152202,
+              0.7413572719588669,
+              0.7414046624152202,
+              0.7413572719588669
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 1641,
+            "fringeCap": 4,
+            "varying": 1244,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 1653,
+            "fringeCap": 4,
+            "varying": 1244,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "b05097c3d7ca84768ce990abc1460f934e20f45b75808c55fadb25e35c661ecd",
+          "b05097c3d7ca84768ce990abc1460f934e20f45b75808c55fadb25e35c661ecd"
+        ],
+        "scores": [
+          {
+            "count": 1688,
+            "maxDelta": 15,
+            "total": 36120,
+            "arm": 33060,
+            "shaft": 564,
+            "weakest": [
+              0.9352401453124392,
+              0.9352244545939615,
+              0.9352401453124392,
+              0.9352244545939615,
+              0.9347799485252669,
+              0.9348284951607138,
+              0.9347799485252669,
+              0.9348284951607138
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 640,
+      "quality": 0.75,
+      "input": [
+        "093bb319cc07708c2df7be01ecded864afa7b03e5f29b6caeb918d16b252060c",
+        "0e2704e45d4ab570278dacbf37fc06315929ab5f158a77dae81b03d0402c43d9",
+        "bbac753b115109263e6d4edcf5bb5d00cba2f46cf5303c6d5a29f5e149e09afb"
+      ],
+      "referenceMin": 182.1192626953125,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "cb5486f7aee2994adafa9c741b84039425a6cc669eb13933d0e2c7b3b447aa1a",
+          "cb5486f7aee2994adafa9c741b84039425a6cc669eb13933d0e2c7b3b447aa1a"
+        ],
+        "scores": [
+          {
+            "count": 4465,
+            "maxDelta": 218,
+            "total": 248850,
+            "arm": 16600,
+            "shaft": 158106,
+            "weakest": [
+              0.10455970952664344,
+              0.003950945658107399,
+              0.10455970952664344,
+              0.003950945658107399,
+              0.10364032031445063,
+              0.0039044027516360446,
+              0.10364032031445063,
+              0.0039044027516360446
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 7200,
+            "changed": 4866
+          },
+          {
+            "excluded": 7200,
+            "changed": 4896
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "cb5486f7aee2994adafa9c741b84039425a6cc669eb13933d0e2c7b3b447aa1a",
+          "cb5486f7aee2994adafa9c741b84039425a6cc669eb13933d0e2c7b3b447aa1a"
+        ],
+        "scores": [
+          {
+            "count": 4465,
+            "maxDelta": 218,
+            "total": 248850,
+            "arm": 16600,
+            "shaft": 158106,
+            "weakest": [
+              0.10455970952664344,
+              0.003950945658107399,
+              0.10455970952664344,
+              0.003950945658107399,
+              0.10364032031445063,
+              0.0039044027516360446,
+              0.10364032031445063,
+              0.0039044027516360446
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 7200,
+            "changed": 4866
+          },
+          {
+            "excluded": 7200,
+            "changed": 4896
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "c316183057db4270065daa8a379fe482406a946ddcd7445b1d52e55500f145f4",
+          "c316183057db4270065daa8a379fe482406a946ddcd7445b1d52e55500f145f4"
+        ],
+        "scores": [
+          {
+            "count": 2032,
+            "maxDelta": 118,
+            "total": 45388,
+            "arm": 39592,
+            "shaft": 1272,
+            "weakest": [
+              0.7405332031641803,
+              0.7412016868785255,
+              0.7405332031641803,
+              0.7412016868785255,
+              0.7429337970837542,
+              0.7413991278894523,
+              0.7429337970837542,
+              0.7413991278894523
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 2047,
+            "fringeCap": 6,
+            "varying": 1432,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 2057,
+            "fringeCap": 6,
+            "varying": 1432,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "c39f7a22b3f77d7582b244c996d2b28f9a20a9e1371ba7a3c4ab097b2a6a0436",
+          "c39f7a22b3f77d7582b244c996d2b28f9a20a9e1371ba7a3c4ab097b2a6a0436"
+        ],
+        "scores": [
+          {
+            "count": 2152,
+            "maxDelta": 16,
+            "total": 38520,
+            "arm": 32724,
+            "shaft": 1272,
+            "weakest": [
+              0.9323833659870678,
+              0.9323536022777141,
+              0.9323833659870678,
+              0.9323536022777141,
+              0.9448211970356923,
+              0.9447850870435989,
+              0.9448211970356923,
+              0.9447850870435989
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 512,
+      "quality": null,
+      "input": [
+        "0c60968efc3f1035526bfa1b7743ad807102251ab2da6e3350adac78272337ce",
+        "b7af1c4ad7085650dfd0cc9ebb4621ca54ecaaeb21ef0254aeb83513bcc9409f",
+        "a5f388654dd2b9c7e793bf7944312d4dfa3def8a84b24bd3aee0994a25dc4fec"
+      ],
+      "referenceMin": 139.9268798828125,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "0bd714090b0c0b7f8973b93e26f5fdd8ab6c26799a2473c3a90ccaf3fb74012f",
+          "0bd714090b0c0b7f8973b93e26f5fdd8ab6c26799a2473c3a90ccaf3fb74012f"
+        ],
+        "scores": [
+          {
+            "count": 1184,
+            "maxDelta": 172,
+            "total": 79532,
+            "arm": 12472,
+            "shaft": 54268,
+            "weakest": [
+              0.1497877874840136,
+              0.1497877874840136,
+              0.1497877874840136,
+              0.1497877874840136,
+              0.13812779748836462,
+              0.13812779748836462,
+              0.13812779748836462,
+              0.13812779748836462
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 2304,
+            "changed": 1568
+          },
+          {
+            "excluded": 2304,
+            "changed": 1568
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "0bd714090b0c0b7f8973b93e26f5fdd8ab6c26799a2473c3a90ccaf3fb74012f",
+          "0bd714090b0c0b7f8973b93e26f5fdd8ab6c26799a2473c3a90ccaf3fb74012f"
+        ],
+        "scores": [
+          {
+            "count": 1184,
+            "maxDelta": 172,
+            "total": 79532,
+            "arm": 12472,
+            "shaft": 54268,
+            "weakest": [
+              0.1497877874840136,
+              0.1497877874840136,
+              0.1497877874840136,
+              0.1497877874840136,
+              0.13812779748836462,
+              0.13812779748836462,
+              0.13812779748836462,
+              0.13812779748836462
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 2304,
+            "changed": 1568
+          },
+          {
+            "excluded": 2304,
+            "changed": 1568
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "4300ad66c170c77f4bf6efaee912fb997d976e155928585dd980af8c0daf98e2",
+          "4300ad66c170c77f4bf6efaee912fb997d976e155928585dd980af8c0daf98e2"
+        ],
+        "scores": [
+          {
+            "count": 1576,
+            "maxDelta": 96,
+            "total": 40352,
+            "arm": 33824,
+            "shaft": 488,
+            "weakest": [
+              0.7905074458630481,
+              0.7905074458630481,
+              0.7905074458630481,
+              0.7905074458630481,
+              0.7614634766559795,
+              0.7614634766559795,
+              0.7614634766559795,
+              0.7614634766559795
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 1536,
+            "fringeCap": 4,
+            "varying": 680,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 1536,
+            "fringeCap": 4,
+            "varying": 680,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "1dc1cd57bcf5806052c53461e2e18abb13040d2a959bf5501e5eb012b26923ae",
+          "1dc1cd57bcf5806052c53461e2e18abb13040d2a959bf5501e5eb012b26923ae"
+        ],
+        "scores": [
+          {
+            "count": 1576,
+            "maxDelta": 12,
+            "total": 34044,
+            "arm": 27516,
+            "shaft": 488,
+            "weakest": [
+              0.9390232588385754,
+              0.9390232588385754,
+              0.9390232588385754,
+              0.9390232588385754,
+              0.9385931311056815,
+              0.9385931311056815,
+              0.9385931311056815,
+              0.9385931311056815
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 512,
+      "quality": 0.98,
+      "input": [
+        "97d352e88e33413da678751f2e96b02d781a87eb9a0cb81e965e6055daad64a1",
+        "1bce2cf6730ccd564f7c9e75a7985cbc35da5e8d5c01e27ffa3ab6adae228f70",
+        "a4c3feb32281d0192baebc257a5d737fec66f7525438ff50772c3bc16f12decb"
+      ],
+      "referenceMin": 140.303955078125,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "77555ec7d03cd5a22517fec5f2705bc4435a6f6718e92606d68bfe637b432458",
+          "77555ec7d03cd5a22517fec5f2705bc4435a6f6718e92606d68bfe637b432458"
+        ],
+        "scores": [
+          {
+            "count": 8543,
+            "maxDelta": 170,
+            "total": 251555,
+            "arm": 15877,
+            "shaft": 129765,
+            "weakest": [
+              0.09297803297650917,
+              0.0957641705136952,
+              0.09522131525085628,
+              0.09166028862237706,
+              0.08403016894642336,
+              0.08704900392189836,
+              0.08768122913636581,
+              0.08565600642250269
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 12288,
+            "changed": 9021
+          },
+          {
+            "excluded": 12288,
+            "changed": 9019
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "77555ec7d03cd5a22517fec5f2705bc4435a6f6718e92606d68bfe637b432458",
+          "77555ec7d03cd5a22517fec5f2705bc4435a6f6718e92606d68bfe637b432458"
+        ],
+        "scores": [
+          {
+            "count": 8543,
+            "maxDelta": 170,
+            "total": 251555,
+            "arm": 15877,
+            "shaft": 129765,
+            "weakest": [
+              0.09297803297650917,
+              0.0957641705136952,
+              0.09522131525085628,
+              0.09166028862237706,
+              0.08403016894642336,
+              0.08704900392189836,
+              0.08768122913636581,
+              0.08565600642250269
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 12288,
+            "changed": 9021
+          },
+          {
+            "excluded": 12288,
+            "changed": 9019
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "b602f3d4e8daf642857bcbf8923c2148c1e9560c8c447bd3f2ce9a0da1185024",
+          "b602f3d4e8daf642857bcbf8923c2148c1e9560c8c447bd3f2ce9a0da1185024"
+        ],
+        "scores": [
+          {
+            "count": 3229,
+            "maxDelta": 86,
+            "total": 44861,
+            "arm": 34502,
+            "shaft": 772,
+            "weakest": [
+              0.7923531000758439,
+              0.7923531000758439,
+              0.7923531000758439,
+              0.7923531000758439,
+              0.7628508668034063,
+              0.7628508668034063,
+              0.7628508668034063,
+              0.7628508668034063
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 2510,
+            "fringeCap": 5,
+            "varying": 2566,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 2496,
+            "fringeCap": 5,
+            "varying": 2566,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "6087633025c1a02fae25c9d122dad56e991f5c5a490956ac8850749eaf8c9f73",
+          "6087633025c1a02fae25c9d122dad56e991f5c5a490956ac8850749eaf8c9f73"
+        ],
+        "scores": [
+          {
+            "count": 3229,
+            "maxDelta": 13,
+            "total": 38013,
+            "arm": 27654,
+            "shaft": 772,
+            "weakest": [
+              0.9396564860381436,
+              0.9396564860381436,
+              0.9396564860381436,
+              0.9396564860381436,
+              0.9398747353264327,
+              0.9398747353264327,
+              0.9398747353264327,
+              0.9398747353264327
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 512,
+      "quality": 0.9,
+      "input": [
+        "4a44bcb329b39bb43825273296aea8041f9d2954eae07599f5617574a0fc3d16",
+        "44065fa47c0bc6a325f5c957d8d9dd9905f5365027f000bc5b559cff6aa919fb",
+        "398783e69abdcc15d65d6cc81ea003357b48fc4c320243b1c26a0f33fb882a94"
+      ],
+      "referenceMin": 140.1309814453125,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "2dc28d9088134c43730dcbc1f1a6345d8713cbd7347f6132f7954e6254159865",
+          "2dc28d9088134c43730dcbc1f1a6345d8713cbd7347f6132f7954e6254159865"
+        ],
+        "scores": [
+          {
+            "count": 10163,
+            "maxDelta": 167,
+            "total": 264028,
+            "arm": 17135,
+            "shaft": 130402,
+            "weakest": [
+              0.08974214751882537,
+              0.09104014980677072,
+              0.09104014980677072,
+              0.0896088859505963,
+              0.08711622454878284,
+              0.0874036546984392,
+              0.08713950799666002,
+              0.08511545378637035
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 12288,
+            "changed": 10631
+          },
+          {
+            "excluded": 12288,
+            "changed": 10601
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "2dc28d9088134c43730dcbc1f1a6345d8713cbd7347f6132f7954e6254159865",
+          "2dc28d9088134c43730dcbc1f1a6345d8713cbd7347f6132f7954e6254159865"
+        ],
+        "scores": [
+          {
+            "count": 10163,
+            "maxDelta": 167,
+            "total": 264028,
+            "arm": 17135,
+            "shaft": 130402,
+            "weakest": [
+              0.08974214751882537,
+              0.09104014980677072,
+              0.09104014980677072,
+              0.0896088859505963,
+              0.08711622454878284,
+              0.0874036546984392,
+              0.08713950799666002,
+              0.08511545378637035
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 12288,
+            "changed": 10631
+          },
+          {
+            "excluded": 12288,
+            "changed": 10601
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "124af80c21ca27f6494faebf3af714ed1ac274e2c3c19857bbd5cdf9cd3761c7",
+          "124af80c21ca27f6494faebf3af714ed1ac274e2c3c19857bbd5cdf9cd3761c7"
+        ],
+        "scores": [
+          {
+            "count": 4486,
+            "maxDelta": 86,
+            "total": 50040,
+            "arm": 35080,
+            "shaft": 1180,
+            "weakest": [
+              0.7888643518382309,
+              0.7888643518382309,
+              0.7888643518382309,
+              0.7888643518382309,
+              0.7570966343374654,
+              0.7570966343374654,
+              0.7570966343374654,
+              0.7570966343374654
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 3859,
+            "fringeCap": 5,
+            "varying": 4533,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 3878,
+            "fringeCap": 5,
+            "varying": 4533,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "2e8b75783187adf219e5862db4c2470d70315e5e22778d5b60ce3450a3565e42",
+          "2e8b75783187adf219e5862db4c2470d70315e5e22778d5b60ce3450a3565e42"
+        ],
+        "scores": [
+          {
+            "count": 4486,
+            "maxDelta": 17,
+            "total": 43612,
+            "arm": 28652,
+            "shaft": 1180,
+            "weakest": [
+              0.9393530064328993,
+              0.9393530064328993,
+              0.9393530064328993,
+              0.9393530064328993,
+              0.9289846810970518,
+              0.9289846810970518,
+              0.9289846810970518,
+              0.9289846810970518
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 512,
+      "quality": 0.75,
+      "input": [
+        "4acfae92fc262acd24c4043c39e2d6445f3ba053f80c06ccb90cd445718a2397",
+        "1cdecc15a76491725875dfd17fec7c3fd0ec3dcddf2bbe9e9530cad2a0bfa1d2",
+        "1eadd50e31ba7b63bddc0a4c0263f7e6c8aaa32d14fcce095adf499726e56896"
+      ],
+      "referenceMin": 139.8980712890625,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "b47b53bc5294de81582a00859be148c1302408fc5bc969657ecacf63036c234d",
+          "b47b53bc5294de81582a00859be148c1302408fc5bc969657ecacf63036c234d"
+        ],
+        "scores": [
+          {
+            "count": 9803,
+            "maxDelta": 165,
+            "total": 271944,
+            "arm": 16853,
+            "shaft": 130986,
+            "weakest": [
+              0.09234942171628296,
+              0.09190818889965724,
+              0.09234942171628296,
+              0.09234942171628296,
+              0.08432135526021123,
+              0.08285316747770029,
+              0.08315715349434352,
+              0.08285316747770029
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 12288,
+            "changed": 10329
+          },
+          {
+            "excluded": 12288,
+            "changed": 10343
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "b47b53bc5294de81582a00859be148c1302408fc5bc969657ecacf63036c234d",
+          "b47b53bc5294de81582a00859be148c1302408fc5bc969657ecacf63036c234d"
+        ],
+        "scores": [
+          {
+            "count": 9803,
+            "maxDelta": 165,
+            "total": 271944,
+            "arm": 16853,
+            "shaft": 130986,
+            "weakest": [
+              0.09234942171628296,
+              0.09190818889965724,
+              0.09234942171628296,
+              0.09234942171628296,
+              0.08432135526021123,
+              0.08285316747770029,
+              0.08315715349434352,
+              0.08285316747770029
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 12288,
+            "changed": 10329
+          },
+          {
+            "excluded": 12288,
+            "changed": 10343
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "53dd8c71205e73daaa828cd73ed9bf667c5ec38665b2dcc7528f8587f92e2693",
+          "53dd8c71205e73daaa828cd73ed9bf667c5ec38665b2dcc7528f8587f92e2693"
+        ],
+        "scores": [
+          {
+            "count": 4158,
+            "maxDelta": 85,
+            "total": 54715,
+            "arm": 35924,
+            "shaft": 1988,
+            "weakest": [
+              0.7925607626999635,
+              0.7925607626999635,
+              0.7925607626999635,
+              0.7925607626999635,
+              0.7596230573393624,
+              0.7596230573393624,
+              0.7596230573393624,
+              0.7596230573393624
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 4132,
+            "fringeCap": 6,
+            "varying": 4428,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 4139,
+            "fringeCap": 6,
+            "varying": 4428,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "6a6176696f1dce5e52e4eb28b9195c8c87ba75e74bc2df44894fa94797fbf968",
+          "6a6176696f1dce5e52e4eb28b9195c8c87ba75e74bc2df44894fa94797fbf968"
+        ],
+        "scores": [
+          {
+            "count": 4158,
+            "maxDelta": 16,
+            "total": 47271,
+            "arm": 28480,
+            "shaft": 1988,
+            "weakest": [
+              0.9436739003420638,
+              0.9436739003420638,
+              0.9436739003420638,
+              0.9436739003420638,
+              0.9350043940531927,
+              0.9350043940531927,
+              0.9350043940531927,
+              0.9350043940531927
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 320,
+      "quality": null,
+      "input": [
+        "e1a676170f588081ecb23160f5aed85eba764f50604ec1e5eaba023de692c262",
+        "22bc0e8ac9baf8c1cf7cd473708817c4aafc919f13a77b4c95ecf504c08dcf9e",
+        "5daf1de0456d75ff3984c9b1cca357bd84a3bc09107888880875e1dc34b25e8f"
+      ],
+      "referenceMin": 106.802734375,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "fe6be9288292ac644b8abd93c4f8a4270f26cade29204bd7d840c794b896e54e",
+          "fe6be9288292ac644b8abd93c4f8a4270f26cade29204bd7d840c794b896e54e"
+        ],
+        "scores": [
+          {
+            "count": 1600,
+            "maxDelta": 174,
+            "total": 87100,
+            "arm": 14736,
+            "shaft": 55316,
+            "weakest": [
+              0.12118632717224266,
+              0.12118632717224266,
+              0.12118632717224266,
+              0.12118632717224266,
+              0.14553083225133953,
+              0.14553083225133953,
+              0.14553083225133953,
+              0.14553083225133953
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 2960,
+            "changed": 1960
+          },
+          {
+            "excluded": 2960,
+            "changed": 1960
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "fe6be9288292ac644b8abd93c4f8a4270f26cade29204bd7d840c794b896e54e",
+          "fe6be9288292ac644b8abd93c4f8a4270f26cade29204bd7d840c794b896e54e"
+        ],
+        "scores": [
+          {
+            "count": 1600,
+            "maxDelta": 174,
+            "total": 87100,
+            "arm": 14736,
+            "shaft": 55316,
+            "weakest": [
+              0.12118632717224266,
+              0.12118632717224266,
+              0.12118632717224266,
+              0.12118632717224266,
+              0.14553083225133953,
+              0.14553083225133953,
+              0.14553083225133953,
+              0.14553083225133953
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 2960,
+            "changed": 1960
+          },
+          {
+            "excluded": 2960,
+            "changed": 1960
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "149991eb8177f3d242109e76c837f80f611deb23f18d83a769cc5f0aa0b0eff7",
+          "149991eb8177f3d242109e76c837f80f611deb23f18d83a769cc5f0aa0b0eff7"
+        ],
+        "scores": [
+          {
+            "count": 1632,
+            "maxDelta": 59,
+            "total": 30112,
+            "arm": 24112,
+            "shaft": 912,
+            "weakest": [
+              0.8023181632336562,
+              0.8023181632336562,
+              0.8023181632336562,
+              0.8023181632336562,
+              0.8730775560960444,
+              0.8730775560960444,
+              0.8730775560960444,
+              0.8730775560960444
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 1616,
+            "fringeCap": 5,
+            "varying": 736,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 1616,
+            "fringeCap": 5,
+            "varying": 736,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "b23b3ba372c18dc36993172c971d41f564f0a3c99a9510c078b7701bd50a990a",
+          "b23b3ba372c18dc36993172c971d41f564f0a3c99a9510c078b7701bd50a990a"
+        ],
+        "scores": [
+          {
+            "count": 1632,
+            "maxDelta": 12,
+            "total": 32880,
+            "arm": 26880,
+            "shaft": 912,
+            "weakest": [
+              0.9383855686672589,
+              0.9383855686672589,
+              0.9383855686672589,
+              0.9383855686672589,
+              0.9409962876945303,
+              0.9409962876945303,
+              0.9409962876945303,
+              0.9409962876945303
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 320,
+      "quality": 0.98,
+      "input": [
+        "deb0cf526e5b58a88673ea442ff6d5c207e5b904c4e2b0a747bb7f2114ebe9b9",
+        "a695997d2e27dd840ceb397050e10120c53ca0a59fcae81a9293e0318b1c442c",
+        "6b79505dbb9ad993e5716a694e713d21e71f220bbfdfcea86446db13f2eb784c"
+      ],
+      "referenceMin": 106.6116943359375,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "5951910200d20df431de9665d0a9d570b2c9a2d2a9ea18e3c70d95811813449f",
+          "5951910200d20df431de9665d0a9d570b2c9a2d2a9ea18e3c70d95811813449f"
+        ],
+        "scores": [
+          {
+            "count": 24918,
+            "maxDelta": 208,
+            "total": 2107077,
+            "arm": 28927,
+            "shaft": 213734,
+            "weakest": [
+              -0.0002708756759799235,
+              0.12511658448980165,
+              0.1902228151913528,
+              -0.019137491709699892,
+              -0.0014043128873153265,
+              0.15266521597587512,
+              0.2266777960595995,
+              -0.0035662697971777534
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 25760,
+            "changed": 24949
+          },
+          {
+            "excluded": 25760,
+            "changed": 24944
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "5951910200d20df431de9665d0a9d570b2c9a2d2a9ea18e3c70d95811813449f",
+          "5951910200d20df431de9665d0a9d570b2c9a2d2a9ea18e3c70d95811813449f"
+        ],
+        "scores": [
+          {
+            "count": 24918,
+            "maxDelta": 208,
+            "total": 2107077,
+            "arm": 28927,
+            "shaft": 213734,
+            "weakest": [
+              -0.0002708756759799235,
+              0.12511658448980165,
+              0.1902228151913528,
+              -0.019137491709699892,
+              -0.0014043128873153265,
+              0.15266521597587512,
+              0.2266777960595995,
+              -0.0035662697971777534
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 25760,
+            "changed": 24949
+          },
+          {
+            "excluded": 25760,
+            "changed": 24944
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "f3c924e55f539fc4c35b74014912928937525ef5fa0129560160cdf4c340b981",
+          "f3c924e55f539fc4c35b74014912928937525ef5fa0129560160cdf4c340b981"
+        ],
+        "scores": [
+          {
+            "count": 3394,
+            "maxDelta": 55,
+            "total": 34811,
+            "arm": 25045,
+            "shaft": 1144,
+            "weakest": [
+              0.8040161716296426,
+              0.8045740677416321,
+              0.8024198303584158,
+              0.805796031753721,
+              0.8706545493219159,
+              0.8730885435407136,
+              0.8738542851025289,
+              0.8741261934223082
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 3040,
+            "fringeCap": 5,
+            "varying": 3379,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 2867,
+            "fringeCap": 5,
+            "varying": 3379,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "047b9c084bf194ff91ac44c3c3318720c37edf73182e1761e5fa531325e83f48",
+          "047b9c084bf194ff91ac44c3c3318720c37edf73182e1761e5fa531325e83f48"
+        ],
+        "scores": [
+          {
+            "count": 3394,
+            "maxDelta": 14,
+            "total": 37156,
+            "arm": 27390,
+            "shaft": 1144,
+            "weakest": [
+              0.9390336246419472,
+              0.9402058919449677,
+              0.9379403631857697,
+              0.9402922237205193,
+              0.9377848222137598,
+              0.9387774217683578,
+              0.93815629927075,
+              0.939088090661285
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 320,
+      "quality": 0.9,
+      "input": [
+        "94bbe6c62e89b68f44c5f438218bc4fed3f196fd66120996d268107e34c3622b",
+        "9096082cfe91655716958cd58f7e1e2bef94bec147b79e9217da4df68f7bcc21",
+        "4a055a929d929ad88d0e14e2350484b3d9b7aa9e1644fa7df0063bb284d8f4e3"
+      ],
+      "referenceMin": 104.9267578125,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "17f46eb568391e09c855070705dfa0fd1535febadd5381d385f7e5e886958974",
+          "17f46eb568391e09c855070705dfa0fd1535febadd5381d385f7e5e886958974"
+        ],
+        "scores": [
+          {
+            "count": 25620,
+            "maxDelta": 207,
+            "total": 2138593,
+            "arm": 30399,
+            "shaft": 214664,
+            "weakest": [
+              0,
+              0.12865572885964122,
+              0.1917350108202904,
+              -0.019313299069973623,
+              -0.005251645209269224,
+              0.1510385296318604,
+              0.2247733787641802,
+              -0.004345564420316691
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 25760,
+            "changed": 25621
+          },
+          {
+            "excluded": 25760,
+            "changed": 25622
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "17f46eb568391e09c855070705dfa0fd1535febadd5381d385f7e5e886958974",
+          "17f46eb568391e09c855070705dfa0fd1535febadd5381d385f7e5e886958974"
+        ],
+        "scores": [
+          {
+            "count": 25620,
+            "maxDelta": 207,
+            "total": 2138593,
+            "arm": 30399,
+            "shaft": 214664,
+            "weakest": [
+              0,
+              0.12865572885964122,
+              0.1917350108202904,
+              -0.019313299069973623,
+              -0.005251645209269224,
+              0.1510385296318604,
+              0.2247733787641802,
+              -0.004345564420316691
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 25760,
+            "changed": 25621
+          },
+          {
+            "excluded": 25760,
+            "changed": 25622
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "b294254183aa4836c9e027fe6fbd4d68701cf41c0d810a43749bb34ccabfc191",
+          "b294254183aa4836c9e027fe6fbd4d68701cf41c0d810a43749bb34ccabfc191"
+        ],
+        "scores": [
+          {
+            "count": 4395,
+            "maxDelta": 55,
+            "total": 38554,
+            "arm": 25192,
+            "shaft": 1586,
+            "weakest": [
+              0.8173699538301847,
+              0.7986418106155297,
+              0.8154797054882867,
+              0.7983023397690515,
+              0.884149823065142,
+              0.8738250378725657,
+              0.8837815365472169,
+              0.8760795173076615
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 4302,
+            "fringeCap": 6,
+            "varying": 4875,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 4171,
+            "fringeCap": 6,
+            "varying": 4875,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "8efb41baa36167c65c982cb7c5aa80081d40ed095c500660a4ff694661d7dff6",
+          "8efb41baa36167c65c982cb7c5aa80081d40ed095c500660a4ff694661d7dff6"
+        ],
+        "scores": [
+          {
+            "count": 4396,
+            "maxDelta": 14,
+            "total": 40341,
+            "arm": 26979,
+            "shaft": 1586,
+            "weakest": [
+              0.9549895620338281,
+              0.9388315507061166,
+              0.9543415857746632,
+              0.9391396707381837,
+              0.9477440369522316,
+              0.9443524247567943,
+              0.9476029607577493,
+              0.9446766641631072
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    },
+    {
+      "object": "console",
+      "side": 320,
+      "quality": 0.75,
+      "input": [
+        "fe8b41dcc8a38e85373f060f0648faf812bf1d33ac02949aac0c3672ffab5a0e",
+        "9d3448d839860f698eea35552eeab3c334811cb4d9a64391f3ce3b1070405cf6",
+        "258876988e5553dd0824f9bc3b6de3629483171b97241950bd6b94e2b386c14b"
+      ],
+      "referenceMin": 105.11474609375,
+      "valid": 8,
+      "history8": {
+        "different": 0,
+        "png": [
+          "98cea75a8b63ec7adf64239173b10425bea662f94954cccf7eefe7c874865bbc",
+          "98cea75a8b63ec7adf64239173b10425bea662f94954cccf7eefe7c874865bbc"
+        ],
+        "scores": [
+          {
+            "count": 25669,
+            "maxDelta": 202,
+            "total": 2181169,
+            "arm": 31822,
+            "shaft": 214298,
+            "weakest": [
+              0,
+              0.1251674182623156,
+              0.18766362222486574,
+              -0.01742238992867083,
+              -0.0005410119172605299,
+              0.16001897494258482,
+              0.2310247810734314,
+              -0.009136465305213002
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 25760,
+            "changed": 25674
+          },
+          {
+            "excluded": 25760,
+            "changed": 25664
+          }
+        ]
+      },
+      "history16": {
+        "different": 0,
+        "png": [
+          "98cea75a8b63ec7adf64239173b10425bea662f94954cccf7eefe7c874865bbc",
+          "98cea75a8b63ec7adf64239173b10425bea662f94954cccf7eefe7c874865bbc"
+        ],
+        "scores": [
+          {
+            "count": 25669,
+            "maxDelta": 202,
+            "total": 2181169,
+            "arm": 31822,
+            "shaft": 214298,
+            "weakest": [
+              0,
+              0.1251674182623156,
+              0.18766362222486574,
+              -0.01742238992867083,
+              -0.0005410119172605299,
+              0.16001897494258482,
+              0.2310247810734314,
+              -0.009136465305213002
+            ],
+            "pass50": 0,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 25760,
+            "changed": 25674
+          },
+          {
+            "excluded": 25760,
+            "changed": 25664
+          }
+        ]
+      },
+      "consensus": {
+        "different": 0,
+        "png": [
+          "f62c2a78fa1d0891b462a82c78f285a2169774b60f218100628c2ce364b51ec2",
+          "f62c2a78fa1d0891b462a82c78f285a2169774b60f218100628c2ce364b51ec2"
+        ],
+        "scores": [
+          {
+            "count": 5262,
+            "maxDelta": 56,
+            "total": 47672,
+            "arm": 26795,
+            "shaft": 2276,
+            "weakest": [
+              0.7981112045916052,
+              0.8082781313513958,
+              0.7982975798670314,
+              0.8049368291656261,
+              0.8722035940236561,
+              0.8729830571095598,
+              0.8737928231332017,
+              0.8701391593943412
+            ],
+            "pass50": 8,
+            "pass90": 0
+          }
+        ],
+        "reports": [
+          {
+            "excluded": 896,
+            "changed": 5080,
+            "fringeCap": 7,
+            "varying": 5454,
+            "outside": 0
+          },
+          {
+            "excluded": 896,
+            "changed": 5140,
+            "fringeCap": 7,
+            "varying": 5454,
+            "outside": 0
+          }
+        ]
+      },
+      "midpoint": {
+        "different": 0,
+        "png": [
+          "f351bf4fb3fe4886c01fdccfc00bd0f0792ce13b58793964f4417e0c76d8a624",
+          "f351bf4fb3fe4886c01fdccfc00bd0f0792ce13b58793964f4417e0c76d8a624"
+        ],
+        "scores": [
+          {
+            "count": 5265,
+            "maxDelta": 17,
+            "total": 48187,
+            "arm": 27310,
+            "shaft": 2276,
+            "weakest": [
+              0.940763711165829,
+              0.9580974743380404,
+              0.9409457595904323,
+              0.9571186651570733,
+              0.9326761815558782,
+              0.9436179650742463,
+              0.9316595052839391,
+              0.9444865863464793
+            ],
+            "pass50": 8,
+            "pass90": 8
+          }
+        ]
+      },
+      "controls": {
+        "consensusInverted": 0,
+        "midpointInverted": 896,
+        "cornerRejected": 1
+      }
+    }
+  ]
+}

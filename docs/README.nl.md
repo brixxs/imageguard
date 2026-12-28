@@ -1,5 +1,29 @@
 # Brixxs ImageGuard
 
+**ImageGuard is gratis en open source onder de MIT-licentie.** Je foto blijft op je apparaat. Er is geen account nodig. Houd het origineel privé. Alles wat zichtbaar blijft, kan worden gekopieerd.
+
+## Kan de rand een afgedekte pijl verraden?
+
+[**Raad de pijl in vier rondes**](https://brixxs.github.io/imageguard/halo/?play=1&lang=nl) · [Open de editor](https://brixxs.github.io/imageguard/halo/?lang=nl) · [Onderzoek en broncode](../research/halo/README.md) · [JavaScript SDK](../sdk/README.md)
+
+Op vier fictieve productfoto’s herkende een getraind model **2.898 van 3.072** afgedekte pijlen. Na correctie voor de JPEG-rand waren dat er **768**, precies één op vier. In alle 768 groepen leverden de vier richtingen per groep dezelfde pixels op. Het model kende de plek en de mogelijke pijlen. Er is in deze proef geen generatieve AI getest.
+
+### Werkt dit ook met andere tekens?
+
+In een [tweede proef](../research/halo/holdout/README.md) voegden we de cijfers 0 tot en met 9 toe aan zes nieuwe fotografische achtergronden. Een model dat telkens op de andere vijf achtergronden was getraind herkende 11.666 van 17.280 strak afgedekte cijfers (67,5%). Met de JPEG-rand waren dat er 1.728 (10%). Alle tien versies per groep kregen dezelfde pixels. Het ging om bekende vormen en locaties.
+
+### Wat als het vlak ook een belangrijk onderdeel wist?
+
+Met twee varianten op dezelfde positie kun je **Behoud de rand met alle varianten** kiezen. Laat smalle vlakken op een egale ondergrond vanaf de lange zijden invullen. Op de twee testpanelen bleven alle 176 gemeten wijzers boven 98% van hun oorspronkelijke lokale contrast. Bij een harde kleurgrens vervaagde het beeld. Gebruik steeds dezelfde set en publiceer één gezamenlijke PNG. [Proef en tegenvoorbeeld](../research/halo/consensus/BRIDGE.md)
+
+### Probeer de editor
+
+Kies op de voorbeeldradio eerst **Geen bewerking** en daarna **Eén JPEG · raster vanaf linksboven**. Draai de pijl. Bekijk de drie vergrotingen en controleer de PNG. Open je eigen foto en sleep een vlak om het detail. Bij meerdere varianten moet hetzelfde vlak alle mogelijke posities omvatten. Als de bewerkingsgeschiedenis onbekend is, kunnen er sporen achterblijven. Een te ruime rand kan andere onderdelen wissen. [Bekijk de mislukkingen](../research/halo/stress/README.md).
+
+**[Versie 0.9.0](https://github.com/brixxs/imageguard/releases/tag/v0.9.0)** · [Download de editor als één HTML-bestand](https://github.com/brixxs/imageguard/releases/download/v0.9.0/ImageGuard.html) · [Download de onderzoeksset](https://github.com/brixxs/imageguard/releases/download/v0.9.0/ImageGuard-Halo-Lab.zip)
+
+Sla het HTML-bestand op en open het in je browser om offline te werken.
+
 **Acht streepjes, 256 ontwerpen. Zie je welke versie we hebben gepubliceerd?**
 
 [**Doe de blindtest**](https://brixxs.github.io/imageguard/research/ends/match.html?contrast=5&lang=nl) · [**Open de editor**](https://brixxs.github.io/imageguard/ends/?lang=nl) · [**Download de offlineversie**](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip) · [**Bekijk de SDK**](../sdk/README.md)
@@ -63,11 +87,11 @@ Probeer ook **Hoog contrast**. Bij een limiet van 12 weigert de editor de export
 
 ### Voor developers
 
-De [JavaScript-bibliotheek](../sdk/README.md) werkt lokaal in Node, browsers en Web Workers. TypeScript-definities zijn inbegrepen. Download het [pakket van GitHub](https://github.com/brixxs/imageguard/releases/download/v0.8.0/brixxs-imageguard-0.8.0.tgz) en installeer het lokaal.
+De [JavaScript-bibliotheek](../sdk/README.md) werkt lokaal in Node, browsers en Web Workers. TypeScript-definities zijn inbegrepen. Download het [pakket van GitHub](https://github.com/brixxs/imageguard/releases/download/v0.9.0/brixxs-imageguard-0.9.0.tgz) en installeer het lokaal.
 
 ```sh
-curl -fsSLO https://github.com/brixxs/imageguard/releases/download/v0.8.0/brixxs-imageguard-0.8.0.tgz
-npm install --offline --ignore-scripts ./brixxs-imageguard-0.8.0.tgz
+curl -fsSLO https://github.com/brixxs/imageguard/releases/download/v0.9.0/brixxs-imageguard-0.9.0.tgz
+npm install --offline --ignore-scripts ./brixxs-imageguard-0.9.0.tgz
 ```
 
 [Download het testpakket](https://github.com/brixxs/imageguard/releases/download/v0.6.0/Brixxs-ImageGuard-Screenshot-Kit.zip) met veertien screenshots, de oorspronkelijke opdracht, een leeg meetformulier en de lokale Python-meting voor de contrastrijke wijzers. [Handleiding](KIT.md)

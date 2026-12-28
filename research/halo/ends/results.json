@@ -1,0 +1,4333 @@
+{
+  "protocol": "halo-ends-1",
+  "chrome": "159.0.8154.113",
+  "deviceScaleFactor": 1,
+  "sha256": {
+    "plan": "e0d02cc74a55b95803f80c03ebe0993762f434c3e242fe5e4b4d4c55b296e5e6",
+    "script": "106be56dc67b093b1a9cd4c38aed580122616becc2254d32ade957eb57c037ae",
+    "engine": "62c07ad93d5c9c636eea0002b2465c8ad4308c6bab70dc4f4117157aa245f404",
+    "archive": "61aee7e128d90b3cd80d441c5466d946e898829e1fc78790e6bb48a04857f0a3"
+  },
+  "rows": [
+    {
+      "object": "rack",
+      "side": 640,
+      "quality": null,
+      "oracle": 0,
+      "input": {
+        "differentPixels": 896,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "5d36eac44cc02556911cf3e2593ef53633f050aacb05e9f7fd33b3ab92d43893",
+            "484f7859d72e2ac65a1b99d0e9008125fa1d320ae6361b71de79d07d4d13e959"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "b9dfde0756db2e59024658174b3f76213f632a746f1e887f038407327fe206b0",
+              "d1e53cbc268626be5ce64e44ca2ab7672a2e71424ef7d04de9fd65251ab6a7d9"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "688092d37f42aeedb6048d1abde1216ed03aefac2ff34774f52542dbca942e04",
+              "456b9c861e67e8a8c60503f1d4684acae4b86400d06263ee72a3b5da31783fe8"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "5d553d1cbc9b3e4c93ea8361de50ebdefda7bb6f5be6ff46ea29bcb51dd48301",
+              "bbc75d5e67ea4345999124963e38ffb7b3ef2d651fb91df61756912aaf3915b6"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 768,
+            "maxDelta": 203,
+            "totalAbsoluteDelta": 83672
+          },
+          {
+            "pixels": 768,
+            "maxDelta": 203,
+            "totalAbsoluteDelta": 83672
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "cf1b0f466ac62c9aef7fdf355a4e40d35caac245711a2c4b93ea9c5f9c107b1d",
+            "cf1b0f466ac62c9aef7fdf355a4e40d35caac245711a2c4b93ea9c5f9c107b1d"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "d8cbda247de631b8834d87776103c55eaf31431a3df55c531407e354015be419",
+              "d8cbda247de631b8834d87776103c55eaf31431a3df55c531407e354015be419"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "cfa428b671bafdaeff236a5e8c0447466061d62e7260c7668a083b725260e252",
+              "cfa428b671bafdaeff236a5e8c0447466061d62e7260c7668a083b725260e252"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "916ae7253fb54ab232736f970f5cbeedc846a7a6fd3f28fb35622f71e492a972",
+              "916ae7253fb54ab232736f970f5cbeedc846a7a6fd3f28fb35622f71e492a972"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 15216,
+            "maxDelta": 198,
+            "totalAbsoluteDelta": 576341
+          },
+          {
+            "pixels": 15186,
+            "maxDelta": 198,
+            "totalAbsoluteDelta": 576345
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "b590abf3f05dfabc433dcf5582def96b43d5a08e578bc6ea1f0d75965fa6a157",
+            "b590abf3f05dfabc433dcf5582def96b43d5a08e578bc6ea1f0d75965fa6a157"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "2174f0309ed8d8657516f015bde496158258a94a96ae5879212b1e40afd79405",
+              "2174f0309ed8d8657516f015bde496158258a94a96ae5879212b1e40afd79405"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "c5b272f7bb184a2b125ded8c2334aa13371088ffa46b9ab24257e3b866f1870b",
+              "c5b272f7bb184a2b125ded8c2334aa13371088ffa46b9ab24257e3b866f1870b"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "e70754a9bf6b9fe943eaf275cf6bbac83456394b2734a5c45289880632ed1a40",
+              "e70754a9bf6b9fe943eaf275cf6bbac83456394b2734a5c45289880632ed1a40"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 1024,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 768,
+            "maxDelta": 203,
+            "totalAbsoluteDelta": 83672
+          },
+          {
+            "pixels": 768,
+            "maxDelta": 203,
+            "totalAbsoluteDelta": 83672
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "cf1b0f466ac62c9aef7fdf355a4e40d35caac245711a2c4b93ea9c5f9c107b1d",
+            "cf1b0f466ac62c9aef7fdf355a4e40d35caac245711a2c4b93ea9c5f9c107b1d"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "d8cbda247de631b8834d87776103c55eaf31431a3df55c531407e354015be419",
+              "d8cbda247de631b8834d87776103c55eaf31431a3df55c531407e354015be419"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "cfa428b671bafdaeff236a5e8c0447466061d62e7260c7668a083b725260e252",
+              "cfa428b671bafdaeff236a5e8c0447466061d62e7260c7668a083b725260e252"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "916ae7253fb54ab232736f970f5cbeedc846a7a6fd3f28fb35622f71e492a972",
+              "916ae7253fb54ab232736f970f5cbeedc846a7a6fd3f28fb35622f71e492a972"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "rack",
+      "side": 640,
+      "quality": 0.98,
+      "oracle": 7,
+      "input": {
+        "differentPixels": 1496,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "6774bf08166b19605a72991f5e61e36b1e6d67071f3d517be10fd5eee6627bab",
+            "d3a52d1f419723218a016880b522108ce5ec452d77d331da21aad3bc784b3c47"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "d9886d54c305334ebe2f6bc799ac7664380af8a927b226e1e64c1cfb800d7837",
+              "7de9ca56a027b53a56a54765d56cf4e2b52b95059748a804826f1df8d50cc076"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "9ee48fc3eb9cb52b76e9de80cb50ab0c4691cfc474317abc5831cc2675f257d6",
+              "39e6141393c6a8beecfab5875274a401b0bae9916571078c313da70f540aaf0c"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "0bd443474ca46d78601632fc9c88b85ac16a8e7641e611589a4f80dfb1940a19",
+              "62320f48b6d20deddecae720b5adb36b237a0571f70d0b468b82f27957aa8edd"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 541,
+        "differentPixels": 698,
+        "edits": [
+          {
+            "pixels": 815,
+            "maxDelta": 192,
+            "totalAbsoluteDelta": 86098
+          },
+          {
+            "pixels": 760,
+            "maxDelta": 192,
+            "totalAbsoluteDelta": 85688
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "a9933c397f4214c02ec755becd7ec14a5e55e105e3b4fb258ad67821fd7b79c7",
+            "07baacd7b5bba4fc40ec3462a2e5371eee06d66137727245e0b4f6085c8b7448"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "765dff64786848b00a52d8a3bf3269f6d60d7b6d2373b062df701cbc1524e087",
+              "8b212a621b02f51a6ce0d22ccde059f2e870d2aaf1fa83f0428db8a2d7fa3d9d"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "fe1b3a8dfdc660784dbac95c91b56e4b7a9c93806468675a6d09013c148495ef",
+              "9aca9a43463178d7cde925c50d09346916277ad8692a30df2d5e5ac2ded62751"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "8af48a7f201a765f10dd568de0f9b8884314e579f9b14b62b8c2eb5f50a7136e",
+              "3df7226b63753675b01e900b43a2aaa3352070c5fdb4b957ec51237567be220a"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 13699,
+            "maxDelta": 191,
+            "totalAbsoluteDelta": 600122
+          },
+          {
+            "pixels": 13685,
+            "maxDelta": 191,
+            "totalAbsoluteDelta": 600002
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "d89c3244405c4be4fab1ed23b5af1bd28c7d097a138469bbeb2d59005dddfa30",
+            "d89c3244405c4be4fab1ed23b5af1bd28c7d097a138469bbeb2d59005dddfa30"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "7f97ee5d8e283f3cd7d833d51e17feeb7879613f8b3e77db0b1b865aa85b994f",
+              "7f97ee5d8e283f3cd7d833d51e17feeb7879613f8b3e77db0b1b865aa85b994f"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "e7d85bb60220264144fc60da7cd8d6d80abe7de97d38a235f70df571d90ec441",
+              "e7d85bb60220264144fc60da7cd8d6d80abe7de97d38a235f70df571d90ec441"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "0e885dc6d0014a5fa0ec43f6360ecbeb12b0771276f6d3b709b567716e03807c",
+              "0e885dc6d0014a5fa0ec43f6360ecbeb12b0771276f6d3b709b567716e03807c"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 7200,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 4315,
+            "maxDelta": 217,
+            "totalAbsoluteDelta": 267729
+          },
+          {
+            "pixels": 4250,
+            "maxDelta": 217,
+            "totalAbsoluteDelta": 267527
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "2e48b7723563868ccfb15f92dd4708d31d02176deb7c521e9e4ea0a1e451a941",
+            "2e48b7723563868ccfb15f92dd4708d31d02176deb7c521e9e4ea0a1e451a941"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "41242ecde254a49899624d66757562fdb3242efbceef0d6a05991a120272e478",
+              "41242ecde254a49899624d66757562fdb3242efbceef0d6a05991a120272e478"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "a526b90b49c34d8d1255b98d73260b7f81339fc732e2987f2aabd5c5d6c321ec",
+              "a526b90b49c34d8d1255b98d73260b7f81339fc732e2987f2aabd5c5d6c321ec"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "cd3364963574396f2d661d5168f585729dcddf5cbb291b2443dd467046bcc6b8",
+              "cd3364963574396f2d661d5168f585729dcddf5cbb291b2443dd467046bcc6b8"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "rack",
+      "side": 640,
+      "quality": 0.9,
+      "oracle": 7,
+      "input": {
+        "differentPixels": 2178,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "dbb61e45742c66d2b055e026c756b1c81db029601a5d8e3dbd60b87435ce92bf",
+            "16d19e790d329b291a2ec813a11b5db4205caee9674fac102bc8fd7256b78613"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "b7c251b383162278bbbeea3e3c4fd20b1b5ff412eea3c482ff9253bbfdff90dd",
+              "92d61c3b0b99297dabd0fc65db470d5414bd34ad407656bf657d0abb93c7ac57"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "ee44b7e0106ffcd8e0ca069f673d05299e98379b9510cd850c9901e9acd0e24d",
+              "9b41b8baa0149022e087e6a852c6f7f43fbc64837fe69f36f278eb8889ee51c4"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "69c612f59e1d15432aefe2871c052fcb3f6f94ae0b57f95d7df38eb2c65eee06",
+              "d98a6816826d89e2b0ab1ccda15b7fdd72b9531ebcfb257c50a02edc1d0a358c"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 1166,
+        "differentPixels": 1773,
+        "edits": [
+          {
+            "pixels": 851,
+            "maxDelta": 192,
+            "totalAbsoluteDelta": 86608
+          },
+          {
+            "pixels": 783,
+            "maxDelta": 192,
+            "totalAbsoluteDelta": 86660
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "589034ab67f02bde6b00da12610c59ff3fbfd05678904fc0e73b239f18fc93b7",
+            "382622b17e4ff744df257ed0fdaf64b541d01966b3cc8c3f300da7698f8885a1"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "cf3ad8d94e9799f6a8b38193ed73aa780568f808690d08a7ea443a8820fd4872",
+              "9b28c01f5f746b86c4b32538ecfbfe9b9244dc37a84e87f4b702c08018674d4b"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "59dad08764419fff8fa5ce77889a2f99fdea9af124fa4fa3fb0e071a75e7fc0e",
+              "2c239b82aaed149f55b5fd005ba9f320815ebcff6afdfb00c61ce7e23b209583"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "f03afbb449b4d093525ade98ee5287b4369e71fece43e9a10c1d253c93feeeba",
+              "88523f5072f63c28c2ef32c0c27a0bdcb13991ce519c95ef69c917947c6c45a9"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 15385,
+            "maxDelta": 194,
+            "totalAbsoluteDelta": 612942
+          },
+          {
+            "pixels": 15248,
+            "maxDelta": 195,
+            "totalAbsoluteDelta": 612254
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "e841b37dfcf692fcda33db02cffcf6993065c458b6aeaef3b88760e75193b111",
+            "e841b37dfcf692fcda33db02cffcf6993065c458b6aeaef3b88760e75193b111"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "4c2f1baf49fe790b2c1411adec6eccbe53990a7b1359f990eba5853116b6a9bd",
+              "4c2f1baf49fe790b2c1411adec6eccbe53990a7b1359f990eba5853116b6a9bd"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "9c1265417ff3eabf979a6897cee29648923d246498378f96c678aa3df9cd9794",
+              "9c1265417ff3eabf979a6897cee29648923d246498378f96c678aa3df9cd9794"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "10dd5a8e7e3f9fdba2c23e311570db6cf38cd6e4062d44b9acb4987694f3b761",
+              "10dd5a8e7e3f9fdba2c23e311570db6cf38cd6e4062d44b9acb4987694f3b761"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 7200,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 5560,
+            "maxDelta": 222,
+            "totalAbsoluteDelta": 275386
+          },
+          {
+            "pixels": 5286,
+            "maxDelta": 223,
+            "totalAbsoluteDelta": 273912
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "5f2dce022f5fbdad1ae6a198927d63f5dd539966f1e17eea450bd9f62709fdb1",
+            "5f2dce022f5fbdad1ae6a198927d63f5dd539966f1e17eea450bd9f62709fdb1"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "332c9a6787ce52c52e8dcc04dab1b558ea039f97fa04a5c2f533ff029790c0a1",
+              "332c9a6787ce52c52e8dcc04dab1b558ea039f97fa04a5c2f533ff029790c0a1"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "94b414e9d5f5864232628f1a31c146c1ad581f2312a4fc06abfcdae9c4104090",
+              "94b414e9d5f5864232628f1a31c146c1ad581f2312a4fc06abfcdae9c4104090"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "9fdcf9da858f4a12a3983b5971ea5619cddb7fd5c1497f0015dc1caf7d5444b6",
+              "9fdcf9da858f4a12a3983b5971ea5619cddb7fd5c1497f0015dc1caf7d5444b6"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "rack",
+      "side": 640,
+      "quality": 0.75,
+      "oracle": 7,
+      "input": {
+        "differentPixels": 2300,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "74fc59c1f389bd43e746eb24293930389d12a49c65e7717d06d9006414a1df03",
+            "af62ad4cd52faf8b1210e67d304d9518469fc36de7a0513237a8f1d3a620b76f"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "4f442bab90b07014ae42e8c3a0d1ba77b0afab1dde299bc6d61cee895fdee48f",
+              "ce906f567a918ee935237ac6ef47e34746807f42bc2ad5afae232c630e5407f9"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "12621d71179b684da3bec705d5ce8b6f4f0a19b8f8f65b7c5e7c9502ed05ae54",
+              "b7cac096fd817c05075ca97becb1b44acfa3d6351f09c5f9ec9b7e9c042ad226"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "e5c565a51c5ad4a406300deac1fbeeb1ecbe90bc82385bfb4272306693a37fa6",
+              "fb377832ed92d692402e98a98e89e6b0ea6c9c6de330a5ae2198ec570900aa33"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 1286,
+        "differentPixels": 2183,
+        "edits": [
+          {
+            "pixels": 855,
+            "maxDelta": 199,
+            "totalAbsoluteDelta": 85557
+          },
+          {
+            "pixels": 786,
+            "maxDelta": 199,
+            "totalAbsoluteDelta": 84652
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "449b2e5e28844e193c558081b49d862efcf1774c7f0a04553f12acdecd37fe8c",
+            "f79193cedba8408a9793966e5fe3c5b0f32f6789bdb4aa4416683fe1bba0f062"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "89ed7687cbdfe8c92eee946c243ec5c2da65c098ee711c70820fcb15e5bfb4c7",
+              "55588239dcb0ba4aef01665913b338244a3a0939f5ec59c030bc57489142dfeb"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "f0ea7181662eb3db6e0c9728fb3f88840f84ef929cb65b28525df93331ad1134",
+              "e170099a276db1bdfa4cdf3fb38bc9408a72f9793b3feec5bcff62deaaced9f2"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "fbeff0f69a623ff2780a56a7bda01d8ba1af0816a5781e3d59ed398db8f85282",
+              "1cc845babd9cb0312344529704179ae13c564a5d4d28a2ae8c559ee46dfc143f"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 15052,
+            "maxDelta": 196,
+            "totalAbsoluteDelta": 620473
+          },
+          {
+            "pixels": 14956,
+            "maxDelta": 197,
+            "totalAbsoluteDelta": 620370
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "9d5c467d3d0fd9f8bb173a9a30127668c734ee8a0b1605a616d22e8f8980c92a",
+            "9d5c467d3d0fd9f8bb173a9a30127668c734ee8a0b1605a616d22e8f8980c92a"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "90e135ba0b4b3719b9247b42f24c079870880eabaf66108526afc07db9d95fb4",
+              "90e135ba0b4b3719b9247b42f24c079870880eabaf66108526afc07db9d95fb4"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "20d8ea4fcb6ec822c31b396c0927c2f7ff4c568409000d72b9e9014bc3efda97",
+              "20d8ea4fcb6ec822c31b396c0927c2f7ff4c568409000d72b9e9014bc3efda97"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "dff910616486a750c4cad637fa6071ec27aa1cafcae1dfda3b68afcb0003440c",
+              "dff910616486a750c4cad637fa6071ec27aa1cafcae1dfda3b68afcb0003440c"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 7200,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 5832,
+            "maxDelta": 223,
+            "totalAbsoluteDelta": 282311
+          },
+          {
+            "pixels": 5626,
+            "maxDelta": 223,
+            "totalAbsoluteDelta": 280516
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "5ce7c41b8a8b99831047bf61b99b5b368c113ad8473bef5856a38c3b73ee1cd6",
+            "5ce7c41b8a8b99831047bf61b99b5b368c113ad8473bef5856a38c3b73ee1cd6"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "561b6ba2714dd4429743aeb3b9a1f49efa47e79bc5d0c427cc644f378987dc19",
+              "561b6ba2714dd4429743aeb3b9a1f49efa47e79bc5d0c427cc644f378987dc19"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "917f890496f145192bc9556eb5384e579af6bf51f514935e73eed4dc1f4cbfc1",
+              "917f890496f145192bc9556eb5384e579af6bf51f514935e73eed4dc1f4cbfc1"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "29e28741f725377c55593b7c6f32f055ccacffaa4dc915460ce21d01db1ff802",
+              "29e28741f725377c55593b7c6f32f055ccacffaa4dc915460ce21d01db1ff802"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "rack",
+      "side": 512,
+      "quality": null,
+      "oracle": 2,
+      "input": {
+        "differentPixels": 1526,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "9673142a92efb7da53dcd647f2a9e4ad4e69409537d2e286d8286ec66d0d8ba0",
+            "fb93d9fde3ed7eab01f666b135f8eba6a861f55f6b8a7533971310f2a311bd6d"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "cd23df3d087ba6007024d41e8c8c97138124b0e2c50970bab2c578269be1ea98",
+              "02e30d7ba6daa4f06122782c9530864445ba85ba910b1ee121e35477ce8bd302"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "d939ffe0b0f5d1093ffa1cd8bcef9483e25b3f00e3a3c6dd27e3eac820a474a8",
+              "b2c1cc13fdc57b7dc1e1c889b5b309b5a53ac5685ab25639663bf7cf0096a08a"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "15355d684e26230474f827dbdea932d808ee8f0b2484b4557d60ba758bf3bb7b",
+              "1eb0701ca4424198eea8d3e9dcef639029c17c0d7bb90ff3921c489d0d7ff76c"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 552,
+        "differentPixels": 1552,
+        "edits": [
+          {
+            "pixels": 767,
+            "maxDelta": 161,
+            "totalAbsoluteDelta": 58785
+          },
+          {
+            "pixels": 768,
+            "maxDelta": 161,
+            "totalAbsoluteDelta": 58666
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "dff7f6834e18e633fdb7f89eeed01f3017094247fdd14758a0a133967d34b450",
+            "a82c1a2875ff5bedf1407aa15ec261d156ea4a8c69091b85ca8679067a0d96a8"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "f7419b53a29bf34bd2d4260d975085781b7247ee03ac2d2d4f5e63d8bbf468c3",
+              "37345bd1d3cfcd445308d04fec8269cd658b9eab85ab99d2f7cde8cea041f52b"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "261b45e1307361d1ebef57ce202fc7132e7cf0194cefb5ad462cbe8cfcc03f4c",
+              "795555ac4ab35c981c17a1e4f3b11c46eb217bf5deec17d6dd338762adeaa9e7"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "b7b12d4af7f30e6a0017ff784e9ae90d861cb57c00600538c87336d19883eae9",
+              "6f49f86e7fdb5cb99e7cf2c9ad592bec65184132a7f155597dfe0a6d4ce9e81a"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 16111,
+            "maxDelta": 189,
+            "totalAbsoluteDelta": 481549
+          },
+          {
+            "pixels": 16143,
+            "maxDelta": 189,
+            "totalAbsoluteDelta": 481315
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "d3b44373887ef3e89a29b501d14b1b9d5b6dcac56ba77798b6c947f72829a680",
+            "d3b44373887ef3e89a29b501d14b1b9d5b6dcac56ba77798b6c947f72829a680"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "f7aeb8ca0702f735c7c4e8e7faf18ca4d8db531d6ddbde3f0550a0de1aa639a2",
+              "f7aeb8ca0702f735c7c4e8e7faf18ca4d8db531d6ddbde3f0550a0de1aa639a2"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "4393f6e57729f47b589dbe41f786f73970b0d9da3abcd83ceaa305f8d100c6c3",
+              "4393f6e57729f47b589dbe41f786f73970b0d9da3abcd83ceaa305f8d100c6c3"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "9b615e98336438bb9f8df1be4008a2751fb0484ca753b9fd21036dda88958519",
+              "9b615e98336438bb9f8df1be4008a2751fb0484ca753b9fd21036dda88958519"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 2304,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 1524,
+            "maxDelta": 183,
+            "totalAbsoluteDelta": 105008
+          },
+          {
+            "pixels": 1524,
+            "maxDelta": 183,
+            "totalAbsoluteDelta": 104954
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "a26581282f683e078b53e52d7db40a286f93c0ea3e25820595f52333d18460e3",
+            "a26581282f683e078b53e52d7db40a286f93c0ea3e25820595f52333d18460e3"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "f24a801cec78bdec0904d40e0a053277e1a0153ac684f44773c3f388a2e3220e",
+              "f24a801cec78bdec0904d40e0a053277e1a0153ac684f44773c3f388a2e3220e"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "0b5e1074a34d5d14ca46833df6b761e5ad3569a1fdaf10e19e0e516618f1ae00",
+              "0b5e1074a34d5d14ca46833df6b761e5ad3569a1fdaf10e19e0e516618f1ae00"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "cc27ab507bc8d90734044a5798e95a6fdcb4100e18bf8d34aee3cafb286c5015",
+              "cc27ab507bc8d90734044a5798e95a6fdcb4100e18bf8d34aee3cafb286c5015"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "rack",
+      "side": 512,
+      "quality": 0.98,
+      "oracle": 18,
+      "input": {
+        "differentPixels": 2681,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "159f7911e092ce03e8931ddf5a3318201a4e4dd0cb9e7012433db9bfb36ea870",
+            "5e655172dd8a94e2f65f0f11a9039dcca62f615a143e6165190912f20d7c1069"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "33f8046288a53205031d091377f0674e89cf0deaeb9dd00b591d007439a97d42",
+              "c8fc1ff8b4aeb68fad6eeb7c24772149e9fbfeb4956bf2990694cd2e3829464d"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "c9feb71b9659bdb8e4e876aa1ba4662757e0e7af0579536c39be00805682bef1",
+              "4e679ba6502fca5e7159e533f2109b1049a23cbca78d6378d3d19be127b89f45"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "03e302bc10b45735de1a72d65edbda6570f89ec1efe634768c5a0bb4ca689f67",
+              "d4f96593855d043e3c5f2f9303c8c01f8c85879eb38cca7a4f18cf643da28043"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 1682,
+        "differentPixels": 2697,
+        "edits": [
+          {
+            "pixels": 957,
+            "maxDelta": 153,
+            "totalAbsoluteDelta": 60134
+          },
+          {
+            "pixels": 891,
+            "maxDelta": 154,
+            "totalAbsoluteDelta": 59829
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "a6fd21cc01e57eea380991c6c4dad4cb54ade5a96e38586076591313706a9890",
+            "c2e5a2238fb44dbf9c6cb77ea86970b5938b6c057048f24183f35c652a6eb78a"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "b2571ea7f92914a593324539ed6dc6366d02566eb3ff80b85620715eea3b195d",
+              "bb94d1fd93097ac82ae3cb44850575551609933823c889910d98107d9525ddef"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "e46d4df3802578abebe3b24c450a0bf72841058d0cdddb70038900adfc73b407",
+              "07d1393b3af733fde1b0d4a601ab3a6b8c1d9997d5ff7c1658e81bba5796e336"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "8f7c18b9143b5abe07f583ddc14678912195c205f435c6312e2e082c6e23d739",
+              "4c49cb43ce7a5f93ce83bd38209e066f23a9b2e3155246479ce3f18291b06ebf"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 13,
+        "differentPixels": 133,
+        "edits": [
+          {
+            "pixels": 15998,
+            "maxDelta": 183,
+            "totalAbsoluteDelta": 503531
+          },
+          {
+            "pixels": 15920,
+            "maxDelta": 183,
+            "totalAbsoluteDelta": 502836
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "159d7bf08be83b651273508bc16011b6b77e5057420882619260dce3e7b19f68",
+            "a555ebc9394aa88479548bfa413c8b1f6bbcf17f0cc58c9fc6c8082e50520bf4"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "7f04db4fb56f706e9d91286534fa4d5953d7899eac5285f4ce293ea9e39d0821",
+              "4fe158b23cb6804d383826a1af486991be9e31d52dc4c4d851b24e0a58b78940"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "f3afd7c832a2b2c221afc408f89c276776d2cac64892e8f37273015ed89ace4a",
+              "73dfc5efa0cb695f2c9ee27c4985bb8cca6f839dd23982441cc0968ce6767858"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "90cd5df90f7cd2997df345d0315b78a43b8836ecab3e0b841f2d305189a7f6ff",
+              "32d6997724139fb3f3ccd109d8be84a414e6323f9357b243e3dc41d9165210e4"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 14688,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 12101,
+            "maxDelta": 222,
+            "totalAbsoluteDelta": 454673
+          },
+          {
+            "pixels": 11976,
+            "maxDelta": 222,
+            "totalAbsoluteDelta": 454388
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "acf72ab998ec56e0ea77116dddef05abaa62e011ea92d70d3f1abee97fccf210",
+            "acf72ab998ec56e0ea77116dddef05abaa62e011ea92d70d3f1abee97fccf210"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "6d5e0078adcf4b77a044d132c511c1f647124179477ff23912c17ede6566b24f",
+              "6d5e0078adcf4b77a044d132c511c1f647124179477ff23912c17ede6566b24f"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "faaacedf5d53ef44f5d98bc2961d14c22570418c97dd24c8ea2faf3ec9010731",
+              "faaacedf5d53ef44f5d98bc2961d14c22570418c97dd24c8ea2faf3ec9010731"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "45d229595ba4b965923a7c47298bc2c812deec6846451b06e4e5baa3ee6259b4",
+              "45d229595ba4b965923a7c47298bc2c812deec6846451b06e4e5baa3ee6259b4"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "rack",
+      "side": 512,
+      "quality": 0.9,
+      "oracle": 8,
+      "input": {
+        "differentPixels": 3187,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "0e68e7af948adf9de2da797a9b5622576b8ec79dc21498e6fa6c8daea8eac8f9",
+            "806697ece79133558dd8d6f39a76d92d15f5ee4dce6aba782fc6c482895df908"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "5b5d63887c3a3760f14863e610920b756ceb9dc21593b7b4e6eb271d8493fdc5",
+              "56a86587404fdd2dc03b73a641ec2bc4d948fea95efc5e74b3798ba8c7da822e"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "f90154d3e4d5254e5d175bc083d2e5587c0e33238e422329ebadd9d727c7e642",
+              "56d1b1029878d58ee1bf47a68924f9f73d04ba759bd08ad68a7c716db1b0c965"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "988b635e593c55633727e6d34d72f13a1832aaed7c3c625664e96a94af4a6a0b",
+              "dbd22a5abae1c41c2d922dfde95cc4ac7c49f0f7dc33a719f32805c91d715ceb"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 2169,
+        "differentPixels": 3179,
+        "edits": [
+          {
+            "pixels": 983,
+            "maxDelta": 150,
+            "totalAbsoluteDelta": 60792
+          },
+          {
+            "pixels": 932,
+            "maxDelta": 149,
+            "totalAbsoluteDelta": 60552
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "e22bafcf6512c6a55024aaf5b023d748dff419bfb13b40e8a144b82f9337f03e",
+            "ad9a852c3ef493bf19fa63916b9bddbcac446c533e385145c06c8576a7ab5e4d"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "eeb77a7ce0b13b97928df9f45755c9474e619fad86179a185bfa62d7a39bfbfc",
+              "e1b983ca8795a25324197ee3ffd7de0118dc24c6c517d42757f70315c4325a42"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "be3dce78aff0c445e5f47ed03cb178573f8c6ee9dbf2a9cacfcd31722073996a",
+              "ee0369b0be7342e82277d9929df9e243e6f6af7c9686ded4faaa4f729d80a8e7"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "36413876676f2ff6174e0106d1b92cb1c929892355035fc15eefa2f8eb84b283",
+              "8aae8f7cc4382fc1d87c5f04dab67144f7acf6ea13886342a3ec7e2fe849208a"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 17067,
+            "maxDelta": 181,
+            "totalAbsoluteDelta": 528299
+          },
+          {
+            "pixels": 16994,
+            "maxDelta": 181,
+            "totalAbsoluteDelta": 527637
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "ecd60a6a5427754ac703557e62863b27edb592846b744a1c6a82bc8745da2d4d",
+            "ecd60a6a5427754ac703557e62863b27edb592846b744a1c6a82bc8745da2d4d"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "2dfc69cf4b611f928c431bd298648094856c891891f5af681d0b9682766c89da",
+              "2dfc69cf4b611f928c431bd298648094856c891891f5af681d0b9682766c89da"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "1679a8974783b284c7c9fe5797ef723e30cf7e9238e875a28920abb4b400ec07",
+              "1679a8974783b284c7c9fe5797ef723e30cf7e9238e875a28920abb4b400ec07"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "ca1f480ea7d85c12c0c1244aa48c82ce2286b40a8656fa2b0ebdef5cf9356717",
+              "ca1f480ea7d85c12c0c1244aa48c82ce2286b40a8656fa2b0ebdef5cf9356717"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 14688,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 14104,
+            "maxDelta": 223,
+            "totalAbsoluteDelta": 476582
+          },
+          {
+            "pixels": 14003,
+            "maxDelta": 223,
+            "totalAbsoluteDelta": 475634
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "81e0a95407582b7994b75f32809d430c2a24f47983b07e895d557ca5c8fdce83",
+            "81e0a95407582b7994b75f32809d430c2a24f47983b07e895d557ca5c8fdce83"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "30eb9e0c16a9e2ab9222432744340b5b8e4baf7bfe9ff32bde3508076e1320f6",
+              "30eb9e0c16a9e2ab9222432744340b5b8e4baf7bfe9ff32bde3508076e1320f6"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "d37d8151a22d99d970d35049a47b911471f50c9dcae9825c96368f57ccadc3eb",
+              "d37d8151a22d99d970d35049a47b911471f50c9dcae9825c96368f57ccadc3eb"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "50c2221043e6207db4f612566704e9e89203a3e34d2af1ff0404f698cd70cbf1",
+              "50c2221043e6207db4f612566704e9e89203a3e34d2af1ff0404f698cd70cbf1"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "rack",
+      "side": 512,
+      "quality": 0.75,
+      "oracle": 8,
+      "input": {
+        "differentPixels": 3352,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "77d24c8e44f351c9bd098a0fd6ac2be853f9d2283801b57d3e4ded0ef4e5427a",
+            "33ef2ce391a0c114c92f50f436fe4446b355d8a5e929e039c5b9471bb5e56dbc"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "8fda1585139bb43f863653b617ab332612436fbd7e946ff08308c18cb8611054",
+              "b8ca0da4d689a99a1d19217b67e87bc80116648dfcb1cadae8fc757895a8afef"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "95bd6e60c8f4d7565ea42fd8ccff798cd238512060f7c99794991e0ce0a76b49",
+              "dc9cc3dfa5b08f426c82448a89eeb31dc762c29744bcbe0bdacc75f368d18879"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "e5ff3cb88124b8f9dd9b46d3cee3faafdce49ff6313ecdedd0a77234a69aed80",
+              "3cf97ceeafbe9321909d7438d27b559162f07e35ba0684e20c1456db2c7fe903"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 2334,
+        "differentPixels": 3338,
+        "edits": [
+          {
+            "pixels": 950,
+            "maxDelta": 151,
+            "totalAbsoluteDelta": 60626
+          },
+          {
+            "pixels": 913,
+            "maxDelta": 151,
+            "totalAbsoluteDelta": 60121
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "98ab1c1e5ab64361686b5ba7a63653fb0f2e87c675daf8c68e99531dd5c09c4d",
+            "a58b91fae60365c40a59ed83613a6ff1b14c9706a5b5990c970a4e4d40d9f585"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "452c515dd721e93e9f72828103adab67ea7279179c8d8375c3da9fa9ba2ed5a3",
+              "e4a940138a009ea3d9cd0e603b5a36a8caaa83bb8a1c9b345a0ed4b9761c7140"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "8d557dceb09cdf176b9c2c7272b615e6ad0118706d3da6110f3fd266f13a8bff",
+              "2fcc2559e7d8ad64ef94253bb6164fa45ab1bb8bfc2e9b944940db56354401fa"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "1cfde059fc23fdd942e7fd33ef1f5aebb916e77cf22e1ca3e5cf735464a3174c",
+              "ad0ac0ca1048249324b4f3777ae845cf56f26183d90c469b41ac7648b1f5435f"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 16997,
+            "maxDelta": 181,
+            "totalAbsoluteDelta": 559801
+          },
+          {
+            "pixels": 16954,
+            "maxDelta": 181,
+            "totalAbsoluteDelta": 558841
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "c6e0fe0f875abebf4463dc532c188c7d2d7e8bdadfab9173c4a3ee6f019ff0ba",
+            "c6e0fe0f875abebf4463dc532c188c7d2d7e8bdadfab9173c4a3ee6f019ff0ba"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "46b0738eebfcce2ddb4b1239df68a4edd44ad45e203127e28da42e33e049fa72",
+              "46b0738eebfcce2ddb4b1239df68a4edd44ad45e203127e28da42e33e049fa72"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "0fba3e8c2d5a7eebf514aa7b3bae673798dfd5c47f8d05f2e950136e2c17e3e3",
+              "0fba3e8c2d5a7eebf514aa7b3bae673798dfd5c47f8d05f2e950136e2c17e3e3"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "208a884556a3ed762c2c6a086c2162fb7f0a51941989f1b70871fc5b4f88f500",
+              "208a884556a3ed762c2c6a086c2162fb7f0a51941989f1b70871fc5b4f88f500"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 14688,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 14337,
+            "maxDelta": 220,
+            "totalAbsoluteDelta": 499403
+          },
+          {
+            "pixels": 14237,
+            "maxDelta": 220,
+            "totalAbsoluteDelta": 497563
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "3c4d95a13752433c456fa450534c9f7cbc0118936aefdafd52b8bd6c73b8e020",
+            "3c4d95a13752433c456fa450534c9f7cbc0118936aefdafd52b8bd6c73b8e020"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "967cf572c63cdf2f4ec9fa0e2b8c3ae6bb9a91682d5c5499620845364fe9a875",
+              "967cf572c63cdf2f4ec9fa0e2b8c3ae6bb9a91682d5c5499620845364fe9a875"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "7e127d5cb082ed798487dd2f95c40136c0cfa2f0480674fac5808d16201871c5",
+              "7e127d5cb082ed798487dd2f95c40136c0cfa2f0480674fac5808d16201871c5"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "74f53cc13559f90bbd18deee05cabba146f4abc36e997d97916edbea0b486912",
+              "74f53cc13559f90bbd18deee05cabba146f4abc36e997d97916edbea0b486912"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "rack",
+      "side": 320,
+      "quality": null,
+      "oracle": 2,
+      "input": {
+        "differentPixels": 1984,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "79d956dc5a964ca71a2defe3c91cdcdef2cc005052e39722c5f8ed6e141c3349",
+            "8b9b9e21a86a545e30b90929f38f82410256d9626d8a392daf4de02f50ce1730"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "5502835007dc9c1c31771b81994a44787e74c69b64295ae518b47f36e8384b2b",
+              "35bd1ae4fc4972e184d3f5ade7f0cdaff35b15adffe91057287743fb7baaac10"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "6216ade0317fd4cb0ff58255fbfd776edc137e7cef2d3a3d51b8d63a7c92e7ff",
+              "fe32d583c4bcfb562bc5b0099805dfd432cd6b92131679966870ecf26a4d1c36"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "5ad62e6d394f13cc4d99732ccacc9b085cafdb603475b79e359d68f358d78b39",
+              "2febd1450110c1b5e63799f5294c890502b0bc7bb3d93065a37971b01e526709"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 960,
+        "differentPixels": 1980,
+        "edits": [
+          {
+            "pixels": 784,
+            "maxDelta": 127,
+            "totalAbsoluteDelta": 41950
+          },
+          {
+            "pixels": 784,
+            "maxDelta": 127,
+            "totalAbsoluteDelta": 41950
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "e5fb08881c570e772e21036538c3566be1ba44628722ee755ab4f0add40ef83c",
+            "2e87210dc38e0e380d3751fcdb945c18092a115470c337310ce957e18393b3c0"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "bc2a465bd4310e2fcdf87d9fdc41838fa5adf99034fd9627192dd1feb2a8e18c",
+              "88f1e03f89a27a14d56c3715bfc0cf7f15f33f16302b865c293d3372484fa452"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "1eea696a032089fb7bb255819b71a43ecae943ac8b0b6d4feea98ccdc754b918",
+              "aecfd87ec179d2918cbe77c4729bbc1762899d30ab320dc0d5f293c1f047280c"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "a383b073a79b491d4f5794e5c3e8d138ac4d05e00707962e4a9d7377511b72f2",
+              "ae7ff9df4c87e9810294ca84a7e481d39e2ca4abe441d749ba7c7c69a2fb74e3"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 15174,
+            "maxDelta": 163,
+            "totalAbsoluteDelta": 397778
+          },
+          {
+            "pixels": 15257,
+            "maxDelta": 163,
+            "totalAbsoluteDelta": 397474
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "29b57d6ed2e924ff79972c120b7009699168fa508459414d414ff3b2ba9d5a2a",
+            "29b57d6ed2e924ff79972c120b7009699168fa508459414d414ff3b2ba9d5a2a"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "29e4fe5ff877f2b96cb8cd4137b2bf9dc0251702a5454dd90f6e4d42a501ef9f",
+              "29e4fe5ff877f2b96cb8cd4137b2bf9dc0251702a5454dd90f6e4d42a501ef9f"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "df2506c68932f463fa6b73100ace6732ffec12c726e93de4eecfe34d040bfebe",
+              "df2506c68932f463fa6b73100ace6732ffec12c726e93de4eecfe34d040bfebe"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "2c4c175c5c49e56ea5b8587b3b1869e797cd34d29362b4a55f0c154d81b12ead",
+              "2c4c175c5c49e56ea5b8587b3b1869e797cd34d29362b4a55f0c154d81b12ead"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 2592,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 1840,
+            "maxDelta": 160,
+            "totalAbsoluteDelta": 100196
+          },
+          {
+            "pixels": 1840,
+            "maxDelta": 160,
+            "totalAbsoluteDelta": 100196
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "02c1ac736451d3900acb9d1dcdbabbf703debcbbe269a4319f6088fa8f906617",
+            "02c1ac736451d3900acb9d1dcdbabbf703debcbbe269a4319f6088fa8f906617"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "7407a04bd1fd31401cae098f47a394274845e2c3c7075f33b7e4a8ea5510af0b",
+              "7407a04bd1fd31401cae098f47a394274845e2c3c7075f33b7e4a8ea5510af0b"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "6644cda72d260d58c1a72b6c3234fb37925b1bf7355f7fc44af806d37c9c26b6",
+              "6644cda72d260d58c1a72b6c3234fb37925b1bf7355f7fc44af806d37c9c26b6"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "ca7fb0aa3b3eaed8ce0d6e6fa37df6cff87bccd2988e23e5f49effb0191c31d3",
+              "ca7fb0aa3b3eaed8ce0d6e6fa37df6cff87bccd2988e23e5f49effb0191c31d3"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "rack",
+      "side": 320,
+      "quality": 0.98,
+      "oracle": 14,
+      "input": {
+        "differentPixels": 4493,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "4e31ed94dd8ae38e5394f775783605a8375f342f8e7b4b28c7810c3350ef1b5e",
+            "b1c1e235e0f50c09ad5986f392c760fda5211d68ea5fbbd3cf1947d5775b28eb"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "1280639a5028708b6fc2530541c5365e4042fdd1770e97ae61faf19c22034419",
+              "85c5dc4eaffde16b47b39d04d012e10335cc70a8fed929a8d53d06476369f1fe"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "885659b7bf3711de4519d4f97664450cbeebf6dffe18c369f57c787583831570",
+              "e8264e80042029630b4ef2cdc7d43946dc793d59fd0933e1c754c94a2a47689c"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "568bb2d15d42fe750c97ec3ed7c9a4199203d45eb24fe79caf5d3517634fe367",
+              "fbe399c0b836c03b512885c416de25664b027e978fc6fc433454429057ffbeb1"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 3469,
+        "differentPixels": 4489,
+        "edits": [
+          {
+            "pixels": 933,
+            "maxDelta": 120,
+            "totalAbsoluteDelta": 43200
+          },
+          {
+            "pixels": 940,
+            "maxDelta": 119,
+            "totalAbsoluteDelta": 42988
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "081165000f14baf64f82be43ef3e0ef744f7ae438cc3af6c66af65decf789a49",
+            "65efe3451dfbede8a5810dc479669b514be3fdd5e3e3ada4937c61529c2d4abe"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "9bbf6c281a8f9c6da99a6ca9d2c923a273c758811e518391382675abd6e5cf7d",
+              "5d4b52ba1d70d2bb6cd61f7e9cf547abdc508c9b5f3cc66ee8cb88d4f12611ea"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "492fadd92c0ee5c97338edd2aba2231d4e42beab414c37adfcdf088414da30b1",
+              "31a9ac34b8ef3c63a3097960b60fe84293419ce2a7d90846dbe09e5c3e1f25c3"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "2307113c60755382a85720e0d5064df22251c8276285f29a036c51043d30b402",
+              "8570694e862247e505a31b42e9065007a6b82d2eaa6e3e8838ab2a67101f4023"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 17708,
+            "maxDelta": 156,
+            "totalAbsoluteDelta": 432429
+          },
+          {
+            "pixels": 17728,
+            "maxDelta": 156,
+            "totalAbsoluteDelta": 432563
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "ea8f194487f0c972228adc64323caf0639c7a8548851688c1c3ab7008e1991af",
+            "ea8f194487f0c972228adc64323caf0639c7a8548851688c1c3ab7008e1991af"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "becd7e435351ec1c892ff9ffd0d068b1f5a26ac109be7d3f1b50304301c7ec0c",
+              "becd7e435351ec1c892ff9ffd0d068b1f5a26ac109be7d3f1b50304301c7ec0c"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "ccc027277673a2ae2200d7180ede1e69c184699edb515c7260d76fc57c66bf8e",
+              "ccc027277673a2ae2200d7180ede1e69c184699edb515c7260d76fc57c66bf8e"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "a4b0c2c5169821764af956d42d1d5181762f4216cf5f9bb7e608a099b8873d54",
+              "a4b0c2c5169821764af956d42d1d5181762f4216cf5f9bb7e608a099b8873d54"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 21280,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 20621,
+            "maxDelta": 179,
+            "totalAbsoluteDelta": 795062
+          },
+          {
+            "pixels": 20612,
+            "maxDelta": 179,
+            "totalAbsoluteDelta": 794484
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "17863bc945dad5184440cc2e6cc59855d8959815f0e9b7a9705e422d3c03f842",
+            "17863bc945dad5184440cc2e6cc59855d8959815f0e9b7a9705e422d3c03f842"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "d95768eadd2710dbff6726120c95f5000282f9b1094e550051646a2bd76e92a6",
+              "d95768eadd2710dbff6726120c95f5000282f9b1094e550051646a2bd76e92a6"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "ab39fd28a5d4c7f92318ef725cc0eceb32d4dc1ac60ca2dcf87b1d0fec87bc6a",
+              "ab39fd28a5d4c7f92318ef725cc0eceb32d4dc1ac60ca2dcf87b1d0fec87bc6a"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "487a4b50e4c731345e965ddc523d0776448dedb0dac097319338047f2abc3642",
+              "487a4b50e4c731345e965ddc523d0776448dedb0dac097319338047f2abc3642"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "rack",
+      "side": 320,
+      "quality": 0.9,
+      "oracle": 14,
+      "input": {
+        "differentPixels": 5892,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "caa45f27424109c2f1e38580fa6922865e1a9c58e373a8af57c9a8a1b508552d",
+            "bed05d97188ee89f48f146d3a4fe507d6786b31277da3e3d48a3fe6e068db4ab"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "69bc8a3c1964c1fc96c46fe4b81f688ea0829af220da7698e17e7ec1214403b3",
+              "6e968907691bdb871ff74081effc05c7b3c01934c9fad28bc2b2c9e28ed5eb17"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "17eff4dd7c128e328de176d8ae8a61b266d8cdf596595b0465b79d7ce76b8671",
+              "7f760265d346554b176d75f75c3664ec92ddba6807e42c95ee190a15c6a4e507"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "74c94f38c5cb6dbd0ed507ae559b114c3e169c36ef5e8413b36f28057ea84df3",
+              "16f8b2a99b91b149ceb7577f980ae6ff55244ce0c2ce14b0f402d9731a52ec57"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 4868,
+        "differentPixels": 5886,
+        "edits": [
+          {
+            "pixels": 964,
+            "maxDelta": 119,
+            "totalAbsoluteDelta": 43502
+          },
+          {
+            "pixels": 931,
+            "maxDelta": 119,
+            "totalAbsoluteDelta": 43462
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "3cdb1094c2b830a0276eed15912bd030fb24b764e60e0c02ed55a8818c6a7b3b",
+            "0664e823de626000f8838dd27e54cbabef82cc67b8d8f90dc7ea142a13b63544"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "459fef25797bd26478bde313c8f54e8a61427aee85df7db85edf60a352bbf96a",
+              "4608c4a661e9297cd76bd7d2e1158bfdb1705c18676d620ad272e5795cbb5804"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "8889e84f9dbd5579c7c662873975225452c12d62ed333e2d7da0b4cc9f7126a7",
+              "9ab9aa55ea0094fd73e6b9a2f2e623a1d0f3c44f84ff3ae6f4024fa1f6d5318e"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "905c8171fa76e6b0dfe97cc16784f798d2a676e8420a7953249df9e12bdc8da6",
+              "807af30516525bd110b3dd72a9285a174ec265a4890d7aed86f4b0c6571751f1"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 18351,
+            "maxDelta": 153,
+            "totalAbsoluteDelta": 469188
+          },
+          {
+            "pixels": 18347,
+            "maxDelta": 153,
+            "totalAbsoluteDelta": 468895
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "c394c671623200302d5b10e8e65ff272403affe361156d4da11ac0fda33d2cb4",
+            "c394c671623200302d5b10e8e65ff272403affe361156d4da11ac0fda33d2cb4"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "10d11ef4db982186712e38da2b63bc47d9343d1202e7e7311224510d646f79dd",
+              "10d11ef4db982186712e38da2b63bc47d9343d1202e7e7311224510d646f79dd"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "b98e68702ab380289215e2fce1ef4e6fc1ac131eaae7f6252e508f2ccbf5f333",
+              "b98e68702ab380289215e2fce1ef4e6fc1ac131eaae7f6252e508f2ccbf5f333"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "406d9ab5ec163141ce72642028b9cc89f92bf58bfe9188d3131bdd71468d1659",
+              "406d9ab5ec163141ce72642028b9cc89f92bf58bfe9188d3131bdd71468d1659"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 21280,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 21162,
+            "maxDelta": 174,
+            "totalAbsoluteDelta": 828464
+          },
+          {
+            "pixels": 21165,
+            "maxDelta": 176,
+            "totalAbsoluteDelta": 828493
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "a6e966ac5ade27b2c2553c7a45f96d6329c1989ecc92b58c8bb632348b929a26",
+            "a6e966ac5ade27b2c2553c7a45f96d6329c1989ecc92b58c8bb632348b929a26"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "9e0177a75674c72b69a3e020bf3af0857eff58569ecce437f65dddcf8ac3d5d2",
+              "9e0177a75674c72b69a3e020bf3af0857eff58569ecce437f65dddcf8ac3d5d2"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "d43bce0e4a327275ebf0ccdb8229bf86df48ce92db2752d541ab7a38aaf0dbca",
+              "d43bce0e4a327275ebf0ccdb8229bf86df48ce92db2752d541ab7a38aaf0dbca"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "520688a513e60f975a396922c3be0476fefd22e6206519fa1d9970383557031b",
+              "520688a513e60f975a396922c3be0476fefd22e6206519fa1d9970383557031b"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "rack",
+      "side": 320,
+      "quality": 0.75,
+      "oracle": 14,
+      "input": {
+        "differentPixels": 6312,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "7e9d4dc9c85917a46ed85a89414cb1a720663017d813d85ea7a9be0352a90fee",
+            "082ac73445954bdb48df22e869f56d126c016553fd3f9323734a0faa7588c5d2"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "c01031385f03ff986dfc0a0750558ceefd94de0f693e45a3d0cedf8ed33a7e8b",
+              "9357b3bd1a4f5ba7fd70b791c1cd3318307de02cd13ec2bbce8979557e49028f"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "a051a0f3de755861e18822231eb9c2cf0fd26749c84d4d40950684d5bd0b5fdc",
+              "78c38ca91dcb2100043e95228db87fae59ae975c4a3bc5a90e76ab74fe026949"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "8962e11a6e824b89d8bf24a5c600112914d5e71ac0fd91f3fc85c5f4c7629776",
+              "52530177976aa28b7af9cb17cc2d21df799238fe052c0f8b1a206c617e80ab69"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 5290,
+        "differentPixels": 6308,
+        "edits": [
+          {
+            "pixels": 951,
+            "maxDelta": 113,
+            "totalAbsoluteDelta": 42381
+          },
+          {
+            "pixels": 941,
+            "maxDelta": 113,
+            "totalAbsoluteDelta": 42535
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "b68b0796eff43962136a9a31a20a90d4d78033e2560d27c35f5c3e53dd376edd",
+            "97f3c53ad4a75ba6458cfce01fef7e363c5e3e08ef7574cbb8ffc69eb9b21ec9"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "b5a2d45d34cfaefdb3157129abf4943678d5fddb1215fcad181ac5dd6cb15bc5",
+              "0432364fe165a8b72de00307d8ffb9c6b55189a78da374d369828a002ddee9a9"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "fee73ff2b75ec10b5b0fcb585725eab8b3b3f19387e26a0425b6f660605b3e3c",
+              "b60f38b280d1416f5f9c2db76b1d09a7e50284113b0a7342fa8d608383ab20a3"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "1f42bcbdff8cab909629776f5fece9631fe05905894f2fb70fe41a952399fd8c",
+              "f226df1fe2ff8b21cc08a491f5c87a91fa577b1cd504c9401248fc374845f0cc"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 18337,
+            "maxDelta": 148,
+            "totalAbsoluteDelta": 521554
+          },
+          {
+            "pixels": 18326,
+            "maxDelta": 148,
+            "totalAbsoluteDelta": 518922
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "b375a4bf4ab756dc8e3b8dd4dd7d75c5c3e26650c02e16a1656cca05a51889bc",
+            "b375a4bf4ab756dc8e3b8dd4dd7d75c5c3e26650c02e16a1656cca05a51889bc"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "afc9edcc0efa4a28cf12150be253f0e67fc86f95e6cc2d1810a6772c78a291c7",
+              "afc9edcc0efa4a28cf12150be253f0e67fc86f95e6cc2d1810a6772c78a291c7"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "d60950664ff5c43568db8362eb5bbba35acc3b222005f9c5833b6950daf08afa",
+              "d60950664ff5c43568db8362eb5bbba35acc3b222005f9c5833b6950daf08afa"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "8e0b4c52167e00e0879798e5d1c39fe895a352c33b2cff1d3634e96474655ff3",
+              "8e0b4c52167e00e0879798e5d1c39fe895a352c33b2cff1d3634e96474655ff3"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 21280,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 21192,
+            "maxDelta": 170,
+            "totalAbsoluteDelta": 867188
+          },
+          {
+            "pixels": 21199,
+            "maxDelta": 169,
+            "totalAbsoluteDelta": 865596
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "8adfafc79614060e35111c762f8da6efedb899bb4a1cc21941ec26728d3c147d",
+            "8adfafc79614060e35111c762f8da6efedb899bb4a1cc21941ec26728d3c147d"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "563e047396ff092064575b5a53593980932eaf411f60b70270a2dd16b095b759",
+              "563e047396ff092064575b5a53593980932eaf411f60b70270a2dd16b095b759"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "1a7fd0255c34a99c1f2c461e5b71961e09e69bdcdbf4104d88bd32522ca74e5d",
+              "1a7fd0255c34a99c1f2c461e5b71961e09e69bdcdbf4104d88bd32522ca74e5d"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "0e8d618113a1c5ac210921b779bab1991b19b3d5160f70bc386bf9832c923e86",
+              "0e8d618113a1c5ac210921b779bab1991b19b3d5160f70bc386bf9832c923e86"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "console",
+      "side": 640,
+      "quality": null,
+      "oracle": 0,
+      "input": {
+        "differentPixels": 896,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "df10beb052bf895d6e0dd3d1d4c502f2d593dbcf4b439241d1cd428d16ce4dd9",
+            "3636debad3cac181c9b823a23c1a2bab3f2c5170c9caa5a5efe251eca43e3062"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "cce2713558689d92c52efb8d91833c717e8c2d23599deb033250f4cf4f166ae2",
+              "ff36e00fe9e6c99c868ca9d4f6e0fc19c185f2cd43db6889cef525987431aa4e"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "3d92c0a757b33122e021f4d536aa02137735cd746c43e2cd8be02acb758e4c2d",
+              "e5a524466aae1755fd09b9b6a9fd396d51b76907cf86654b259dcc14f2962435"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "93f32c9b5646e97eab9f4eb4d30780f8180c388f6b734413c2404c5fb1af4a51",
+              "e30338d8df577c03c89df980d0ee22944393433eca92ef37a2f67249aa863305"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 768,
+            "maxDelta": 192,
+            "totalAbsoluteDelta": 77968
+          },
+          {
+            "pixels": 768,
+            "maxDelta": 192,
+            "totalAbsoluteDelta": 77968
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "968dcace50e8547e0931d29e2ff212d664e2c49c2037be98cc7832252fed718d",
+            "968dcace50e8547e0931d29e2ff212d664e2c49c2037be98cc7832252fed718d"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "99306cb0a05e01e3d3ff95ed427185a001e55a2399260004744156a1f96b45b5",
+              "99306cb0a05e01e3d3ff95ed427185a001e55a2399260004744156a1f96b45b5"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "9419f464c9c43b8e27d36df39b2e6b13458182a90cd0b37ff798a77e157aca50",
+              "9419f464c9c43b8e27d36df39b2e6b13458182a90cd0b37ff798a77e157aca50"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "efd816d6a845e8b1f9a2f71eab5551dbe2b1958ecb01319b7b8ee3f61566b4d9",
+              "efd816d6a845e8b1f9a2f71eab5551dbe2b1958ecb01319b7b8ee3f61566b4d9"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 14980,
+            "maxDelta": 188,
+            "totalAbsoluteDelta": 429639
+          },
+          {
+            "pixels": 14990,
+            "maxDelta": 188,
+            "totalAbsoluteDelta": 429617
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "3c58fd859077508939fba50aff9a5ec2b54749973d036d167739d47f4e5bb51c",
+            "3c58fd859077508939fba50aff9a5ec2b54749973d036d167739d47f4e5bb51c"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "c34bb72c1b494be9ada29bf36152e82561bfeb9efb048bc060b2f83d12bdb2e3",
+              "c34bb72c1b494be9ada29bf36152e82561bfeb9efb048bc060b2f83d12bdb2e3"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "1d2414f8724ec2b0dfdd9f7de653d4759526387a5387273b4a04a5d0fbeeba31",
+              "1d2414f8724ec2b0dfdd9f7de653d4759526387a5387273b4a04a5d0fbeeba31"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "5c66bfdbf042fef863d4c3b2e66f6b5dec9161eef6ead9cae5a8ec7c89f23e83",
+              "5c66bfdbf042fef863d4c3b2e66f6b5dec9161eef6ead9cae5a8ec7c89f23e83"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 1024,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 768,
+            "maxDelta": 192,
+            "totalAbsoluteDelta": 77968
+          },
+          {
+            "pixels": 768,
+            "maxDelta": 192,
+            "totalAbsoluteDelta": 77968
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "968dcace50e8547e0931d29e2ff212d664e2c49c2037be98cc7832252fed718d",
+            "968dcace50e8547e0931d29e2ff212d664e2c49c2037be98cc7832252fed718d"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "99306cb0a05e01e3d3ff95ed427185a001e55a2399260004744156a1f96b45b5",
+              "99306cb0a05e01e3d3ff95ed427185a001e55a2399260004744156a1f96b45b5"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "9419f464c9c43b8e27d36df39b2e6b13458182a90cd0b37ff798a77e157aca50",
+              "9419f464c9c43b8e27d36df39b2e6b13458182a90cd0b37ff798a77e157aca50"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "efd816d6a845e8b1f9a2f71eab5551dbe2b1958ecb01319b7b8ee3f61566b4d9",
+              "efd816d6a845e8b1f9a2f71eab5551dbe2b1958ecb01319b7b8ee3f61566b4d9"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "console",
+      "side": 640,
+      "quality": 0.98,
+      "oracle": 6,
+      "input": {
+        "differentPixels": 1524,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "eeaa906da61f3065620f02b2850eb9e7c5beb704a97aa1ac0fcf846c33a7c10f",
+            "d5be531948460ed7225483d452ccfc7639884bed9ecc71b17683a81d38ac7c78"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "128f5c0bb842babe4853d4474c3402806c278afca1735bb7bb8ffe394fb5177c",
+              "86788de09f942a3cd185dfa16720090d69bd3876fa08f72d31f76468d63839b4"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "2ab38a8558d0adc3a90ec4b412ff319882212525c65e6dbfe5474208c87e640d",
+              "e213404545425100edc6278ec46c4776ae322b0c29fa70dbdae6311ebef40516"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "73937ea7afb0353123e2e5920aea9a06dabe875fdf6817391b8cb446e99ffd4a",
+              "4ad45f1e6f029f5d58ab085a890017edf520f1a3f09e2be7159bfc7ef2d7485a"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 572,
+        "differentPixels": 698,
+        "edits": [
+          {
+            "pixels": 818,
+            "maxDelta": 177,
+            "totalAbsoluteDelta": 79449
+          },
+          {
+            "pixels": 818,
+            "maxDelta": 177,
+            "totalAbsoluteDelta": 79485
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "bf8de59ac1217214ecc8cbc14ebf9d892394b3afb14feccdd671fadb1880d8f6",
+            "886ed3042ce3dec949b6a6549ad8f1916159a020bb162a855c1cb7e581a41520"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "4bc71bbb8e8da80a9ecd8fdbf90eeef92c6d46d716a227c562cf519bc2e3197b",
+              "6adce371b6d02f59101a5f7d88033a221e6c2c01065f411301ec4a760e0d5fcb"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "300ce4ac445e166d1badc3ba48a22b29cb202ca28e002724a4c4a1e22072a4bf",
+              "bafc3d3f794762f8c8df9b0c6536ac4e9e808eb74a80d2932f631a2a96895133"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "2e5ac59141f0522fbfcee5a31a5c9bc8d9b2a5879822696ab6bb03233f6d032d",
+              "e1274a602446589031905d71eb7aad28a4c9bbf9e9b0f2b625797b77ef557622"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 12138,
+            "maxDelta": 179,
+            "totalAbsoluteDelta": 435446
+          },
+          {
+            "pixels": 12169,
+            "maxDelta": 179,
+            "totalAbsoluteDelta": 435118
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "9c38a3ed0b2c9102b977e9a483f845c3c913ad97640d2cebe8acfb5361382404",
+            "9c38a3ed0b2c9102b977e9a483f845c3c913ad97640d2cebe8acfb5361382404"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "1bf47451090637c0f53ff9db3286f73da66bfb817ca95028a457241652b942a5",
+              "1bf47451090637c0f53ff9db3286f73da66bfb817ca95028a457241652b942a5"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "d9b937f780dcd4aabb8c44556a9cc45503fdbd19feaeb0bfac452ff6594d3cff",
+              "d9b937f780dcd4aabb8c44556a9cc45503fdbd19feaeb0bfac452ff6594d3cff"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "f3a05960a1a6df30afdb6569b4594e5ca42736e2ac9eae4713e7f49fb8d04a35",
+              "f3a05960a1a6df30afdb6569b4594e5ca42736e2ac9eae4713e7f49fb8d04a35"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 7200,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 3938,
+            "maxDelta": 214,
+            "totalAbsoluteDelta": 262468
+          },
+          {
+            "pixels": 3922,
+            "maxDelta": 214,
+            "totalAbsoluteDelta": 262380
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "43ce5c946fc922b2d6da221369d7200d5a435bdd9c4f6c20a06a2a7682503e31",
+            "43ce5c946fc922b2d6da221369d7200d5a435bdd9c4f6c20a06a2a7682503e31"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "2d2028ae20dfb1afe0779819058b23ba235de785c2f041c919facec4e20abc5f",
+              "2d2028ae20dfb1afe0779819058b23ba235de785c2f041c919facec4e20abc5f"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "74cd77cebb25ad605e9f33ffc6c7c2fe523b5183eee4abdc2d721ba194b4c42b",
+              "74cd77cebb25ad605e9f33ffc6c7c2fe523b5183eee4abdc2d721ba194b4c42b"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "9a6a37a5c7ae624616937bee547b0aa3fd3a7762da59edda129d6d6db11b2849",
+              "9a6a37a5c7ae624616937bee547b0aa3fd3a7762da59edda129d6d6db11b2849"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "console",
+      "side": 640,
+      "quality": 0.9,
+      "oracle": 7,
+      "input": {
+        "differentPixels": 2140,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "b91a9e5b95345ebe9a30191e3ae7c7ad7c7da9fa6a71c4fdc84674f74925efba",
+            "9d353191b574f499f3129c077749aef1c4271b268970de6c626864907bbdc4fa"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "068434ed4b88970a1b2d5950d82707dcf56f698bd145bf823e04aa3122fd3848",
+              "94400b0b03ab13619008d24a4758369676f6267f31784318d044b02f5b2518c5"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "6fa5077447ed0a037c6725fbb204cb125681dcfc41e00065acb4472e6a6497eb",
+              "c1dedcad75803dd0fa7ce3ac40edac73ab3c7aa057e93f202add133d1702c0c5"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "7ac460f9aeb5d68c64d34a274b5e5f248b9f5e24585fd970237f1abe03e3cfb8",
+              "eff98f01104128bb9fd1de4e5897a0864d96b3478efc40b84904c08b07a4cc02"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 1152,
+        "differentPixels": 1592,
+        "edits": [
+          {
+            "pixels": 869,
+            "maxDelta": 179,
+            "totalAbsoluteDelta": 79884
+          },
+          {
+            "pixels": 891,
+            "maxDelta": 179,
+            "totalAbsoluteDelta": 79988
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "695ae2f7a0db9fc8ad4c8817a00bc95c56bf66242bf0d13c28ea5e725d46db3e",
+            "40d57e4aa07573260a7b86e3fd744cb502796b98a5f1b83d4661656b4bbebd91"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "d08db30075d87bfd7598cf6ee92534296743af4cfaf59d4966f1722eabc4c49e",
+              "963d1e00ecf41d599f77f84df1a35ce2d834aaf9eefaffd6aed4b8985791d9d8"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "fcb648c351fb460462a9a5875ceb738ffa1df9dcfb1ed7459ee7f4a4b56c4c7c",
+              "bb41838ded795472f8ed9b0c5626eba407b710e8b2d09816c9a189331fe7c7a5"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "d357ff66c9c612f5aace521e2f949f59e76ab2a1f38c323eb0c38a90fc621b09",
+              "fbd3febd3a9df9a5868f875473c105d93edbacdc7ab334eab4b7ea16896d08b3"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 14611,
+            "maxDelta": 181,
+            "totalAbsoluteDelta": 444397
+          },
+          {
+            "pixels": 14590,
+            "maxDelta": 182,
+            "totalAbsoluteDelta": 444241
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "08f39626d579dfbb506d0f03c3850cebcefc6806a956fbd7b7fea7c81486c195",
+            "08f39626d579dfbb506d0f03c3850cebcefc6806a956fbd7b7fea7c81486c195"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "e96df5b3b8433b3ac43b42b2523c5ac64bca934d4def9d746513b3851a1246aa",
+              "e96df5b3b8433b3ac43b42b2523c5ac64bca934d4def9d746513b3851a1246aa"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "e904e5c8ae3dc9b475058ff28367a833c91dac76164266250d3c6c65a5d575d8",
+              "e904e5c8ae3dc9b475058ff28367a833c91dac76164266250d3c6c65a5d575d8"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "53a862063ee27fbbca88aa2e4388b7037efbc0c942428aa1b86e940762590978",
+              "53a862063ee27fbbca88aa2e4388b7037efbc0c942428aa1b86e940762590978"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 7200,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 4706,
+            "maxDelta": 218,
+            "totalAbsoluteDelta": 267013
+          },
+          {
+            "pixels": 4740,
+            "maxDelta": 218,
+            "totalAbsoluteDelta": 267121
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "a4fe747f82a7f6bbd34ca17b6d1d7ab4e04621939ae98f1a62b7679ed8e0940a",
+            "a4fe747f82a7f6bbd34ca17b6d1d7ab4e04621939ae98f1a62b7679ed8e0940a"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "15de39709e91a2b364b99c63d227a9f3e76400096830339bea001347591b3e6b",
+              "15de39709e91a2b364b99c63d227a9f3e76400096830339bea001347591b3e6b"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "f9a31a77794059c654f0206ad955f0f2377c2b39a08bf27e8fea9862dc2f2813",
+              "f9a31a77794059c654f0206ad955f0f2377c2b39a08bf27e8fea9862dc2f2813"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "2e36083713284496f892c4d9b93719e1c78d9da332efab506de828d9b4a2c6e8",
+              "2e36083713284496f892c4d9b93719e1c78d9da332efab506de828d9b4a2c6e8"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "console",
+      "side": 640,
+      "quality": 0.75,
+      "oracle": 7,
+      "input": {
+        "differentPixels": 2328,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "093bb319cc07708c2df7be01ecded864afa7b03e5f29b6caeb918d16b252060c",
+            "0e2704e45d4ab570278dacbf37fc06315929ab5f158a77dae81b03d0402c43d9"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "75ed2e02e6508d95c643924dee0c22518ddd8902be1a3a397b98db5fe859674f",
+              "53fb8bd35c490f4d3cc5b38dcdd3cf0d95372a119099348f386d2bc75a570d96"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "0348507520139c0352363d0f3985f89a753f2cb8dfba45f611e79c98c79fb2a4",
+              "eaa298ea6d0c37e9b53990cb50edc6ee86b8ae16f9c25627291da984a39d0cde"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "08ff9e2d111a2d7fb05798ebaccf78648c53c79e7c80ea2f47a3a7e271e5b3b1",
+              "11e349483e6754af3f829364699bd43b4808a383815fd3059bfbe48dd0e4ed83"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 1312,
+        "differentPixels": 2112,
+        "edits": [
+          {
+            "pixels": 870,
+            "maxDelta": 181,
+            "totalAbsoluteDelta": 80090
+          },
+          {
+            "pixels": 896,
+            "maxDelta": 181,
+            "totalAbsoluteDelta": 80066
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "d68b1b9ddeb19d3fb525b013c7c9f9a0be450178b690de33b8b6f59cb7ac25ce",
+            "183bbda5a47cf01ecb2cfd001a1ccc5fa94fbcd267c01b5d70d2c895ee17d522"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "d08a8d41e876d7eb679ef9bd2e2149ca1a83d3e946409b2ae3e81d75bcd02a27",
+              "58d5bf81c3d48c7b957acf077ea461b3a1cc3e16a9552ccd0e8095eef3f1d71b"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "c4bd591e7b60d83c1714b0be103500d8e3494f60d9e8898bfd771a1ca1c47618",
+              "11b2b2e559196425db34823a1eb72522666fcf339f83b62c98c410ad5d5c7c9d"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "975d48e88371b80d1b1a038be7278d94f134752b928ad75e0072918883522f03",
+              "f6477e443c56dd20f09e05efbcada1374eba63537ed2e50821c30a2bcbd482ab"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 15517,
+            "maxDelta": 181,
+            "totalAbsoluteDelta": 478374
+          },
+          {
+            "pixels": 15512,
+            "maxDelta": 181,
+            "totalAbsoluteDelta": 478326
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "31f61b5976144807050159c4b75dc25dc683e21826841114ff5852d0f1fbcc00",
+            "31f61b5976144807050159c4b75dc25dc683e21826841114ff5852d0f1fbcc00"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "38eeefde877162c040cb2baaa98f82bf722299b042637b633c0f974d22b00937",
+              "38eeefde877162c040cb2baaa98f82bf722299b042637b633c0f974d22b00937"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "c6c809975124744bec68a7d8699cdda617da99b1e98bf391aa16041eefe197ab",
+              "c6c809975124744bec68a7d8699cdda617da99b1e98bf391aa16041eefe197ab"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "c4a6a0685454c6073c82cc3ea0012c66814998d00f3ffb4f92d82390a294229e",
+              "c4a6a0685454c6073c82cc3ea0012c66814998d00f3ffb4f92d82390a294229e"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 7200,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 4866,
+            "maxDelta": 218,
+            "totalAbsoluteDelta": 271286
+          },
+          {
+            "pixels": 4896,
+            "maxDelta": 218,
+            "totalAbsoluteDelta": 271514
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "cb5486f7aee2994adafa9c741b84039425a6cc669eb13933d0e2c7b3b447aa1a",
+            "cb5486f7aee2994adafa9c741b84039425a6cc669eb13933d0e2c7b3b447aa1a"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "99cdb04f675c6158ee8335716de7edd6ffab05f9cc092a790576f56f927f158b",
+              "99cdb04f675c6158ee8335716de7edd6ffab05f9cc092a790576f56f927f158b"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "e997535de9ee1077a2008af22f6767040fb1b5e84192717fd1b8a45aabfdf0f6",
+              "e997535de9ee1077a2008af22f6767040fb1b5e84192717fd1b8a45aabfdf0f6"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "98e61c038432f69e6fd3e953acaa0cbf2d1d5b4805acc2d4f1f77c0f04d2f180",
+              "98e61c038432f69e6fd3e953acaa0cbf2d1d5b4805acc2d4f1f77c0f04d2f180"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "console",
+      "side": 512,
+      "quality": null,
+      "oracle": 2,
+      "input": {
+        "differentPixels": 1576,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "0c60968efc3f1035526bfa1b7743ad807102251ab2da6e3350adac78272337ce",
+            "b7af1c4ad7085650dfd0cc9ebb4621ca54ecaaeb21ef0254aeb83513bcc9409f"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "9e4ac07b259e55ec4dcde72e11b9782a24b22d1e9d83557edd7ee82812c56c82",
+              "f26a170c1ecca8fd3b5cc391ab4329a702c4da8bb04ac36213c6c1b5464a53f2"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "77af2cc707997ae411c8e8e2dc461be91cc0e62bda2684abbfcf7b567a5568fa",
+              "5c6f63e83d0093c593dcd43f5f0c3ad065452428d87e0ccb19b77a805f15f9e0"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "dbac7b08bc1cb783d24f299d1fbe542ef6f26925c113c6011718a9d9e2dcf55a",
+              "d7c2dc8e5304b44c893871e1081c4a1214872822473ef64db2a2bd4a1d0c0a06"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 604,
+        "differentPixels": 1616,
+        "edits": [
+          {
+            "pixels": 766,
+            "maxDelta": 134,
+            "totalAbsoluteDelta": 47980
+          },
+          {
+            "pixels": 766,
+            "maxDelta": 134,
+            "totalAbsoluteDelta": 47980
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "668cd96df065108a99a08990bbc0047b2c1f80c72993229743c92edffba5e395",
+            "e148103d5fd638a0dc0bde4935458dd98592b7659fbe6f98627ea0d310a10c37"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "a3bb399f3c264479f92366dffcc0480a01631fd25b04ee783f924e6685353f27",
+              "96daefaeab6759f626dbd90b9a691d77669b9af5537b10dd27b0d237dc55d7c5"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "10840ecd36e4a39820b02807d0152933d9b2deb5443a2ee6fb7561d5f2eae969",
+              "3831980373268544c27bd9d7c3c02f947ef4147a466d983d51e95399322b1417"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "cf46c4ae640cd8b9b03e116d293f9ddbdfd73367d4dc11bdc78be432490275eb",
+              "eb2f525b4aa449dd78f33a4f8730e375b7f16ece9e98076914df94a187a75640"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 16762,
+            "maxDelta": 177,
+            "totalAbsoluteDelta": 366059
+          },
+          {
+            "pixels": 16734,
+            "maxDelta": 177,
+            "totalAbsoluteDelta": 365573
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "50c4a04d8e944055aaf2f233015412574dfebeeb655a361643f31e2503570322",
+            "50c4a04d8e944055aaf2f233015412574dfebeeb655a361643f31e2503570322"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "9f98b64ac1a3f8fe8ddad2701568293ed3e2bc07b6b2626695def8d8d1ad66d7",
+              "9f98b64ac1a3f8fe8ddad2701568293ed3e2bc07b6b2626695def8d8d1ad66d7"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "93e9fe3e00574d0fe7e311ee934a335043a6d303228ef1fdcf132a5086d7053f",
+              "93e9fe3e00574d0fe7e311ee934a335043a6d303228ef1fdcf132a5086d7053f"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "6a4bb6ab6eca966fb280704cac3ace58bca0f446a34a02fdb067c54a5b5b36a3",
+              "6a4bb6ab6eca966fb280704cac3ace58bca0f446a34a02fdb067c54a5b5b36a3"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 2304,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 1568,
+            "maxDelta": 172,
+            "totalAbsoluteDelta": 99894
+          },
+          {
+            "pixels": 1568,
+            "maxDelta": 172,
+            "totalAbsoluteDelta": 99894
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "0bd714090b0c0b7f8973b93e26f5fdd8ab6c26799a2473c3a90ccaf3fb74012f",
+            "0bd714090b0c0b7f8973b93e26f5fdd8ab6c26799a2473c3a90ccaf3fb74012f"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "914cfc7f33efcef7b1ddd4ae9233da30da06d3be47976da21c33df78b425b588",
+              "914cfc7f33efcef7b1ddd4ae9233da30da06d3be47976da21c33df78b425b588"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "c6a3fb45ac1a085cc17b46d050710dc6f96e840cf11745ea7279e9f53c74a877",
+              "c6a3fb45ac1a085cc17b46d050710dc6f96e840cf11745ea7279e9f53c74a877"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "222fce288452fcc5e28f6fc14b315969fe7f4afc9218c319e503cf821ba9815e",
+              "222fce288452fcc5e28f6fc14b315969fe7f4afc9218c319e503cf821ba9815e"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "console",
+      "side": 512,
+      "quality": 0.98,
+      "oracle": 9,
+      "input": {
+        "differentPixels": 3462,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "97d352e88e33413da678751f2e96b02d781a87eb9a0cb81e965e6055daad64a1",
+            "1bce2cf6730ccd564f7c9e75a7985cbc35da5e8d5c01e27ffa3ab6adae228f70"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "61e835d0f7fee5611ce47b25c71bb1dae8cb95eca1f398749df1b5ead087871c",
+              "04bccaa1751ce5bb77f6434c11e48d02fddd5b7f69e5864a7ab7c467cb2b7f44"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "03f8e06f08242acd2fffe6ae3ba30556e8b1cd3f8145ab973c68e239a9ba6e02",
+              "a66a25a56e282a2a99399b63746aebb78ca3cc9abbd557f970c1ad5e728f8f2c"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "3fc8e0e45411aa662b8122d7d02ec656f062e414d02681f721396cb66f5b494d",
+              "cdc8577611f53664f7706e6d756eb0b7680f91356f9de0276bba5007c847aa0e"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 2454,
+        "differentPixels": 3474,
+        "edits": [
+          {
+            "pixels": 864,
+            "maxDelta": 127,
+            "totalAbsoluteDelta": 49126
+          },
+          {
+            "pixels": 862,
+            "maxDelta": 127,
+            "totalAbsoluteDelta": 49123
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "ad3bed5b523775869719a186ef188ab66acb12e4c63323ee8602aa55b3df02fc",
+            "24a646c5c000b7c87acfab9ed4d9e12ea01463605a5cbd4a5ab58c1548fa207a"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "52522bcd1a70f0ab2f879da772f1b1fb3e60084b903812ef5b75ac29d7629d11",
+              "361be1c05c2b6699aebe21320132bc394414ad8f6f82087bba1cc1838766cbee"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "2959f81731ed02c1d4d4b7f1270318bc70aab75d4ac8f1756e379b0eaa9ef25b",
+              "eff625644b5cb42f0fd80c561b452e64ba5c10390d8cf94ae210e0b8146e2a74"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "929346aaf19e2d51193f072d9ff69c22d8caf519c5f1a7fb4e337be335b964b1",
+              "dd7a39b4a271b830a1537c11e55e0419f740e94ac1062e20e3cb8f7f6c1116f6"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 14531,
+            "maxDelta": 171,
+            "totalAbsoluteDelta": 374078
+          },
+          {
+            "pixels": 14598,
+            "maxDelta": 171,
+            "totalAbsoluteDelta": 374707
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "3659f14ac3c420fe59b45e723f17e00f8bb0bd6fc0890518de617fb251b9ba62",
+            "3659f14ac3c420fe59b45e723f17e00f8bb0bd6fc0890518de617fb251b9ba62"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "aa4aee41be189268ef5e793ddd5af8813b0121b0cd1e9cb7a3b7aecda0d4988c",
+              "aa4aee41be189268ef5e793ddd5af8813b0121b0cd1e9cb7a3b7aecda0d4988c"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "365fe22cc204100cc9c3e2ec62b7395057b5c45380882f94e0cd9e7e2a56b316",
+              "365fe22cc204100cc9c3e2ec62b7395057b5c45380882f94e0cd9e7e2a56b316"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "6f7f19ca8e7e849a07c394c2f09a677ca7a85fb770bf29d85c566cd5251cb5d6",
+              "6f7f19ca8e7e849a07c394c2f09a677ca7a85fb770bf29d85c566cd5251cb5d6"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 12288,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 9021,
+            "maxDelta": 171,
+            "totalAbsoluteDelta": 269156
+          },
+          {
+            "pixels": 9019,
+            "maxDelta": 171,
+            "totalAbsoluteDelta": 269253
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "77555ec7d03cd5a22517fec5f2705bc4435a6f6718e92606d68bfe637b432458",
+            "77555ec7d03cd5a22517fec5f2705bc4435a6f6718e92606d68bfe637b432458"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "f32c13952898bfe42acff6e85c038e992b8f4020119da1c0dd6de8bdc0308cdb",
+              "f32c13952898bfe42acff6e85c038e992b8f4020119da1c0dd6de8bdc0308cdb"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "c511c9a7f0882b7477e4532556108017612582f7156b846cdbe4b57b31edaf8f",
+              "c511c9a7f0882b7477e4532556108017612582f7156b846cdbe4b57b31edaf8f"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "286cd6a759f9e3b88c1b80201c0eed63d526a3af92a34f24c4ba2ffc94c7f95a",
+              "286cd6a759f9e3b88c1b80201c0eed63d526a3af92a34f24c4ba2ffc94c7f95a"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "console",
+      "side": 512,
+      "quality": 0.9,
+      "oracle": 9,
+      "input": {
+        "differentPixels": 5429,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "4a44bcb329b39bb43825273296aea8041f9d2954eae07599f5617574a0fc3d16",
+            "44065fa47c0bc6a325f5c957d8d9dd9905f5365027f000bc5b559cff6aa919fb"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "3ece41b20f07697ba271dff760658eb862f01c87548caf7b967f59f5cf8819e7",
+              "5f1ea1a6afee2bfc3a7d8de95605e87f3aba9376a3304b1163596b160ed464d0"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "7c33b9bc2291f05e48c4f706928657722a527168a870e3282bd212dd11648e3d",
+              "8ead10e23e42ef9528a143759dff42dac58c056bb24932da7c1afedac24d023a"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "05f98df5790e69bd950ff68595277e7b330317c34650a35fb85e551676e9ab85",
+              "6a70bf6dcfdb0c6e51a510b059390bafed27a644f79d07d609cd751b032709c8"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 4409,
+        "differentPixels": 5429,
+        "edits": [
+          {
+            "pixels": 826,
+            "maxDelta": 124,
+            "totalAbsoluteDelta": 50194
+          },
+          {
+            "pixels": 826,
+            "maxDelta": 124,
+            "totalAbsoluteDelta": 50194
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "4caff09bf3994dd495076f4f26e3e08f1188a481022a4816f33d20c6be9f6d3d",
+            "1835d8aa0dfeef73e5f10d8695bb2a4047fc55e3bb427269be3cfe7c12ae46ef"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "70d48195c2cbb949309e42a033bdc1466ea2e9330959c168c8b01e2a75572206",
+              "ee83f22dcb406c0562ea7c21b916cec07fd9a298b74eb9a57e830cbd564418ab"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "3dace8492932e7fbce12aaa5d031d96b2f6ab516a3a54f2d1d5f6f95ae989c7d",
+              "aaca91a54a48ec7ec7a8bd5b9fdae94271164988648e1d2a2e259951d68d4e51"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "2fd4151c7e08d5d080be5521db5d1d04baff53ccbcd55935ddfa9eecda394fcc",
+              "15d3e0391eb62e3f1447917702d6cfbaf5ade0449c3895134624411f8fb5fb0c"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 15652,
+            "maxDelta": 168,
+            "totalAbsoluteDelta": 393772
+          },
+          {
+            "pixels": 15702,
+            "maxDelta": 168,
+            "totalAbsoluteDelta": 394009
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "3d7ca0dc0519ec4246228e4f021880e77e0e3dea5a2861edd7d4890a4528bbfb",
+            "3d7ca0dc0519ec4246228e4f021880e77e0e3dea5a2861edd7d4890a4528bbfb"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "9ee0487a5f5afd29d312efe73e27346de57ea1c89d0bdb14f7d35de108c0ce20",
+              "9ee0487a5f5afd29d312efe73e27346de57ea1c89d0bdb14f7d35de108c0ce20"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "08b3402626dff6963e4f798eac3d165dc29e383dfe7f5ba5659d739131b0a8a4",
+              "08b3402626dff6963e4f798eac3d165dc29e383dfe7f5ba5659d739131b0a8a4"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "adc154b4e2ccb72fa381b05bd24f425eec3bcc9d831112e1710fd0a10cb3b1df",
+              "adc154b4e2ccb72fa381b05bd24f425eec3bcc9d831112e1710fd0a10cb3b1df"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 12288,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 10631,
+            "maxDelta": 166,
+            "totalAbsoluteDelta": 281290
+          },
+          {
+            "pixels": 10601,
+            "maxDelta": 166,
+            "totalAbsoluteDelta": 281093
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "2dc28d9088134c43730dcbc1f1a6345d8713cbd7347f6132f7954e6254159865",
+            "2dc28d9088134c43730dcbc1f1a6345d8713cbd7347f6132f7954e6254159865"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "edbc871f39af3bf56a04d7a448105407430bcce415fc990dc8d021c8ebdf45ff",
+              "edbc871f39af3bf56a04d7a448105407430bcce415fc990dc8d021c8ebdf45ff"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "ce8edb22615c9b4c0132a8c7a58f0ad9022bdb71dfc982de5529e98631198967",
+              "ce8edb22615c9b4c0132a8c7a58f0ad9022bdb71dfc982de5529e98631198967"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "a2c5f988bc8544cc53b3c70fe6290596e59d9fbc081d5642cfe216efb89a3168",
+              "a2c5f988bc8544cc53b3c70fe6290596e59d9fbc081d5642cfe216efb89a3168"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "console",
+      "side": 512,
+      "quality": 0.75,
+      "oracle": 9,
+      "input": {
+        "differentPixels": 5324,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "4acfae92fc262acd24c4043c39e2d6445f3ba053f80c06ccb90cd445718a2397",
+            "1cdecc15a76491725875dfd17fec7c3fd0ec3dcddf2bbe9e9530cad2a0bfa1d2"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "779cc551c77dd853a5d20679515941d0c25df5fdc767c26090b2355da1ef02b8",
+              "53a252d585c1b59aa738ea90bc256f390e36b1ac9993542b0fbdb0f7f5da4118"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "d851bb1a441795af19a68fc94a70b521d05e0ae0b3127e61e9628298b4b1511e",
+              "9b6406b6222d06f65fb83c7ba0b887dd43cb36118cb3a968ae65b2ca4566b32a"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "b29a0ce9dc9dc08a436cb67688a31bab1d147070a739a2ab4324262fb7161524",
+              "3b657b0828f6c92a46612e3e87541633240c6a92f938c431c16403234cd3775f"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 4304,
+        "differentPixels": 5320,
+        "edits": [
+          {
+            "pixels": 872,
+            "maxDelta": 126,
+            "totalAbsoluteDelta": 50066
+          },
+          {
+            "pixels": 872,
+            "maxDelta": 126,
+            "totalAbsoluteDelta": 50066
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "1b0b172d1385a898d078514e0f6911f2750c4389a9a2e7b4134134bd90663af4",
+            "c69797d5c48556b714cf30eb6596c9d7728e92361e4d5173e9d9606493aecfb2"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "0470b77121a6fab95d64e61ad204f47bb0f181959b3dcf54eabcdf3f4c210e5f",
+              "a97bd1e60ecd8b78491f5d6e5275298eff20f54929682d0365324f7614ba4caa"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "d3856fa1fe9fc708eef156efea45bc84d8d6a3c98ed452e5a2cc96770efde150",
+              "8cb280033e4c936540d71c23c77f687aeadf62f516e375944840e1fd75d2419b"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "0fc44fb0a9e8babfae9f14ea69f1c87b342f84edb451a67c1c1fe05e35791070",
+              "fdbd56857f18f90b513ca6d04d35c4760ecc080f51bf0378edac76a1aacd7cdb"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 15356,
+            "maxDelta": 170,
+            "totalAbsoluteDelta": 417363
+          },
+          {
+            "pixels": 15386,
+            "maxDelta": 170,
+            "totalAbsoluteDelta": 417273
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "1b4a94c8f9b3a2bf29e03310618f163c0d6a5d843d96950604350a221797d62d",
+            "1b4a94c8f9b3a2bf29e03310618f163c0d6a5d843d96950604350a221797d62d"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "5d33a4f80e07744d1d6779253852107178b996544a7c2b52db391a538e303d8a",
+              "5d33a4f80e07744d1d6779253852107178b996544a7c2b52db391a538e303d8a"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "42302dee86222a4c0f7ee353293482073f02e5fa8fae0bc3d6f7cd0f8caddd01",
+              "42302dee86222a4c0f7ee353293482073f02e5fa8fae0bc3d6f7cd0f8caddd01"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "c0ac17e4d24736ac9cab9be83056fc2e89594abbd813d4c9e7396ee1fa547128",
+              "c0ac17e4d24736ac9cab9be83056fc2e89594abbd813d4c9e7396ee1fa547128"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 12288,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 10329,
+            "maxDelta": 168,
+            "totalAbsoluteDelta": 290457
+          },
+          {
+            "pixels": 10343,
+            "maxDelta": 168,
+            "totalAbsoluteDelta": 290575
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "b47b53bc5294de81582a00859be148c1302408fc5bc969657ecacf63036c234d",
+            "b47b53bc5294de81582a00859be148c1302408fc5bc969657ecacf63036c234d"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "d6008a7778598aeacabca571aea4b3ecd4085ea1839a54b3d327b05027908655",
+              "d6008a7778598aeacabca571aea4b3ecd4085ea1839a54b3d327b05027908655"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "f6c18da82679d2171e8de5fe751738c85bed2446cdcaa723208cde9fe4146b23",
+              "f6c18da82679d2171e8de5fe751738c85bed2446cdcaa723208cde9fe4146b23"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "a47c8f5c879f3eb342f45d8195043f9b00bdf1de5e4606d633aa207b8f373d35",
+              "a47c8f5c879f3eb342f45d8195043f9b00bdf1de5e4606d633aa207b8f373d35"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "console",
+      "side": 320,
+      "quality": null,
+      "oracle": 2,
+      "input": {
+        "differentPixels": 1632,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "e1a676170f588081ecb23160f5aed85eba764f50604ec1e5eaba023de692c262",
+            "22bc0e8ac9baf8c1cf7cd473708817c4aafc919f13a77b4c95ecf504c08dcf9e"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "4c06396938a807010af6854eea0f1deafd0a6617aceec7946997c7e9e73b6032",
+              "1a15f636eb183e88d46c94745c38422a5eb405c0a2dcc40c3f7ee470994b9c7a"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "1a363d64c79333277ffdef3b07edb9234c2e65d5cb4bf448908cee8ea35bc34f",
+              "b691b9818375f938b73755216996bf20092b693c0ee81bb421008ad0ec8102dd"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "3b9a231dc78a4d6944e1f6048e5d3042c459fe117e9b5cf64e4dade7284e0d72",
+              "1faf07537748fc75d18af4738909dbf4ef069d1b150f44941ec46212fd917ac3"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 640,
+        "differentPixels": 1664,
+        "edits": [
+          {
+            "pixels": 784,
+            "maxDelta": 140,
+            "totalAbsoluteDelta": 48002
+          },
+          {
+            "pixels": 784,
+            "maxDelta": 140,
+            "totalAbsoluteDelta": 48002
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "4e935ae753d4cfb31ead45baed69e589ceb026121806d1662bfc85773df5046d",
+            "a1787dca8f5341037356a079d297937b61ec3a6868803ca0cb736fc4b5532dce"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "8c0d696543a6a9b16b832416b9d50cbb32938da2db07d10123bbfe98acec1a11",
+              "d4f603e804d8660162d9b1f35caba3f05e657dfaa0c5d2e4f6be7df9d3fbc50e"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "b99917005028011a039dabe26f819b2d2ea46b9fb0068e4fea87c37e09c20f1b",
+              "92fcb5d9d7500b0863262bcbb564c7699ad7ded53736f960f38df66400f49129"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "31edb468b09c1e8de2938bc07937770fac51d90de114eb11c7f692ca412e7cfd",
+              "4e97053e66fbcd1b0e0140671dd95ca28ca28e171df1beddd97a1e42f258dda6"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 16101,
+            "maxDelta": 176,
+            "totalAbsoluteDelta": 320458
+          },
+          {
+            "pixels": 16107,
+            "maxDelta": 176,
+            "totalAbsoluteDelta": 320346
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "e7dca546f71f1627d73d068f04c671b4b1f0cf50e00ff6882bf759f083fe9c25",
+            "e7dca546f71f1627d73d068f04c671b4b1f0cf50e00ff6882bf759f083fe9c25"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "286b2de5d282abc07265f98a2252f9028fc41b9ddfada58ec7237dc5aaf8b7de",
+              "286b2de5d282abc07265f98a2252f9028fc41b9ddfada58ec7237dc5aaf8b7de"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "3b1f8df097c2e867ec58b46cff4e4a82205c5be9c9082c1f2f3145da66724a12",
+              "3b1f8df097c2e867ec58b46cff4e4a82205c5be9c9082c1f2f3145da66724a12"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "96c93a8739bef42704a8e698c7e5eaf6e25632fe5d0ba40b9ac55ee482ae3338",
+              "96c93a8739bef42704a8e698c7e5eaf6e25632fe5d0ba40b9ac55ee482ae3338"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 2960,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 1960,
+            "maxDelta": 174,
+            "totalAbsoluteDelta": 107320
+          },
+          {
+            "pixels": 1960,
+            "maxDelta": 174,
+            "totalAbsoluteDelta": 107320
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "fe6be9288292ac644b8abd93c4f8a4270f26cade29204bd7d840c794b896e54e",
+            "fe6be9288292ac644b8abd93c4f8a4270f26cade29204bd7d840c794b896e54e"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "d4750a9fc796817c829825612aa4e2151bab5ac2861546fa35fcaf1abe4b7fce",
+              "d4750a9fc796817c829825612aa4e2151bab5ac2861546fa35fcaf1abe4b7fce"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "2de00e6c77ec3486a27abccd350b58de33c323cda070b66d8b92944912809cb4",
+              "2de00e6c77ec3486a27abccd350b58de33c323cda070b66d8b92944912809cb4"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "4058754e6d4b215684e2800b7eb1d4fd85585c8c496be4deff15233714d90322",
+              "4058754e6d4b215684e2800b7eb1d4fd85585c8c496be4deff15233714d90322"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "console",
+      "side": 320,
+      "quality": 0.98,
+      "oracle": 16,
+      "input": {
+        "differentPixels": 4275,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "deb0cf526e5b58a88673ea442ff6d5c207e5b904c4e2b0a747bb7f2114ebe9b9",
+            "a695997d2e27dd840ceb397050e10120c53ca0a59fcae81a9293e0318b1c442c"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "8c53ddc9f1e99d169bb99d424e96d42f3409caffa61686cc015e4312c31ddf43",
+              "e647c568d15f3ccb3b14144614e84cf46d91bdace1315c806d833850e15a34d2"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "d2e54559bf575770d91947b5061283d9ed9ed17c4a38e6533d8682405baf16d3",
+              "38fc20b3feaa85983636d8407c64640881fe52a168e41fdc57cbf30e27ce41be"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "89f9568123216e6f498a77d66646d0488091b8c8c43c386841785059a265d7f1",
+              "fe807652d0d2e7545d7a7b1f7078532ef4ea68dc68c2d2ee3d0ac813bb97b5a9"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 3260,
+        "differentPixels": 4280,
+        "edits": [
+          {
+            "pixels": 947,
+            "maxDelta": 130,
+            "totalAbsoluteDelta": 49128
+          },
+          {
+            "pixels": 936,
+            "maxDelta": 131,
+            "totalAbsoluteDelta": 49199
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "fc565385850bae847ab823ca7f82c96cf8af7c269fbc4cb349789397f750a834",
+            "b4e435250d88c8e0778fb88c78c433866fea7562c84ff9a528efb4ca537ab4f1"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "fdee1a4bea3251f9cf06a0369828a3ce28eb7e7579fce68e3a47aa8d6a68524f",
+              "e6f27e2516bd3846b9eafa44e8002380ae6293eb285ec53b82e447b0dc6a1c94"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "bf259e6011e717ccf95fc85e8772efc6cea6a70691909661464683183c550ccb",
+              "7cf7d4798d878cb1a8650cde427c8908b64a17b5cded3217f57dffb1d492b302"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "efa5dba2dca38e191bf945275674908ee0cf420da864ed3a7302b63281cc83ce",
+              "60fef14e2612382934b0bc05a66856de953000e89e361e0c0b6eaf796cf9d4db"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 16981,
+            "maxDelta": 168,
+            "totalAbsoluteDelta": 338127
+          },
+          {
+            "pixels": 17155,
+            "maxDelta": 168,
+            "totalAbsoluteDelta": 338659
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "a65eb14886db9aee42e6a07c8186e4b7bfc820c7d4437a5dbbc2c4e679badbab",
+            "a65eb14886db9aee42e6a07c8186e4b7bfc820c7d4437a5dbbc2c4e679badbab"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "29eff2131fc689983ac1b485c006686e0ce3c39d83e8f081b2e5f880ca5f13af",
+              "29eff2131fc689983ac1b485c006686e0ce3c39d83e8f081b2e5f880ca5f13af"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "01a1eb9fcab6d8e2ca6267c7d2b9ec7a8f67cb60fb35de2b3bb0565f0b70ba41",
+              "01a1eb9fcab6d8e2ca6267c7d2b9ec7a8f67cb60fb35de2b3bb0565f0b70ba41"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "dd05cbc1649b481142714dac1e1b60a9091708dc589949c9081cfcf0497e3380",
+              "dd05cbc1649b481142714dac1e1b60a9091708dc589949c9081cfcf0497e3380"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 25760,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 24949,
+            "maxDelta": 208,
+            "totalAbsoluteDelta": 2121562
+          },
+          {
+            "pixels": 24944,
+            "maxDelta": 208,
+            "totalAbsoluteDelta": 2115570
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "5951910200d20df431de9665d0a9d570b2c9a2d2a9ea18e3c70d95811813449f",
+            "5951910200d20df431de9665d0a9d570b2c9a2d2a9ea18e3c70d95811813449f"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "cc4eb34709817cbed4020176d95ea3ecab5f37d2cfaed978e84015e65a7f70a4",
+              "cc4eb34709817cbed4020176d95ea3ecab5f37d2cfaed978e84015e65a7f70a4"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "d736c4a4c4e29af94cc039acfb333c970f6f9cad1676e43fd2047cafc637fde7",
+              "d736c4a4c4e29af94cc039acfb333c970f6f9cad1676e43fd2047cafc637fde7"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "e177a6b95e6b20ffb58890741793014af37cf4c2ba6680537cbcf32d592fbd17",
+              "e177a6b95e6b20ffb58890741793014af37cf4c2ba6680537cbcf32d592fbd17"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "console",
+      "side": 320,
+      "quality": 0.9,
+      "oracle": 16,
+      "input": {
+        "differentPixels": 5771,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "94bbe6c62e89b68f44c5f438218bc4fed3f196fd66120996d268107e34c3622b",
+            "9096082cfe91655716958cd58f7e1e2bef94bec147b79e9217da4df68f7bcc21"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "e7b01c614afa754f3b52837b4b9bc8e00bc8da07b33a7618c6b37c229716f688",
+              "695998ff6b3fb8b1489ba54f0cecb2b3c824db5299e4b2db6b5d4d55993d0002"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "4e54858522cba72ebff90a75f1eef8955833c4a0976213c2f095c002cde219f6",
+              "1ecc55767b0b36397be20ba55d6112f25f6e92ecf6931a797a2efc2253285180"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "351b830ba481abaaed7dc8453392a655a3fee6be23b54581a07c2c825687949d",
+              "2b1d15cfe2586b547488c321bffee9fe730b472e7d916dfe208a4def2a976d8b"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 4747,
+        "differentPixels": 5766,
+        "edits": [
+          {
+            "pixels": 979,
+            "maxDelta": 129,
+            "totalAbsoluteDelta": 49517
+          },
+          {
+            "pixels": 980,
+            "maxDelta": 128,
+            "totalAbsoluteDelta": 49698
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "7ac9d2c35b208401d9d5f4637a0e60cf373004a4283ffc680f5d52cf4372556e",
+            "c1ea0a89702e162ac69aba54bc8eb7f657d7aa594dd5fdbd6f7e9bb7207a09da"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "4f0c4f9d51d056cf24e809ee3a640a104a29dab87212f0c40ef64d1e61fc06c8",
+              "9c6c3f3df0b66dd35624f2c0b4a048f1474c805adc58833b3417fce42c4ea913"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "f3dd9b3885533f95422adb2ba997022feacc8b6ae3cd860e8c8aac8aa734378b",
+              "9cfada7abd0afa694d2c666b9c3b8aee8acd6f2ca478086748b1bc04f8293781"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "b86fd934153c3e1a9f0c82dcd9b1c66372d2c0ba52fdbf575e23aa953ef7338f",
+              "096df97e348530302fabe6a01b003972466b0802fba896d1ba79d42cb9206bd7"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 17809,
+            "maxDelta": 170,
+            "totalAbsoluteDelta": 374535
+          },
+          {
+            "pixels": 17867,
+            "maxDelta": 167,
+            "totalAbsoluteDelta": 373953
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "d8e762a995ceac24c433d46d36fc215e4217474f91e23a620c54fb5dcce85de7",
+            "d8e762a995ceac24c433d46d36fc215e4217474f91e23a620c54fb5dcce85de7"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "f0793bf68d5c7511e16c7f515462463346011e15bbf5c2b1685504d8156b5e07",
+              "f0793bf68d5c7511e16c7f515462463346011e15bbf5c2b1685504d8156b5e07"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "168bc363bdc48c3b27d778de3f29cd32ee12ba933ce5999939c20a3fe748407f",
+              "168bc363bdc48c3b27d778de3f29cd32ee12ba933ce5999939c20a3fe748407f"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "72d57f632e3af01901a3f845ca35ae206d65090a59928a9a9bb3dbe134bb8f28",
+              "72d57f632e3af01901a3f845ca35ae206d65090a59928a9a9bb3dbe134bb8f28"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 25760,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 25621,
+            "maxDelta": 206,
+            "totalAbsoluteDelta": 2151495
+          },
+          {
+            "pixels": 25622,
+            "maxDelta": 208,
+            "totalAbsoluteDelta": 2145959
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "17f46eb568391e09c855070705dfa0fd1535febadd5381d385f7e5e886958974",
+            "17f46eb568391e09c855070705dfa0fd1535febadd5381d385f7e5e886958974"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "13bad5d2b07306fa9ef7420b5840b1ed34515d04be6500f2e1bf215642f378f0",
+              "13bad5d2b07306fa9ef7420b5840b1ed34515d04be6500f2e1bf215642f378f0"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "a24466693a3ed1cdaf52a8bc019b8bfcede36661ad745cc8fdd40d92f874b890",
+              "a24466693a3ed1cdaf52a8bc019b8bfcede36661ad745cc8fdd40d92f874b890"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "064eec0867c42cdb50d15aaf58ebf04385ff083542ea9d595dd1f9ea46f2bbf6",
+              "064eec0867c42cdb50d15aaf58ebf04385ff083542ea9d595dd1f9ea46f2bbf6"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "object": "console",
+      "side": 320,
+      "quality": 0.75,
+      "oracle": 16,
+      "input": {
+        "differentPixels": 6350,
+        "png": {
+          "equal": false,
+          "sha256": [
+            "fe8b41dcc8a38e85373f060f0648faf812bf1d33ac02949aac0c3672ffab5a0e",
+            "9d3448d839860f698eea35552eeab3c334811cb4d9a64391f3ce3b1070405cf6"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "979437bcf0766c96c0d98f01cc408c7db24d7f60bffdd63a7fff95aaaf57975b",
+              "7cdea61fa6c009e441da438fe5025732f6b13248138a9fe88bfbac395e143d14"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "a9d93d5bdd8d15b3b67fae2b996510f3a00fccb63cb5f12e2413ca8edfee2581",
+              "21cf0998565bba3ff91cb7081d2b83402c3056890f7d6697afae09c74a068022"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "9638f70aa79a2cfc431c77b9318988db248c17a595e186a5b27f20bcf88ee7cd",
+              "57237ecb7ea38c52cb3292b4f9d41113b3b888f902b9a750f27da733f0b36a81"
+            ]
+          }
+        }
+      },
+      "tight": {
+        "excluded": 1024,
+        "outside": 5329,
+        "differentPixels": 6346,
+        "edits": [
+          {
+            "pixels": 988,
+            "maxDelta": 127,
+            "totalAbsoluteDelta": 49187
+          },
+          {
+            "pixels": 1000,
+            "maxDelta": 124,
+            "totalAbsoluteDelta": 48700
+          }
+        ],
+        "png": {
+          "equal": false,
+          "sha256": [
+            "18ddf7e7f439a4058cd36cc07c3be6ac1085d0b54e58a73b776028bb524efaca",
+            "2bd1dbfa5cd2db56291d4c4daac665b5747250e6ab8ea9f8975327af5059dbc6"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": false,
+            "sha256": [
+              "677936778e1e5be7f08426ca56cd8330553581a55312e286766cab84f44c6bdc",
+              "f64d705dd58aa5cb8e4a7625c153205a70f671d823a56c8c35900d4da1303d6d"
+            ]
+          },
+          "640": {
+            "equal": false,
+            "sha256": [
+              "e7964822aa348646e4b21b1bc67aa5032eaab5f3668dbe144867236da7088f36",
+              "b6eee61169c6adc04e4b8da15c0affed3e359b7b61b8c07888c9a2bfb1f0f5c7"
+            ]
+          },
+          "960": {
+            "equal": false,
+            "sha256": [
+              "79e019077bbb1caf27869d490320bba4306fb0a36708dfcec7fcf544e2a8c461",
+              "b43d7d83e5b4afd1cd6569a8cffe3ba990327ea8d53a799a6c751c365885dd57"
+            ]
+          }
+        }
+      },
+      "fixed": {
+        "excluded": 18432,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 18118,
+            "maxDelta": 164,
+            "totalAbsoluteDelta": 433359
+          },
+          {
+            "pixels": 18144,
+            "maxDelta": 165,
+            "totalAbsoluteDelta": 434706
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "ec393a07b512ed0bcf7de66682e0f154e0fde7ab33d57f76c5d7f78911ace7aa",
+            "ec393a07b512ed0bcf7de66682e0f154e0fde7ab33d57f76c5d7f78911ace7aa"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "5261f689a3affcc8245704656a07ed8ef7b71d2b09e413220487ac28248c86f6",
+              "5261f689a3affcc8245704656a07ed8ef7b71d2b09e413220487ac28248c86f6"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "106ab6061078526432b1e4f9f54cd367950454356fd6f935986c07a9d15438b3",
+              "106ab6061078526432b1e4f9f54cd367950454356fd6f935986c07a9d15438b3"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "899658c1c18e85830e87438a73d56897de777782af4959f9c72315fe9d8747b8",
+              "899658c1c18e85830e87438a73d56897de777782af4959f9c72315fe9d8747b8"
+            ]
+          }
+        }
+      },
+      "history": {
+        "excluded": 25760,
+        "outside": 0,
+        "differentPixels": 0,
+        "edits": [
+          {
+            "pixels": 25674,
+            "maxDelta": 202,
+            "totalAbsoluteDelta": 2193146
+          },
+          {
+            "pixels": 25664,
+            "maxDelta": 201,
+            "totalAbsoluteDelta": 2190379
+          }
+        ],
+        "png": {
+          "equal": true,
+          "sha256": [
+            "98cea75a8b63ec7adf64239173b10425bea662f94954cccf7eefe7c874865bbc",
+            "98cea75a8b63ec7adf64239173b10425bea662f94954cccf7eefe7c874865bbc"
+          ]
+        },
+        "screens": {
+          "320": {
+            "equal": true,
+            "sha256": [
+              "3dbdabfe7d518fa86147c6807730dc8a341e7817d0c5faf528ca5c7cd68ab800",
+              "3dbdabfe7d518fa86147c6807730dc8a341e7817d0c5faf528ca5c7cd68ab800"
+            ]
+          },
+          "640": {
+            "equal": true,
+            "sha256": [
+              "2c8f74911094f360838d038bebc01cc5e537f33a2380b7c62ff1dbf5f8a6af02",
+              "2c8f74911094f360838d038bebc01cc5e537f33a2380b7c62ff1dbf5f8a6af02"
+            ]
+          },
+          "960": {
+            "equal": true,
+            "sha256": [
+              "79d551f2cd6e3442c08042c9a7ff9b9707ce4601a453546c9e2e687f130d3e15",
+              "79d551f2cd6e3442c08042c9a7ff9b9707ce4601a453546c9e2e687f130d3e15"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

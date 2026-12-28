@@ -1,25 +1,118 @@
 # @brixxs/imageguard
 
-[Balance the ends of straight strokes](#balance-stroke-ends-in-one-image), [find contours automatically](#select-contours-automatically), [mark rectangles](#mark-rectangles) by hand or create one [shared preview](#one-preview-for-several-designs) of several designs. Works with decoded images in Node, a browser or a Web Worker. The single ECMAScript module has no runtime dependencies, model downloads, telemetry or network calls.
+Withhold a detail after resizing or JPEG compression. [Balance the ends of straight strokes](#balance-stroke-ends-in-one-image), [find contours automatically](#select-contours-automatically), [mark rectangles](#mark-rectangles) by hand or create one [shared preview](#one-preview-for-several-designs) of several designs. Works with decoded images in Node, a browser or a Web Worker. The single ECMAScript module has no runtime dependencies, model downloads, telemetry or network calls.
 
 **The visible design can still be copied.** A color limit describes an 8-bit channel change. It cannot guarantee that a person will miss an edit or a model will lose the design. Keep the master private. [Compare the screenshots and generations](https://brixxs.github.io/imageguard/research/contour/) or [try the editor](https://brixxs.github.io/imageguard/contour/).
 
 ## Install a local archive
 
-The scoped package is distributed as a local tarball. You can build one from a source checkout with Node 18 or newer and npm. Run these commands from the repository root.
+Download the [SDK archive](https://github.com/brixxs/imageguard/releases/download/v0.9.0/brixxs-imageguard-0.9.0.tgz). You can build one from a source checkout with Node 18 or newer and npm. Run these commands from the repository root.
 
 ```sh
 node tests/sdk.cjs
+node tests/halo.cjs
 npm pack ./sdk
 ```
 
-Copy `brixxs-imageguard-0.8.0.tgz` into your own application directory. In that directory, run the following command.
+Copy `brixxs-imageguard-0.9.0.tgz` into your own application directory. In that directory, run the following command.
 
 ```sh
-npm install --offline --ignore-scripts ./brixxs-imageguard-0.8.0.tgz
+npm install --offline --ignore-scripts ./brixxs-imageguard-0.9.0.tgz
 ```
 
 Only the library, TypeScript declarations, CLI, README and license accompany the package manifest. The package is marked private to avoid accidental registry publication. For a build without npm, copy `sdk/index.js` and the MIT license to your project, then import the file by its relative URL.
+
+## Withhold a detail after JPEG or resizing
+
+An image can carry traces of a design choice outside the original mark. Identify the same source boxes for every possible design. Include all locations where the private choice could appear. Use the original before conversion when you have it. If you have only a converted image, describe how it was made.
+
+| Available input | Method | What to inspect |
+|---|---|---|
+| One decoded frame and its processing history | `planHalo` and `withholdHalo` | How much of the surrounding image will be replaced? |
+| A fixed set of 2–16 aligned alternatives | `consensusHalo` | Can a common preview keep the surrounding detail? |
+| The same fixed set with narrow marks on a smooth surface | `bridgeHalo` | Does filling across each mark preserve the details at its ends? |
+| A local renderer for every possible combination of marks after one aligned JPEG pass | `compileHaloFamily` | Which positions vary, and does each actual candidate pass the final check? |
+
+### Run a local example
+
+Save this as `halo.mjs`, then run `node halo.mjs`. The two marks interact at a third pixel. This fixture simulates decoded pixels to illustrate the API. In production, supply your own decoder and the exact conversion process.
+
+```js
+import { planHalo, withholdHalo, consensusHalo, bridgeHalo, compileHaloFamily } from '@brixxs/imageguard';
+
+const width = 64, height = 32;
+const boxes = [8, 24].map(x => ({ x, y: 8, width: 1, height: 1 }));
+const options = { boxes, steps: [{ type: 'jpeg', grid: 'aligned' }] };
+function render([a, b]) {
+  const data = new Uint8ClampedArray(width * height * 4);
+  for (let i = 0; i < data.length; i += 4) data.set([40, 60, 70, 255], i);
+  data[4 * (8 * width + 8)] += 90 * a;
+  data[4 * (8 * width + 24)] += 90 * b;
+  data[4 * (8 * width + 16)] += 5 * (a ^ b);
+  data[4 * (4 * width + 4)] = 220; // shared bright accent
+  return { width, height, data };
+}
+
+const frames = [[0, 0], [1, 0], [0, 1], [1, 1]].map(render);
+const regions = planHalo(width, height, options);
+const single = withholdHalo(frames[1], options);
+console.log(regions.length, single.report.excluded); // 2 561
+
+const common = consensusHalo(frames, options);
+if (!common.ok) throw new Error('Differences outside the planned regions');
+console.log(common.report.varying, common.report.fringeCap); // 1 3
+console.log(common.data[4 * (4 * width + 4)]); // 220
+
+const bars = boxes.map(box => ({ ...box, width: 4 }));
+const restored = bridgeHalo(frames, { ...options, boxes: bars });
+if (!restored.ok) throw new Error('Review the source boxes and conversion steps');
+console.log(restored.report.bridged); // 2
+
+const audit = await compileHaloFamily({ width, height, boxes, levels: 2 }, render);
+const preview = audit.check(frames[1]);
+if (!preview.ok) throw new Error('Candidate differs outside the audited mask');
+console.log(audit.report.probes, audit.report.excluded); // 4 3
+
+const unexpected = render([1, 0]);
+unexpected.data[4 * (31 * width + 63)]++;
+console.log(audit.check(unexpected).ok); // false
+console.log(consensusHalo([...frames, unexpected], options).ok); // false
+```
+
+### Plan a single edit
+
+`planHalo(width, height, options)` returns one decoded rectangle per source box. `withholdHalo(frame, options)` runs the same plan, erases the entire union and fills it using surrounding pixels. It returns fresh RGBA `data`, dimensions, projected `boxes` and a private report. Overlaps count once in `excluded`. The `changed` count measures actual differences from this input. There is no color limit. Large regions can remove adjacent design features.
+
+- Use 1–128 integer `{x, y, width, height}` boxes wholly inside the source. These include the top and left edges and exclude the right and bottom edges. A repair needs at least one pixel outside the union.
+- Declare 0–16 `steps` in order. Use `[]` for native data. A step describes an operation **already performed**. For a bilinear resize use `{ type: 'resize', width, height }` with the destination size. For JPEG use `{ type: 'jpeg', grid: 'aligned' }` if the grid begins at the top left. Use `'unknown'` if only its offset is uncertain.
+- The model assumes JPEG influence stays within intersecting 16 × 16 blocks plus one pixel around them. The unknown grid option covers all grid offsets under that assumption. Different filters, adaptive processing, reflections, crops or missing steps can leave evidence elsewhere.
+- `sourceWidth` and `sourceHeight` default to the decoded dimensions. Supply the original size when different. Each source and intermediate image must fit 16,384 px per side and 16,777,216 pixels overall. The final dimensions must match the supplied opaque frame, at most 4,096 px per side and 4,194,304 pixels. Use 8-bit RGBA bytes on a non-shared buffer.
+
+### Keep the surroundings in a common preview
+
+`consensusHalo(frames, options)` requires the same source and final dimensions. Intermediate sizes may differ. The core is the original union of boxes. The fringe is the rest of the projected area. Keep the entire alternative set fixed regardless of which variant is private.
+
+For each fringe channel the common value is the midpoint of the extreme samples rounded down. Equal samples stay unchanged. Core pixels are replaced using those common surroundings. A success returns `ok: true`, fresh pixels, dimensions and a report. The smallest possible worst error on the **fringe only** is `fringeCap`. The core has no such limit. The report counts distinct core positions (`excluded`), varying fringe positions (`varying`) and changes relative to the first frame (`changed`). An observed difference beyond the projected area returns `{ ok: false, report: { outside } }` with a count of affected positions and no image.
+
+### Replace narrow marks beside a line
+
+`bridgeHalo(frames, options)` uses the same fixed set, limits and refusal rules as `consensusHalo`. For a horizontal rectangle it blends the common pixels immediately above and below each column. For a vertical rectangle it blends left and right along each row. The interpolation is linear, with half levels rounded up. This keeps a line touching the short end from spreading into the repair.
+
+The whole rectangle keeps the standard consensus fill if it is square, overlaps another core, touches a frame edge that leaves an anchor missing or has an anchor inside another core. The report adds `bridged`, the number of rectangles interpolated, and recalculates `changed` against the first frame. Differences beyond the projected area still return `ok: false` without pixels.
+
+In an exploratory test on two synthetic instruments, we used separate boxes for the marks on each side of a pointer. Across 22 conversions, all 176 repeated pointer measurements retained at least 90% of the neutral drawing’s local contrast, versus 2 with the standard consensus fill. The same two products motivated the change. **Inspect real edges carefully.** On a black-to-white step, interpolation replaced a sharp boundary with four gray rows even when the input frames were identical.
+
+### Audit combinations of marks
+
+`compileHaloFamily(options, render)` is asynchronous. Supply a deterministic local callback that accepts one integer state per box in order and returns a decoded frame or a promise for it. Each mark has the same `levels` from 2 to 16. States start at zero. Use one fixed layout, background, encoder and decoder for a single top-left-aligned JPEG pass.
+
+Marks whose projected areas overlap receive different scheduling groups. The audit tries all combinations across groups. It assumes that each pixel depends only on marks whose projected areas contain it. A change outside the predicted union during probing rejects the promise. A schedule needing more than 4,096 probes is refused before rendering. Keep the workload small enough for your device.
+
+The private report gives the probe count, each box's group (`colors`), the full projected union size (`conservative`) and the reduced mask size (`excluded`). The inspection `mask` has one byte per position. A value of 1 marks a core pixel or a position changed by a probe. The repair uses pixels outside the full projected union, then restores unchanged positions outside the reduced mask from the reference.
+
+**Always call `audit.check(frame)` on each actual candidate.** An untested interaction may escape the probes. The check compares all positions outside the reduced mask with the fixed reference. A match returns `ok: true`, dimensions and a fresh copy of the same preview. A mismatch returns only `{ ok: false }`. Invalid inputs throw or reject. Stop on failure and revisit the inputs privately. Publishing a fallback original or varying the public response by private choice could disclose the selection.
+
+Publish only the chosen common preview pixels in a fresh file. Keep originals, masks, reports and render callbacks private. All visible elements remain available for copying.
 
 ## Balance stroke ends in one image
 
@@ -165,7 +258,7 @@ export function preview(sourceCanvas, previewCanvas, boxes) {
 }
 ```
 
-Use the decoded image's coordinates. If a 1024 × 1024 image fills a 512 × 512 element with no padding, double both coordinates and both dimensions of a selection in CSS pixels. The SDK operates synchronously. A worker can keep your UI responsive while a large frame is processed.
+Use the decoded image's coordinates. If a 1024 × 1024 image fills a 512 × 512 element with no padding, double both coordinates and both dimensions of a selection in CSS pixels. The contour renderer operates synchronously. A worker can keep your UI responsive while a large frame is processed.
 
 ## API
 
@@ -200,15 +293,16 @@ The CLI reads a single opaque RGBA8 frame on standard input and writes binary RG
 
 ## Verify the build
 
-The checked-in module combines the shared preview function, the manual editor's pinned cell renderer, automatic selection and stroke-end reflection. The browser scripts run in private namespaces. Run from a full source checkout.
+The checked-in module combines the shared preview function, the manual editor's pinned cell renderer, automatic selection, stroke-end reflection and the Halo methods. The browser scripts run in private namespaces. Run from a full source checkout.
 
 ```sh
 node sdk/build.mjs --check
 node tests/sdk.cjs
+node tests/halo.cjs
 # Optional real-canvas parity check after installing the repository dev dependencies and Chrome
 node tests/sdk.cjs --browser
 ```
 
-The first command catches stale builds. Tests check all 65,536 ordered byte pairs against an exhaustive search, verify preview refusals and compare all renderers with the SDK using known bytes, synthetic patterns, Node buffer views and error cases. The Chrome run also compares eight archived Study 08 screenshots pixel by pixel. Run `node sdk/build.mjs` to recreate the module. Preserve previous research inputs when updating the implementation.
+The first command catches stale builds. Tests check all 65,536 ordered byte pairs against an exhaustive search, verify preview refusals and compare all renderers with the SDK using known bytes, synthetic patterns, Node buffer views and error cases. The Halo tests cover projected regions, overlapping choices, refusal, buffer isolation and all 256 possible channel spreads. The Chrome run also compares eight archived Study 08 screenshots pixel by pixel. Run `node sdk/build.mjs` to recreate the module. Preserve previous research inputs when updating the implementation.
 
 [MIT license](LICENSE) © 2026 Brixxs and contributors

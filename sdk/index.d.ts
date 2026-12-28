@@ -152,3 +152,109 @@ export interface ReflectEndsResult {
 
 /** Average eligible mirrored pairs near the tips of detected axis-aligned strokes. */
 export declare function reflectEnds(frame: ContourImage, options?: ReflectEndsOptions): ReflectEndsResult;
+
+/** Integer source rectangle, inclusive at the top and left, exclusive at the bottom and right. */
+export interface HaloBox {
+  readonly x: number;
+  readonly y: number;
+  readonly width: number;
+  readonly height: number;
+}
+
+/** One operation that already happened before the decoded frame was supplied. */
+export type HaloStep =
+  | { readonly type: 'resize'; readonly width: number; readonly height: number }
+  | { readonly type: 'jpeg'; readonly grid: 'aligned' | 'unknown' };
+
+export interface HaloOptions {
+  /** Defaults to the final decoded width. */
+  readonly sourceWidth?: number;
+  /** Defaults to the final decoded height. */
+  readonly sourceHeight?: number;
+  /** 1–128 fixed regions in the original coordinate system. */
+  readonly boxes: readonly HaloBox[];
+  /** Up to 16 operations in chronological order. Use [] for a native raster. */
+  readonly steps: readonly HaloStep[];
+}
+
+export interface HaloResult {
+  width: number;
+  height: number;
+  data: Uint8ClampedArray<ArrayBuffer>;
+  /** Projected boxes in decoded pixel coordinates. They may overlap. */
+  boxes: HaloBox[];
+  /** Private diagnostics. Counts refer to distinct pixel positions. */
+  report: { excluded: number; changed: number };
+}
+
+/** Return the projected boxes without reading any image data. */
+export declare function planHalo(width: number, height: number, options: HaloOptions): HaloBox[];
+
+/** Fill the union of projected boxes from the surrounding opaque pixels. */
+export declare function withholdHalo(frame: ContourImage, options: HaloOptions): HaloResult;
+
+export interface HaloFamilyOptions {
+  readonly width: number;
+  readonly height: number;
+  readonly boxes: readonly HaloBox[];
+  /** Each mark has the same number of possible states, an integer from 2 to 16. */
+  readonly levels: number;
+}
+
+/** Render one state per box in box order and return the decoded, aligned frame. */
+export type HaloRender = (states: readonly number[]) => ContourImage | PromiseLike<ContourImage>;
+
+export type HaloCheck =
+  | { ok: false }
+  | { ok: true; width: number; height: number; data: Uint8ClampedArray<ArrayBuffer> };
+
+export interface HaloFamily {
+  /** A private copy of the exclusion mask. One byte per pixel, 1 for excluded. */
+  mask: Uint8Array<ArrayBuffer>;
+  report: {
+    probes: number;
+    /** Scheduling group for each box, starting at zero. */
+    colors: number[];
+    excluded: number;
+    /** Number of pixels in the union of the conservative JPEG rectangles. */
+    conservative: number;
+  };
+  /** Check every pixel outside the learned mask. A mismatch returns no pixels. */
+  check(frame: ContourImage): HaloCheck;
+}
+
+/** Audit a fixed family after one aligned JPEG round trip. Check every actual candidate. */
+export declare function compileHaloFamily(options: HaloFamilyOptions, render: HaloRender): Promise<HaloFamily>;
+
+export interface HaloConsensusReport {
+  /** Distinct pixels in the original core boxes. */
+  excluded: number;
+  /** Number of differing output pixels relative to the first supplied frame. */
+  changed: number;
+  /** Smallest possible worst RGB channel error on the fringe only. */
+  fringeCap: number;
+  /** Number of fringe positions that differ among variants. */
+  varying: number;
+  outside: 0;
+}
+
+export type HaloConsensusResult =
+  | { ok: false; report: { outside: number } }
+  | { ok: true; width: number; height: number; data: Uint8ClampedArray<ArrayBuffer>;
+      report: HaloConsensusReport };
+
+/** Use a fixed set of 2–16 aligned frames. The pipeline must return to the source geometry. */
+export declare function consensusHalo(frames: readonly ContourImage[], options: HaloOptions): HaloConsensusResult;
+
+export interface HaloBridgeReport extends HaloConsensusReport {
+  /** Number of rectangles filled by interpolation across their short dimension. */
+  bridged: number;
+}
+
+export type HaloBridgeResult =
+  | { ok: false; report: { outside: number } }
+  | { ok: true; width: number; height: number; data: Uint8ClampedArray<ArrayBuffer>;
+      report: HaloBridgeReport };
+
+/** Apply consensus, then interpolate eligible cores from the common pixels on both long sides. */
+export declare function bridgeHalo(frames: readonly ContourImage[], options: HaloOptions): HaloBridgeResult;

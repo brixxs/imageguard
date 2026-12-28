@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Free, open-source ImageGuard editor. See how the pixels surrounding a detail can reveal it after JPEG compression. Edit a photo locally and compare two exports.">
+  <title data-nl="JPEG-randen · Brixxs ImageGuard">JPEG borders · Brixxs ImageGuard</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../field/editor.css">
+  <link rel="stylesheet" href="app.css">
+  <script defer src="../src/halo.js"></script>
+  <script defer src="../src/halo-consensus.js"></script>
+  <script defer src="../src/halo-bridge.js"></script>
+  <script defer src="../src/sample.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" id="home" href="../index.html">
+      <svg viewBox="0 0 40 44" width="32" height="36" aria-hidden="true">
+        <path fill="#133f34" d="M20 1 38 7v12c0 11-7 18-18 24C9 37 2 30 2 19V7z"/>
+        <path fill="#b9dda0" d="M8 13 20 9l12 4v6l-12-4-12 4z"/>
+        <path fill="#f3f5e9" d="m8 22 12-4 12 4-2 5-10-3-10 3z"/>
+        <path fill="#b9dda0" d="m13 30 7-2 7 2-7 6z"/>
+      </svg>Brixxs ImageGuard
+    </a>
+    <nav>
+      <a href="#study" data-nl="Onderzoek">Study</a>
+      <a href="https://github.com/brixxs/imageguard" data-nl="Broncode ↗">GitHub ↗</a>
+    </nav>
+    <div class="languages" role="group" aria-label="English / Nederlands">
+      <button lang="en" data-lang="en" aria-label="English">EN</button>
+      <button lang="nl" data-lang="nl" aria-label="Nederlands">NL</button>
+    </div>
+  </header>
+  <main>
+    <div class="eyebrow"><span class="dots"></span><span data-nl="Gratis · Open source · Geen upload">Free · Open source · No upload</span></div>
+    <h1 data-nl="Wat verraadt de rand?">What can the border reveal?</h1>
+    <p class="lead" data-nl="Als je een detail uit een JPEG haalt, kunnen de pixels eromheen de vorm nog verraden.">When you remove a detail from a JPEG, the pixels around it can still give away its shape.</p>
+    <noscript>Enable JavaScript to process photos on your device.</noscript>
+    <div class="actions">
+      <button id="open"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="8" cy="9" r="1.5"/><path d="m4 18 5-5 3 3 5-6 5 6"/></svg><span data-nl="Eigen foto openen">Open your photo</span></button>
+      <button id="demo" data-nl="Voorbeeldradio">Sample radio</button>
+      <button id="play" data-nl="Raad de pijl ↗" disabled>Guess the arrow ↗</button>
+      <input id="file" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+      <span id="size"></span>
+    </div>
+    <p id="error" role="alert" hidden></p>
+    <div class="desk">
+      <section class="view">
+        <div class="switch" id="views">
+          <button data-view="source" data-nl="Origineel">Original</button>
+          <button data-view="selection" data-nl="Selectie">Selection</button>
+          <button data-view="result">PNG</button>
+        </div>
+        <div id="plate"><canvas id="scene" width="0" height="0"></canvas></div>
+        <p id="hint"></p>
+        <div id="editing" hidden>
+          <div class="coords">
+            <label>X<input type="number" id="x" min="0"></label>
+            <label>Y<input type="number" id="y" min="0"></label>
+            <label><span data-nl="Breedte">Width</span><input type="number" id="width" min="1"></label>
+            <label><span data-nl="Hoogte">Height</span><input type="number" id="height" min="1"></label>
+          </div>
+          <div class="line"><button id="add" data-nl="Vlak erbij">Add area</button><button id="undo" data-nl="Laatste weg">Remove last</button></div>
+        </div>
+      </section>
+      <section class="controls">
+        <div class="line" id="angles">
+          <h2 data-nl="Draai de pijl">Turn the arrow</h2>
+          <div class="switch">
+            <button data-turn="0">↑</button><button data-turn="1">→</button><button data-turn="2">↓</button><button data-turn="3">←</button>
+          </div>
+        </div>
+        <div id="custom" hidden>
+          <div class="line"><h2 data-nl="Variant vergelijken">Compare a variant</h2><button id="compare" data-nl="Tweede foto">Second photo</button></div>
+          <input id="other" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+          <p class="small" id="pairInfo"></p>
+        </div>
+        <div class="crops">
+          <div><canvas id="original" width="0" height="0"></canvas><span data-nl="Origineel">Original</span></div>
+          <div><canvas id="tight" width="0" height="0"></canvas><span data-nl="Strak afgedekt">Tight cover</span></div>
+          <div><canvas id="output" width="0" height="0"></canvas><span data-nl="Jouw PNG">Your PNG</span></div>
+        </div>
+        <label for="profile" class="method" data-nl="Wat gebeurde er vóór het afdekken?">What happened before masking?</label>
+        <select id="profile">
+          <option value="native" data-nl="Geen bewerking · strak afdekken">Unprocessed · tight cover</option>
+          <option value="aligned" data-nl="Eén JPEG · raster vanaf linksboven">One JPEG · grid from top left</option>
+          <option value="unknown" data-nl="Eén JPEG · onbekende uitsnede">One JPEG · unknown crop</option>
+          <option value="double" data-nl="JPEG → uitsnede → JPEG">JPEG → crop → JPEG</option>
+        </select>
+        <label id="mergeLine"><input type="checkbox" id="merge"><span data-nl="Behoud de rand met alle varianten">Preserve the border using all variants</span></label>
+        <label id="bridgeLine" hidden><input type="checkbox" id="bridge"><span data-nl="Vul smalle vlakken vanaf de lange zijden">Fill thin marks from the two long sides</span></label>
+        <p class="small" id="note"></p>
+        <div class="result" aria-live="polite">
+          <div id="resultText"><strong id="headline"></strong><p id="status"></p></div>
+          <canvas id="delta" width="0" height="0"></canvas>
+        </div>
+        <p id="coverage" class="small"></p>
+        <button id="save" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 14v6h16v-6"/></svg><span data-nl="PNG downloaden">Download PNG</span></button>
+        <p class="small" data-nl="Deel alleen de PNG. Wat zichtbaar blijft kan nog steeds worden gekopieerd.">Share only the PNG. Anything still visible can be copied.</p>
+      </section>
+    </div>
+    <section id="study">
+      <h2 data-nl="Wat lukte in de proef?">What worked in the test?</h2>
+      <div>
+        <p data-nl="Een lokale lezer koos de juiste richting van een afgedekte pijl in 7.408 van 9.216 JPEG-varianten. Met de berekende rand was dat 2.304 keer, precies het gokniveau bij vier richtingen.">A local reader picked the correct direction of a covered arrow in 7,408 of 9,216 JPEG variants. With the calculated border it got 2,304 right, exactly chance for four directions.</p>
+        <p data-nl="De proef gebruikte vier fictieve productfoto’s. De lezer kreeg vier opties. We hebben hier geen beeldgenerator of menselijke waarneming getest.">The test used four fictional product images. The reader had four options. We did not test a generator or human vision here.</p>
+      </div>
+      <div>
+        <p data-nl="Kies dezelfde vlakken voor alle mogelijke versies, ook bij spiegelingen en schaduwen. De editor kent de voorgeschiedenis van je foto niet. Andere filters en extra compressie kunnen sporen achterlaten.">Use the same boxes for every possible version, including reflections and shadows. The editor cannot know your photo’s history. Other filters and extra compression can leave traces.</p>
+        <p data-nl="Open een dekkende PNG, JPEG of WebP tot 4.194.304 pixels en 4.096 per zijde. Begin als het kan met de onbewerkte bron en bekijk je export op ware grootte.">Open an opaque PNG, JPEG or WebP up to 4,194,304 pixels and 4,096 per side. Start from the unprocessed source if possible. Check your export at full size.</p>
+      </div>
+    </section>
+  </main>
+  <dialog id="quiz" aria-labelledby="question">
+    <div class="line"><strong>Brixxs ImageGuard</strong><button id="exit" data-nl="Sluiten">Close</button></div>
+    <p id="round" class="eyebrow"></p>
+    <h2 id="question" data-nl="Waar wees de pijl heen?">Which way did it point?</h2>
+    <p class="small" data-nl="De pijl is afgedekt. Kijk naar de rand en kies een richting.">The arrow is covered. Inspect the border and pick a direction.</p>
+    <canvas id="puzzle" width="0" height="0"></canvas>
+    <div id="options"><button data-guess="0">↑</button><button data-guess="1">→</button><button data-guess="2">↓</button><button data-guess="3">←</button></div>
+    <div id="feedback" aria-live="polite"></div>
+    <button id="next" hidden></button>
+    <p class="small" data-nl="Vier rondes met dezelfde radio. Je score blijft op dit apparaat.">Four rounds on the same radio. Your score stays on this device.</p>
+  </dialog>
+  <footer><span>Brixxs ImageGuard · MIT</span><a href="https://github.com/brixxs/imageguard/issues/new/choose" data-nl="Deel een test zonder privéfoto ↗">Report a test without private photos ↗</a></footer>
+</body>
+</html>

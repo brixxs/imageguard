@@ -1,0 +1,555 @@
+{
+  "chrome": "159.0.8154.113",
+  "plan": "f122051ce76e5f03cfd502cad62108e561a6a28711ad192aabae50bc74110473",
+  "inputs": {
+    "../../../src/halo.js": "62c07ad93d5c9c636eea0002b2465c8ad4308c6bab70dc4f4117157aa245f404",
+    "../../../src/halo-family.js": "3d4e93a3362fca611309be7838da4e6ff24e08a0771a8cb1099653b347ef35bd",
+    "check.cjs": "d7533a226caa83bd6e0adddeb01cccfc88efe3037bd69faaf002b3b3ee820efb",
+    "../../auto/captures/case-clean.png": "47a6b186fecfa5bb4f3f7da780cefd9f1c138f19336a6dad6ed8bc4c9301372b",
+    "../../auto/captures/espresso-clean.png": "9d13ed6990bbaf88a61ba979f7f30d81e11a99ee32913ace4648ccafd1eab647",
+    "../../auto/captures/radio-clean.png": "164f47589f387275bd4e705292ea0f5e9e6354d50f94ea892301e7c643fdcc20",
+    "../../auto/captures/trainer-clean.png": "8798ed805f3446f8ed8449c58332ce097caf9ab219eb43cb09f0f372fd4067a5"
+  },
+  "rows": [
+    {
+      "item": "case",
+      "layout": "isolated",
+      "marks": 4,
+      "count": 256,
+      "probes": 4,
+      "colors": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "refused": 0,
+      "divergent": 0,
+      "metrics": {
+        "core": {
+          "area": 1024,
+          "missed": 3081,
+          "mismatches": 255,
+          "rgbL1": 167699
+        },
+        "diagonal": {
+          "area": 4105,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 290061
+        },
+        "scheduled": {
+          "area": 4105,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 290061
+        },
+        "full": {
+          "area": 4624,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 300627
+        }
+      }
+    },
+    {
+      "item": "case",
+      "layout": "pairs",
+      "marks": 4,
+      "count": 256,
+      "probes": 16,
+      "colors": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "refused": 0,
+      "divergent": 0,
+      "metrics": {
+        "core": {
+          "area": 1024,
+          "missed": 2372,
+          "mismatches": 255,
+          "rgbL1": 149086
+        },
+        "diagonal": {
+          "area": 3396,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 213045
+        },
+        "scheduled": {
+          "area": 3396,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 213045
+        },
+        "full": {
+          "area": 3400,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 213193
+        }
+      }
+    },
+    {
+      "item": "case",
+      "layout": "large",
+      "marks": 16,
+      "count": 128,
+      "probes": 16,
+      "colors": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "refused": 0,
+      "divergent": 0,
+      "metrics": {
+        "core": {
+          "area": 4096,
+          "missed": 9468,
+          "mismatches": 128,
+          "rgbL1": 531501
+        },
+        "diagonal": {
+          "area": 13563,
+          "missed": 1,
+          "mismatches": 63,
+          "rgbL1": 439239
+        },
+        "scheduled": {
+          "area": 13564,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 439278
+        },
+        "full": {
+          "area": 13600,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 440363
+        }
+      }
+    },
+    {
+      "item": "espresso",
+      "layout": "isolated",
+      "marks": 4,
+      "count": 256,
+      "probes": 4,
+      "colors": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "refused": 0,
+      "divergent": 0,
+      "metrics": {
+        "core": {
+          "area": 1024,
+          "missed": 3083,
+          "mismatches": 255,
+          "rgbL1": 188230
+        },
+        "diagonal": {
+          "area": 4107,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 140463
+        },
+        "scheduled": {
+          "area": 4107,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 140463
+        },
+        "full": {
+          "area": 4624,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 150888
+        }
+      }
+    },
+    {
+      "item": "espresso",
+      "layout": "pairs",
+      "marks": 4,
+      "count": 256,
+      "probes": 16,
+      "colors": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "refused": 0,
+      "divergent": 0,
+      "metrics": {
+        "core": {
+          "area": 1024,
+          "missed": 2375,
+          "mismatches": 255,
+          "rgbL1": 176851
+        },
+        "diagonal": {
+          "area": 3399,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 166257
+        },
+        "scheduled": {
+          "area": 3399,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 166257
+        },
+        "full": {
+          "area": 3400,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 166258
+        }
+      }
+    },
+    {
+      "item": "espresso",
+      "layout": "large",
+      "marks": 16,
+      "count": 128,
+      "probes": 16,
+      "colors": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "refused": 0,
+      "divergent": 0,
+      "metrics": {
+        "core": {
+          "area": 4096,
+          "missed": 9460,
+          "mismatches": 128,
+          "rgbL1": 620121
+        },
+        "diagonal": {
+          "area": 13556,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 1063639
+        },
+        "scheduled": {
+          "area": 13556,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 1063639
+        },
+        "full": {
+          "area": 13600,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 1065348
+        }
+      }
+    },
+    {
+      "item": "radio",
+      "layout": "isolated",
+      "marks": 4,
+      "count": 256,
+      "probes": 4,
+      "colors": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "refused": 0,
+      "divergent": 0,
+      "metrics": {
+        "core": {
+          "area": 1024,
+          "missed": 3083,
+          "mismatches": 255,
+          "rgbL1": 122736
+        },
+        "diagonal": {
+          "area": 4107,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 131191
+        },
+        "scheduled": {
+          "area": 4107,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 131191
+        },
+        "full": {
+          "area": 4624,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 142426
+        }
+      }
+    },
+    {
+      "item": "radio",
+      "layout": "pairs",
+      "marks": 4,
+      "count": 256,
+      "probes": 16,
+      "colors": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "refused": 0,
+      "divergent": 0,
+      "metrics": {
+        "core": {
+          "area": 1024,
+          "missed": 2371,
+          "mismatches": 255,
+          "rgbL1": 110022
+        },
+        "diagonal": {
+          "area": 3395,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 83726
+        },
+        "scheduled": {
+          "area": 3395,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 83726
+        },
+        "full": {
+          "area": 3400,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 83786
+        }
+      }
+    },
+    {
+      "item": "radio",
+      "layout": "large",
+      "marks": 16,
+      "count": 128,
+      "probes": 16,
+      "colors": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "refused": 0,
+      "divergent": 0,
+      "metrics": {
+        "core": {
+          "area": 4096,
+          "missed": 9450,
+          "mismatches": 128,
+          "rgbL1": 445624
+        },
+        "diagonal": {
+          "area": 13544,
+          "missed": 2,
+          "mismatches": 56,
+          "rgbL1": 821745
+        },
+        "scheduled": {
+          "area": 13546,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 821755
+        },
+        "full": {
+          "area": 13600,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 822484
+        }
+      }
+    },
+    {
+      "item": "trainer",
+      "layout": "isolated",
+      "marks": 4,
+      "count": 256,
+      "probes": 4,
+      "colors": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "refused": 0,
+      "divergent": 0,
+      "metrics": {
+        "core": {
+          "area": 1024,
+          "missed": 3076,
+          "mismatches": 255,
+          "rgbL1": 111157
+        },
+        "diagonal": {
+          "area": 4100,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 10233
+        },
+        "scheduled": {
+          "area": 4100,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 10233
+        },
+        "full": {
+          "area": 4624,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 8569
+        }
+      }
+    },
+    {
+      "item": "trainer",
+      "layout": "pairs",
+      "marks": 4,
+      "count": 256,
+      "probes": 16,
+      "colors": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "refused": 0,
+      "divergent": 0,
+      "metrics": {
+        "core": {
+          "area": 1024,
+          "missed": 2373,
+          "mismatches": 255,
+          "rgbL1": 99603
+        },
+        "diagonal": {
+          "area": 3397,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 8090
+        },
+        "scheduled": {
+          "area": 3397,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 8090
+        },
+        "full": {
+          "area": 3400,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 8092
+        }
+      }
+    },
+    {
+      "item": "trainer",
+      "layout": "large",
+      "marks": 16,
+      "count": 128,
+      "probes": 16,
+      "colors": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "refused": 0,
+      "divergent": 0,
+      "metrics": {
+        "core": {
+          "area": 4096,
+          "missed": 9432,
+          "mismatches": 128,
+          "rgbL1": 419221
+        },
+        "diagonal": {
+          "area": 13528,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 751661
+        },
+        "scheduled": {
+          "area": 13528,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 751661
+        },
+        "full": {
+          "area": 13600,
+          "missed": 0,
+          "mismatches": 0,
+          "rgbL1": 756382
+        }
+      }
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "name": "@brixxs/imageguard",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "description": "Reflect stroke ends, select and approximate local contours, edit chosen regions or share a bounded preview of aligned designs",
   "license": "MIT",
   "private": true,
