@@ -1,6 +1,6 @@
 # @brixxs/imageguard
 
-Create one [shared preview](#one-preview-for-several-designs) of several designs, or [approximate contours](#verify-the-first-result) inside selected rectangles on one image. Works with decoded images in Node, a browser or a Web Worker. The single ECMAScript module has no runtime dependencies, model downloads, telemetry or network calls.
+Find [contours automatically](#select-contours-automatically), [mark rectangles](#mark-rectangles) by hand or create one [shared preview](#one-preview-for-several-designs) of several designs. Works with decoded images in Node, a browser or a Web Worker. The single ECMAScript module has no runtime dependencies, model downloads, telemetry or network calls.
 
 **The visible design can still be copied.** A color limit describes an 8-bit channel change. It cannot guarantee that a person will miss an edit or a model will lose the design. Keep the master private. [Compare the screenshots and generations](https://brixxs.github.io/imageguard/research/contour/) or [try the editor](https://brixxs.github.io/imageguard/contour/).
 
@@ -13,13 +13,48 @@ node tests/sdk.cjs
 npm pack ./sdk
 ```
 
-Copy `brixxs-imageguard-0.6.0.tgz` into your own application directory. In that directory, run the following command.
+Copy `brixxs-imageguard-0.7.0.tgz` into your own application directory. In that directory, run the following command.
 
 ```sh
-npm install --offline --ignore-scripts ./brixxs-imageguard-0.6.0.tgz
+npm install --offline --ignore-scripts ./brixxs-imageguard-0.7.0.tgz
 ```
 
 Only the library, TypeScript declarations, CLI, README and license accompany the package manifest. The package is marked private to avoid accidental registry publication. For a build without npm, copy `sdk/index.js` and the MIT license to your project, then import the file by its relative URL.
+
+## Select contours automatically
+
+`autoContour(frame, options?)` looks for points where edges turn or intersect. Save the example as `auto.mjs`, then run `node auto.mjs`. Replace the test pattern with an opaque canvas `ImageData` or decoded RGBA8 buffer for your own images.
+
+```js
+import { autoContour } from '@brixxs/imageguard';
+
+const width = 128, height = 128;
+const data = new Uint8ClampedArray(width * height * 4);
+for (let y = 0; y < height; y++) {
+  for (let x = 0; x < width; x++) {
+    const gray = x % 19 < 9 && y % 13 < 7 ? 210 : 45;
+    data.set([gray, gray, gray, 255], 4 * (y * width + x));
+  }
+}
+const preview = autoContour({ width, height, data }, { mode: 'spread', count: 12, cap: 5 });
+console.log(preview.sites.length, preview.report.changed, preview.report.maxDelta);
+// 12 96 5
+```
+
+In the browser, draw the returned pixels with `ctx.putImageData(new ImageData(preview.data, preview.width, preview.height), 0, 0)`. The original frame remains unchanged. Each dimension must be 1–4,096 pixels and the total at most 4,194,304 pixels. Use the same [opaque RGBA format](#api) as the manual editor.
+
+| Option | Default | Behavior |
+|---|---|---|
+| `mode` | `'shape'` | Rank candidate sites by local gradient strength and direction changes at two scales. Choose `'spread'` to reduce clustering, or `'random'` to shuffle the same candidates for a comparison. |
+| `count` | 256 | Upper bound on selected sites, integer 1–1,024. A flat image can have zero candidates. |
+| `cap` | 5 | Maximum absolute change to each RGB byte, integer 0–12. Zero lists sites without editing pixels. |
+| `seed` | 71029 | Unsigned 32-bit integer. Only `random` uses it to choose the order. |
+
+The `spread` mode groups candidates in 84 × 84 pixel tiles and divides each score by its rank within the tile before global selection. A local score detects geometry. It cannot tell which details define a design. The renderer uses pixels at even x and even y as fixed references, then adjusts nearby pixels within four pixels of each center. It applies the same signed change to red, green and blue.
+
+The result contains `width`, `height`, fresh `data`, `sites` and `report`. Each site gives its center `x` and `y`, radius `r` and original `score`. All counts refer to the current frame. The report distinguishes candidate sites (`eligible`) from pixels with a positive local budget (`selected`), pixels actually edited (`changed`) and the largest measured channel change (`maxDelta`). Use `sites.length` for the number of chosen sites.
+
+TypeScript exports `AutoContourMode`, `AutoContourOptions`, `AutoContourSite`, `AutoContourReport` and `AutoContourResult`. [Study 08](https://github.com/brixxs/imageguard/blob/main/research/auto/PLAN.md) compares `shape` and `random`. The additional `spread` option has a different ranking. Image generation outcomes for the other modes do not establish its effectiveness.
 
 ## One preview for several designs
 
@@ -45,7 +80,7 @@ console.log(sharedPreview(designs, { cap: 11 }).ok); // false
 
 The bound applies to decoded samples. A shared preview may show parts of both alternatives. It can reveal which features vary. It cannot hide the overall product or stop a guess about a private detail. A different input set, metadata, filenames, thumbnails or other releases may disclose the chosen variant. Keep all source images and diagnostics private. [Proof, Chrome examples and failure cases](https://github.com/brixxs/imageguard/tree/main/research/shared)
 
-## Verify the first result
+## Mark rectangles
 
 Save as `demo.mjs`, then run `node demo.mjs`. The sixteen pixels describe a grayscale ramp with one brighter sample.
 
@@ -122,7 +157,7 @@ The CLI reads a single opaque RGBA8 frame on standard input and writes binary RG
 
 ## Verify the build
 
-The checked-in module combines the shared preview function with the pinned cell renderer and coverage loop used by the browser editor. Run from a full source checkout.
+The checked-in module combines the shared preview function, the manual editor's pinned cell renderer and the two automatic selection scripts. The scripts run in a private namespace. Run from a full source checkout.
 
 ```sh
 node sdk/build.mjs --check
@@ -131,6 +166,6 @@ node tests/sdk.cjs
 node tests/sdk.cjs --browser
 ```
 
-The first command catches stale builds. Tests check all 65,536 ordered byte pairs against an exhaustive search, verify preview refusals and compare the contour renderer with the SDK using known bytes, generated images, overlapping boxes, Node buffer views, error cases and optional real browser canvases. Run `node sdk/build.mjs` to recreate the module. Preserve previous research inputs when updating the implementation.
+The first command catches stale builds. Tests check all 65,536 ordered byte pairs against an exhaustive search, verify preview refusals and compare all renderers with the SDK using known bytes, synthetic patterns, Node buffer views and error cases. The Chrome run also compares eight archived Study 08 screenshots pixel by pixel. Run `node sdk/build.mjs` to recreate the module. Preserve previous research inputs when updating the implementation.
 
 [MIT license](LICENSE) © 2026 Brixxs and contributors

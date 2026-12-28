@@ -130,6 +130,7 @@ async function browserParity() {
 (async()=>{
   execFileSync(process.execPath,['sdk/build.mjs','--check'],{cwd:root});
   execFileSync(process.execPath,['tests/sdk-shared.cjs'],{cwd:root,stdio:'inherit'});
+  execFileSync(process.execPath,['tests/sdk-auto.cjs',...process.argv.slice(2)],{cwd:root,stdio:'inherit'});
   const initial = Reflect.ownKeys(globalThis);
   const {applyContour,limits} = await import('../sdk/index.js');
   assert.deepEqual(Reflect.ownKeys(globalThis),initial);

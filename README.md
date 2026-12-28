@@ -1,8 +1,52 @@
 # Brixxs ImageGuard
 
-**Eight tiny engravings. 256 possible designs. One public picture.** If the same file goes out for every design, a screenshot of that file cannot tell someone which version you chose.
+**Can you change the details that give a design away?** Open a photo, let ImageGuard find hundreds of turns and junctions, and inspect what a generator can reconstruct from a screenshot. The editor runs locally in your browser. The open-source SDK works in JavaScript and TypeScript.
 
-[**Try it in your browser**](https://brixxs.github.io/imageguard/shared/) · [**Download the offline app**](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip) · [**Use the SDK**](sdk/README.md) · [**Inspect the AI copies**](https://brixxs.github.io/imageguard/research/shared/?size=fine&knob=2&zoom=mark) · [Nederlands](docs/README.nl.md)
+[**Try the contour editor**](https://brixxs.github.io/imageguard/auto/?mode=spread&object=radio) · [**Download the offline app**](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip) · [**Get the SDK**](sdk/README.md) · [**Inspect 16 AI copies**](https://brixxs.github.io/imageguard/research/auto/) · [Nederlands](docs/README.nl.md)
+
+[![ImageGuard finds points across a radio. Three magnified views compare the yellow dial before and after the edit and amplify the difference.](docs/auto.png)](https://brixxs.github.io/imageguard/auto/?mode=spread&object=radio)
+
+## 0.7 · The radio grille problem
+
+The radio has a red pointer, a ridged knob and a small brass fastener. Our first automatic selection missed all three. Every hole in the speaker grille makes a strong candidate. Try switching from **By shape** to **Spread**. The second method gives each additional point in the same area less weight. The rings mark the selected locations. Only the edited pixels appear in your exported PNG.
+
+| What we tested | What happened |
+|---|---|
+| Did the edit reach the marked regions? | Spread changed pixels in 16/16 regions across four products. By shape reached 13/16. |
+| What if you move the photo a few pixels? | Spread reached all 16 regions in 183 of 196 offsets. The first method did so in none. [Alignment test](research/auto/REPORT.md) |
+| Could a generator still copy the design? | Yes. Both blinded AI readers saw all 16 features in every condition. [Zoom in on the generated radio](https://brixxs.github.io/imageguard/research/auto/?object=radio) |
+| Can people see the edits? | The spread edit changed 1.34% of native pixels by at most 5 levels per RGB channel. We have no human results yet. [Try the blind test](https://brixxs.github.io/imageguard/perception/?set=spread&task=match) |
+
+**The visible design remains copyable.** On constructed pairs the exact brightness profile of an edge can be ambiguous even when the public screenshots are identical. A generator still reproduced every named detail. If one detail must stay private, [leave it out before publication](https://brixxs.github.io/imageguard/prevent/).
+
+[Study 08](research/auto/REPORT.md) used the built-in OpenAI image tool. The current methods have no direct ChatGPT website or Nano Banana results yet. The [previous Nano Banana comparison](research/nanocontour/README.md) used manually selected details. [Download the new replication kit](https://github.com/brixxs/imageguard/releases/download/v0.7.0/Brixxs-ImageGuard-Contours.zip) for 16 neutral screenshots, the exact prompt, a scoring sheet and the fixed feature definitions.
+
+## Install in a JavaScript project
+
+The [MIT-licensed library](sdk/README.md) runs in Node, browsers and Web Workers. It has TypeScript declarations and zero runtime dependencies. Download the [GitHub release tarball](https://github.com/brixxs/imageguard/releases/download/v0.7.0/brixxs-imageguard-0.7.0.tgz) and install it locally.
+
+```sh
+curl -fsSLO https://github.com/brixxs/imageguard/releases/download/v0.7.0/brixxs-imageguard-0.7.0.tgz
+npm install --offline --ignore-scripts ./brixxs-imageguard-0.7.0.tgz
+```
+
+### Use the automatic renderer
+
+```js
+import { autoContour } from '@brixxs/imageguard';
+
+// Start from the original opaque ImageData each time you change the settings.
+const source = ctx.getImageData(0, 0, ctx.canvas.width, ctx.canvas.height);
+const preview = autoContour(source, { mode: 'spread', count: 256, cap: 5 });
+ctx.putImageData(new ImageData(preview.data, preview.width, preview.height), 0, 0);
+console.log(preview.sites, preview.report);
+```
+
+[Runnable Node example and API limits](sdk/README.md#select-contours-automatically) · [Contribute a replication](CONTRIBUTING.md)
+
+## 0.6 · One preview for several designs
+
+**Eight tiny engravings. 256 possible designs. One public picture.** If the same file goes out for every design, a screenshot of that file cannot tell someone which version you chose.
 
 [![ImageGuard compares two versions of an instrument with a common public preview. The enlarged knob shows the left foot, shared mark and right foot.](docs/shared.png)](https://brixxs.github.io/imageguard/shared/)
 
@@ -16,14 +60,7 @@ Try **High contrast** at the default limit of 12. The export disappears. Those t
 
 **The visible product is still copyable.** This only keeps a selection private when the set, published file and surrounding information are the same for every possible choice. Someone may infer or guess the choice from elsewhere. A small pixel difference can be visible. No human invisibility claim.
 
-## Install in a JavaScript project
-
-The [MIT-licensed library](sdk/README.md) runs in Node, browsers and Web Workers. It has TypeScript declarations and zero runtime dependencies. Download the [GitHub release tarball](https://github.com/brixxs/imageguard/releases/download/v0.6.0/brixxs-imageguard-0.6.0.tgz) and install it locally.
-
-```sh
-curl -fsSLO https://github.com/brixxs/imageguard/releases/download/v0.6.0/brixxs-imageguard-0.6.0.tgz
-npm install --offline --ignore-scripts ./brixxs-imageguard-0.6.0.tgz
-```
+### Publish a common preview
 
 ```js
 import { sharedPreview } from '@brixxs/imageguard';
@@ -215,4 +252,4 @@ node tools/identify-copy.cjs --key .private/key.json \
 
 Can you repeat this with another image service, hand-drawn illustration or a new camera angle? [Share a replication](https://github.com/brixxs/imageguard/issues/new/choose) with clean controls, misses and false matches. [Contributing guide](CONTRIBUTING.md) · [Watch releases](https://github.com/brixxs/imageguard/releases)
 
-Built by [Brixxs](https://github.com/brixxs). [MIT license](LICENSE). Research prototype v0.6.0. [Image credits and prior work](docs/PRIOR_ART.md)
+Built by [Brixxs](https://github.com/brixxs). [MIT license](LICENSE). Research prototype v0.7.0. [Image credits and prior work](docs/PRIOR_ART.md)

@@ -65,3 +65,48 @@ export type SharedPreviewResult =
  * Returns no data when the requested cap cannot be met. */
 export declare function sharedPreview(images: readonly ContourImage[],
   options: { readonly cap: number }): SharedPreviewResult;
+
+export type AutoContourMode = 'shape' | 'random' | 'spread';
+
+export interface AutoContourOptions {
+  /** Defaults to shape. */
+  readonly mode?: AutoContourMode;
+  /** Maximum absolute RGB channel change, integer 0–12. Defaults to 5. */
+  readonly cap?: number;
+  /** Maximum number of sites, integer 1–1,024. Defaults to 256. */
+  readonly count?: number;
+  /** Unsigned 32-bit integer used only by random mode. Defaults to 71029. */
+  readonly seed?: number;
+}
+
+export interface AutoContourSite {
+  /** Center in source pixel coordinates. */
+  x: number;
+  y: number;
+  /** Disk radius in pixels. */
+  r: number;
+  /** Local shape score before any spatial weighting or shuffling. */
+  score: number;
+}
+
+export interface AutoContourReport {
+  /** Candidate sites before applying the count limit. */
+  eligible: number;
+  /** Pixels with a positive local budget, including unchanged samples. */
+  selected: number;
+  /** Number of pixels changed. */
+  changed: number;
+  /** Largest absolute change over every RGB channel. */
+  maxDelta: number;
+}
+
+export interface AutoContourResult {
+  width: number;
+  height: number;
+  data: Uint8ClampedArray<ArrayBuffer>;
+  sites: AutoContourSite[];
+  report: AutoContourReport;
+}
+
+/** Locally select and approximate contours in an opaque 8-bit RGBA image. */
+export declare function autoContour(frame: ContourImage, options?: AutoContourOptions): AutoContourResult;

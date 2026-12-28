@@ -36,3 +36,9 @@ The optional local tools use [Playwright](https://github.com/microsoft/playwrigh
 ## Version 0.6
 
 We drew the [eight-dial instrument](../research/twins/fixture.js) in code for this project. The [Nano Banana addendum](../research/nanocontour/README.md) uses Gemini JPEG downloads R01–R04. In the [instrument study](../research/twins/REPORT.md) G denotes Nano Banana 3 in Gemini and O denotes the built-in OpenAI tool. The six [faint engraving outputs](../research/shared/MODEL.md) use the built-in OpenAI tool. The SDK's midpoint rule follows directly from the interval constraint [shown here](../research/shared/README.md#why-this-bound-is-exact). We make no priority claim for the formula or for image protection. The examples, tests and viewer are original implementations.
+
+## Version 0.7
+
+[Study 08](../research/auto/REPORT.md) uses local gradient statistics to rank points. The [IPOL analysis of the Harris detector](https://www.ipol.im/pub/art/2018/229/) explains how a two-dimensional matrix of local derivatives can distinguish corners from straight edges. [Brown, Szeliski and Winder](https://www.microsoft.com/en-us/research/publication/multi-image-matching-using-multi-scale-oriented-patches/) studied the spatial distribution of interest points with adaptive non-maximal suppression. We use a normalized determinant at two scales and a simple rank penalty in fixed tiles. We have no priority claim for corner detection, spatial weighting or quantization.
+
+The 16 outputs A01–A12 and B01–B04 in this study came from the built-in OpenAI image tool, each based on one new browser screenshot. The new trial contains no direct Gemini or ChatGPT website results. The [human perception background](../research/contour/LITERATURE.md) explains why small RGB changes and high SSIM are insufficient evidence of invisibility.

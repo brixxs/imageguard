@@ -1,0 +1,514 @@
+{
+  "agreement": 64,
+  "outOf": 64,
+  "stats": {
+    "clean": {
+      "counts": {
+        "kept": 16,
+        "loss": 0,
+        "reverse": 0,
+        "wrong": 0,
+        "uncertain": 0,
+        "pass": 0
+      },
+      "global": 0.9451103720920148,
+      "local": 0.9454768130114379,
+      "whole": 0.925561868144492,
+      "pairs": [
+        {
+          "object": "radio",
+          "labels": [
+            {
+              "id": "star",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "scale",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "dial",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "rivet",
+              "type": "kept",
+              "control": "1"
+            }
+          ],
+          "globalDelta": 0,
+          "localDelta": 0,
+          "wholeDelta": 0
+        },
+        {
+          "object": "case",
+          "labels": [
+            {
+              "id": "tail",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "eye",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "holes",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "strap",
+              "type": "kept",
+              "control": "1"
+            }
+          ],
+          "globalDelta": 0,
+          "localDelta": 0,
+          "wholeDelta": 0
+        },
+        {
+          "object": "trainer",
+          "labels": [
+            {
+              "id": "waves",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "slots",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "vents",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "sole",
+              "type": "kept",
+              "control": "1"
+            }
+          ],
+          "globalDelta": 0,
+          "localDelta": 0,
+          "wholeDelta": 0
+        },
+        {
+          "object": "espresso",
+          "labels": [
+            {
+              "id": "needle",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "screws",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "spout",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "knob",
+              "type": "kept",
+              "control": "1"
+            }
+          ],
+          "globalDelta": 0,
+          "localDelta": 0,
+          "wholeDelta": 0
+        }
+      ]
+    },
+    "shape": {
+      "counts": {
+        "kept": 16,
+        "loss": 0,
+        "reverse": 0,
+        "wrong": 0,
+        "uncertain": 0,
+        "pass": 0
+      },
+      "global": 0.9336476953262882,
+      "local": 0.9357090307939275,
+      "whole": 0.927925561754038,
+      "pairs": [
+        {
+          "object": "radio",
+          "labels": [
+            {
+              "id": "star",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "scale",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "dial",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "rivet",
+              "type": "kept",
+              "control": "1"
+            }
+          ],
+          "globalDelta": -0.03547543845772527,
+          "localDelta": -0.03547543845772527,
+          "wholeDelta": 0.002199334140898568
+        },
+        {
+          "object": "case",
+          "labels": [
+            {
+              "id": "tail",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "eye",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "holes",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "strap",
+              "type": "kept",
+              "control": "1"
+            }
+          ],
+          "globalDelta": -0.001714875773457969,
+          "localDelta": -0.001714875773457969,
+          "wholeDelta": -0.002081875868996219
+        },
+        {
+          "object": "trainer",
+          "labels": [
+            {
+              "id": "waves",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "slots",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "vents",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "sole",
+              "type": "kept",
+              "control": "1"
+            }
+          ],
+          "globalDelta": 0.01877533351195848,
+          "localDelta": 0.01746169755094773,
+          "wholeDelta": 0.009645453148386274
+        },
+        {
+          "object": "espresso",
+          "labels": [
+            {
+              "id": "needle",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "screws",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "spout",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "knob",
+              "type": "kept",
+              "control": "1"
+            }
+          ],
+          "globalDelta": -0.02743572634368141,
+          "localDelta": -0.019342512189806316,
+          "wholeDelta": -0.00030813698210463425
+        }
+      ]
+    },
+    "random": {
+      "counts": {
+        "kept": 16,
+        "loss": 0,
+        "reverse": 0,
+        "wrong": 0,
+        "uncertain": 0,
+        "pass": 0
+      },
+      "global": 0.9276374673426652,
+      "local": 0.93529608794492,
+      "whole": 0.923405748782535,
+      "pairs": [
+        {
+          "object": "radio",
+          "labels": [
+            {
+              "id": "star",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "scale",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "dial",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "rivet",
+              "type": "kept",
+              "control": "1"
+            }
+          ],
+          "globalDelta": -0.03785475969954455,
+          "localDelta": -0.026867310676709333,
+          "wholeDelta": -0.005896390565036547
+        },
+        {
+          "object": "case",
+          "labels": [
+            {
+              "id": "tail",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "eye",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "holes",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "strap",
+              "type": "kept",
+              "control": "1"
+            }
+          ],
+          "globalDelta": -0.011069062913351413,
+          "localDelta": 0.004476586636775304,
+          "wholeDelta": -0.013960602692580815
+        },
+        {
+          "object": "trainer",
+          "labels": [
+            {
+              "id": "waves",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "slots",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "vents",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "sole",
+              "type": "kept",
+              "control": "1"
+            }
+          ],
+          "globalDelta": 0.0009462939635646039,
+          "localDelta": -0.0005194697141281956,
+          "wholeDelta": 0.012140438506524243
+        },
+        {
+          "object": "espresso",
+          "labels": [
+            {
+              "id": "needle",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "screws",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "spout",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "knob",
+              "type": "kept",
+              "control": "1"
+            }
+          ],
+          "globalDelta": -0.021914090348066906,
+          "localDelta": -0.017812706512009613,
+          "wholeDelta": -0.0009079226967352305
+        }
+      ]
+    },
+    "spread": {
+      "counts": {
+        "kept": 16,
+        "loss": 0,
+        "reverse": 0,
+        "wrong": 0,
+        "uncertain": 0,
+        "pass": 0
+      },
+      "global": 0.9348146739814893,
+      "local": 0.9399157396185301,
+      "whole": 0.9296354640294029,
+      "pairs": [
+        {
+          "object": "radio",
+          "labels": [
+            {
+              "id": "star",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "scale",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "dial",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "rivet",
+              "type": "kept",
+              "control": "1"
+            }
+          ],
+          "globalDelta": -0.029344309244992317,
+          "localDelta": -0.02388215776258773,
+          "wholeDelta": 0.004883601435603402
+        },
+        {
+          "object": "case",
+          "labels": [
+            {
+              "id": "tail",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "eye",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "holes",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "strap",
+              "type": "kept",
+              "control": "1"
+            }
+          ],
+          "globalDelta": -0.007993201617332968,
+          "localDelta": 0.006404401630732193,
+          "wholeDelta": 0.007926174230424299
+        },
+        {
+          "object": "trainer",
+          "labels": [
+            {
+              "id": "waves",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "slots",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "vents",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "sole",
+              "type": "kept",
+              "control": "1"
+            }
+          ],
+          "globalDelta": -0.0037287558046205094,
+          "localDelta": -0.004672811177323766,
+          "wholeDelta": -0.0027981175067421926
+        },
+        {
+          "object": "espresso",
+          "labels": [
+            {
+              "id": "needle",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "screws",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "spout",
+              "type": "kept",
+              "control": "1"
+            },
+            {
+              "id": "knob",
+              "type": "kept",
+              "control": "1"
+            }
+          ],
+          "globalDelta": -0.00011652577515619544,
+          "localDelta": -0.00009372626245196525,
+          "wholeDelta": 0.006282725380357901
+        }
+      ]
+    }
+  }
+}

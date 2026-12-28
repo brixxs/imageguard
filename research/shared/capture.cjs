@@ -10,7 +10,7 @@ const layout = require('../twins/templates.json');
 const read = f => fs.readFileSync(path.resolve(__dirname, f));
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 const folder = path.resolve(process.argv[2] || '.lab/shared');
-const code = read('../../sdk/index.js').toString();
+const code = read('../../sdk/index.js').toString().split('// BEGIN autoContour SDK extension')[0];
 
 // Decode actual screenshots and verify the handedness of every paired control
 // using the difference between A and B. This is a joint check with both images.

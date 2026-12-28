@@ -162,7 +162,7 @@ function checkFamily({size,screens,high,low},sharedPreview) {
 
 (async()=>{
   assert.equal(side,640);
-  assert.equal(sha(read('../../sdk/index.js')),archive.sdkSHA256);
+  assert.equal(sha(read('../../sdk/index.js').toString().split('// BEGIN autoContour SDK extension')[0]),archive.sdkSHA256);
   assert.equal(sha(read('../twins/templates.json')),original.get('templates.json'));
   assert.deepEqual(archive.rows.map(r=>r.size),['large','fine']);
   const {sharedPreview}=await import('../../sdk/index.js');

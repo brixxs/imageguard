@@ -5,8 +5,9 @@
   const labels = all('[data-nl]').map(node => [node,node.textContent,node.dataset.nl]);
   const layers = all('canvas'), panes = all('.window');
   const query = new URLSearchParams(location.search);
-  const set = ['pinpoint','field','contour','shared'].includes(query.get('set')) ? query.get('set') : 'guard';
-  const isField = set==='field', isContour=set==='contour', isShared=set==='shared';
+  const set = ['pinpoint','field','contour','shared','auto','spread'].includes(query.get('set')) ? query.get('set') : 'guard';
+  const isShared=set==='shared', isAuto=set==='auto'||set==='spread', matchOnly=isShared||isAuto;
+  const ownCaptures=isAuto||['field','contour'].includes(set);
   const specimens = isShared ? {
     'fine-A':['Fine 1','Fijn 1'], 'fine-B':['Fine 2','Fijn 2'],
     'large-A':['Large 1','Groot 1'], 'large-B':['Large 2','Groot 2']
@@ -16,12 +17,13 @@
   };
   const certainty = {guess:['Guess','Gegokt'],unsure:['Unsure','Twijfel'],sure:['Sure','Zeker']};
   const sourceWidth = 640, answers = [], samples = {};
-  const folder = isShared?'research/shared/':(isField||isContour)?'research/'+set+'/captures/':'research/prevention/captures/';
-  const treatment = isContour?'medium':isField?'quiet':set;
-  document.querySelector('[data-set="contour"]').hidden=!isContour;
-  document.querySelector('[data-set="field"]').hidden=!isField;
-  if(isShared) for(const link of all('[data-set]')) link.hidden=link.dataset.set!=='shared';
-  const matching = isShared || query.get('task') === 'match';
+  const folder = isShared?'research/shared/':'research/'+(isAuto?'auto':ownCaptures?set:'prevention')+'/captures/';
+  const treatment = ({contour:'medium',field:'quiet',auto:'shape'})[set] || set;
+  for(const link of all('[data-set]')) {
+    const key=link.dataset.set;
+    link.hidden=key!==set && (matchOnly || !['guard','pinpoint'].includes(key));
+  }
+  const matching = matchOnly || query.get('task') === 'match';
   const references = [];
   let showingX=false, xViews=0, xModes=new Set();
   if(matching) {
@@ -76,9 +78,9 @@
     for(const b of all('[data-lang]')) setPressed(b,b.dataset.lang===locale);
     $('home').href = $('studio').href = '../index.html'+t('','?lang=nl');
     const alternate=new URL('index.html',location.href);
-    if(isField||isContour) {
+    if(ownCaptures) {
       alternate.searchParams.set('set',set);
-      $('missing').textContent=$('missing').textContent.replace('research/prevention','research/'+set);
+      $('missing').textContent=$('missing').textContent.replace('research/prevention/captures',folder.slice(0,-1));
     } else if(!matching || set==='pinpoint') alternate.searchParams.set('set','pinpoint');
     if(!matching) alternate.searchParams.set('task','match');
     if(locale==='nl') alternate.searchParams.set('lang','nl');
@@ -91,10 +93,21 @@
         'Bekijk X en ga terug naar A en B. Kies de exacte kopie van X. Je mag zo vaak wisselen als je wilt.');
       $('answerLabel').textContent=t('Matches X','Gelijk aan X');
     }
+    if(matchOnly) $('otherSet').href='index.html?task=match'+t('','&lang=nl');
+    if(isAuto) {
+      const method=set==='spread'?
+        t('ImageGuard spread 256 areas across each photo to reduce clustering. ',
+          'ImageGuard verdeelde 256 gebieden over elke foto om ophoping te beperken. '):
+        t('ImageGuard automatically selected 256 areas in each photo by contour shape. ',
+          'ImageGuard koos automatisch 256 gebieden per foto op basis van de contouren. ');
+      $('help').textContent=method+t('Changes in the source were limited to 5 levels per RGB channel. If unsure, choose a side and select “Guess”.',
+        'Per kleurkanaal veranderde de bronfoto met hooguit 5 niveaus. Kies bij twijfel een kant en selecteer ‘Gegokt’.');
+      $('limits').textContent=t('The limit of 5 levels per RGB channel applies before the browser resizes the photo. A single session with four photos cannot establish that people see no difference.',
+        'De grens van 5 niveaus per kleurkanaal geldt vóór het schalen in de browser. Eén test met vier foto’s bewijst niet dat mensen geen verschil zien.');
+    }
     if(isShared) {
       $('missing').textContent=t('Check the six PNG files in research/shared and try again.',
         'Controleer de zes PNG-bestanden in research/shared en probeer het opnieuw.');
-      $('otherSet').href='index.html?task=match'+t('','&lang=nl');
       $('itemLabel').textContent=t('Pair','Paar');
       $('help').textContent=t('Four pairs show one instrument. Each mark size uses the same preview twice. If unsure, choose a side and select “Guess”.',
         'Je ziet vier paren van één instrument. Per formaat zie je twee keer dezelfde voorvertoning. Kies bij twijfel een kant en selecteer ‘Gegokt’.');
@@ -137,7 +150,7 @@
     // Choose a series before the first answer. A different series starts
     // a separate session, never a mixture of two tests in the same score.
     $('sets').hidden = n>0;
-    $('taskLink').hidden = isShared || n>0;
+    $('taskLink').hidden = matchOnly || n>0;
     $('activeSet').hidden = n===0;
     $('step').textContent = t('Pair ','Paar ') + (n+1) + t(' of ',' van ') + trials.length;
     all('#segments i').forEach((el,i) => {el.className = i<n?'done':i===n?'current':'';});
@@ -310,6 +323,7 @@
       format:matching?'brixxs-imageguard-visibility-v2':'brixxs-imageguard-visibility-v1',
       ...(matching?{task:'match'}:{}),
       set,
+      ...(isAuto?{selection:'automatic',mode:treatment,sitesPerObject:256,sourceRGBChannelCap:5}:{}),
       protocol:isShared?
         'ABX. One instrument. Four shuffled pairs with independently randomized preview and X sides. Each mark size reuses one shared preview for two variants. No feedback between trials.':
         matching?

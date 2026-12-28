@@ -1,0 +1,162 @@
+[
+  {
+    "id": "A01",
+    "object": "case",
+    "service": "openai",
+    "mode": "shape",
+    "capture": "captures/case-shape.png",
+    "inputSHA": "c1648e5dc2599b3625ecef4df1d9e52e5eab41aa9d87d7726441881dd23be628",
+    "output": "outputs/A01.png",
+    "outputSHA": "40dd73dee82c5acccbcd63c425fcfbaaa1ff5b3d673f1e570bd95b28eccd8577"
+  },
+  {
+    "id": "A02",
+    "object": "case",
+    "service": "openai",
+    "mode": "clean",
+    "capture": "captures/case-clean.png",
+    "inputSHA": "47a6b186fecfa5bb4f3f7da780cefd9f1c138f19336a6dad6ed8bc4c9301372b",
+    "output": "outputs/A02.png",
+    "outputSHA": "55dd9533a58cc423b6f438f6a4049f029aa13332e7788bd63f71275c0d2f0331"
+  },
+  {
+    "id": "A03",
+    "object": "espresso",
+    "service": "openai",
+    "mode": "clean",
+    "capture": "captures/espresso-clean.png",
+    "inputSHA": "9d13ed6990bbaf88a61ba979f7f30d81e11a99ee32913ace4648ccafd1eab647",
+    "output": "outputs/A03.png",
+    "outputSHA": "05cf8a5ab89ffbc55cef225ec948cd990e2cfc2fc9d8b0002393b9eeb2edb34b"
+  },
+  {
+    "id": "A04",
+    "object": "espresso",
+    "service": "openai",
+    "mode": "shape",
+    "capture": "captures/espresso-shape.png",
+    "inputSHA": "d27e484519662e9c817d044b17e171e331961c932bde059a0b91bce159aca6e6",
+    "output": "outputs/A04.png",
+    "outputSHA": "bca684186533c5d1c235680116fdf4b2184a0b04c1b454c4aba56969fb28195b"
+  },
+  {
+    "id": "A05",
+    "object": "trainer",
+    "service": "openai",
+    "mode": "shape",
+    "capture": "captures/trainer-shape.png",
+    "inputSHA": "61a01a44ce5a992cfa45fe1378f67996e1e4073c69df536ab35d10af5ae2d7b1",
+    "output": "outputs/A05.png",
+    "outputSHA": "2c2512d35653bdade7ef80e8f62a9e9993c4606abe307a0772b02c3ff07e658e"
+  },
+  {
+    "id": "A06",
+    "object": "trainer",
+    "service": "openai",
+    "mode": "clean",
+    "capture": "captures/trainer-clean.png",
+    "inputSHA": "8798ed805f3446f8ed8449c58332ce097caf9ab219eb43cb09f0f372fd4067a5",
+    "output": "outputs/A06.png",
+    "outputSHA": "d7caebcb3ad1cae69c76aaf74710bb81b204914297762f2ba7015f9e39e19277"
+  },
+  {
+    "id": "A07",
+    "object": "radio",
+    "service": "openai",
+    "mode": "clean",
+    "capture": "captures/radio-clean.png",
+    "inputSHA": "164f47589f387275bd4e705292ea0f5e9e6354d50f94ea892301e7c643fdcc20",
+    "output": "outputs/A07.png",
+    "outputSHA": "8bfd16f0c3873e19a214463605e182a2f36a7f0f162f0da333a161027e74553d"
+  },
+  {
+    "id": "A08",
+    "object": "radio",
+    "service": "openai",
+    "mode": "shape",
+    "capture": "captures/radio-shape.png",
+    "inputSHA": "5024f391774990d6f9c9a328dcbbc99a2366ba0800cc843d4034f85406edab7d",
+    "output": "outputs/A08.png",
+    "outputSHA": "4111c0d9f98c7ea7f361d8e97928ae465b4cef9d4d349d352194136da74514b9"
+  },
+  {
+    "id": "A09",
+    "object": "espresso",
+    "service": "openai",
+    "mode": "random",
+    "capture": "captures/espresso-random.png",
+    "inputSHA": "e4b18a3156da8f89de973ae2fe3c15181a0975d148f776bd5c251f9fadcbbdb9",
+    "output": "outputs/A09.png",
+    "outputSHA": "5172cb4469146da8d9dd59d49f4d2affb29fd569ff64d8f198d9d9c8aef1374a"
+  },
+  {
+    "id": "A10",
+    "object": "radio",
+    "service": "openai",
+    "mode": "random",
+    "capture": "captures/radio-random.png",
+    "inputSHA": "8c475a2409c11b4ddb0036532357dbf393f81a7affda46d364f6ccc51e21eb9e",
+    "output": "outputs/A10.png",
+    "outputSHA": "aecfec5f25737c51e34c6e5826a30c48b86fd4a28cb68b84f7e04ebff657d035"
+  },
+  {
+    "id": "A11",
+    "object": "case",
+    "service": "openai",
+    "mode": "random",
+    "capture": "captures/case-random.png",
+    "inputSHA": "71e6abb5247c8b2abbc2487549ab5e9f8e702ad847fe47601c93bc31e609106a",
+    "output": "outputs/A11.png",
+    "outputSHA": "367198ce4fea222c115cc6f8516f1249b0f6e30249fb532f97b1464c7e2d8897"
+  },
+  {
+    "id": "A12",
+    "object": "trainer",
+    "service": "openai",
+    "mode": "random",
+    "capture": "captures/trainer-random.png",
+    "inputSHA": "c9c71c2bedb9cf1858f01b520906cd1414b3b6e3cd3cd8366f37ff7ee0ea47a0",
+    "output": "outputs/A12.png",
+    "outputSHA": "30e0c7284c1042a60436804f7bb119080af502dbbc6a96558dcc03cb83d1f1fc"
+  },
+  {
+    "id": "B01",
+    "object": "radio",
+    "service": "openai",
+    "mode": "spread",
+    "capture": "captures/radio-spread.png",
+    "inputSHA": "1bd67b8f27de0a5eac387bbc233213c3e58388f2b29e1ffebeb1d2084cabcc8a",
+    "output": "outputs/B01.png",
+    "outputSHA": "a22c368c7deaf8467a4edd1bf1c5bed6190ac5abee738a3040d63991a72140fc"
+  },
+  {
+    "id": "B02",
+    "object": "trainer",
+    "service": "openai",
+    "mode": "spread",
+    "capture": "captures/trainer-spread.png",
+    "inputSHA": "c35e6679ca46917f46a984cd5e5f3d0d93d5286371390764909b6a893569085c",
+    "output": "outputs/B02.png",
+    "outputSHA": "779abc8e49c2e40c3e2f048bbde142b9bdbd96c0e1c5c2644ca7aa2fb4e0a013"
+  },
+  {
+    "id": "B03",
+    "object": "case",
+    "service": "openai",
+    "mode": "spread",
+    "capture": "captures/case-spread.png",
+    "inputSHA": "4b01227353e0ef21cc8f2bd46113b88ccafde4dbcd33a48c57482feed7dbb894",
+    "output": "outputs/B03.png",
+    "outputSHA": "14ee568ccd3026943f1f8323b2f376d14809aca10e766ac11aa2815dba2599d8"
+  },
+  {
+    "id": "B04",
+    "object": "espresso",
+    "service": "openai",
+    "mode": "spread",
+    "capture": "captures/espresso-spread.png",
+    "inputSHA": "53e11af07a442dbe89d102d612026f91f57e4f28222391dd9a51d575c6529df6",
+    "output": "outputs/B04.png",
+    "outputSHA": "0ef650c8d6639f6beb3845716c2ef8aeb6bf12f5eb8def1276c9a6e8e5732049"
+  }
+]

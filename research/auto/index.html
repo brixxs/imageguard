@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title data-nl="Contouren in AI-foto’s · ImageGuard 08">Contours in AI photos · ImageGuard 08</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../field/editor.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="study-data.js"></script>
+  <script defer src="study.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" data-local href="../../index.html">
+      <svg viewBox="0 0 40 44" width="32" height="36" aria-hidden="true">
+        <path fill="#133f34" d="M20 1 38 7v12c0 11-7 18-18 24C9 37 2 30 2 19V7z"/>
+        <path fill="#b9dda0" d="M8 13 20 9l12 4v6l-12-4-12 4z"/>
+        <path fill="#f3f5e9" d="m8 22 12-4 12 4-2 5-10-3-10 3z"/>
+        <path fill="#b9dda0" d="m13 30 7-2 7 2-7 6z"/>
+      </svg>Brixxs ImageGuard
+    </a>
+    <nav>
+      <a id="editor" href="../../auto/index.html" data-nl="Bewerken">Editor</a>
+      <a href="https://github.com/brixxs/imageguard/blob/main/research/auto/PLAN.md" data-nl="Onderzoeksplan ↗">Study plan ↗</a>
+      <a href="https://github.com/brixxs/imageguard/blob/main/research/auto/REPORT.md" data-nl="Rapport ↗">Report ↗</a>
+    </nav>
+    <div class="languages" role="group" aria-label="English / Nederlands">
+      <button data-lang="en" lang="en" aria-label="English">EN</button>
+      <button data-lang="nl" lang="nl" aria-label="Nederlands">NL</button>
+    </div>
+  </header>
+  <main>
+    <div class="eyebrow"><span class="dots"></span><span data-nl="Studie 08 · Verkennend onderzoek">Study 08 · Exploratory research</span></div>
+    <h1 data-nl="Welke details nam de AI over?">Which details did the AI reproduce?</h1>
+    <p class="lead" data-nl="De ingebouwde beeldgenerator van OpenAI kreeg per foto één screenshot van 640 × 640 pixels en steeds dezelfde opdracht.">The built-in OpenAI image tool received one 640 × 640 screenshot per photo and the same prompt each time.</p>
+    <p id="scope" class="note"></p>
+    <noscript>Enable JavaScript to compare photos. Schakel JavaScript in om de foto’s te vergelijken.</noscript>
+    <div id="tools">
+      <div id="objects" class="switch" role="group">
+        <button data-object="case" data-nl="Koffer">Suitcase</button>
+        <button data-object="espresso">Espresso</button>
+        <button data-object="trainer" data-nl="Sneaker">Trainer</button>
+        <button data-object="radio">Radio</button>
+      </div>
+      <div class="zoom">
+        <span id="zoomLabel" data-nl="Vergroting">Zoom</span>
+        <div id="zoom" class="switch" role="group" aria-labelledby="zoomLabel">
+          <button data-zoom="1">1×</button><button data-zoom="2">2×</button><button data-zoom="4">4×</button><button data-zoom="8">8×</button>
+        </div>
+      </div>
+    </div>
+    <p id="hint" class="note" data-nl="Tik op een screenshot om alle beelden op dat detail te centreren. Tik op een AI-foto om alleen die uitsnede bij te stellen. Met ↗ open je het hele bestand.">Tap a screenshot to center all images on a detail. Tap a generated photo to adjust just that crop. Open the full file with ↗.</p>
+    <p id="error" role="alert" hidden data-nl="Een afbeelding kon niet worden geladen. Ontbrekende beelden tellen niet als verlies.">An image failed to load. Missing images do not count as losses.</p>
+    <div id="pairs"></div>
+    <p class="note" id="metric" data-nl="F1 meet hoe goed randen overeenkomen met het onbewerkte screenshot, van 0 tot 1. Na uitlijning meten we het productoppervlak en de vier details. Bij ±4 px mag elk detail nog vier pixels per as verschuiven. Ook bij een hoge score kan een detail fout zijn. Een streepje betekent dat er geen score is.">Edge F1 measures agreement with the unedited screenshot from 0 to 1. After aligning the product, we score its interior and the four details. The ±4 px score allows each detail to shift a further four pixels per axis. A high score can miss a wrong detail. A dash means no score.</p>
+    <section>
+      <h2 id="details"></h2>
+      <p class="note" data-nl="Twee AI-beoordelaars bekeken de foto’s onafhankelijk, zonder te weten welke bewerking was toegepast. Kies een detail om erop in te zoomen.">Two AI readers assessed the photos separately without knowing which edit was applied. Select a detail to zoom in.</p>
+      <p class="legend" data-nl="✓ aanwezig　 × onjuist　 ? onzeker　 – geen oordeel">✓ present　 × wrong　 ? unclear　 – no rating</p>
+      <table aria-labelledby="details"><thead id="labels"></thead><tbody id="ratings"></tbody></table>
+    </section>
+    <section class="summary">
+      <h2 data-nl="Op vorm tegenover onbewerkt">By shape compared with unedited</h2>
+      <p class="note" data-nl="Over alle vier producten telt een detail als verloren als beide beoordelaars het in de onbewerkte versie correct terugzien en in de vormversie onjuist. Omgekeerd betekent dat het juist bij de vormversie klopt. Het gaat om de gegenereerde foto’s.">Across four products, a loss requires both readers to find a detail correct in the photo generated from the unedited screenshot and wrong in the one generated from the shape edit. A reverse change is the opposite.</p>
+      <dl>
+        <div><dt data-nl="Beide correct">Both correct</dt><dd id="kept">—</dd></div>
+        <div><dt data-nl="Verloren">Lost</dt><dd id="loss">—</dd></div>
+        <div><dt data-nl="Omgekeerd">Reverse</dt><dd id="reverse">—</dd></div>
+        <div><dt data-nl="Beide onjuist">Both wrong</dt><dd id="wrong">—</dd></div>
+        <div><dt data-nl="Onzeker">Uncertain</dt><dd id="uncertain">—</dd></div>
+      </dl>
+      <p id="rule"></p>
+      <p class="note" data-nl="De twee beoordelaars gebruiken hetzelfde AI-model. Vier producten en één generatie per variant zijn te weinig om de werking te bewijzen. De cijfers zeggen niet of mensen de bewerking zien.">The two readers use the same AI model. Four products and one generation per variant cannot establish effectiveness. These results do not tell us whether people notice the edits.</p>
+    </section>
+  </main>
+  <footer>
+    <a href="https://github.com/brixxs/imageguard/tree/main/research/auto" data-nl="Gegevens en methode ↗">Data and methods ↗</a>
+    <a href="../../perception/index.html?set=auto&amp;task=match" data-local data-nl="Blindtest · Op vorm, RGB-limiet 5 →">Blind test · By shape, RGB limit 5 →</a>
+  </footer>
+</body>
+</html>

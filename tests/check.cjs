@@ -21,7 +21,16 @@ for(const [folder,source,trace] of [['captures','radio','feature_lab/trace-outpu
  }
 }
 for(const f of ['README.md','research/RESULTATEN.md','research/SEAL.md','research/feature_lab/TRACE.md','research/feature_lab/README.md']){
- for(const match of fs.readFileSync(f,'utf8').matchAll(/\]\((?!https?:)([^)]+)\)/g))assert(fs.existsSync(path.resolve(path.dirname(f),match[1])),match[1]);
+ for(const match of fs.readFileSync(f,'utf8').matchAll(/\]\((?!https?:)([^)]+)\)/g)){
+  const [file,fragment]=match[1].split('#');
+  const dest=file?path.resolve(path.dirname(f),file):path.resolve(f);
+  assert(fs.existsSync(dest),match[1]);
+  if(fragment&&dest.endsWith('.md')){
+    const headings=Array.from(fs.readFileSync(dest,'utf8').matchAll(/^#+\s+(.+)$/gm),
+      m=>m[1].trim().toLowerCase().replace(/[^\p{L}\p{N}\s_-]/gu,'').replace(/ /g,'-'));
+    assert(headings.includes(fragment),match[1]);
+  }
+ }
 }
 const holdout=load('research/holdout/classification.json');
 assert.deepEqual(holdout.filter(x=>x.positiveLight).map(x=>x.file),['K.png']);

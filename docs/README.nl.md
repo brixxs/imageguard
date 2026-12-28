@@ -1,5 +1,28 @@
 # Brixxs ImageGuard
 
+**Welke details verraden een ontwerp?** Open één foto en laat ImageGuard honderden opvallende punten zoeken. Bekijk onder de loep wat er verandert en vergelijk de screenshots met de nieuwe productfoto’s. Je eigen foto blijft in je browser.
+
+[**Probeer Spreiding**](https://brixxs.github.io/imageguard/auto/?lang=nl&mode=spread&object=radio) · [**Download de offlineversie**](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip) · [**Bekijk de SDK**](../sdk/README.md) · [**Vergelijk 16 AI-foto’s**](https://brixxs.github.io/imageguard/research/auto/?lang=nl)
+
+## 0.7 · Wat leert een radio ons over kopiëren?
+
+In de stand **Op vorm** krijgen de gaatjes in het luidsprekerrooster zoveel aandacht dat de selectie de rode wijzer, de gele knop en de messing bevestiging mist. Schakel naar **Spreiding**. Elk extra punt in hetzelfde vak telt nu minder zwaar. De drie details komen in beeld. De ringen helpen bij het controleren en verdwijnen bij de export.
+
+| Proef op vier producten | Resultaat |
+|---|---|
+| Worden de 16 vooraf gemarkeerde gebieden geraakt? | Op vorm raakt 13 gebieden, Willekeurig 15 en Spreiding 16. Eén gewijzigde pixel in een gebied telt al mee. |
+| Wat als de foto een paar pixels verschuift? | Spreiding raakt alle 16 gebieden bij 183 van de 196 verschuivingen. Op vorm lukt dat bij geen enkele verschuiving. |
+| Kunnen mensen de bewerking zien? | Spreiding veranderde 1,34% van de pixels op 640 × 640, maximaal 5 van 255 niveaus per kleurkanaal. Er zijn nog geen menselijke meetresultaten. [Doe de blindtest](https://brixxs.github.io/imageguard/perception/?lang=nl&set=spread&task=match). |
+| Krijgt AI meer moeite met kopiëren? | Beide AI-beoordelaars herkenden in elke variant alle 16 kenmerken. [Bekijk de radio](https://brixxs.github.io/imageguard/research/auto/?lang=nl&object=radio). |
+
+**Het zichtbare ontwerp blijft kopieerbaar.** Voor bepaalde fijne helderheidsovergangen konden we twee verschillende bronbeelden maken die na bewerking exact hetzelfde screenshot opleveren. De vorm van het product bleef herkenbaar. [Laat een vertrouwelijk detail weg voordat je publiceert](https://brixxs.github.io/imageguard/prevent/?lang=nl).
+
+[Studie 08](../research/auto/REPORT.md) gebruikt de ingebouwde beeldtool van OpenAI. Voor deze nieuwe methode ontbreken rechtstreekse resultaten van de ChatGPT-website en Nano Banana. De [eerdere Nano Banana-proef](../research/nanocontour/README.md) gebruikte handmatig gekozen details. [Download het nieuwe proefpakket](https://github.com/brixxs/imageguard/releases/download/v0.7.0/Brixxs-ImageGuard-Contours.zip) met de 16 neutraal benoemde screenshots, dezelfde prompt, een meetformulier en de beoordelingscriteria.
+
+Voor developers werkt [`autoContour`](../sdk/README.md#select-contours-automatically) lokaal met RGBA-pixels. De instellingen van de proef zijn `{ mode: 'spread', count: 256, cap: 5 }`. Zie hieronder voor de installatie.
+
+### Eerdere proef met twee ontwerpen
+
 **Acht kleine gravures. 256 mogelijke ontwerpen. Eén openbare afbeelding.** Als je bij elke keuze exact hetzelfde bestand publiceert, kan iemand uit een screenshot daarvan niet afleiden welke uitvoering je hebt gekozen.
 
 [**Probeer de editor**](https://brixxs.github.io/imageguard/shared/?lang=nl) · [**Download de offlineversie**](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip) · [**Bekijk de SDK**](../sdk/README.md) · [**Vergelijk de AI-foto’s**](https://brixxs.github.io/imageguard/research/shared/?lang=nl&size=fine&knob=2&zoom=mark)
@@ -23,11 +46,11 @@ Probeer ook **Hoog contrast**. Bij een limiet van 12 weigert de editor de export
 
 ### Voor developers
 
-De [JavaScript-bibliotheek](../sdk/README.md) werkt lokaal in Node, browsers en Web Workers. TypeScript-definities zijn inbegrepen. Download het [pakket van GitHub](https://github.com/brixxs/imageguard/releases/download/v0.6.0/brixxs-imageguard-0.6.0.tgz) en installeer het lokaal.
+De [JavaScript-bibliotheek](../sdk/README.md) werkt lokaal in Node, browsers en Web Workers. TypeScript-definities zijn inbegrepen. Download het [pakket van GitHub](https://github.com/brixxs/imageguard/releases/download/v0.7.0/brixxs-imageguard-0.7.0.tgz) en installeer het lokaal.
 
 ```sh
-curl -fsSLO https://github.com/brixxs/imageguard/releases/download/v0.6.0/brixxs-imageguard-0.6.0.tgz
-npm install --offline --ignore-scripts ./brixxs-imageguard-0.6.0.tgz
+curl -fsSLO https://github.com/brixxs/imageguard/releases/download/v0.7.0/brixxs-imageguard-0.7.0.tgz
+npm install --offline --ignore-scripts ./brixxs-imageguard-0.7.0.tgz
 ```
 
 [Download het testpakket](https://github.com/brixxs/imageguard/releases/download/v0.6.0/Brixxs-ImageGuard-Screenshot-Kit.zip) met veertien screenshots, de oorspronkelijke opdracht, een leeg meetformulier en de lokale Python-meting voor de contrastrijke wijzers. [Handleiding](KIT.md)

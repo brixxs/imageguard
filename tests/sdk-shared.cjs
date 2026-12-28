@@ -62,7 +62,11 @@ const {createHash} = require('node:crypto');
   const report = require('../research/shared/capture.json');
   const digest = name => createHash('sha256')
     .update(fs.readFileSync(path.resolve(__dirname,'..',name))).digest('hex');
-  assert.equal(report.sdkSHA256,digest('sdk/index.js'));
+  // The byte-for-byte 0.6.0 prefix was the module used to capture these examples.
+  const code=fs.readFileSync(path.resolve(__dirname,'../sdk/index.js'),'utf8');
+  const prefix=code.split('// BEGIN autoContour SDK extension');
+  assert.equal(prefix.length,2);
+  assert.equal(report.sdkSHA256,createHash('sha256').update(prefix[0]).digest('hex'));
   assert.deepEqual(report.rows.map(r=>r.size),['large','fine']);
   for (const row of report.rows) {
     assert(row.high.requiredCap > row.high.cap);
