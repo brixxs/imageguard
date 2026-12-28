@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title data-nl="Automatische contouren · Brixxs ImageGuard">Automatic contours · Brixxs ImageGuard</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../field/editor.css">
+  <link rel="stylesheet" href="app.css">
+  <script defer src="../src/auto.js"></script>
+  <script defer src="../src/spread.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" data-local href="../index.html">
+      <svg viewBox="0 0 40 44" width="32" height="36" aria-hidden="true">
+        <path fill="#133f34" d="M20 1 38 7v12c0 11-7 18-18 24C9 37 2 30 2 19V7z"/>
+        <path fill="#b9dda0" d="M8 13 20 9l12 4v6l-12-4-12 4z"/>
+        <path fill="#f3f5e9" d="m8 22 12-4 12 4-2 5-10-3-10 3z"/>
+        <path fill="#b9dda0" d="m13 30 7-2 7 2-7 6z"/>
+      </svg>Brixxs ImageGuard
+    </a>
+    <nav>
+      <a id="blind" data-local href="../perception/index.html?set=auto&amp;task=match" data-nl="Blindtest · vorm 5">Blind test · shape 5</a>
+      <a id="gallery" data-local href="../research/auto/index.html" data-nl="AI-foto’s">AI photos</a>
+      <a href="https://github.com/brixxs/imageguard/blob/main/research/auto/REPORT.md" data-nl="Onderzoek ↗">Study ↗</a>
+      <a href="https://github.com/brixxs/imageguard/tree/main/sdk">SDK ↗</a>
+    </nav>
+    <div class="languages" role="group" aria-label="English / Nederlands">
+      <button lang="en" data-lang="en" aria-label="English">EN</button>
+      <button lang="nl" data-lang="nl" aria-label="Nederlands">NL</button>
+    </div>
+  </header>
+  <main>
+    <div class="eyebrow">
+      <svg aria-hidden="true" width="24" height="18" viewBox="0 0 24 18" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M1 7c9 0 8-6 14-6s3 3 8 3M1 12c12 0 9-6 14-6s3 3 8 3M1 17c15 0 10-6 14-6s3 3 8 3"/>
+      </svg>
+      <span data-nl="Contourlab · Lokaal in je browser">Contour lab · Local to your browser</span>
+    </div>
+    <h1 data-nl="Automatisch contouren verfijnen">Fine-tune contours automatically</h1>
+    <p class="lead" data-nl="Laat ImageGuard opvallende randen vinden. Stel de limiet per kleurkanaal in en vergelijk het resultaat.">Let ImageGuard find distinctive edges. Set the limit for each color channel and compare the pixels.</p>
+    <noscript>Enable JavaScript to edit images locally. Schakel JavaScript in om lokaal foto's te bewerken.</noscript>
+    <div class="desk">
+      <section id="source" class="card">
+        <div class="bar">
+          <h2 data-nl="Foto">Photo</h2>
+          <button id="open">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="8" cy="9" r="1.5"/><path d="m4 18 5-5 3 3 4-5 5 6"/></svg>
+            <span data-nl="Eigen foto openen">Open your photo</span>
+          </button>
+          <input type="file" id="file" accept="image/png,image/jpeg,image/webp" hidden>
+        </div>
+        <div class="bar" id="local" hidden>
+          <span id="filename" dir="auto"></span><button id="clear" data-nl="Wissen">Clear</button>
+        </div>
+        <div id="examples" role="group">
+          <button data-example="radio"><img alt="">Radio</button>
+          <button data-example="case"><img alt=""><span data-nl="Koffer">Suitcase</span></button>
+          <button data-example="espresso"><img alt="">Espresso</button>
+          <button data-example="trainer"><img alt=""><span data-nl="Sneaker">Trainer</span></button>
+        </div>
+        <p id="offline" class="note" hidden>
+          <span data-nl="Open je eigen foto of gebruik de vier voorbeelden in de">Open a local photo or use the four examples in the</span>
+          <a href="https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip" data-nl="offline versie ↗">offline version ↗</a>
+        </p>
+        <p id="error" role="alert" hidden></p>
+      </section>
+      <section id="inspect" class="card">
+        <div class="switch" id="views" role="group">
+          <button data-view="sites"><i aria-hidden="true"></i><span data-nl="Selectie">Selection</span></button>
+          <button data-view="original" data-nl="Origineel">Original</button>
+          <button data-view="edited" data-nl="Bewerkt">Edited</button>
+          <button data-view="diff" data-nl="Verschil">Difference</button>
+        </div>
+        <div id="stage">
+          <div id="board" tabindex="0" role="group" hidden>
+            <div id="image"></div>
+            <canvas id="marks" aria-hidden="true"></canvas>
+            <span id="marker" aria-hidden="true"></span>
+          </div>
+          <p id="pending" role="status"></p>
+        </div>
+        <div class="bar bottom">
+          <span id="size"></span>
+          <span id="hint"></span>
+          <div class="switch" id="scale" role="group">
+            <button data-scale="fit" data-nl="Passend">Fit</button>
+            <button data-scale="actual">100%</button>
+          </div>
+        </div>
+        <div id="loupe">
+          <div class="bar">
+            <h2 data-nl="Loep">Loupe</h2>
+            <span id="coords"></span>
+            <div id="zoom" class="switch" role="group">
+              <button data-zoom="2">2×</button>
+              <button data-zoom="6">6×</button>
+              <button data-zoom="12">12×</button>
+            </div>
+          </div>
+          <div class="loupes">
+            <figure><canvas id="before"></canvas><figcaption data-nl="Origineel">Original</figcaption></figure>
+            <figure><canvas id="after"></canvas><figcaption data-nl="Bewerkt">Edited</figcaption></figure>
+            <figure><canvas id="change"></canvas><figcaption data-nl="Verschil ×28">Difference ×28</figcaption></figure>
+          </div>
+          <div class="bar browse">
+            <button id="best" data-nl="Hoogste score">Top score</button>
+            <span id="position"></span>
+            <button id="next" data-nl="Volgend punt →">Next point →</button>
+          </div>
+        </div>
+      </section>
+      <section id="controls" class="card">
+        <h2 id="method" data-nl="Punten kiezen">Point selection</h2>
+        <div class="switch" role="group" aria-labelledby="method" id="modes">
+          <button data-mode="shape" data-nl="Op vorm">By shape</button>
+          <button data-mode="spread" data-nl="Spreiding">Spread</button>
+          <button data-mode="random" data-nl="Willekeurig">Random</button>
+        </div>
+        <p id="description" class="note"></p>
+        <div class="bar setting">
+          <strong id="countLabel" data-nl="Max. punten">Point limit</strong>
+          <div id="count" class="switch" role="group" aria-labelledby="countLabel">
+            <button data-count="64">64</button>
+            <button data-count="256">256</button>
+            <button data-count="512">512</button>
+          </div>
+        </div>
+        <div class="bar setting">
+          <strong id="capLabel" data-nl="RGB-limiet">RGB limit</strong>
+          <div id="cap" class="switch" role="group" aria-labelledby="capLabel">
+            <button data-cap="3">3</button>
+            <button data-cap="5">5</button>
+            <button data-cap="9">9</button>
+          </div>
+        </div>
+        <p class="note" data-nl="De limiet geldt per pixel, afzonderlijk voor rood, groen en blauw op een schaal van 0 tot 255.">This limit applies to red, green and blue separately at each pixel on a scale from 0 to 255.</p>
+        <dl aria-live="polite">
+          <div><dt data-nl="Gekozen / gevonden punten">Selected / eligible points</dt><dd id="selected">—</dd></div>
+          <div><dt data-nl="Geselecteerde pixels">Selected pixels</dt><dd id="processed">—</dd></div>
+          <div><dt data-nl="Gewijzigde pixels">Changed pixels</dt><dd id="changed">—</dd></div>
+          <div><dt data-nl="Grootste verschil per kanaal">Max change per channel</dt><dd id="maxDelta">—</dd></div>
+        </dl>
+        <p id="status" role="status" hidden></p>
+        <button id="save" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+          <span data-nl="Bewerkte PNG downloaden">Download edited PNG</span>
+        </button>
+        <p class="caption" data-nl="Op ware grootte, zonder markeringen.">Full size, without markers.</p>
+      </section>
+    </div>
+    <section class="about">
+      <div>
+        <h2 data-nl="Zo lees je het verschil">Reading the difference</h2>
+        <p data-nl="Tik op de foto of gebruik de pijltjestoetsen om een detail te vergelijken. De loep toont steeds dezelfde uitsnede. In het verschilbeeld is het grootste absolute kanaalverschil per pixel 28 keer versterkt. Zwart betekent geen verandering.">Tap the photo or use the arrow keys to inspect a detail. All three crops show the same area. The difference view amplifies the largest absolute channel change at each pixel by 28. Black means no change.</p>
+      </div>
+      <div>
+        <h2 data-nl="Wat zegt de limiet?">What does the limit tell you?</h2>
+        <p data-nl="De limiet geldt voor de bewerkte pixels vóór schalen of compressie. Een lage waarde garandeert geen onzichtbare bewerking. Iemand kan het ontwerp nog steeds namaken.">The limit applies to the edited pixels before resizing or compression. Even small changes may be visible. The design can still be copied.</p>
+        <p><span data-nl="Beide blindtests gebruiken 256 punten met RGB-limiet 5.">Both blind tests use 256 points and an RGB limit of 5.</span>
+          <a data-local href="../perception/index.html?set=auto&amp;task=match" data-nl="Op vorm">By shape</a> ·
+          <a data-local href="../perception/index.html?set=spread&amp;task=match" data-nl="Spreiding">Spread</a></p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <strong data-nl="Geen uploads">No uploads</strong>
+    <span data-nl="PNG, JPEG of WebP zonder transparantie · maximaal 4.194.304 pixels en 4096 px per zijde">Opaque PNG, JPEG or WebP · Up to 4,194,304 pixels and 4096 px per side</span>
+    <a href="https://github.com/brixxs/imageguard/tree/main/auto" data-nl="Broncode ↗">Source code ↗</a>
+  </footer>
+</body>
+</html>
