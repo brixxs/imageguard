@@ -17,11 +17,13 @@ function copy(f){
     .replaceAll('="../research/contour/index.html','="'+full+'research/contour/index.html')
     .replaceAll('="../research/field/index.html','="'+full+'research/field/index.html')
     .replaceAll('="research/field/index.html','="'+full+'research/field/index.html')
+    .replaceAll('="../research/ends/index.html','="'+full+'research/ends/index.html')
     .replaceAll('="../research/auto/index.html','="'+full+'research/auto/index.html')
     .replaceAll('="../research/shared/index.html','="'+full+'research/shared/index.html')
     .replaceAll('="../research/twins/index.html','="'+full+'research/twins/index.html')
     .replaceAll('="research/twins/index.html','="'+full+'research/twins/index.html')
     .replaceAll('="../experiment/index.html','="'+full+'experiment/index.html');
+  if(f==='research/ends/match.html'&&kind==='offline') s=s.replace('href="index.html"', 'href="'+full+'research/ends/index.html"');
   if(f==='research/index.html') s=s.replace(/href="([A-Za-z0-9_./-]+\.md)"/g,(_,p)=>'href="'+source+'research/'+p+'"');
   fs.writeFileSync(out,s);
  }else fs.copyFileSync(path.join(root,f),out);
@@ -31,6 +33,13 @@ for (const f of ['src/field.js','field/index.html','field/editor.css','field/edi
   'perception/index.html','perception/perception.css','perception/perception.js']) copy(f);
 for(const f of ['src/contour.js','contour/index.html','contour/editor.js','contour/editor.css','research/contour/targets.js'])copy(f);
 for(const f of ['auto/index.html','auto/app.css','auto/app.js','src/auto.js','src/spread.js'])copy(f);
+for(const f of ['ends/index.html','ends/app.js','ends/app.css','src/ends.js','research/ends/fixture.js',
+  'research/ends/match.html','research/ends/match.js','research/ends/match.css'])copy(f);
+for(const object of ['rack','console']){
+ const marks=['A','B','shared','A-5','B-5','shared-5'];
+ if(kind==='site')marks.push('bright','neutral');
+ for(const mark of marks)copy('research/ends/captures/'+object+'-'+mark+'.png');
+}
 for(const object of ['case','radio','trainer','espresso']){
  for(const v of (kind==='site'?['clean','shape','random','spread','soft','strong']:['clean','shape','spread']))copy('research/auto/captures/'+object+'-'+v+'.png');
  for(const v of ['clean','medium'])copy('research/contour/captures/'+object+'-'+v+'.png');
@@ -41,7 +50,14 @@ for(const object of ['case','radio','trainer','espresso']){
 for(const f of ['index.html','app.js','app.css'])copy('shared/'+f);
 for(const size of ['large','fine'])for(const variant of ['A','B','shared'])copy('research/shared/'+size+'-'+variant+'-640.png');
 if(kind==='site'){
- for(const f of ['index.html','study.css','study.js','study-data.js'])copy('research/auto/'+f);
+ for(const dir of ['auto','auto/gemini','ends']){
+  for(const f of ['index.html','study.css','study.js','study-data.js'])copy('research/'+dir+'/'+f);
+ }
+ for(let i=1;i<=8;i++){
+  copy('research/ends/outputs/K0'+i+'.png');
+  copy('research/ends/outputs/G0'+i+'.jpg');
+  if(i<=4)copy('research/auto/gemini/outputs/A0'+i+'.jpg');
+ }
  for(const name of fs.readdirSync(path.join(root,'research/auto/outputs')))if(/^[AB][0-9]{2}\.png$/.test(name))copy('research/auto/outputs/'+name);
  for(const f of ['index.html','model.css','model.js','model-data.js'])copy('research/shared/'+f);
  for(const name of fs.readdirSync(path.join(root,'research/shared/outputs')))if(/^S[0-9]{2}\.png$/.test(name))copy('research/shared/outputs/'+name);
@@ -71,8 +87,11 @@ if(kind==='site'){
  require('node:child_process').execFileSync(process.execPath,[path.join(__dirname,'contour-offline.cjs'),dest]);
  require('node:child_process').execFileSync(process.execPath,[path.join(__dirname,'auto-offline.cjs'),dest]);
  fs.writeFileSync(path.join(dest,'START.txt'),[
- 'Brixxs ImageGuard 0.7.0 | MIT', '',
- 'Start with auto/index.html. Compare ranked, spread and shuffled contours on a sample or your own photo.',
+ 'Brixxs ImageGuard 0.8.0 | MIT', '',
+ 'Open ends/index.html for straight strokes with faint side marks in original artwork.',
+ 'Check which marks change. This tool left all four sample photographs unchanged.',
+ 'Open research/ends/match.html to compare real screenshots in a blind test.', '',
+ 'For photographs, open auto/index.html. Compare ranked, spread and shuffled contours on a sample or your own photo.',
  'The two blind matching tests use four photos with 256 centers and a limit of 5 levels per RGB channel.',
  'The experiments have not shown that these subtle edits prevent AI copying.', '',
  'Open shared/index.html to compare two aligned variants and export a single preview.',

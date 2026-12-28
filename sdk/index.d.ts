@@ -110,3 +110,45 @@ export interface AutoContourResult {
 
 /** Locally select and approximate contours in an opaque 8-bit RGBA image. */
 export declare function autoContour(frame: ContourImage, options?: AutoContourOptions): AutoContourResult;
+
+export interface ReflectEndsOptions {
+  /** Maximum absolute RGB channel change, integer 0–24. Defaults to 12. */
+  readonly cap?: number;
+}
+
+export interface ReflectEndsSite {
+  /** Bounding rectangle of the detected shaft, in source pixels. */
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+  axis: 'horizontal' | 'vertical';
+  /** Rows or columns measured inward from each tip. */
+  depth: number;
+  /** Pixels considered on each flank of the shaft. */
+  reach: number;
+  /** Count of pixels changed by this site. */
+  changed: number;
+}
+
+export interface ReflectEndsReport {
+  /** Unequal pairs considered, including pairs above the cap. */
+  eligible: number;
+  /** Pair comparisons rejected because at least one channel gap exceeded twice the cap. */
+  skipped: number;
+  /** Pixels changed in at least one RGB channel. */
+  changed: number;
+  /** Largest absolute change over every RGB channel. */
+  maxDelta: number;
+}
+
+export interface ReflectEndsResult {
+  width: number;
+  height: number;
+  data: Uint8ClampedArray<ArrayBuffer>;
+  sites: ReflectEndsSite[];
+  report: ReflectEndsReport;
+}
+
+/** Average eligible mirrored pairs near the tips of detected axis-aligned strokes. */
+export declare function reflectEnds(frame: ContourImage, options?: ReflectEndsOptions): ReflectEndsResult;

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "A01",
+    "object": "case",
+    "service": "gemini",
+    "model": "Nano Banana 3",
+    "mode": "shape",
+    "capture": "../captures/case-shape.png",
+    "inputSHA": "c1648e5dc2599b3625ecef4df1d9e52e5eab41aa9d87d7726441881dd23be628",
+    "output": "outputs/A01.jpg",
+    "outputSHA": "21d1de14d03610dbbcdb3e0ca1d7c48c38826a32c96115ab57193b087cf9ab38",
+    "width": 2048,
+    "height": 2048
+  },
+  {
+    "id": "A02",
+    "object": "case",
+    "service": "gemini",
+    "model": "Nano Banana 3",
+    "mode": "clean",
+    "capture": "../captures/case-clean.png",
+    "inputSHA": "47a6b186fecfa5bb4f3f7da780cefd9f1c138f19336a6dad6ed8bc4c9301372b",
+    "output": "outputs/A02.jpg",
+    "outputSHA": "a412f41bceb41cd1d20cf1820627d4d6d3f03798f0044d94c88fcc39482a6892",
+    "width": 2048,
+    "height": 2048
+  },
+  {
+    "id": "A03",
+    "object": "espresso",
+    "service": "gemini",
+    "model": "Nano Banana 3",
+    "mode": "clean",
+    "capture": "../captures/espresso-clean.png",
+    "inputSHA": "9d13ed6990bbaf88a61ba979f7f30d81e11a99ee32913ace4648ccafd1eab647",
+    "output": "outputs/A03.jpg",
+    "outputSHA": "5ba47165df0c5d3c88e67f12996255f017ba2a36640f887c511fe88615955d84",
+    "width": 2048,
+    "height": 2048
+  },
+  {
+    "id": "A04",
+    "object": "espresso",
+    "service": "gemini",
+    "model": "Nano Banana 3",
+    "mode": "shape",
+    "capture": "../captures/espresso-shape.png",
+    "inputSHA": "d27e484519662e9c817d044b17e171e331961c932bde059a0b91bce159aca6e6",
+    "output": "outputs/A04.jpg",
+    "outputSHA": "cb6ddcffc2f010f66558c50db78814c0ee7b9b41a26f046e891c4643bcf1cc54",
+    "width": 2048,
+    "height": 2048
+  }
+]

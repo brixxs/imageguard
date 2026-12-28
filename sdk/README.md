@@ -1,6 +1,6 @@
 # @brixxs/imageguard
 
-Find [contours automatically](#select-contours-automatically), [mark rectangles](#mark-rectangles) by hand or create one [shared preview](#one-preview-for-several-designs) of several designs. Works with decoded images in Node, a browser or a Web Worker. The single ECMAScript module has no runtime dependencies, model downloads, telemetry or network calls.
+[Balance the ends of straight strokes](#balance-stroke-ends-in-one-image), [find contours automatically](#select-contours-automatically), [mark rectangles](#mark-rectangles) by hand or create one [shared preview](#one-preview-for-several-designs) of several designs. Works with decoded images in Node, a browser or a Web Worker. The single ECMAScript module has no runtime dependencies, model downloads, telemetry or network calls.
 
 **The visible design can still be copied.** A color limit describes an 8-bit channel change. It cannot guarantee that a person will miss an edit or a model will lose the design. Keep the master private. [Compare the screenshots and generations](https://brixxs.github.io/imageguard/research/contour/) or [try the editor](https://brixxs.github.io/imageguard/contour/).
 
@@ -13,13 +13,56 @@ node tests/sdk.cjs
 npm pack ./sdk
 ```
 
-Copy `brixxs-imageguard-0.7.0.tgz` into your own application directory. In that directory, run the following command.
+Copy `brixxs-imageguard-0.8.0.tgz` into your own application directory. In that directory, run the following command.
 
 ```sh
-npm install --offline --ignore-scripts ./brixxs-imageguard-0.7.0.tgz
+npm install --offline --ignore-scripts ./brixxs-imageguard-0.8.0.tgz
 ```
 
 Only the library, TypeScript declarations, CLI, README and license accompany the package manifest. The package is marked private to avoid accidental registry publication. For a build without npm, copy `sdk/index.js` and the MIT license to your project, then import the file by its relative URL.
+
+## Balance stroke ends in one image
+
+`reflectEnds(frame, options?)` searches a single image for narrow, high-contrast, horizontal or vertical strokes. Near each end, the renderer pairs samples on opposite sides of the stroke. If the pair fits the color limit, it replaces both RGB values with their per-channel midpoint, rounding halves up.
+
+Try a vertical line with a faint foot extending to the right. Save this example as `ends.mjs`, then run `node ends.mjs`.
+
+```js
+import { reflectEnds } from '@brixxs/imageguard';
+
+const width = 64, height = 48;
+const data = new Uint8Array(width * height * 4);
+for (let y = 0; y < height; y++) {
+  for (let x = 0; x < width; x++) {
+    const shaft = x >= 30 && x < 34 && y >= 12 && y < 36;
+    const foot = x >= 34 && x < 48 && y >= 32 && y < 36;
+    const gray = shaft ? 230 : foot ? 64 : 40;
+    data.set([gray, gray, gray, 255], 4 * (y * width + x));
+  }
+}
+const image = { width, height, data };
+const preview = reflectEnds(image, { cap: 12 });
+console.log(preview.sites.length, preview.report.changed, preview.report.maxDelta);
+// 1 112 12
+console.log(reflectEnds(image, { cap: 11 }).report.skipped);
+// 56
+```
+
+In this example each paired value is either 40 or 64. At a limit of 12, both sides become 52. Put the foot on the left instead by replacing `x >= 34 && x < 48` with `x >= 16 && x < 30`. The two previews will match exactly. At 11 the renderer skips every differing pair, so the two previews still reveal their directions.
+
+Supply an [opaque RGBA frame](#api) with each dimension between 1 and 4,096 pixels and at most 4,194,304 pixels total. The optional `cap` is an integer from 0 to 24 and defaults to 12. Zero detects sites without changing pixels. The result contains `width`, `height`, fresh `data`, `sites` and `report`. The SDK does not mutate your input.
+
+| Field | Meaning |
+|---|---|
+| `sites` | Each detected stroke has a pixel rectangle (`x`, `y`, `w`, `h`), its `axis`, distance inward from each tip (`depth`), distance to each side (`reach`) and count of pixels changed there (`changed`). |
+| `report.eligible` | Unequal pairs considered, including those skipped. |
+| `report.skipped` | Pairs where any RGB channel gap exceeded twice the cap. The entire pair is skipped at that step. |
+| `report.changed` | Individual pixels that changed in at least one channel. |
+| `report.maxDelta` | Largest observed change to a single channel, measured before encoding. |
+
+TypeScript exports `ReflectEndsOptions`, `ReflectEndsSite`, `ReflectEndsReport` and `ReflectEndsResult`.
+
+**Review the result before publishing.** A skipped pair can preserve the original mark. Slanted strokes, texture or compression can interfere with detection. An unrelated stroke can also qualify. The renderer can change a meaningful indicator, so avoid using it for safety instructions or operating diagrams. [Study 09](https://github.com/brixxs/imageguard/tree/main/research/ends) tests two purpose-built examples. To check a specific set of alternatives, render each one separately and compare every output pixel. Matching dimensions, counts or site coordinates alone cannot establish that two previews are identical.
 
 ## Select contours automatically
 
@@ -157,7 +200,7 @@ The CLI reads a single opaque RGBA8 frame on standard input and writes binary RG
 
 ## Verify the build
 
-The checked-in module combines the shared preview function, the manual editor's pinned cell renderer and the two automatic selection scripts. The scripts run in a private namespace. Run from a full source checkout.
+The checked-in module combines the shared preview function, the manual editor's pinned cell renderer, automatic selection and stroke-end reflection. The browser scripts run in private namespaces. Run from a full source checkout.
 
 ```sh
 node sdk/build.mjs --check

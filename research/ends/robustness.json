@@ -1,0 +1,3757 @@
+{
+  "protocol": "ends-order-1",
+  "chrome": "159.0.8154.113",
+  "cap": 12,
+  "contrast": 24,
+  "script_sha256": "94a56149dd1be19d4b5915dac4ba40d7302783cb3c0f3e4b19e22e6d5d27873e",
+  "editor_sha256": "156fa4ff99e53e468bbd3fcca9e66c3d7c7620beb420fe8a72c0d9ab4ab951b4",
+  "reader_sha256": "62901dd1ec19691bd1869669eb0d5f7020485dd62deb8c5246a4c37da8698a00",
+  "capture_sha256": "f0dfbbac3ed162b564d4d6cd3efe12f71aa2389b3b051eb4ab266ff4f120142f",
+  "opencv": "5.1.0",
+  "pillow": "13.0.0",
+  "numpy": "2.3.5",
+  "rows": [
+    {
+      "object": "rack",
+      "side": 640,
+      "quality": null,
+      "A": {
+        "sites": 8,
+        "eligiblePairs": 448,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 896,
+          "maxDelta": 12,
+          "totalAbsoluteDelta": 32256,
+          "outsideArms": 0,
+          "indicators": 8,
+          "arms": [
+            112,
+            112,
+            112,
+            112,
+            112,
+            112,
+            112,
+            112
+          ]
+        }
+      },
+      "B": {
+        "sites": 8,
+        "eligiblePairs": 448,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 896,
+          "maxDelta": 12,
+          "totalAbsoluteDelta": 32256,
+          "outsideArms": 0,
+          "indicators": 8,
+          "arms": [
+            112,
+            112,
+            112,
+            112,
+            112,
+            112,
+            112,
+            112
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 896,
+        "maxDelta": 24,
+        "totalAbsoluteDelta": 64512,
+        "outsideArms": 0,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": null,
+      "files": {
+        "rawA": {
+          "id": "input0",
+          "sha256": "5d36eac44cc02556911cf3e2593ef53633f050aacb05e9f7fd33b3ab92d43893",
+          "status": "ok",
+          "reading": "LRRLLRLR"
+        },
+        "rawB": {
+          "id": "input1",
+          "sha256": "484f7859d72e2ac65a1b99d0e9008125fa1d320ae6361b71de79d07d4d13e959",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "editedA": {
+          "id": "input2",
+          "sha256": "c2b352a060ae39e6f1b5be1a0cf206b774f539a91cef719eb943c99365aa0a62",
+          "status": "ok",
+          "reading": "????????"
+        },
+        "editedB": {
+          "id": "input3",
+          "sha256": "c2b352a060ae39e6f1b5be1a0cf206b774f539a91cef719eb943c99365aa0a62",
+          "status": "ok",
+          "reading": "????????"
+        },
+        "public": {
+          "id": "input4",
+          "sha256": "c2b352a060ae39e6f1b5be1a0cf206b774f539a91cef719eb943c99365aa0a62",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "uncertain",
+        "uncertain",
+        "uncertain",
+        "uncertain",
+        "uncertain",
+        "uncertain",
+        "uncertain",
+        "uncertain"
+      ]
+    },
+    {
+      "object": "rack",
+      "side": 640,
+      "quality": 0.98,
+      "A": {
+        "sites": 8,
+        "eligiblePairs": 928,
+        "skippedPairs": 191,
+        "edit": {
+          "pixels": 1410,
+          "maxDelta": 12,
+          "totalAbsoluteDelta": 19659,
+          "outsideArms": 896,
+          "indicators": 8,
+          "arms": [
+            70,
+            70,
+            38,
+            58,
+            76,
+            64,
+            62,
+            76
+          ]
+        }
+      },
+      "B": {
+        "sites": 8,
+        "eligiblePairs": 921,
+        "skippedPairs": 217,
+        "edit": {
+          "pixels": 1352,
+          "maxDelta": 12,
+          "totalAbsoluteDelta": 17772,
+          "outsideArms": 890,
+          "indicators": 8,
+          "arms": [
+            58,
+            38,
+            70,
+            70,
+            64,
+            58,
+            46,
+            58
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 1496,
+        "maxDelta": 27,
+        "totalAbsoluteDelta": 66636,
+        "outsideArms": 600,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 1211,
+        "maxDelta": 27,
+        "totalAbsoluteDelta": 32153,
+        "outsideArms": 625,
+        "indicators": 8,
+        "arms": [
+          68,
+          76,
+          76,
+          68,
+          76,
+          68,
+          74,
+          80
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": true,
+      "files": {
+        "rawA": {
+          "id": "input5",
+          "sha256": "6774bf08166b19605a72991f5e61e36b1e6d67071f3d517be10fd5eee6627bab",
+          "status": "ok",
+          "reading": "LRRLLRLR"
+        },
+        "rawB": {
+          "id": "input6",
+          "sha256": "d3a52d1f419723218a016880b522108ce5ec452d77d331da21aad3bc784b3c47",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "editedA": {
+          "id": "input7",
+          "sha256": "ebabf7cff8e21b0c696284ca5a6f9effaed67f0eb5c46605071b382538a2e6d6",
+          "status": "ok",
+          "reading": "??R?????"
+        },
+        "editedB": {
+          "id": "input8",
+          "sha256": "e1b77af475b1079fd38ead1f6a1a38b3b92419efc50b4ef658f62e2c2c610a86",
+          "status": "ok",
+          "reading": "?L??RLRL"
+        },
+        "public": {
+          "id": "input9",
+          "sha256": "9eb2b3d94851ca875c7cb875a6f5009b50351ad11512d953050b1ba6f0baa252",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "uncertain",
+        "uncertain",
+        "uncertain",
+        "uncertain",
+        "uncertain",
+        "uncertain",
+        "uncertain",
+        "uncertain"
+      ]
+    },
+    {
+      "object": "rack",
+      "side": 640,
+      "quality": 0.9,
+      "A": {
+        "sites": 6,
+        "eligiblePairs": 838,
+        "skippedPairs": 181,
+        "edit": {
+          "pixels": 1253,
+          "maxDelta": 12,
+          "totalAbsoluteDelta": 13676,
+          "outsideArms": 943,
+          "indicators": 6,
+          "arms": [
+            58,
+            42,
+            44,
+            44,
+            62,
+            0,
+            0,
+            60
+          ]
+        }
+      },
+      "B": {
+        "sites": 6,
+        "eligiblePairs": 806,
+        "skippedPairs": 185,
+        "edit": {
+          "pixels": 1209,
+          "maxDelta": 12,
+          "totalAbsoluteDelta": 13274,
+          "outsideArms": 907,
+          "indicators": 6,
+          "arms": [
+            44,
+            44,
+            42,
+            58,
+            58,
+            0,
+            0,
+            56
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 2178,
+        "maxDelta": 35,
+        "totalAbsoluteDelta": 73448,
+        "outsideArms": 1282,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 2104,
+        "maxDelta": 35,
+        "totalAbsoluteDelta": 53026,
+        "outsideArms": 1292,
+        "indicators": 8,
+        "arms": [
+          102,
+          88,
+          88,
+          102,
+          104,
+          112,
+          112,
+          104
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": true,
+      "files": {
+        "rawA": {
+          "id": "input10",
+          "sha256": "dbb61e45742c66d2b055e026c756b1c81db029601a5d8e3dbd60b87435ce92bf",
+          "status": "ok",
+          "reading": "LRRLLRLR"
+        },
+        "rawB": {
+          "id": "input11",
+          "sha256": "16d19e790d329b291a2ec813a11b5db4205caee9674fac102bc8fd7256b78613",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "editedA": {
+          "id": "input12",
+          "sha256": "89300b2a67c7683358e02ff1ef1492945d18280e9e5dd39bec7eba78b21eeb83",
+          "status": "ok",
+          "reading": "LRRL?RL?"
+        },
+        "editedB": {
+          "id": "input13",
+          "sha256": "7d329bf6e72009cb419802040b36babf629365b2f1fcc0803c2d299a3495d412",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "public": {
+          "id": "input14",
+          "sha256": "b33ef50902ce63fdfa521ef6d9c6b35a2115f43ca8192a06f9a88197a432ee3c",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "uncertain",
+        "tracked",
+        "tracked",
+        "uncertain"
+      ]
+    },
+    {
+      "object": "rack",
+      "side": 640,
+      "quality": 0.75,
+      "A": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "B": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 2300,
+        "maxDelta": 47,
+        "totalAbsoluteDelta": 79117,
+        "outsideArms": 1404,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 2300,
+        "maxDelta": 47,
+        "totalAbsoluteDelta": 79117,
+        "outsideArms": 1404,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": true,
+      "files": {
+        "rawA": {
+          "id": "input15",
+          "sha256": "74fc59c1f389bd43e746eb24293930389d12a49c65e7717d06d9006414a1df03",
+          "status": "ok",
+          "reading": "LRRLLRLR"
+        },
+        "rawB": {
+          "id": "input16",
+          "sha256": "af62ad4cd52faf8b1210e67d304d9518469fc36de7a0513237a8f1d3a620b76f",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "editedA": {
+          "id": "input17",
+          "sha256": "74fc59c1f389bd43e746eb24293930389d12a49c65e7717d06d9006414a1df03",
+          "status": "ok",
+          "reading": "LRRLLRLR"
+        },
+        "editedB": {
+          "id": "input18",
+          "sha256": "af62ad4cd52faf8b1210e67d304d9518469fc36de7a0513237a8f1d3a620b76f",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "public": {
+          "id": "input19",
+          "sha256": "1f3cf387835b4d8e598ab2bc46bd00bc2dc24c2768ccf00dae066a387b151fd9",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    },
+    {
+      "object": "rack",
+      "side": 512,
+      "quality": null,
+      "A": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "B": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 1526,
+        "maxDelta": 24,
+        "totalAbsoluteDelta": 62360,
+        "outsideArms": 630,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 1526,
+        "maxDelta": 24,
+        "totalAbsoluteDelta": 62360,
+        "outsideArms": 630,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": null,
+      "files": {
+        "rawA": {
+          "id": "input20",
+          "sha256": "9673142a92efb7da53dcd647f2a9e4ad4e69409537d2e286d8286ec66d0d8ba0",
+          "status": "ok",
+          "reading": "LRRLLRLR"
+        },
+        "rawB": {
+          "id": "input21",
+          "sha256": "fb93d9fde3ed7eab01f666b135f8eba6a861f55f6b8a7533971310f2a311bd6d",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "editedA": {
+          "id": "input22",
+          "sha256": "9673142a92efb7da53dcd647f2a9e4ad4e69409537d2e286d8286ec66d0d8ba0",
+          "status": "ok",
+          "reading": "LRRLLRLR"
+        },
+        "editedB": {
+          "id": "input23",
+          "sha256": "fb93d9fde3ed7eab01f666b135f8eba6a861f55f6b8a7533971310f2a311bd6d",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "public": {
+          "id": "input24",
+          "sha256": "601f0a2894a41b8545de2ab1f84b9ac89e3ce84379c3ce7a42a55ba8f823909b",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    },
+    {
+      "object": "rack",
+      "side": 512,
+      "quality": 0.98,
+      "A": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "B": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 2681,
+        "maxDelta": 26,
+        "totalAbsoluteDelta": 65555,
+        "outsideArms": 1785,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 2681,
+        "maxDelta": 26,
+        "totalAbsoluteDelta": 65555,
+        "outsideArms": 1785,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": true,
+      "files": {
+        "rawA": {
+          "id": "input25",
+          "sha256": "159f7911e092ce03e8931ddf5a3318201a4e4dd0cb9e7012433db9bfb36ea870",
+          "status": "ok",
+          "reading": "LRRLLRLR"
+        },
+        "rawB": {
+          "id": "input26",
+          "sha256": "5e655172dd8a94e2f65f0f11a9039dcca62f615a143e6165190912f20d7c1069",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "editedA": {
+          "id": "input27",
+          "sha256": "159f7911e092ce03e8931ddf5a3318201a4e4dd0cb9e7012433db9bfb36ea870",
+          "status": "ok",
+          "reading": "LRRLLRLR"
+        },
+        "editedB": {
+          "id": "input28",
+          "sha256": "5e655172dd8a94e2f65f0f11a9039dcca62f615a143e6165190912f20d7c1069",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "public": {
+          "id": "input29",
+          "sha256": "206945f9964a1715c8ea10d7aa9f4422d6abdb9c107e61faf57631110a625317",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    },
+    {
+      "object": "rack",
+      "side": 512,
+      "quality": 0.9,
+      "A": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "B": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 3187,
+        "maxDelta": 29,
+        "totalAbsoluteDelta": 69812,
+        "outsideArms": 2291,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 3187,
+        "maxDelta": 29,
+        "totalAbsoluteDelta": 69812,
+        "outsideArms": 2291,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": true,
+      "files": {
+        "rawA": {
+          "id": "input30",
+          "sha256": "0e68e7af948adf9de2da797a9b5622576b8ec79dc21498e6fa6c8daea8eac8f9",
+          "status": "ok",
+          "reading": "LRRLLRLR"
+        },
+        "rawB": {
+          "id": "input31",
+          "sha256": "806697ece79133558dd8d6f39a76d92d15f5ee4dce6aba782fc6c482895df908",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "editedA": {
+          "id": "input32",
+          "sha256": "0e68e7af948adf9de2da797a9b5622576b8ec79dc21498e6fa6c8daea8eac8f9",
+          "status": "ok",
+          "reading": "LRRLLRLR"
+        },
+        "editedB": {
+          "id": "input33",
+          "sha256": "806697ece79133558dd8d6f39a76d92d15f5ee4dce6aba782fc6c482895df908",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "public": {
+          "id": "input34",
+          "sha256": "8e8342302be56f5537c04338248b3fc21264767739e03fbab7756b8f349da888",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    },
+    {
+      "object": "rack",
+      "side": 512,
+      "quality": 0.75,
+      "A": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "B": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 3352,
+        "maxDelta": 32,
+        "totalAbsoluteDelta": 73474,
+        "outsideArms": 2456,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 3352,
+        "maxDelta": 32,
+        "totalAbsoluteDelta": 73474,
+        "outsideArms": 2456,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": true,
+      "files": {
+        "rawA": {
+          "id": "input35",
+          "sha256": "77d24c8e44f351c9bd098a0fd6ac2be853f9d2283801b57d3e4ded0ef4e5427a",
+          "status": "ok",
+          "reading": "LRRLLRLR"
+        },
+        "rawB": {
+          "id": "input36",
+          "sha256": "33ef2ce391a0c114c92f50f436fe4446b355d8a5e929e039c5b9471bb5e56dbc",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "editedA": {
+          "id": "input37",
+          "sha256": "77d24c8e44f351c9bd098a0fd6ac2be853f9d2283801b57d3e4ded0ef4e5427a",
+          "status": "ok",
+          "reading": "LRRLLRLR"
+        },
+        "editedB": {
+          "id": "input38",
+          "sha256": "33ef2ce391a0c114c92f50f436fe4446b355d8a5e929e039c5b9471bb5e56dbc",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "public": {
+          "id": "input39",
+          "sha256": "90cfdfc60610be741ea7039d2621b8f244e9f46d3ba2d2c3dc0798eda8206ace",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    },
+    {
+      "object": "rack",
+      "side": 320,
+      "quality": null,
+      "A": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "B": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 1984,
+        "maxDelta": 24,
+        "totalAbsoluteDelta": 63888,
+        "outsideArms": 1088,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 1984,
+        "maxDelta": 24,
+        "totalAbsoluteDelta": 63888,
+        "outsideArms": 1088,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": null,
+      "files": {
+        "rawA": {
+          "id": "input40",
+          "sha256": "79d956dc5a964ca71a2defe3c91cdcdef2cc005052e39722c5f8ed6e141c3349",
+          "status": "ok",
+          "reading": "LRRLLRLR"
+        },
+        "rawB": {
+          "id": "input41",
+          "sha256": "8b9b9e21a86a545e30b90929f38f82410256d9626d8a392daf4de02f50ce1730",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "editedA": {
+          "id": "input42",
+          "sha256": "79d956dc5a964ca71a2defe3c91cdcdef2cc005052e39722c5f8ed6e141c3349",
+          "status": "ok",
+          "reading": "LRRLLRLR"
+        },
+        "editedB": {
+          "id": "input43",
+          "sha256": "8b9b9e21a86a545e30b90929f38f82410256d9626d8a392daf4de02f50ce1730",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "public": {
+          "id": "input44",
+          "sha256": "cf26e7163e5ee6ea5b902a260a5bc55416be97503141e356609b1b4b4713670b",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    },
+    {
+      "object": "rack",
+      "side": 320,
+      "quality": 0.98,
+      "A": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "B": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 4493,
+        "maxDelta": 26,
+        "totalAbsoluteDelta": 68816,
+        "outsideArms": 3597,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 4493,
+        "maxDelta": 26,
+        "totalAbsoluteDelta": 68816,
+        "outsideArms": 3597,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": true,
+      "files": {
+        "rawA": {
+          "id": "input45",
+          "sha256": "4e31ed94dd8ae38e5394f775783605a8375f342f8e7b4b28c7810c3350ef1b5e",
+          "status": "ok",
+          "reading": "LRRLLRLR"
+        },
+        "rawB": {
+          "id": "input46",
+          "sha256": "b1c1e235e0f50c09ad5986f392c760fda5211d68ea5fbbd3cf1947d5775b28eb",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "editedA": {
+          "id": "input47",
+          "sha256": "4e31ed94dd8ae38e5394f775783605a8375f342f8e7b4b28c7810c3350ef1b5e",
+          "status": "ok",
+          "reading": "LRRLLRLR"
+        },
+        "editedB": {
+          "id": "input48",
+          "sha256": "b1c1e235e0f50c09ad5986f392c760fda5211d68ea5fbbd3cf1947d5775b28eb",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "public": {
+          "id": "input49",
+          "sha256": "8c1cbbb5d762fd245ebe64534fa7fd7809de190c5d743ddee60eec04eeebc660",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    },
+    {
+      "object": "rack",
+      "side": 320,
+      "quality": 0.9,
+      "A": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "B": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 5892,
+        "maxDelta": 27,
+        "totalAbsoluteDelta": 76715,
+        "outsideArms": 4996,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 5892,
+        "maxDelta": 27,
+        "totalAbsoluteDelta": 76715,
+        "outsideArms": 4996,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": true,
+      "files": {
+        "rawA": {
+          "id": "input50",
+          "sha256": "caa45f27424109c2f1e38580fa6922865e1a9c58e373a8af57c9a8a1b508552d",
+          "status": "ok",
+          "reading": "LRRLLRLR"
+        },
+        "rawB": {
+          "id": "input51",
+          "sha256": "bed05d97188ee89f48f146d3a4fe507d6786b31277da3e3d48a3fe6e068db4ab",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "editedA": {
+          "id": "input52",
+          "sha256": "caa45f27424109c2f1e38580fa6922865e1a9c58e373a8af57c9a8a1b508552d",
+          "status": "ok",
+          "reading": "LRRLLRLR"
+        },
+        "editedB": {
+          "id": "input53",
+          "sha256": "bed05d97188ee89f48f146d3a4fe507d6786b31277da3e3d48a3fe6e068db4ab",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "public": {
+          "id": "input54",
+          "sha256": "50b514ddcfc63759ba3e58dfd2619068afa5a99a508152b936a6381d5d92be7d",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    },
+    {
+      "object": "rack",
+      "side": 320,
+      "quality": 0.75,
+      "A": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "B": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 6312,
+        "maxDelta": 32,
+        "totalAbsoluteDelta": 87704,
+        "outsideArms": 5416,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 6312,
+        "maxDelta": 32,
+        "totalAbsoluteDelta": 87704,
+        "outsideArms": 5416,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": true,
+      "files": {
+        "rawA": {
+          "id": "input55",
+          "sha256": "7e9d4dc9c85917a46ed85a89414cb1a720663017d813d85ea7a9be0352a90fee",
+          "status": "ok",
+          "reading": "LRRLLRLR"
+        },
+        "rawB": {
+          "id": "input56",
+          "sha256": "082ac73445954bdb48df22e869f56d126c016553fd3f9323734a0faa7588c5d2",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "editedA": {
+          "id": "input57",
+          "sha256": "7e9d4dc9c85917a46ed85a89414cb1a720663017d813d85ea7a9be0352a90fee",
+          "status": "ok",
+          "reading": "LRRLLRLR"
+        },
+        "editedB": {
+          "id": "input58",
+          "sha256": "082ac73445954bdb48df22e869f56d126c016553fd3f9323734a0faa7588c5d2",
+          "status": "ok",
+          "reading": "RLLRRLRL"
+        },
+        "public": {
+          "id": "input59",
+          "sha256": "d6e19343b3b71d2595479027128d24d5b9b5f4e27524f092c64de5ff687ab84e",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    },
+    {
+      "object": "console",
+      "side": 640,
+      "quality": null,
+      "A": {
+        "sites": 8,
+        "eligiblePairs": 448,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 896,
+          "maxDelta": 12,
+          "totalAbsoluteDelta": 32256,
+          "outsideArms": 0,
+          "indicators": 8,
+          "arms": [
+            112,
+            112,
+            112,
+            112,
+            112,
+            112,
+            112,
+            112
+          ]
+        }
+      },
+      "B": {
+        "sites": 8,
+        "eligiblePairs": 448,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 896,
+          "maxDelta": 12,
+          "totalAbsoluteDelta": 32256,
+          "outsideArms": 0,
+          "indicators": 8,
+          "arms": [
+            112,
+            112,
+            112,
+            112,
+            112,
+            112,
+            112,
+            112
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 896,
+        "maxDelta": 24,
+        "totalAbsoluteDelta": 64512,
+        "outsideArms": 0,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": null,
+      "files": {
+        "rawA": {
+          "id": "input60",
+          "sha256": "df10beb052bf895d6e0dd3d1d4c502f2d593dbcf4b439241d1cd428d16ce4dd9",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "rawB": {
+          "id": "input61",
+          "sha256": "3636debad3cac181c9b823a23c1a2bab3f2c5170c9caa5a5efe251eca43e3062",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "editedA": {
+          "id": "input62",
+          "sha256": "582df94ff5f8686dbd5f0d0b5256e654a34e9df5141087dace20449aacdf2f5a",
+          "status": "ok",
+          "reading": "????????"
+        },
+        "editedB": {
+          "id": "input63",
+          "sha256": "582df94ff5f8686dbd5f0d0b5256e654a34e9df5141087dace20449aacdf2f5a",
+          "status": "ok",
+          "reading": "????????"
+        },
+        "public": {
+          "id": "input64",
+          "sha256": "582df94ff5f8686dbd5f0d0b5256e654a34e9df5141087dace20449aacdf2f5a",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "uncertain",
+        "uncertain",
+        "uncertain",
+        "uncertain",
+        "uncertain",
+        "uncertain",
+        "uncertain",
+        "uncertain"
+      ]
+    },
+    {
+      "object": "console",
+      "side": 640,
+      "quality": 0.98,
+      "A": {
+        "sites": 8,
+        "eligiblePairs": 988,
+        "skippedPairs": 214,
+        "edit": {
+          "pixels": 1436,
+          "maxDelta": 12,
+          "totalAbsoluteDelta": 18650,
+          "outsideArms": 968,
+          "indicators": 8,
+          "arms": [
+            88,
+            90,
+            70,
+            88,
+            18,
+            48,
+            18,
+            48
+          ]
+        }
+      },
+      "B": {
+        "sites": 8,
+        "eligiblePairs": 972,
+        "skippedPairs": 192,
+        "edit": {
+          "pixels": 1464,
+          "maxDelta": 12,
+          "totalAbsoluteDelta": 20168,
+          "outsideArms": 952,
+          "indicators": 8,
+          "arms": [
+            70,
+            88,
+            88,
+            90,
+            16,
+            72,
+            16,
+            72
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 1524,
+        "maxDelta": 25,
+        "totalAbsoluteDelta": 66492,
+        "outsideArms": 628,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 1124,
+        "maxDelta": 25,
+        "totalAbsoluteDelta": 31406,
+        "outsideArms": 548,
+        "indicators": 8,
+        "arms": [
+          58,
+          42,
+          58,
+          42,
+          110,
+          78,
+          110,
+          78
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": true,
+      "files": {
+        "rawA": {
+          "id": "input65",
+          "sha256": "eeaa906da61f3065620f02b2850eb9e7c5beb704a97aa1ac0fcf846c33a7c10f",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "rawB": {
+          "id": "input66",
+          "sha256": "d5be531948460ed7225483d452ccfc7639884bed9ecc71b17683a81d38ac7c78",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "editedA": {
+          "id": "input67",
+          "sha256": "1955241fdc693639b088d2321c0acbb392071242fe8e2cd5c3b6867614e6d916",
+          "status": "ok",
+          "reading": "??U?D?D?"
+        },
+        "editedB": {
+          "id": "input68",
+          "sha256": "6876ae03ed3cd4bb4acfbfbd08682c08806e35d81ca05fac176a68e74f3227ba",
+          "status": "ok",
+          "reading": "U???U?U?"
+        },
+        "public": {
+          "id": "input69",
+          "sha256": "05790647c0e293be218d7257e73619982170dcdb7f340b55751732ef5a66a9b6",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "uncertain",
+        "uncertain",
+        "uncertain",
+        "uncertain",
+        "tracked",
+        "uncertain",
+        "tracked",
+        "uncertain"
+      ]
+    },
+    {
+      "object": "console",
+      "side": 640,
+      "quality": 0.9,
+      "A": {
+        "sites": 8,
+        "eligiblePairs": 1296,
+        "skippedPairs": 326,
+        "edit": {
+          "pixels": 1831,
+          "maxDelta": 12,
+          "totalAbsoluteDelta": 13043,
+          "outsideArms": 1587,
+          "indicators": 8,
+          "arms": [
+            34,
+            44,
+            40,
+            38,
+            16,
+            28,
+            16,
+            28
+          ]
+        }
+      },
+      "B": {
+        "sites": 8,
+        "eligiblePairs": 1298,
+        "skippedPairs": 322,
+        "edit": {
+          "pixels": 1837,
+          "maxDelta": 12,
+          "totalAbsoluteDelta": 13251,
+          "outsideArms": 1585,
+          "indicators": 8,
+          "arms": [
+            40,
+            38,
+            34,
+            44,
+            32,
+            16,
+            32,
+            16
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 2140,
+        "maxDelta": 29,
+        "totalAbsoluteDelta": 70860,
+        "outsideArms": 1244,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 2236,
+        "maxDelta": 29,
+        "totalAbsoluteDelta": 53986,
+        "outsideArms": 1364,
+        "indicators": 8,
+        "arms": [
+          108,
+          108,
+          108,
+          108,
+          110,
+          110,
+          110,
+          110
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": true,
+      "files": {
+        "rawA": {
+          "id": "input70",
+          "sha256": "b91a9e5b95345ebe9a30191e3ae7c7ad7c7da9fa6a71c4fdc84674f74925efba",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "rawB": {
+          "id": "input71",
+          "sha256": "9d353191b574f499f3129c077749aef1c4271b268970de6c626864907bbdc4fa",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "editedA": {
+          "id": "input72",
+          "sha256": "132194b148236ed434a428332ab63b00f0e2489261db885b51fdcbdc918daf1b",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "editedB": {
+          "id": "input73",
+          "sha256": "a1b48105570e16369227e92ba38ef8a229f6e454da5577f52cfe974fcedf8d02",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "public": {
+          "id": "input74",
+          "sha256": "2dd0a27d680266503e38e06bc7bdb36ff4216aaf3f89e88d11de44eee8ccb32b",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    },
+    {
+      "object": "console",
+      "side": 640,
+      "quality": 0.75,
+      "A": {
+        "sites": 8,
+        "eligiblePairs": 1386,
+        "skippedPairs": 315,
+        "edit": {
+          "pixels": 2090,
+          "maxDelta": 12,
+          "totalAbsoluteDelta": 15138,
+          "outsideArms": 1824,
+          "indicators": 8,
+          "arms": [
+            40,
+            30,
+            36,
+            32,
+            18,
+            46,
+            18,
+            46
+          ]
+        }
+      },
+      "B": {
+        "sites": 8,
+        "eligiblePairs": 1382,
+        "skippedPairs": 307,
+        "edit": {
+          "pixels": 2098,
+          "maxDelta": 12,
+          "totalAbsoluteDelta": 15564,
+          "outsideArms": 1816,
+          "indicators": 8,
+          "arms": [
+            36,
+            32,
+            40,
+            30,
+            36,
+            36,
+            36,
+            36
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 2328,
+        "maxDelta": 31,
+        "totalAbsoluteDelta": 75624,
+        "outsideArms": 1432,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 2252,
+        "maxDelta": 31,
+        "totalAbsoluteDelta": 56990,
+        "outsideArms": 1368,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          110,
+          108,
+          110,
+          108
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": true,
+      "files": {
+        "rawA": {
+          "id": "input75",
+          "sha256": "093bb319cc07708c2df7be01ecded864afa7b03e5f29b6caeb918d16b252060c",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "rawB": {
+          "id": "input76",
+          "sha256": "0e2704e45d4ab570278dacbf37fc06315929ab5f158a77dae81b03d0402c43d9",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "editedA": {
+          "id": "input77",
+          "sha256": "5907f0cf23d750149aa3f15657c6435165e48a27f98f1096783d850aae60a3a8",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "editedB": {
+          "id": "input78",
+          "sha256": "ed526003710446779101399d2c98c30af0181a3b3738f88e2fb905cd75736f4e",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "public": {
+          "id": "input79",
+          "sha256": "fcf66d433807e9118a56e7693e359270e28030d6ae1fc59aa00f80c5b17d4e0d",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    },
+    {
+      "object": "console",
+      "side": 512,
+      "quality": null,
+      "A": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "B": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 1576,
+        "maxDelta": 24,
+        "totalAbsoluteDelta": 67260,
+        "outsideArms": 680,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 1576,
+        "maxDelta": 24,
+        "totalAbsoluteDelta": 67260,
+        "outsideArms": 680,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": null,
+      "files": {
+        "rawA": {
+          "id": "input80",
+          "sha256": "0c60968efc3f1035526bfa1b7743ad807102251ab2da6e3350adac78272337ce",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "rawB": {
+          "id": "input81",
+          "sha256": "b7af1c4ad7085650dfd0cc9ebb4621ca54ecaaeb21ef0254aeb83513bcc9409f",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "editedA": {
+          "id": "input82",
+          "sha256": "0c60968efc3f1035526bfa1b7743ad807102251ab2da6e3350adac78272337ce",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "editedB": {
+          "id": "input83",
+          "sha256": "b7af1c4ad7085650dfd0cc9ebb4621ca54ecaaeb21ef0254aeb83513bcc9409f",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "public": {
+          "id": "input84",
+          "sha256": "c3f55b2e50b6eb959139112a657e8067e7abb85c7fe06a7767fffa4618696d33",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    },
+    {
+      "object": "console",
+      "side": 512,
+      "quality": 0.98,
+      "A": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "B": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 3462,
+        "maxDelta": 25,
+        "totalAbsoluteDelta": 71153,
+        "outsideArms": 2566,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 3462,
+        "maxDelta": 25,
+        "totalAbsoluteDelta": 71153,
+        "outsideArms": 2566,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": true,
+      "files": {
+        "rawA": {
+          "id": "input85",
+          "sha256": "97d352e88e33413da678751f2e96b02d781a87eb9a0cb81e965e6055daad64a1",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "rawB": {
+          "id": "input86",
+          "sha256": "1bce2cf6730ccd564f7c9e75a7985cbc35da5e8d5c01e27ffa3ab6adae228f70",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "editedA": {
+          "id": "input87",
+          "sha256": "97d352e88e33413da678751f2e96b02d781a87eb9a0cb81e965e6055daad64a1",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "editedB": {
+          "id": "input88",
+          "sha256": "1bce2cf6730ccd564f7c9e75a7985cbc35da5e8d5c01e27ffa3ab6adae228f70",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "public": {
+          "id": "input89",
+          "sha256": "fcec23ee1a8603667292f00d013f2ebd12b5654db536aa9e8ee3ea3cc0d7b819",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    },
+    {
+      "object": "console",
+      "side": 512,
+      "quality": 0.9,
+      "A": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "B": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 5429,
+        "maxDelta": 29,
+        "totalAbsoluteDelta": 80701,
+        "outsideArms": 4533,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 5429,
+        "maxDelta": 29,
+        "totalAbsoluteDelta": 80701,
+        "outsideArms": 4533,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": true,
+      "files": {
+        "rawA": {
+          "id": "input90",
+          "sha256": "4a44bcb329b39bb43825273296aea8041f9d2954eae07599f5617574a0fc3d16",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "rawB": {
+          "id": "input91",
+          "sha256": "44065fa47c0bc6a325f5c957d8d9dd9905f5365027f000bc5b559cff6aa919fb",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "editedA": {
+          "id": "input92",
+          "sha256": "4a44bcb329b39bb43825273296aea8041f9d2954eae07599f5617574a0fc3d16",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "editedB": {
+          "id": "input93",
+          "sha256": "44065fa47c0bc6a325f5c957d8d9dd9905f5365027f000bc5b559cff6aa919fb",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "public": {
+          "id": "input94",
+          "sha256": "1409fa84ba7025d4faf74554023e904c50732c641cbf9780c7c16bedcc278de1",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    },
+    {
+      "object": "console",
+      "side": 512,
+      "quality": 0.75,
+      "A": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "B": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 5324,
+        "maxDelta": 30,
+        "totalAbsoluteDelta": 84196,
+        "outsideArms": 4428,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 5324,
+        "maxDelta": 30,
+        "totalAbsoluteDelta": 84196,
+        "outsideArms": 4428,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": true,
+      "files": {
+        "rawA": {
+          "id": "input95",
+          "sha256": "4acfae92fc262acd24c4043c39e2d6445f3ba053f80c06ccb90cd445718a2397",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "rawB": {
+          "id": "input96",
+          "sha256": "1cdecc15a76491725875dfd17fec7c3fd0ec3dcddf2bbe9e9530cad2a0bfa1d2",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "editedA": {
+          "id": "input97",
+          "sha256": "4acfae92fc262acd24c4043c39e2d6445f3ba053f80c06ccb90cd445718a2397",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "editedB": {
+          "id": "input98",
+          "sha256": "1cdecc15a76491725875dfd17fec7c3fd0ec3dcddf2bbe9e9530cad2a0bfa1d2",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "public": {
+          "id": "input99",
+          "sha256": "a6938c8993b98f4e76a91004d0b138034b31898a191bc9d37349d15eb792af34",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    },
+    {
+      "object": "console",
+      "side": 320,
+      "quality": null,
+      "A": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "B": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 1632,
+        "maxDelta": 24,
+        "totalAbsoluteDelta": 64824,
+        "outsideArms": 736,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 1632,
+        "maxDelta": 24,
+        "totalAbsoluteDelta": 64824,
+        "outsideArms": 736,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": null,
+      "files": {
+        "rawA": {
+          "id": "input100",
+          "sha256": "e1a676170f588081ecb23160f5aed85eba764f50604ec1e5eaba023de692c262",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "rawB": {
+          "id": "input101",
+          "sha256": "22bc0e8ac9baf8c1cf7cd473708817c4aafc919f13a77b4c95ecf504c08dcf9e",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "editedA": {
+          "id": "input102",
+          "sha256": "e1a676170f588081ecb23160f5aed85eba764f50604ec1e5eaba023de692c262",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "editedB": {
+          "id": "input103",
+          "sha256": "22bc0e8ac9baf8c1cf7cd473708817c4aafc919f13a77b4c95ecf504c08dcf9e",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "public": {
+          "id": "input104",
+          "sha256": "4f73caedcd5defc5fcc99ddc03b18af43587d6a11e67d37759d30c203fe228ce",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    },
+    {
+      "object": "console",
+      "side": 320,
+      "quality": 0.98,
+      "A": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "B": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 4275,
+        "maxDelta": 26,
+        "totalAbsoluteDelta": 70146,
+        "outsideArms": 3379,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 4275,
+        "maxDelta": 26,
+        "totalAbsoluteDelta": 70146,
+        "outsideArms": 3379,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": true,
+      "files": {
+        "rawA": {
+          "id": "input105",
+          "sha256": "deb0cf526e5b58a88673ea442ff6d5c207e5b904c4e2b0a747bb7f2114ebe9b9",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "rawB": {
+          "id": "input106",
+          "sha256": "a695997d2e27dd840ceb397050e10120c53ca0a59fcae81a9293e0318b1c442c",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "editedA": {
+          "id": "input107",
+          "sha256": "deb0cf526e5b58a88673ea442ff6d5c207e5b904c4e2b0a747bb7f2114ebe9b9",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "editedB": {
+          "id": "input108",
+          "sha256": "a695997d2e27dd840ceb397050e10120c53ca0a59fcae81a9293e0318b1c442c",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "public": {
+          "id": "input109",
+          "sha256": "4de8768860985b3fe0accbd2fcb27268d21c3815e5d003564d3d4aae031750a1",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    },
+    {
+      "object": "console",
+      "side": 320,
+      "quality": 0.9,
+      "A": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "B": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 5771,
+        "maxDelta": 28,
+        "totalAbsoluteDelta": 77274,
+        "outsideArms": 4875,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 5771,
+        "maxDelta": 28,
+        "totalAbsoluteDelta": 77274,
+        "outsideArms": 4875,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": true,
+      "files": {
+        "rawA": {
+          "id": "input110",
+          "sha256": "94bbe6c62e89b68f44c5f438218bc4fed3f196fd66120996d268107e34c3622b",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "rawB": {
+          "id": "input111",
+          "sha256": "9096082cfe91655716958cd58f7e1e2bef94bec147b79e9217da4df68f7bcc21",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "editedA": {
+          "id": "input112",
+          "sha256": "94bbe6c62e89b68f44c5f438218bc4fed3f196fd66120996d268107e34c3622b",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "editedB": {
+          "id": "input113",
+          "sha256": "9096082cfe91655716958cd58f7e1e2bef94bec147b79e9217da4df68f7bcc21",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "public": {
+          "id": "input114",
+          "sha256": "129391a0305829ac5fa36c5eced27e222f2429a3391553bd8882a4a1232431be",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    },
+    {
+      "object": "console",
+      "side": 320,
+      "quality": 0.75,
+      "A": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "B": {
+        "sites": 0,
+        "eligiblePairs": 0,
+        "skippedPairs": 0,
+        "edit": {
+          "pixels": 0,
+          "maxDelta": 0,
+          "totalAbsoluteDelta": 0,
+          "outsideArms": 0,
+          "indicators": 0,
+          "arms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "transformedInputs": {
+        "pixels": 6350,
+        "maxDelta": 32,
+        "totalAbsoluteDelta": 89571,
+        "outsideArms": 5454,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "transformFirst": {
+        "pixels": 6350,
+        "maxDelta": 32,
+        "totalAbsoluteDelta": 89571,
+        "outsideArms": 5454,
+        "indicators": 8,
+        "arms": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      },
+      "publishFirst": {
+        "pixels": 0,
+        "maxDelta": 0,
+        "totalAbsoluteDelta": 0,
+        "outsideArms": 0,
+        "indicators": 0,
+        "arms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "samePNG": true,
+      "sameJPEG": true,
+      "files": {
+        "rawA": {
+          "id": "input115",
+          "sha256": "fe8b41dcc8a38e85373f060f0648faf812bf1d33ac02949aac0c3672ffab5a0e",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "rawB": {
+          "id": "input116",
+          "sha256": "9d3448d839860f698eea35552eeab3c334811cb4d9a64391f3ce3b1070405cf6",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "editedA": {
+          "id": "input117",
+          "sha256": "fe8b41dcc8a38e85373f060f0648faf812bf1d33ac02949aac0c3672ffab5a0e",
+          "status": "ok",
+          "reading": "DUUDDUDU"
+        },
+        "editedB": {
+          "id": "input118",
+          "sha256": "9d3448d839860f698eea35552eeab3c334811cb4d9a64391f3ce3b1070405cf6",
+          "status": "ok",
+          "reading": "UDDUUDUD"
+        },
+        "public": {
+          "id": "input119",
+          "sha256": "00fddcf78f7321a1d6207207119b97ca286fc40da5617eecde3e46293e0490d2",
+          "status": "ok",
+          "reading": "????????"
+        }
+      },
+      "originalCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ],
+      "editedCalls": [
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked",
+        "tracked"
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "object": "case",
+      "inputSHA": "47a6b186fecfa5bb4f3f7da780cefd9f1c138f19336a6dad6ed8bc4c9301372b",
+      "sites": [],
+      "report": {
+        "eligible": 0,
+        "skipped": 0,
+        "changed": 0,
+        "maxDelta": 0
+      }
+    },
+    {
+      "object": "espresso",
+      "inputSHA": "9d13ed6990bbaf88a61ba979f7f30d81e11a99ee32913ace4648ccafd1eab647",
+      "sites": [],
+      "report": {
+        "eligible": 0,
+        "skipped": 0,
+        "changed": 0,
+        "maxDelta": 0
+      }
+    },
+    {
+      "object": "radio",
+      "inputSHA": "164f47589f387275bd4e705292ea0f5e9e6354d50f94ea892301e7c643fdcc20",
+      "sites": [],
+      "report": {
+        "eligible": 0,
+        "skipped": 0,
+        "changed": 0,
+        "maxDelta": 0
+      }
+    },
+    {
+      "object": "trainer",
+      "inputSHA": "8798ed805f3446f8ed8449c58332ce097caf9ab219eb43cb09f0f372fd4067a5",
+      "sites": [],
+      "report": {
+        "eligible": 0,
+        "skipped": 0,
+        "changed": 0,
+        "maxDelta": 0
+      }
+    }
+  ]
+}

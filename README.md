@@ -1,12 +1,44 @@
 # Brixxs ImageGuard
 
-**Can you change the details that give a design away?** Open a photo, let ImageGuard find hundreds of turns and junctions, and inspect what a generator can reconstruct from a screenshot. The editor runs locally in your browser. The open-source SDK works in JavaScript and TypeScript.
+**Eight tiny strokes. 256 possible designs. Can you tell which one we published?**
 
-[**Try the contour editor**](https://brixxs.github.io/imageguard/auto/?mode=spread&object=radio) · [**Download the offline app**](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip) · [**Get the SDK**](sdk/README.md) · [**Inspect 16 AI copies**](https://brixxs.github.io/imageguard/research/auto/) · [Nederlands](docs/README.nl.md)
+[**Try the blind test**](https://brixxs.github.io/imageguard/research/ends/match.html?contrast=5) · [**Open the editor**](https://brixxs.github.io/imageguard/ends/) · [**Download the offline app**](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip) · [**JavaScript SDK**](sdk/README.md) · [Nederlands](docs/README.nl.md)
 
-[![ImageGuard finds points across a radio. Three magnified views compare the yellow dial before and after the edit and amplify the difference.](docs/auto.png)](https://brixxs.github.io/imageguard/auto/?mode=spread&object=radio)
+[![ImageGuard detects eight pointers on a mixing console. The magnifier shows the original mark, the edited mark and the difference.](docs/ends.png)](https://brixxs.github.io/imageguard/ends/?object=console)
+
+## 0.8 · Which way did the pointer turn?
+
+On the console above, the tiny line at each tip turns up or down. Flip one and you change the design. ImageGuard finds the straight strokes in a single image and spreads the faint line evenly across both sides. Switch between patterns A and B in the editor. The original screenshots differ in **896 pixels**. The public previews differ in **zero**.
+
+We checked all 256 arrangements on each of two instruments. Every arrangement of a given instrument produced the same public pixels. The rest of the design remains easy to copy.
+
+| Try it yourself | What to look for |
+|---|---|
+| [Change the limit](https://brixxs.github.io/imageguard/ends/?contrast=24&cap=5) | At contrast 24, a limit of 12 works. Even 11 left every design distinct in our [exhaustive test](research/ends/FAMILY.md). |
+| [Inspect a subtler version](https://brixxs.github.io/imageguard/ends/?contrast=5&cap=3) | Three levels per channel suffice if the original mark has only five levels of contrast. This version has local tests only. Human invisibility remains unproven. |
+| [See the Nano Banana 3 photos](https://brixxs.github.io/imageguard/research/ends/?service=gemini&object=console) | Two blinded AI readers saw all 16 high-contrast directions, just 4 of 32 faint original directions and no clear direction on the shared previews. The faint originals were already difficult to copy. |
+| [Inspect the OpenAI rack](https://brixxs.github.io/imageguard/research/ends/?service=openai&object=rack) | The readers tracked both opposite directions at seven of eight rack positions and zero of eight console positions. The built-in image tool is a separate interface from the ChatGPT website. |
+
+**Use this on clean artwork with straight strokes.** This filter changed zero pixels on four ordinary product photos. Compressing or resizing first broke exact equality in all 22 transformed comparisons. Try the [photo editor](https://brixxs.github.io/imageguard/auto/?mode=spread&object=radio) for general contours or [omit a detail](https://brixxs.github.io/imageguard/prevent/) if it must remain private.
+
+[Read Study 09](research/ends/REPORT.md) · [Inspect failure cases](research/ends/ROBUSTNESS.md) · [Download eight screenshots, the exact prompt and a scorer](https://github.com/brixxs/imageguard/releases/download/v0.8.0/Brixxs-ImageGuard-Marks.zip)
+
+### Try it in JavaScript
+
+```js
+import { reflectEnds } from '@brixxs/imageguard';
+
+const frame = ctx.getImageData(0, 0, ctx.canvas.width, ctx.canvas.height);
+const preview = reflectEnds(frame, { cap: 12 });
+console.log(preview.sites, preview.report);
+ctx.putImageData(new ImageData(preview.data, preview.width, preview.height), 0, 0);
+```
+
+[Install the SDK](#install-in-a-javascript-project) · [Run a complete example](sdk/README.md#balance-stroke-ends-in-one-image). Inspect the output before publishing. Matching counters alone can [miss a background difference](research/ends/FAMILY.md#a-counterexample-with-perfect-counters).
 
 ## 0.7 · The radio grille problem
+
+[![ImageGuard finds points across a radio. Three magnified views compare the yellow dial before and after the edit and amplify the difference.](docs/auto.png)](https://brixxs.github.io/imageguard/auto/?mode=spread&object=radio)
 
 The radio has a red pointer, a ridged knob and a small brass fastener. Our first automatic selection missed all three. Every hole in the speaker grille makes a strong candidate. Try switching from **By shape** to **Spread**. The second method gives each additional point in the same area less weight. The rings mark the selected locations. Only the edited pixels appear in your exported PNG.
 
@@ -19,15 +51,15 @@ The radio has a red pointer, a ridged knob and a small brass fastener. Our first
 
 **The visible design remains copyable.** On constructed pairs the exact brightness profile of an edge can be ambiguous even when the public screenshots are identical. A generator still reproduced every named detail. If one detail must stay private, [leave it out before publication](https://brixxs.github.io/imageguard/prevent/).
 
-[Study 08](research/auto/REPORT.md) used the built-in OpenAI image tool. The current methods have no direct ChatGPT website or Nano Banana results yet. The [previous Nano Banana comparison](research/nanocontour/README.md) used manually selected details. [Download the new replication kit](https://github.com/brixxs/imageguard/releases/download/v0.7.0/Brixxs-ImageGuard-Contours.zip) for 16 neutral screenshots, the exact prompt, a scoring sheet and the fixed feature definitions.
+[Study 08](research/auto/REPORT.md) used the built-in OpenAI image tool. In a [direct Nano Banana 3 follow-up](research/auto/gemini/REPORT.md), all eight details survived the shape edit on the two available product pairs. [Compare the originals and copies](https://brixxs.github.io/imageguard/research/auto/gemini/). The [previous Nano Banana comparison](research/nanocontour/README.md) used manually selected details. [Download the Study 08 kit](https://github.com/brixxs/imageguard/releases/download/v0.7.0/Brixxs-ImageGuard-Contours.zip) for 16 neutral screenshots, the exact prompt, a scoring sheet and the fixed feature definitions.
 
 ## Install in a JavaScript project
 
-The [MIT-licensed library](sdk/README.md) runs in Node, browsers and Web Workers. It has TypeScript declarations and zero runtime dependencies. Download the [GitHub release tarball](https://github.com/brixxs/imageguard/releases/download/v0.7.0/brixxs-imageguard-0.7.0.tgz) and install it locally.
+The [MIT-licensed library](sdk/README.md) runs in Node, browsers and Web Workers. It has TypeScript declarations and zero runtime dependencies. Download the [GitHub release tarball](https://github.com/brixxs/imageguard/releases/download/v0.8.0/brixxs-imageguard-0.8.0.tgz) and install it locally.
 
 ```sh
-curl -fsSLO https://github.com/brixxs/imageguard/releases/download/v0.7.0/brixxs-imageguard-0.7.0.tgz
-npm install --offline --ignore-scripts ./brixxs-imageguard-0.7.0.tgz
+curl -fsSLO https://github.com/brixxs/imageguard/releases/download/v0.8.0/brixxs-imageguard-0.8.0.tgz
+npm install --offline --ignore-scripts ./brixxs-imageguard-0.8.0.tgz
 ```
 
 ### Use the automatic renderer
@@ -252,4 +284,4 @@ node tools/identify-copy.cjs --key .private/key.json \
 
 Can you repeat this with another image service, hand-drawn illustration or a new camera angle? [Share a replication](https://github.com/brixxs/imageguard/issues/new/choose) with clean controls, misses and false matches. [Contributing guide](CONTRIBUTING.md) · [Watch releases](https://github.com/brixxs/imageguard/releases)
 
-Built by [Brixxs](https://github.com/brixxs). [MIT license](LICENSE). Research prototype v0.7.0. [Image credits and prior work](docs/PRIOR_ART.md)
+Built by [Brixxs](https://github.com/brixxs). [MIT license](LICENSE). Research prototype v0.8.0. [Image credits and prior work](docs/PRIOR_ART.md)

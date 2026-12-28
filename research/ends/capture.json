@@ -1,0 +1,278 @@
+{
+  "chrome": "159.0.8154.113",
+  "deviceScaleFactor": 1,
+  "patterns": {
+    "rack": [
+      "LRRLLRLR",
+      "RLLRRLRL"
+    ],
+    "console": [
+      "DUUDDUDU",
+      "UDDUUDUD"
+    ]
+  },
+  "rows": [
+    {
+      "object": "rack",
+      "sites": [
+        {
+          "x": 117,
+          "y": 220,
+          "w": 4,
+          "h": 24,
+          "axis": "vertical",
+          "depth": 6,
+          "reach": 18,
+          "changed": 112
+        },
+        {
+          "x": 251,
+          "y": 220,
+          "w": 4,
+          "h": 24,
+          "axis": "vertical",
+          "depth": 6,
+          "reach": 18,
+          "changed": 112
+        },
+        {
+          "x": 385,
+          "y": 220,
+          "w": 4,
+          "h": 24,
+          "axis": "vertical",
+          "depth": 6,
+          "reach": 18,
+          "changed": 112
+        },
+        {
+          "x": 519,
+          "y": 220,
+          "w": 4,
+          "h": 24,
+          "axis": "vertical",
+          "depth": 6,
+          "reach": 18,
+          "changed": 112
+        },
+        {
+          "x": 117,
+          "y": 343,
+          "w": 4,
+          "h": 24,
+          "axis": "vertical",
+          "depth": 6,
+          "reach": 18,
+          "changed": 112
+        },
+        {
+          "x": 251,
+          "y": 343,
+          "w": 4,
+          "h": 24,
+          "axis": "vertical",
+          "depth": 6,
+          "reach": 18,
+          "changed": 112
+        },
+        {
+          "x": 385,
+          "y": 343,
+          "w": 4,
+          "h": 24,
+          "axis": "vertical",
+          "depth": 6,
+          "reach": 18,
+          "changed": 112
+        },
+        {
+          "x": 519,
+          "y": 343,
+          "w": 4,
+          "h": 24,
+          "axis": "vertical",
+          "depth": 6,
+          "reach": 18,
+          "changed": 112
+        }
+      ],
+      "forward": {
+        "eligible": 448,
+        "skipped": 0,
+        "changed": 896,
+        "maxDelta": 12
+      },
+      "reverse": {
+        "eligible": 448,
+        "skipped": 0,
+        "changed": 896,
+        "maxDelta": 12
+      },
+      "screens": {
+        "neutral": {
+          "320": "0c6282495d488288ecd2a6e5bd1e2e6eb2646039e24be3f2d19aeac93a2f2855",
+          "640": "83dc5c51dd81000bb01a16c625150bd4889340acf7e2e3daca3183f152b98886",
+          "960": "0eef6167404867d6d33495ef8e625d10b33c5ab1dd2c9a8adac0df87943137d2"
+        },
+        "A": {
+          "320": "1d3526a83391017ae61be62a4bf43bec1735afe0d4336d91bbb44041a9966de5",
+          "640": "688092d37f42aeedb6048d1abde1216ed03aefac2ff34774f52542dbca942e04",
+          "960": "5d553d1cbc9b3e4c93ea8361de50ebdefda7bb6f5be6ff46ea29bcb51dd48301"
+        },
+        "B": {
+          "320": "e294101a419136ac13a1b45011432c7c88385844bfa89937907fcea878b73afb",
+          "640": "456b9c861e67e8a8c60503f1d4684acae4b86400d06263ee72a3b5da31783fe8",
+          "960": "bbc75d5e67ea4345999124963e38ffb7b3ef2d651fb91df61756912aaf3915b6"
+        },
+        "shared": {
+          "320": "3655cdc520c9ff265b950047afc0ace0a25f9bc431e05ec8ff36dbf34e1976f6",
+          "640": "85aa8df01200ef03559cbd75c3984492dc6d42a0428bd22e5ef641b5f8eef401",
+          "960": "a39c0f1005f8dffc4ac98c5f50baaa1626c08cd004450559f2f8bc80d7993e70"
+        },
+        "reverse": {
+          "320": "3655cdc520c9ff265b950047afc0ace0a25f9bc431e05ec8ff36dbf34e1976f6",
+          "640": "85aa8df01200ef03559cbd75c3984492dc6d42a0428bd22e5ef641b5f8eef401",
+          "960": "a39c0f1005f8dffc4ac98c5f50baaa1626c08cd004450559f2f8bc80d7993e70"
+        },
+        "bright": {
+          "320": "adf6b9f32d344a9ea208af892d319150113506871930f531887df3e993c34533",
+          "640": "ef1d93bf5d4486450ebbefe7aa6c83181cc89fb2cf6076f0d84570f4a71e7e1e",
+          "960": "8b454cb332d15e27baf512af6f18bf0e1320e10f2505f719d7260725914fe5a1"
+        }
+      }
+    },
+    {
+      "object": "console",
+      "sites": [
+        {
+          "x": 128,
+          "y": 232,
+          "w": 24,
+          "h": 4,
+          "axis": "horizontal",
+          "depth": 6,
+          "reach": 18,
+          "changed": 112
+        },
+        {
+          "x": 128,
+          "y": 351,
+          "w": 24,
+          "h": 4,
+          "axis": "horizontal",
+          "depth": 6,
+          "reach": 18,
+          "changed": 112
+        },
+        {
+          "x": 248,
+          "y": 232,
+          "w": 24,
+          "h": 4,
+          "axis": "horizontal",
+          "depth": 6,
+          "reach": 18,
+          "changed": 112
+        },
+        {
+          "x": 248,
+          "y": 351,
+          "w": 24,
+          "h": 4,
+          "axis": "horizontal",
+          "depth": 6,
+          "reach": 18,
+          "changed": 112
+        },
+        {
+          "x": 368,
+          "y": 232,
+          "w": 24,
+          "h": 4,
+          "axis": "horizontal",
+          "depth": 6,
+          "reach": 18,
+          "changed": 112
+        },
+        {
+          "x": 368,
+          "y": 351,
+          "w": 24,
+          "h": 4,
+          "axis": "horizontal",
+          "depth": 6,
+          "reach": 18,
+          "changed": 112
+        },
+        {
+          "x": 488,
+          "y": 232,
+          "w": 24,
+          "h": 4,
+          "axis": "horizontal",
+          "depth": 6,
+          "reach": 18,
+          "changed": 112
+        },
+        {
+          "x": 488,
+          "y": 351,
+          "w": 24,
+          "h": 4,
+          "axis": "horizontal",
+          "depth": 6,
+          "reach": 18,
+          "changed": 112
+        }
+      ],
+      "forward": {
+        "eligible": 448,
+        "skipped": 0,
+        "changed": 896,
+        "maxDelta": 12
+      },
+      "reverse": {
+        "eligible": 448,
+        "skipped": 0,
+        "changed": 896,
+        "maxDelta": 12
+      },
+      "screens": {
+        "neutral": {
+          "320": "b30b8a9abddb7229291a945eda9b054a84da4def193b6cc5fe592f00a6c148d1",
+          "640": "6ed41299a57edef25192108e366fb3ea93a5520649170de0fb0537afe7ba7309",
+          "960": "fd6aab50919b28a0c899bb72a5ac5914d4d6691b16dcbc7520fba0f92c57ac7c"
+        },
+        "A": {
+          "320": "9b11c3624af0aae3cd55e4c3eeebdbf358c24b7b1b30dc7a1ada067573667853",
+          "640": "3d92c0a757b33122e021f4d536aa02137735cd746c43e2cd8be02acb758e4c2d",
+          "960": "93f32c9b5646e97eab9f4eb4d30780f8180c388f6b734413c2404c5fb1af4a51"
+        },
+        "B": {
+          "320": "22d5e30f67f7727079ebe706be26753f44d226c2997bc822c3d4936f08f3ec00",
+          "640": "e5a524466aae1755fd09b9b6a9fd396d51b76907cf86654b259dcc14f2962435",
+          "960": "e30338d8df577c03c89df980d0ee22944393433eca92ef37a2f67249aa863305"
+        },
+        "shared": {
+          "320": "60680f0fc3ebc9bdfd733f786ecbbe0c26708cbe647a2bfdf9510c4831543741",
+          "640": "4017f4984d27418832162ef0cf269db02b90a51c6a187ad0d97ff7f2d743fced",
+          "960": "013f1d179af5ed7d061bfdb5621e90a3f914f914c055855a047338ced801b579"
+        },
+        "reverse": {
+          "320": "60680f0fc3ebc9bdfd733f786ecbbe0c26708cbe647a2bfdf9510c4831543741",
+          "640": "4017f4984d27418832162ef0cf269db02b90a51c6a187ad0d97ff7f2d743fced",
+          "960": "013f1d179af5ed7d061bfdb5621e90a3f914f914c055855a047338ced801b579"
+        },
+        "bright": {
+          "320": "1a751a1f49b0ca1d39020954df33d4f436fb0354a6e7364212b1af0d74ba04fc",
+          "640": "1699425c1141ca4323db1a36b45366d349303bd0e183a912d16b93b23a4ea7e7",
+          "960": "dc84c91f5f51759d11a265f46688051df5476990c7c95eba98dc501a05de3410"
+        }
+      }
+    }
+  ],
+  "scripts": [
+    "8d46046c0612e4be7e7a00e9deb61ed76fc478f37ea6526b027e9c5b691bd609",
+    "156fa4ff99e53e468bbd3fcca9e66c3d7c7620beb420fe8a72c0d9ab4ab951b4"
+  ]
+}

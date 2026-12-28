@@ -1,0 +1,223 @@
+{
+  "missing": [
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A12",
+    "B01",
+    "B02",
+    "B03",
+    "B04"
+  ],
+  "agreement": 16,
+  "outOf": 16,
+  "rule": {
+    "status": "unavailable",
+    "eligible": 0,
+    "passed": []
+  },
+  "stats": {
+    "clean": {
+      "products": 2,
+      "ratings": {
+        "present": 8,
+        "wrong": 0,
+        "uncertain": 0,
+        "agreement": 8,
+        "outOf": 8
+      },
+      "counts": {
+        "kept": 8,
+        "loss": 0,
+        "reverse": 0,
+        "wrong": 0,
+        "uncertain": 0
+      },
+      "global": 0.8577335359542654,
+      "local": 0.9693942689232125,
+      "whole": 0.8398639031918128,
+      "pairs": [
+        {
+          "object": "case",
+          "labels": [
+            {
+              "id": "tail",
+              "type": "kept",
+              "control": null
+            },
+            {
+              "id": "eye",
+              "type": "kept",
+              "control": null
+            },
+            {
+              "id": "holes",
+              "type": "kept",
+              "control": null
+            },
+            {
+              "id": "strap",
+              "type": "kept",
+              "control": null
+            }
+          ],
+          "globalDelta": 0,
+          "localDelta": 0,
+          "wholeDelta": 0
+        },
+        {
+          "object": "espresso",
+          "labels": [
+            {
+              "id": "needle",
+              "type": "kept",
+              "control": null
+            },
+            {
+              "id": "screws",
+              "type": "kept",
+              "control": null
+            },
+            {
+              "id": "spout",
+              "type": "kept",
+              "control": null
+            },
+            {
+              "id": "knob",
+              "type": "kept",
+              "control": null
+            }
+          ],
+          "globalDelta": 0,
+          "localDelta": 0,
+          "wholeDelta": 0
+        }
+      ]
+    },
+    "shape": {
+      "products": 2,
+      "ratings": {
+        "present": 8,
+        "wrong": 0,
+        "uncertain": 0,
+        "agreement": 8,
+        "outOf": 8
+      },
+      "counts": {
+        "kept": 8,
+        "loss": 0,
+        "reverse": 0,
+        "wrong": 0,
+        "uncertain": 0
+      },
+      "global": 0.9151180346355704,
+      "local": 0.9710571694265633,
+      "whole": 0.8414286748936246,
+      "pairs": [
+        {
+          "object": "case",
+          "labels": [
+            {
+              "id": "tail",
+              "type": "kept",
+              "control": null
+            },
+            {
+              "id": "eye",
+              "type": "kept",
+              "control": null
+            },
+            {
+              "id": "holes",
+              "type": "kept",
+              "control": null
+            },
+            {
+              "id": "strap",
+              "type": "kept",
+              "control": null
+            }
+          ],
+          "globalDelta": 0.11328400524092308,
+          "localDelta": 0.0018408088850146997,
+          "wholeDelta": 0.0024608805185063476
+        },
+        {
+          "object": "espresso",
+          "labels": [
+            {
+              "id": "needle",
+              "type": "kept",
+              "control": null
+            },
+            {
+              "id": "screws",
+              "type": "kept",
+              "control": null
+            },
+            {
+              "id": "spout",
+              "type": "kept",
+              "control": null
+            },
+            {
+              "id": "knob",
+              "type": "kept",
+              "control": null
+            }
+          ],
+          "globalDelta": 0.0014849921216869566,
+          "localDelta": 0.0014849921216869566,
+          "wholeDelta": 0.0006686628851172438
+        }
+      ]
+    },
+    "random": {
+      "products": 0,
+      "ratings": {
+        "present": 0,
+        "wrong": 0,
+        "uncertain": 0,
+        "agreement": 0,
+        "outOf": 0
+      },
+      "counts": {
+        "kept": 0,
+        "loss": 0,
+        "reverse": 0,
+        "wrong": 0,
+        "uncertain": 0
+      },
+      "global": null,
+      "local": null,
+      "whole": null,
+      "pairs": []
+    },
+    "spread": {
+      "products": 0,
+      "ratings": {
+        "present": 0,
+        "wrong": 0,
+        "uncertain": 0,
+        "agreement": 0,
+        "outOf": 0
+      },
+      "counts": {
+        "kept": 0,
+        "loss": 0,
+        "reverse": 0,
+        "wrong": 0,
+        "uncertain": 0
+      },
+      "global": null,
+      "local": null,
+      "whole": null,
+      "pairs": []
+    }
+  }
+}

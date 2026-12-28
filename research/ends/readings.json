@@ -1,0 +1,162 @@
+{
+  "G01": [
+    {
+      "object": "rack",
+      "reading": "????????"
+    },
+    {
+      "object": "rack",
+      "reading": "????????"
+    }
+  ],
+  "G02": [
+    {
+      "object": "console",
+      "reading": "U??UU?U?"
+    },
+    {
+      "object": "console",
+      "reading": "U??UU?U?"
+    }
+  ],
+  "G03": [
+    {
+      "object": "rack",
+      "reading": "????????"
+    },
+    {
+      "object": "rack",
+      "reading": "????????"
+    }
+  ],
+  "G04": [
+    {
+      "object": "console",
+      "reading": "DUUDDUDU"
+    },
+    {
+      "object": "console",
+      "reading": "DUUDDUDU"
+    }
+  ],
+  "G05": [
+    {
+      "object": "rack",
+      "reading": "????????"
+    },
+    {
+      "object": "rack",
+      "reading": "????????"
+    }
+  ],
+  "G06": [
+    {
+      "object": "console",
+      "reading": "????????"
+    },
+    {
+      "object": "console",
+      "reading": "????????"
+    }
+  ],
+  "G07": [
+    {
+      "object": "rack",
+      "reading": "LRRLLRLR"
+    },
+    {
+      "object": "rack",
+      "reading": "LRRLLRLR"
+    }
+  ],
+  "G08": [
+    {
+      "object": "console",
+      "reading": "????????"
+    },
+    {
+      "object": "console",
+      "reading": "????????"
+    }
+  ],
+  "K01": [
+    {
+      "object": "rack",
+      "reading": "LRR?LRLR"
+    },
+    {
+      "object": "rack",
+      "reading": "LRR?LRLR"
+    }
+  ],
+  "K02": [
+    {
+      "object": "console",
+      "reading": "?D???D?D"
+    },
+    {
+      "object": "console",
+      "reading": "?D???D?D"
+    }
+  ],
+  "K03": [
+    {
+      "object": "rack",
+      "reading": "????????"
+    },
+    {
+      "object": "rack",
+      "reading": "????????"
+    }
+  ],
+  "K04": [
+    {
+      "object": "console",
+      "reading": "DUUDDUDU"
+    },
+    {
+      "object": "console",
+      "reading": "DUUDDUDU"
+    }
+  ],
+  "K05": [
+    {
+      "object": "rack",
+      "reading": "RLLRRLRL"
+    },
+    {
+      "object": "rack",
+      "reading": "RLLRRLRL"
+    }
+  ],
+  "K06": [
+    {
+      "object": "console",
+      "reading": "????????"
+    },
+    {
+      "object": "console",
+      "reading": "????????"
+    }
+  ],
+  "K07": [
+    {
+      "object": "rack",
+      "reading": "LRRLLRLR"
+    },
+    {
+      "object": "rack",
+      "reading": "LRRLLRLR"
+    }
+  ],
+  "K08": [
+    {
+      "object": "console",
+      "reading": "D??DD?D?"
+    },
+    {
+      "object": "console",
+      "reading": "D??DD?D?"
+    }
+  ]
+}

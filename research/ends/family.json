@@ -1,0 +1,453 @@
+{
+  "side": 640,
+  "patternsPerSweep": 256,
+  "operatorCallsInSweeps": 2048,
+  "operatorSHA256": "156fa4ff99e53e468bbd3fcca9e66c3d7c7620beb420fe8a72c0d9ab4ab951b4",
+  "archiveSHA256": "f0dfbbac3ed162b564d4d6cd3efe12f71aa2389b3b051eb4ab266ff4f120142f",
+  "layoutSHA256": "1765471d7aeca78ca53ad69ce1669e7ccc6a67e09b0e6e69810baef771538bb6",
+  "scriptSHA256": "12fa2cd569da87fdb332282bd5e94a4ef672ef39578bee4026d02761058ede47",
+  "rows": [
+    {
+      "product": "rack",
+      "pinnedPublicRGBA_SHA256": "7edd425517230515ebac35e76f3772f6ea6c4635bd63baabb485b472e0edd46e",
+      "sweeps": [
+        {
+          "contrast": 24,
+          "cap": 12,
+          "distinctInputs": 256,
+          "distinctOutputs": 1,
+          "matchesPinnedPublic": 256,
+          "sitesPerFrame": 8,
+          "perFrame": {
+            "eligible": 448,
+            "skipped": 0,
+            "changed": 896,
+            "maxDelta": 12
+          },
+          "orderedInputSetSHA256": "56b5e8554fdc518ec1fddb7a828da00f59832d1840d89b016ce1629579696e3c",
+          "orderedOutputSetSHA256": "752dac8d04ce7e0fe290a786e843e4d89d4c044a7490be4e8143a95f3bd706bb",
+          "commonRGBA_SHA256": "7edd425517230515ebac35e76f3772f6ea6c4635bd63baabb485b472e0edd46e"
+        },
+        {
+          "contrast": 24,
+          "cap": 11,
+          "distinctInputs": 256,
+          "distinctOutputs": 256,
+          "matchesPinnedPublic": 0,
+          "sitesPerFrame": 8,
+          "perFrame": {
+            "eligible": 448,
+            "skipped": 448,
+            "changed": 0,
+            "maxDelta": 0
+          },
+          "orderedInputSetSHA256": "56b5e8554fdc518ec1fddb7a828da00f59832d1840d89b016ce1629579696e3c",
+          "orderedOutputSetSHA256": "56b5e8554fdc518ec1fddb7a828da00f59832d1840d89b016ce1629579696e3c",
+          "commonRGBA_SHA256": null
+        },
+        {
+          "contrast": 5,
+          "cap": 3,
+          "distinctInputs": 256,
+          "distinctOutputs": 1,
+          "matchesPinnedPublic": 0,
+          "sitesPerFrame": 8,
+          "perFrame": {
+            "eligible": 448,
+            "skipped": 0,
+            "changed": 896,
+            "maxDelta": 3
+          },
+          "orderedInputSetSHA256": "6d453e4736527d978ef86bc3514f85aca6616ed853bcf10bf2b98443548038bd",
+          "orderedOutputSetSHA256": "c35328afb2b8b8a288ce0c8b40095c125338c9c3f4770189d79d88234641f397",
+          "commonRGBA_SHA256": "01f3eb0efc69e97f4235ffca3fe60474e39d35c79811dd57aa686c562c4338ae"
+        },
+        {
+          "contrast": 48,
+          "cap": 24,
+          "distinctInputs": 256,
+          "distinctOutputs": 1,
+          "matchesPinnedPublic": 0,
+          "sitesPerFrame": 8,
+          "perFrame": {
+            "eligible": 448,
+            "skipped": 0,
+            "changed": 896,
+            "maxDelta": 24
+          },
+          "orderedInputSetSHA256": "f4750d69bea71d5891f40b33b0e8524bbef14430bb10236854b2b0dc91391e9e",
+          "orderedOutputSetSHA256": "eb7fc82ba7362d6163fde91313b25dd1a8b49b7f0d9b73641bf537a67f04e265",
+          "commonRGBA_SHA256": "2ed2acb2bc7d04be0f740d140cd2690bee60f62cb6984da4ca4a8a2c3a61644c"
+        }
+      ],
+      "controls": {
+        "bright": {
+          "sourceDifference": {
+            "changed": 112,
+            "maxDelta": 96
+          },
+          "publicDifference": {
+            "changed": 112,
+            "maxDelta": 96
+          },
+          "sites": 8,
+          "reports": [
+            {
+              "eligible": 448,
+              "skipped": 448,
+              "changed": 0,
+              "maxDelta": 0
+            },
+            {
+              "eligible": 448,
+              "skipped": 448,
+              "changed": 0,
+              "maxDelta": 0
+            }
+          ],
+          "matchesPinnedPublic": [
+            false,
+            false
+          ]
+        },
+        "threshold": {
+          "sourceDifference": {
+            "changed": 112,
+            "maxDelta": 25
+          },
+          "publicDifference": {
+            "changed": 112,
+            "maxDelta": 25
+          },
+          "sites": 8,
+          "reports": [
+            {
+              "eligible": 448,
+              "skipped": 448,
+              "changed": 0,
+              "maxDelta": 0
+            },
+            {
+              "eligible": 448,
+              "skipped": 448,
+              "changed": 0,
+              "maxDelta": 0
+            }
+          ],
+          "matchesPinnedPublic": [
+            false,
+            false
+          ]
+        },
+        "blue": {
+          "sourceDifference": {
+            "changed": 112,
+            "maxDelta": 25
+          },
+          "publicDifference": {
+            "changed": 2,
+            "maxDelta": 25
+          },
+          "sites": 8,
+          "reports": [
+            {
+              "eligible": 448,
+              "skipped": 1,
+              "changed": 894,
+              "maxDelta": 12
+            },
+            {
+              "eligible": 448,
+              "skipped": 1,
+              "changed": 894,
+              "maxDelta": 12
+            }
+          ],
+          "matchesPinnedPublic": [
+            false,
+            false
+          ]
+        },
+        "blemish": {
+          "sourceDifference": {
+            "changed": 112,
+            "maxDelta": 24
+          },
+          "publicDifference": {
+            "changed": 2,
+            "maxDelta": 1
+          },
+          "sites": 8,
+          "reports": [
+            {
+              "eligible": 448,
+              "skipped": 0,
+              "changed": 896,
+              "maxDelta": 12
+            },
+            {
+              "eligible": 448,
+              "skipped": 0,
+              "changed": 896,
+              "maxDelta": 12
+            }
+          ],
+          "matchesPinnedPublic": [
+            true,
+            false
+          ]
+        },
+        "miss": {
+          "sourceDifference": {
+            "changed": 112,
+            "maxDelta": 24
+          },
+          "publicDifference": {
+            "changed": 112,
+            "maxDelta": 24
+          },
+          "sites": 7,
+          "reports": [
+            {
+              "eligible": 392,
+              "skipped": 0,
+              "changed": 784,
+              "maxDelta": 12
+            },
+            {
+              "eligible": 392,
+              "skipped": 0,
+              "changed": 784,
+              "maxDelta": 12
+            }
+          ],
+          "matchesPinnedPublic": [
+            false,
+            false
+          ]
+        }
+      }
+    },
+    {
+      "product": "console",
+      "pinnedPublicRGBA_SHA256": "f4e64cfc62041f3219f0aed9a7cfc6e6becfe72e0150666220fa9ba63367f6b1",
+      "sweeps": [
+        {
+          "contrast": 24,
+          "cap": 12,
+          "distinctInputs": 256,
+          "distinctOutputs": 1,
+          "matchesPinnedPublic": 256,
+          "sitesPerFrame": 8,
+          "perFrame": {
+            "eligible": 448,
+            "skipped": 0,
+            "changed": 896,
+            "maxDelta": 12
+          },
+          "orderedInputSetSHA256": "9ecf7d83f4c59eabc4868976649b56a8feca77a8673faea776c96dfcedb0e262",
+          "orderedOutputSetSHA256": "f490cc69411227b975da9412981b3cfba5271b8e223e7040de3cf4361974d3dd",
+          "commonRGBA_SHA256": "f4e64cfc62041f3219f0aed9a7cfc6e6becfe72e0150666220fa9ba63367f6b1"
+        },
+        {
+          "contrast": 24,
+          "cap": 11,
+          "distinctInputs": 256,
+          "distinctOutputs": 256,
+          "matchesPinnedPublic": 0,
+          "sitesPerFrame": 8,
+          "perFrame": {
+            "eligible": 448,
+            "skipped": 448,
+            "changed": 0,
+            "maxDelta": 0
+          },
+          "orderedInputSetSHA256": "9ecf7d83f4c59eabc4868976649b56a8feca77a8673faea776c96dfcedb0e262",
+          "orderedOutputSetSHA256": "9ecf7d83f4c59eabc4868976649b56a8feca77a8673faea776c96dfcedb0e262",
+          "commonRGBA_SHA256": null
+        },
+        {
+          "contrast": 5,
+          "cap": 3,
+          "distinctInputs": 256,
+          "distinctOutputs": 1,
+          "matchesPinnedPublic": 0,
+          "sitesPerFrame": 8,
+          "perFrame": {
+            "eligible": 448,
+            "skipped": 0,
+            "changed": 896,
+            "maxDelta": 3
+          },
+          "orderedInputSetSHA256": "7d28b9826117ec58d81d91c58ae6965e7d13b4e9be6163111166c66bc4bb1b04",
+          "orderedOutputSetSHA256": "cda752dd3d963d896f5134d159501e57d5519498c52fc774f296fb3903193122",
+          "commonRGBA_SHA256": "aee2cad35bedb49bb478ba6fc9cbd6c10b96645d2d24ac4933498b14c0ebce46"
+        },
+        {
+          "contrast": 48,
+          "cap": 24,
+          "distinctInputs": 256,
+          "distinctOutputs": 1,
+          "matchesPinnedPublic": 0,
+          "sitesPerFrame": 8,
+          "perFrame": {
+            "eligible": 448,
+            "skipped": 0,
+            "changed": 896,
+            "maxDelta": 24
+          },
+          "orderedInputSetSHA256": "261df2edfce47082283a1ca752b40a57182d5c1fb41d888d6dd1287db4319e86",
+          "orderedOutputSetSHA256": "ba940e0870d45c336aef14ae0a3470fb1a125f941d9d9f3ee2006698fa8952a6",
+          "commonRGBA_SHA256": "6c5b9f43f6a25f8f7cfa2210b9f07ec3b56b86561bf44a16e7d47a64fc0d85c6"
+        }
+      ],
+      "controls": {
+        "bright": {
+          "sourceDifference": {
+            "changed": 112,
+            "maxDelta": 96
+          },
+          "publicDifference": {
+            "changed": 112,
+            "maxDelta": 96
+          },
+          "sites": 8,
+          "reports": [
+            {
+              "eligible": 448,
+              "skipped": 448,
+              "changed": 0,
+              "maxDelta": 0
+            },
+            {
+              "eligible": 448,
+              "skipped": 448,
+              "changed": 0,
+              "maxDelta": 0
+            }
+          ],
+          "matchesPinnedPublic": [
+            false,
+            false
+          ]
+        },
+        "threshold": {
+          "sourceDifference": {
+            "changed": 112,
+            "maxDelta": 25
+          },
+          "publicDifference": {
+            "changed": 112,
+            "maxDelta": 25
+          },
+          "sites": 8,
+          "reports": [
+            {
+              "eligible": 448,
+              "skipped": 448,
+              "changed": 0,
+              "maxDelta": 0
+            },
+            {
+              "eligible": 448,
+              "skipped": 448,
+              "changed": 0,
+              "maxDelta": 0
+            }
+          ],
+          "matchesPinnedPublic": [
+            false,
+            false
+          ]
+        },
+        "blue": {
+          "sourceDifference": {
+            "changed": 112,
+            "maxDelta": 25
+          },
+          "publicDifference": {
+            "changed": 2,
+            "maxDelta": 25
+          },
+          "sites": 8,
+          "reports": [
+            {
+              "eligible": 448,
+              "skipped": 1,
+              "changed": 894,
+              "maxDelta": 12
+            },
+            {
+              "eligible": 448,
+              "skipped": 1,
+              "changed": 894,
+              "maxDelta": 12
+            }
+          ],
+          "matchesPinnedPublic": [
+            false,
+            false
+          ]
+        },
+        "blemish": {
+          "sourceDifference": {
+            "changed": 112,
+            "maxDelta": 24
+          },
+          "publicDifference": {
+            "changed": 2,
+            "maxDelta": 1
+          },
+          "sites": 8,
+          "reports": [
+            {
+              "eligible": 448,
+              "skipped": 0,
+              "changed": 896,
+              "maxDelta": 12
+            },
+            {
+              "eligible": 448,
+              "skipped": 0,
+              "changed": 896,
+              "maxDelta": 12
+            }
+          ],
+          "matchesPinnedPublic": [
+            true,
+            false
+          ]
+        },
+        "miss": {
+          "sourceDifference": {
+            "changed": 112,
+            "maxDelta": 24
+          },
+          "publicDifference": {
+            "changed": 112,
+            "maxDelta": 24
+          },
+          "sites": 7,
+          "reports": [
+            {
+              "eligible": 392,
+              "skipped": 0,
+              "changed": 784,
+              "maxDelta": 12
+            },
+            {
+              "eligible": 392,
+              "skipped": 0,
+              "changed": 784,
+              "maxDelta": 12
+            }
+          ],
+          "matchesPinnedPublic": [
+            false,
+            false
+          ]
+        }
+      }
+    }
+  ]
+}

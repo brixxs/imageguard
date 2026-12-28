@@ -1,8 +1,25 @@
 # Brixxs ImageGuard
 
-**Welke details verraden een ontwerp?** Open één foto en laat ImageGuard honderden opvallende punten zoeken. Bekijk onder de loep wat er verandert en vergelijk de screenshots met de nieuwe productfoto’s. Je eigen foto blijft in je browser.
+**Acht streepjes, 256 ontwerpen. Zie je welke versie we hebben gepubliceerd?**
 
-[**Probeer Spreiding**](https://brixxs.github.io/imageguard/auto/?lang=nl&mode=spread&object=radio) · [**Download de offlineversie**](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip) · [**Bekijk de SDK**](../sdk/README.md) · [**Vergelijk 16 AI-foto’s**](https://brixxs.github.io/imageguard/research/auto/?lang=nl)
+[**Doe de blindtest**](https://brixxs.github.io/imageguard/research/ends/match.html?contrast=5&lang=nl) · [**Open de editor**](https://brixxs.github.io/imageguard/ends/?lang=nl) · [**Download de offlineversie**](https://github.com/brixxs/imageguard/releases/latest/download/Brixxs-ImageGuard-Offline.zip) · [**Bekijk de SDK**](../sdk/README.md)
+
+## 0.8 · Welke kant wees het streepje op?
+
+Op een mengpaneel eindigt elke wijzer met een klein streepje omhoog of omlaag. De editor vindt de rechte wijzers in één afbeelding. Hij verdeelt het zwakke streepje gelijk over beide kanten. Wissel in de editor tussen patroon A en B. Vóór de bewerking verschillen **896 pixels**. Daarna verschillen **nul pixels**.
+
+Op twee zelfgetekende panelen hebben we elk van de 256 patronen afzonderlijk getest. Per paneel leverden ze allemaal dezelfde openbare afbeelding op. De rest van het ontwerp bleef herkenbaar en kopieerbaar.
+
+| Probeer het zelf | Wat we hebben gemeten |
+|---|---|
+| [Verlaag de limiet](https://brixxs.github.io/imageguard/ends/?lang=nl&contrast=24&cap=5) | Bij contrast 24 werkt een limiet van 12 niveaus per kleurkanaal. Bij 11 bleven alle 256 patronen verschillend. |
+| [Kies subtielere streepjes](https://brixxs.github.io/imageguard/ends/?lang=nl&contrast=5&cap=3) | Bij een origineel met contrast 5 zijn drie niveaus genoeg. Deze variant is alleen lokaal getest. Of mensen verschil zien is nog niet onderzocht. |
+| [Vergelijk de foto’s van Nano Banana 3](https://brixxs.github.io/imageguard/research/ends/?lang=nl&service=gemini&object=console) | Twee geblindeerde AI-beoordelaars herkenden alle 16 richtingen bij hoog contrast. Bij de zwakke originele markeringen waren er al vóór de bewerking maar 4 van de 32 duidelijk. |
+| [Bekijk de OpenAI-proef](https://brixxs.github.io/imageguard/research/ends/?lang=nl&service=openai&object=rack) | Beide oorspronkelijke richtingen kwamen op 7 van de 16 posities correct terug. Bij de bewerkte panelen was geen richting eenduidig. Deze proef gebruikte de ingebouwde beeldgenerator. De ChatGPT-website vereiste nog een aanmelding. |
+
+**Deze bewerking is bedoeld voor strakke lijntekeningen.** Op vier productfoto’s vond de nieuwe detector geen geschikte lijnen. Bij vooraf verkleinen of comprimeren bleven alle 22 paren verschillend. Voor gewone contouren is er de [foto-editor](https://brixxs.github.io/imageguard/auto/?lang=nl&mode=spread&object=radio). [Laat een vertrouwelijk detail weg](https://brixxs.github.io/imageguard/prevent/?lang=nl) voordat je publiceert.
+
+[Onderzoeksrapport](../research/ends/REPORT.md) · [Wanneer het fout gaat](../research/ends/ROBUSTNESS.md) · [Download acht screenshots, prompt en meetsoftware](https://github.com/brixxs/imageguard/releases/download/v0.8.0/Brixxs-ImageGuard-Marks.zip) · [JavaScript-voorbeeld met reflectEnds](../sdk/README.md#balance-stroke-ends-in-one-image)
 
 ## 0.7 · Wat leert een radio ons over kopiëren?
 
@@ -17,7 +34,7 @@ In de stand **Op vorm** krijgen de gaatjes in het luidsprekerrooster zoveel aand
 
 **Het zichtbare ontwerp blijft kopieerbaar.** Voor bepaalde fijne helderheidsovergangen konden we twee verschillende bronbeelden maken die na bewerking exact hetzelfde screenshot opleveren. De vorm van het product bleef herkenbaar. [Laat een vertrouwelijk detail weg voordat je publiceert](https://brixxs.github.io/imageguard/prevent/?lang=nl).
 
-[Studie 08](../research/auto/REPORT.md) gebruikt de ingebouwde beeldtool van OpenAI. Voor deze nieuwe methode ontbreken rechtstreekse resultaten van de ChatGPT-website en Nano Banana. De [eerdere Nano Banana-proef](../research/nanocontour/README.md) gebruikte handmatig gekozen details. [Download het nieuwe proefpakket](https://github.com/brixxs/imageguard/releases/download/v0.7.0/Brixxs-ImageGuard-Contours.zip) met de 16 neutraal benoemde screenshots, dezelfde prompt, een meetformulier en de beoordelingscriteria.
+[Studie 08](../research/auto/REPORT.md) gebruikt de ingebouwde beeldtool van OpenAI. In een [vervolgproef met Nano Banana 3](../research/auto/gemini/REPORT.md) bleven alle acht details in de twee beschikbare productparen herkenbaar. [Vergelijk de koffer en de espressomachine](https://brixxs.github.io/imageguard/research/auto/gemini/?lang=nl). De [eerdere Nano Banana-proef](../research/nanocontour/README.md) gebruikte handmatig gekozen details. [Download het proefpakket van studie 08](https://github.com/brixxs/imageguard/releases/download/v0.7.0/Brixxs-ImageGuard-Contours.zip) met de 16 neutraal benoemde screenshots, dezelfde prompt, een meetformulier en de beoordelingscriteria.
 
 Voor developers werkt [`autoContour`](../sdk/README.md#select-contours-automatically) lokaal met RGBA-pixels. De instellingen van de proef zijn `{ mode: 'spread', count: 256, cap: 5 }`. Zie hieronder voor de installatie.
 
@@ -46,11 +63,11 @@ Probeer ook **Hoog contrast**. Bij een limiet van 12 weigert de editor de export
 
 ### Voor developers
 
-De [JavaScript-bibliotheek](../sdk/README.md) werkt lokaal in Node, browsers en Web Workers. TypeScript-definities zijn inbegrepen. Download het [pakket van GitHub](https://github.com/brixxs/imageguard/releases/download/v0.7.0/brixxs-imageguard-0.7.0.tgz) en installeer het lokaal.
+De [JavaScript-bibliotheek](../sdk/README.md) werkt lokaal in Node, browsers en Web Workers. TypeScript-definities zijn inbegrepen. Download het [pakket van GitHub](https://github.com/brixxs/imageguard/releases/download/v0.8.0/brixxs-imageguard-0.8.0.tgz) en installeer het lokaal.
 
 ```sh
-curl -fsSLO https://github.com/brixxs/imageguard/releases/download/v0.7.0/brixxs-imageguard-0.7.0.tgz
-npm install --offline --ignore-scripts ./brixxs-imageguard-0.7.0.tgz
+curl -fsSLO https://github.com/brixxs/imageguard/releases/download/v0.8.0/brixxs-imageguard-0.8.0.tgz
+npm install --offline --ignore-scripts ./brixxs-imageguard-0.8.0.tgz
 ```
 
 [Download het testpakket](https://github.com/brixxs/imageguard/releases/download/v0.6.0/Brixxs-ImageGuard-Screenshot-Kit.zip) met veertien screenshots, de oorspronkelijke opdracht, een leeg meetformulier en de lokale Python-meting voor de contrastrijke wijzers. [Handleiding](KIT.md)

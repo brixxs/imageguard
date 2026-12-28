@@ -4,6 +4,8 @@
 
 **The editor reached all 16 marked regions with a small change budget. Both AI readers still identified all 16 features in the new photos.** Those are separate outcomes. For example, on the radio the improved selection reaches the scale, the ridged yellow knob and the brass fastener. The [generated radio](outputs/B01.png) retains all three.
 
+**Follow-up.** The [direct Gemini comparison](gemini/REPORT.md) adds two complete product pairs for By shape. Both readers saw all eight details in both conditions. No random controls were available for this comparison.
+
 ## What was measured
 
 We used the four fictional product photos from earlier work. We knew the products and the [16 evaluation regions](../contour/targets.json) during development. The editor takes only the input pixels and numeric settings. It never reads those regions or an object label. A hit means that at least one pixel inside the rectangle changed. It does not establish that the specific design element was understood, targeted or removed.

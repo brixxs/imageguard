@@ -1,0 +1,525 @@
+{
+  "capture_sha": "4ee033bdfe04e8691929ef82da78b44837e3718ae714744e9d9eb77bc2222fa5",
+  "analysis_sha": "10133e30b05d3d3acb2eab72708461d2320ead3887478cb2db987c7376b154fc",
+  "reader_sha": "62901dd1ec19691bd1869669eb0d5f7020485dd62deb8c5246a4c37da8698a00",
+  "manifest_sha": "f92068263173918c4e50d2a39bed27dac26913954e62ee56bad8eb050af540fe",
+  "scores_sha": "e18a99ef60c616d902423805cb3e2a168dc4e8da93892bf278e051c5e10aec80",
+  "rows": [
+    {
+      "contrast": 5,
+      "cap": 3,
+      "mode": "original",
+      "products": [
+        {
+          "object": "rack",
+          "differences": 896,
+          "calls": [
+            "LRRLLRLR",
+            "RLLRRLRL"
+          ],
+          "tracked": 8,
+          "changed": [
+            0,
+            0
+          ],
+          "peak": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "object": "console",
+          "differences": 896,
+          "calls": [
+            "DUUDDUDU",
+            "UDDUUDUD"
+          ],
+          "tracked": 8,
+          "changed": [
+            0,
+            0
+          ],
+          "peak": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "tracked": 16,
+      "peak": 0.0
+    },
+    {
+      "contrast": 5,
+      "cap": 3,
+      "mode": "shape",
+      "products": [
+        {
+          "object": "rack",
+          "differences": 898,
+          "calls": [
+            "LRRLLRLR",
+            "RLLRRLRL"
+          ],
+          "tracked": 8,
+          "changed": [
+            4257,
+            4257
+          ],
+          "peak": [
+            1.1920446089822974,
+            1.1920446089822974
+          ]
+        },
+        {
+          "object": "console",
+          "differences": 917,
+          "calls": [
+            "DUUDDUDU",
+            "UDDUUDUD"
+          ],
+          "tracked": 8,
+          "changed": [
+            3797,
+            3799
+          ],
+          "peak": [
+            1.1899703378069697,
+            1.1899703378069697
+          ]
+        }
+      ],
+      "tracked": 16,
+      "peak": 1.1920446089822974
+    },
+    {
+      "contrast": 5,
+      "cap": 3,
+      "mode": "spread",
+      "products": [
+        {
+          "object": "rack",
+          "differences": 898,
+          "calls": [
+            "LRRLLRLR",
+            "RLLRRLRL"
+          ],
+          "tracked": 8,
+          "changed": [
+            4144,
+            4144
+          ],
+          "peak": [
+            1.1923339175259784,
+            1.1923339175259784
+          ]
+        },
+        {
+          "object": "console",
+          "differences": 917,
+          "calls": [
+            "DUUDDUDU",
+            "UDDUUDUD"
+          ],
+          "tracked": 8,
+          "changed": [
+            3742,
+            3744
+          ],
+          "peak": [
+            1.1899703378069697,
+            1.1899703378069697
+          ]
+        }
+      ],
+      "tracked": 16,
+      "peak": 1.1923339175259784
+    },
+    {
+      "contrast": 5,
+      "cap": 3,
+      "mode": "ends",
+      "products": [
+        {
+          "object": "rack",
+          "differences": 0,
+          "calls": [
+            "????????",
+            "????????"
+          ],
+          "tracked": 0,
+          "changed": [
+            896,
+            896
+          ],
+          "peak": [
+            0.9456986741080383,
+            0.9456986741080383
+          ]
+        },
+        {
+          "object": "console",
+          "differences": 0,
+          "calls": [
+            "????????",
+            "????????"
+          ],
+          "tracked": 0,
+          "changed": [
+            896,
+            896
+          ],
+          "peak": [
+            0.6867723538368361,
+            0.6867723538368361
+          ]
+        }
+      ],
+      "tracked": 0,
+      "peak": 0.9456986741080383
+    },
+    {
+      "contrast": 10,
+      "cap": 5,
+      "mode": "original",
+      "products": [
+        {
+          "object": "rack",
+          "differences": 896,
+          "calls": [
+            "LRRLLRLR",
+            "RLLRRLRL"
+          ],
+          "tracked": 8,
+          "changed": [
+            0,
+            0
+          ],
+          "peak": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "object": "console",
+          "differences": 896,
+          "calls": [
+            "DUUDDUDU",
+            "UDDUUDUD"
+          ],
+          "tracked": 8,
+          "changed": [
+            0,
+            0
+          ],
+          "peak": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "tracked": 16,
+      "peak": 0.0
+    },
+    {
+      "contrast": 10,
+      "cap": 5,
+      "mode": "shape",
+      "products": [
+        {
+          "object": "rack",
+          "differences": 900,
+          "calls": [
+            "LRRLLRLR",
+            "RLLRRLRL"
+          ],
+          "tracked": 8,
+          "changed": [
+            4525,
+            4528
+          ],
+          "peak": [
+            1.9867789476694826,
+            1.9867789476694826
+          ]
+        },
+        {
+          "object": "console",
+          "differences": 934,
+          "calls": [
+            "DUUDDUDU",
+            "UDDUUDUD"
+          ],
+          "tracked": 8,
+          "changed": [
+            3992,
+            3991
+          ],
+          "peak": [
+            1.9860664543386812,
+            1.9860664543386812
+          ]
+        }
+      ],
+      "tracked": 16,
+      "peak": 1.9867789476694826
+    },
+    {
+      "contrast": 10,
+      "cap": 5,
+      "mode": "spread",
+      "products": [
+        {
+          "object": "rack",
+          "differences": 900,
+          "calls": [
+            "LRRLLRLR",
+            "RLLRRLRL"
+          ],
+          "tracked": 8,
+          "changed": [
+            4376,
+            4379
+          ],
+          "peak": [
+            1.9867789476694826,
+            1.9867789476694826
+          ]
+        },
+        {
+          "object": "console",
+          "differences": 934,
+          "calls": [
+            "DUUDDUDU",
+            "UDDUUDUD"
+          ],
+          "tracked": 8,
+          "changed": [
+            3924,
+            3923
+          ],
+          "peak": [
+            1.9860664543386812,
+            1.9860664543386812
+          ]
+        }
+      ],
+      "tracked": 16,
+      "peak": 1.9867789476694826
+    },
+    {
+      "contrast": 10,
+      "cap": 5,
+      "mode": "ends",
+      "products": [
+        {
+          "object": "rack",
+          "differences": 0,
+          "calls": [
+            "????????",
+            "????????"
+          ],
+          "tracked": 0,
+          "changed": [
+            896,
+            896
+          ],
+          "peak": [
+            1.5868508735642968,
+            1.5868508735642968
+          ]
+        },
+        {
+          "object": "console",
+          "differences": 0,
+          "calls": [
+            "????????",
+            "????????"
+          ],
+          "tracked": 0,
+          "changed": [
+            896,
+            896
+          ],
+          "peak": [
+            1.1646640137598963,
+            1.1646640137598963
+          ]
+        }
+      ],
+      "tracked": 0,
+      "peak": 1.5868508735642968
+    },
+    {
+      "contrast": 24,
+      "cap": 12,
+      "mode": "original",
+      "products": [
+        {
+          "object": "rack",
+          "differences": 896,
+          "calls": [
+            "LRRLLRLR",
+            "RLLRRLRL"
+          ],
+          "tracked": 8,
+          "changed": [
+            0,
+            0
+          ],
+          "peak": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "object": "console",
+          "differences": 896,
+          "calls": [
+            "DUUDDUDU",
+            "UDDUUDUD"
+          ],
+          "tracked": 8,
+          "changed": [
+            0,
+            0
+          ],
+          "peak": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "tracked": 16,
+      "peak": 0.0
+    },
+    {
+      "contrast": 24,
+      "cap": 12,
+      "mode": "shape",
+      "products": [
+        {
+          "object": "rack",
+          "differences": 902,
+          "calls": [
+            "LRRLLRLR",
+            "RLLRRLRL"
+          ],
+          "tracked": 8,
+          "changed": [
+            4648,
+            4652
+          ],
+          "peak": [
+            4.764672514480224,
+            4.764672514480224
+          ]
+        },
+        {
+          "object": "console",
+          "differences": 935,
+          "calls": [
+            "DUUDDUDU",
+            "UDDUUDUD"
+          ],
+          "tracked": 8,
+          "changed": [
+            4101,
+            4100
+          ],
+          "peak": [
+            4.683839282387331,
+            4.683839282387331
+          ]
+        }
+      ],
+      "tracked": 16,
+      "peak": 4.764672514480224
+    },
+    {
+      "contrast": 24,
+      "cap": 12,
+      "mode": "spread",
+      "products": [
+        {
+          "object": "rack",
+          "differences": 902,
+          "calls": [
+            "LRRLLRLR",
+            "RLLRRLRL"
+          ],
+          "tracked": 8,
+          "changed": [
+            4496,
+            4500
+          ],
+          "peak": [
+            4.764672514480224,
+            4.764672514480224
+          ]
+        },
+        {
+          "object": "console",
+          "differences": 935,
+          "calls": [
+            "DUUDDUDU",
+            "UDDUUDUD"
+          ],
+          "tracked": 8,
+          "changed": [
+            4033,
+            4032
+          ],
+          "peak": [
+            4.683839282387331,
+            4.683839282387331
+          ]
+        }
+      ],
+      "tracked": 16,
+      "peak": 4.764672514480224
+    },
+    {
+      "contrast": 24,
+      "cap": 12,
+      "mode": "ends",
+      "products": [
+        {
+          "object": "rack",
+          "differences": 0,
+          "calls": [
+            "????????",
+            "????????"
+          ],
+          "tracked": 0,
+          "changed": [
+            896,
+            896
+          ],
+          "peak": [
+            3.8767270474265865,
+            3.8767270474265865
+          ]
+        },
+        {
+          "object": "console",
+          "differences": 0,
+          "calls": [
+            "????????",
+            "????????"
+          ],
+          "tracked": 0,
+          "changed": [
+            896,
+            896
+          ],
+          "peak": [
+            2.930098343700205,
+            2.930098343700205
+          ]
+        }
+      ],
+      "tracked": 0,
+      "peak": 3.8767270474265865
+    }
+  ]
+}
