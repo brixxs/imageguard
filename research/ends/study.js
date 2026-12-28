@@ -16,6 +16,8 @@
   const photos=[];
   const centered=()=>[.5,.5];
   const valid=(key,fallback)=>all('[data-'+key+']').some(el=>el.dataset[key]===query.get(key))?query.get(key):fallback;
+  let reader=valid('reader','geometry');
+  const read=row=>reader==='visual'?row.consensus:row.reading;
   let object=linked?.object||valid('object','rack');
   let service=linked?.service||valid('service',rows.find(row=>row.output)?.service||'openai');
   let lang=query.get('lang')==='nl'?'nl':'en';
@@ -30,6 +32,7 @@
   function sync(){
     const url=new URL(location.href);
     url.searchParams.delete('id');
+    if(reader==='visual')url.searchParams.set('reader',reader);else url.searchParams.delete('reader');
     url.searchParams.set('object',object);
     url.searchParams.set('service',service);
     if(lang==='nl')url.searchParams.set('lang','nl');else url.searchParams.delete('lang');
@@ -80,7 +83,7 @@
       '?':['?','unclear','onduidelijk'],S:[object==='rack'?'↔':'↕','symmetric','symmetrisch']
     };
     for(let i=0;i<8;i++){
-      const code=input?(row.condition==='shared'?'S':row.pattern[i]):row.reading[i];
+      const code=input?(row.condition==='shared'?'S':row.pattern[i]):read(row)[i];
       const [glyph,en,nl]=orientation[code]||orientation['?'];
       const wrong=!input&&code!=='?'&&row.condition!=='shared'&&code!==row.pattern[i];
       const mark=element('span',wrong?'wrong':code==='?'?'unclear':'',glyph);
@@ -136,8 +139,8 @@
   function analyze({A,B,shared,bright}){
     let matched=0,unknown=0;
     if(A&&B)for(let i=0;i<8;i++){
-      if(A.reading[i]==='?'||B.reading[i]==='?')unknown++;
-      else if(A.reading[i]===A.pattern[i]&&B.reading[i]===B.pattern[i])matched++;
+      if(read(A)[i]==='?'||read(B)[i]==='?')unknown++;
+      else if(read(A)[i]===A.pattern[i]&&read(B)[i]===B.pattern[i])matched++;
     }
     $('tracked').textContent=A&&B?matched+' / 8':'—';
     $('wrong').textContent=A&&B?8-unknown-matched:'—';
@@ -145,15 +148,41 @@
     const missing=t('No photo available for this comparison.','Geen foto beschikbaar voor deze vergelijking.');
     const failed=t('Automatic alignment failed. The reader could not score this photo.',
       'De automatische uitlijning mislukte. Voor deze foto is geen meting mogelijk.');
-    const sharedCalls=shared&&Array.from(shared.reading).filter(c=>c!=='?').length;
-    const correct=bright&&Array.from(bright.reading).filter((c,i)=>c===bright.pattern[i]).length;
-    $('sharedNote').textContent=!shared?missing:!shared.matrix?failed:t(
+    const sharedCalls=shared&&Array.from(read(shared)).filter(c=>c!=='?').length;
+    const correct=bright&&Array.from(read(bright)).filter((c,i)=>c===bright.pattern[i]).length;
+    $('sharedNote').textContent=!shared?missing:reader==='geometry'&&!shared.matrix?failed:t(
       'The reader reported a direction for '+sharedCalls+' of 8 positions in the generated photo.',
       'De meting gaf een richting bij '+sharedCalls+' van de 8 posities in de AI-foto.');
-    $('brightNote').textContent=!bright?missing:!bright.matrix?failed:t(
+    $('brightNote').textContent=!bright?missing:reader==='geometry'&&!bright.matrix?failed:t(
       'The reader matched '+correct+' of 8 control directions in the generated photo.',
       'De meting herkende '+correct+' van de 8 controlerichtingen in de AI-foto.');
   }
+
+  function showReadings(){
+    const visual=reader==='visual';
+    $('readers').setAttribute('aria-label',t('Scoring method','Meetmethode'));
+    for(const b of all('[data-reader]'))pressed(b,b.dataset.reader===reader);
+    $('readerNote').textContent=visual?t(
+      'Follow-up after alignment failures. Two AI readers of the same model family saw the photos without labels. No human ratings.',
+      'Vervolg na uitlijnfouten. Twee AI-beoordelaars van dezelfde modelfamilie bekeken de foto’s zonder labels. Er zijn geen menselijke beoordelingen.'):
+      t('Planned automatic measurement. If the photo could not be aligned, all eight positions are unclear.',
+        'Vooraf gekozen automatische meting. Bij een uitlijnfout blijven alle acht posities onbeslist.');
+    const current={};
+    for(const panel of all('.pair')){
+      const row=rows.find(r=>r.id===panel.dataset.id);
+      current[row.condition]=row;
+      const seq=directions(row,false);
+      panel.querySelector('figure:last-of-type .sequence').replaceWith(seq);
+      for(const mark of seq.children)mark.classList.toggle('highlight',+mark.dataset.slot===point);
+    }
+    const title=visual?t('AI readers','AI-beoordelaars'):t('Geometry','Geometrie');
+    const product=products.find(b=>b.dataset.object===object).textContent;
+    $('summary').textContent=product+' · '+title+' · '+t('Correct on both originals?','Beide originelen juist?');
+    analyze(current);
+  }
+  for(const el of all('[data-reader]'))el.onclick=()=>{
+    reader=el.dataset.reader;sync();showReadings();
+  };
 
   function render(){
     document.documentElement.lang=lang;
@@ -173,17 +202,15 @@
     const retained=fields.filter(c=>current[c]),missing=fields.filter(c=>!current[c]);
     const source=service==='gemini'?'Nano Banana 3 in Gemini':
       t('Built-in OpenAI image tool, separate from the ChatGPT website','Ingebouwde OpenAI-beeldtool, los van de ChatGPT-website');
-    const product=products.find(b=>b.dataset.object===object).textContent;
     $('scope').textContent=source+' · '+(retained.length?t('Each photo used one 640 × 640 screenshot.','Per foto is één screenshot van 640 × 640 pixels gebruikt.'):'')+
       (missing.length?(retained.length?t(' Missing comparisons for ',' Geen vergelijking voor ')+missing.map(c=>t(...names[c])).join(', ')+'.':
         t('No new photos available for this instrument.','Geen nieuwe foto’s beschikbaar voor dit instrument.')):'');
     for(const id of ['tools','hint','legend','analysis'])$(id).hidden=!retained.length;
-    $('summary').textContent=product+' · '+t('Does the direction follow both originals?','Klopt de richting bij beide originelen?');
     $('pairs').style.setProperty('--count',retained.length||1);
     photos.length=0;$('error').hidden=true;
     $('pairs').replaceChildren(...retained.map(c=>pair(current[c])));
     if(point)focusPoint(point);else magnify(zoom);
-    analyze(current);
+    showReadings();
   }
   for(const el of all('[data-lang]'))el.onclick=()=>{lang=el.dataset.lang;sync();render();};
   for(const el of products)el.onclick=()=>{object=el.dataset.object;sync();render();};

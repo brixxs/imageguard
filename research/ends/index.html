@@ -8,9 +8,9 @@
   <title data-nl="Kleine streepjes in AI-foto’s · ImageGuard 09">Tiny strokes in AI photos · ImageGuard 09</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../field/editor.css">
-  <link rel="stylesheet" href="study.css">
+  <link rel="stylesheet" href="study.css?readings=2">
   <script defer src="study-data.js"></script>
-  <script defer src="study.js"></script>
+  <script defer src="study.js?readings=2"></script>
 </head>
 <body>
   <header>
@@ -48,6 +48,13 @@
       </div>
     </div>
     <p id="scope" class="note" role="status"></p>
+    <div id="methods" class="row">
+      <div id="readers" class="switch" role="group" aria-describedby="readerNote">
+        <button data-reader="geometry" data-nl="Geometrie">Geometry</button>
+        <button data-reader="visual" data-nl="AI-beoordelaars">AI readers</button>
+      </div>
+      <p class="note" id="readerNote" role="status"></p>
+    </div>
     <div id="tools" class="bar">
       <div class="row">
         <strong id="pick" data-nl="Kies een wijzer">Pick a pointer</strong>
@@ -66,7 +73,7 @@
     <p id="hint" class="note" data-nl="Kies bovenaan 1–4 of onderaan 5–8, van links naar rechts. Tik op een screenshot om alle beelden te centreren. Tik op een AI-foto om alleen die uitsnede te verschuiven.">Pointers run left to right, 1–4 above and 5–8 below. Tap a screenshot to center every image. Tap a generated photo to adjust that crop alone.</p>
     <p id="error" role="alert" hidden data-nl="Een bestand kon niet worden geladen. Ontbrekende beelden tellen niet als verlies.">An image failed to load. Missing files never count as losses.</p>
     <div id="pairs"></div>
-    <p class="note" id="legend" data-nl="De pijlen onder de screenshots tonen de bronrichting. Onder de AI-foto’s zie je de automatische metingen. Een dubbele pijl geeft een symmetrische bron aan. Een oranje pijl wijst de andere kant op dan de bron. Bij een vraagteken geeft de meting geen uitsluitsel.">Arrows below screenshots show the source directions. Arrows below generated photos show automatic readings. A double arrow marks a symmetric source. An orange arrow points the opposite way to the source. A question mark means the reading was inconclusive.</p>
+    <p class="note" id="legend" data-nl="De pijlen onder de screenshots tonen de bronrichting. Onder de AI-foto’s zie je de gekozen beoordeling. Een dubbele pijl geeft een symmetrische bron aan. Een oranje pijl wijst de andere kant op dan de bron. Bij een vraagteken geeft de meting geen uitsluitsel.">Arrows below screenshots show the source directions. Arrows below generated photos show the selected readings. A double arrow marks a symmetric source. An orange arrow points the opposite way to the source. A question mark means the reading was inconclusive.</p>
     <section id="analysis">
       <h2 id="summary"></h2>
       <dl>
